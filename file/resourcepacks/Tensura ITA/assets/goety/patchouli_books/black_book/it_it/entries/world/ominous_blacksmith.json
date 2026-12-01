@@ -1,0 +1,23 @@
+{
+  "name": "Fucine minacciose",
+  "icon": "goety:highrock_bricks",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Si dice che alcune tribù di Illager abbiano allestito delle fucine in cima alle montagne, e che una di esse custodisca un tesoro degli Illager."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/ominous_blacksmith.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/ominous_blacksmith"
+    }
+  ]
+}

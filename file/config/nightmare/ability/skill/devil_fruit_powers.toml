@@ -1,0 +1,443 @@
+[General]
+	#Damage multiplier for every Devil Fruit move once the fruit's skill is mastered.
+	masteredMultiplier = 1.4
+	#Chance (0..1) a weapon or projectile simply passes through a Mera Mera user's body of flame.
+	meraIntangibleChance = 0.3
+	#Share of physical damage a Gomu Gomu user's rubber body still takes.
+	gomuPhysicalTaken = 0.7
+	#Gomu Gomu: share of fruit mastery (0..1) needed to unlock Gatling.
+	gomuGatlingMastery = 0.1
+	#Gomu Gomu: share of fruit mastery needed to unlock Bazooka.
+	gomuBazookaMastery = 0.2
+	#Gomu Gomu: share of fruit mastery needed to unlock Gear Second.
+	gomuGearSecondMastery = 0.3
+	#Gomu Gomu: share of fruit mastery needed to unlock Red Hawk.
+	gomuRedHawkMastery = 0.45
+	#Gomu Gomu: share of fruit mastery needed to unlock Gear Third.
+	gomuGearThirdMastery = 0.55
+	#Gomu Gomu: share of fruit mastery needed to unlock Elephant Gun.
+	gomuElephantGunMastery = 0.7
+	#Gomu Gomu: whether Gear Fourth also needs a Haki skill (trnightmare:gomu_haki) on top of a mastered fruit.
+	gomuGearFourthNeedsHaki = true
+	#Whether Gomu Gomu must be mastered before it can awaken into Hito Hito no Mi, Model: Nika.
+	nikaNeedsMastery = true
+	#Whether Gear Fourth must be active when the killing blow lands for the fruit to awaken.
+	nikaNeedsGearFourth = true
+	#Share of max health (0..1) the user comes back with when the fruit awakens instead of letting them die.
+	nikaRevivedHealth = 0.5
+	#Seconds of Tensura Burden after Gear Fifth ends, as the body pays for it.
+	nikaExhaustSeconds = 20
+	#Seconds a ROOM lasts.
+	opeRoomSeconds = 40
+	#Magicules a ROOM drains every second.
+	opeRoomPerSecond = 200.0
+	#Seconds Bara Bara Emergency Escape lets the user fly.
+	baraEscapeSeconds = 6
+	#Seconds a Bara Bara Grab hand keeps hold of its target.
+	baraGrabSeconds = 5
+	#The most shadows a Kage Kage user can hold.
+	kageMaxShadows = 10
+	#Seconds a Doppelman fights before melting back into its owner.
+	kageDoppelSeconds = 15
+
+[MeraHiken]
+	#Magicule cost.
+	magiculeCost = 12000.0
+	#Cooldown in seconds.
+	cooldown = 6
+	#Damage (Mes: share of the target's max health).
+	damage = 220.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 4.0
+
+[MeraHotarubi]
+	#Magicule cost.
+	magiculeCost = 14000.0
+	#Cooldown in seconds.
+	cooldown = 10
+	#Damage (Mes: share of the target's max health).
+	damage = 45.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 12.0
+
+[MeraEnjomo]
+	#Magicule cost.
+	magiculeCost = 16000.0
+	#Cooldown in seconds.
+	cooldown = 18
+	#Damage (Mes: share of the target's max health).
+	damage = 25.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 6.0
+
+[MeraEntei]
+	#Magicule cost.
+	magiculeCost = 60000.0
+	#Cooldown in seconds.
+	cooldown = 60
+	#Damage (Mes: share of the target's max health).
+	damage = 700.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 10.0
+
+[GomuPistol]
+	#Magicule cost.
+	magiculeCost = 2000.0
+	#Cooldown in seconds.
+	cooldown = 2
+	#Damage (Mes: share of the target's max health).
+	damage = 140.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 16.0
+
+[GomuGatling]
+	#Magicule cost.
+	magiculeCost = 8000.0
+	#Cooldown in seconds.
+	cooldown = 8
+	#Damage (Mes: share of the target's max health).
+	damage = 18.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 7.0
+
+[GomuGearSecond]
+	#Magicule cost to switch it on.
+	activationCost = 10000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 300.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 120
+	#Cooldown in seconds after it ends.
+	cooldown = 30
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 0.3
+
+[GomuGearThird]
+	#Magicule cost.
+	magiculeCost = 20000.0
+	#Cooldown in seconds.
+	cooldown = 14
+	#Damage (Mes: share of the target's max health).
+	damage = 420.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 4.5
+
+[GomuGearFourth]
+	#Magicule cost to switch it on.
+	activationCost = 40000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 900.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 60
+	#Cooldown in seconds after it ends.
+	cooldown = 120
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 0.8
+
+[NikaGearFifth]
+	#Magicule cost to switch it on.
+	activationCost = 80000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 2500.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 60
+	#Cooldown in seconds after it ends.
+	cooldown = 300
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 1.2
+
+[NikaBajrangGun]
+	#Magicule cost.
+	magiculeCost = 60000.0
+	#Cooldown in seconds.
+	cooldown = 25
+	#Damage (Mes: share of the target's max health).
+	damage = 1600.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 7.0
+
+[NikaToonGrab]
+	#Magicule cost.
+	magiculeCost = 15000.0
+	#Cooldown in seconds.
+	cooldown = 6
+	#Damage (Mes: share of the target's max health).
+	damage = 320.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 20.0
+
+[GomuBazooka]
+	#Magicule cost.
+	magiculeCost = 6000.0
+	#Cooldown in seconds.
+	cooldown = 5
+	#Damage (Mes: share of the target's max health).
+	damage = 260.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 6.0
+
+[GomuRedHawk]
+	#Magicule cost.
+	magiculeCost = 14000.0
+	#Cooldown in seconds.
+	cooldown = 8
+	#Damage (Mes: share of the target's max health).
+	damage = 380.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 14.0
+
+[GomuElephantGun]
+	#Magicule cost.
+	magiculeCost = 32000.0
+	#Cooldown in seconds.
+	cooldown = 20
+	#Damage (Mes: share of the target's max health).
+	damage = 700.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 6.0
+
+[OpeRoom]
+	#Magicule cost.
+	magiculeCost = 15000.0
+	#Cooldown in seconds.
+	cooldown = 10
+	#Damage (Mes: share of the target's max health).
+	damage = 0.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 14.0
+
+[OpeShambles]
+	#Magicule cost.
+	magiculeCost = 3000.0
+	#Cooldown in seconds.
+	cooldown = 3
+	#Damage (Mes: share of the target's max health).
+	damage = 0.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 14.0
+
+[OpeTakt]
+	#Magicule cost.
+	magiculeCost = 12000.0
+	#Cooldown in seconds.
+	cooldown = 12
+	#Damage (Mes: share of the target's max health).
+	damage = 80.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 14.0
+
+[OpeMes]
+	#Magicule cost.
+	magiculeCost = 16000.0
+	#Cooldown in seconds.
+	cooldown = 16
+	#Damage (Mes: share of the target's max health).
+	damage = 0.15
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 10.0
+
+[OpeGammaKnife]
+	#Magicule cost.
+	magiculeCost = 30000.0
+	#Cooldown in seconds.
+	cooldown = 24
+	#Damage (Mes: share of the target's max health).
+	damage = 350.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 12.0
+
+[OpeCounterShock]
+	#Magicule cost.
+	magiculeCost = 12000.0
+	#Cooldown in seconds.
+	cooldown = 10
+	#Damage (Mes: share of the target's max health).
+	damage = 260.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 3.5
+
+[BaraHo]
+	#Magicule cost.
+	magiculeCost = 3000.0
+	#Cooldown in seconds.
+	cooldown = 3
+	#Damage (Mes: share of the target's max health).
+	damage = 120.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 24.0
+
+[BaraFestival]
+	#Magicule cost.
+	magiculeCost = 20000.0
+	#Cooldown in seconds.
+	cooldown = 25
+	#Damage (Mes: share of the target's max health).
+	damage = 30.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 8.0
+
+[BaraEscape]
+	#Magicule cost.
+	magiculeCost = 6000.0
+	#Cooldown in seconds.
+	cooldown = 20
+	#Damage (Mes: share of the target's max health).
+	damage = 0.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 0.0
+
+[BaraSenbei]
+	#Magicule cost.
+	magiculeCost = 9000.0
+	#Cooldown in seconds.
+	cooldown = 8
+	#Damage (Mes: share of the target's max health).
+	damage = 90.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 12.0
+
+[BaraGrab]
+	#Magicule cost.
+	magiculeCost = 7000.0
+	#Cooldown in seconds.
+	cooldown = 14
+	#Damage (Mes: share of the target's max health).
+	damage = 30.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 16.0
+
+[SeiryuForm]
+	#Magicule cost to switch it on.
+	activationCost = 30000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 600.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 0
+	#Cooldown in seconds after it ends.
+	cooldown = 30
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 0.4
+
+[SeiryuBoloBreath]
+	#Magicule cost.
+	magiculeCost = 30000.0
+	#Cooldown in seconds.
+	cooldown = 20
+	#Damage (Mes: share of the target's max health).
+	damage = 320.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 40.0
+
+[SeiryuKaifu]
+	#Magicule cost.
+	magiculeCost = 10000.0
+	#Cooldown in seconds.
+	cooldown = 6
+	#Damage (Mes: share of the target's max health).
+	damage = 120.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 30.0
+
+[SeiryuRagnaraku]
+	#Magicule cost.
+	magiculeCost = 30000.0
+	#Cooldown in seconds.
+	cooldown = 22
+	#Damage (Mes: share of the target's max health).
+	damage = 380.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 7.0
+
+[KageBrickBat]
+	#Magicule cost.
+	magiculeCost = 8000.0
+	#Cooldown in seconds.
+	cooldown = 6
+	#Damage (Mes: share of the target's max health).
+	damage = 50.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 16.0
+
+[KageKiri]
+	#Magicule cost.
+	magiculeCost = 12000.0
+	#Cooldown in seconds.
+	cooldown = 10
+	#Damage (Mes: share of the target's max health).
+	damage = 150.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 10.0
+
+[KageDoppelman]
+	#Magicule cost.
+	magiculeCost = 20000.0
+	#Cooldown in seconds.
+	cooldown = 30
+	#Damage (Mes: share of the target's max health).
+	damage = 80.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 10.0
+
+[KageTsunoTokage]
+	#Magicule cost.
+	magiculeCost = 24000.0
+	#Cooldown in seconds.
+	cooldown = 16
+	#Damage (Mes: share of the target's max health).
+	damage = 300.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 24.0
+
+[KageAsgard]
+	#Magicule cost to switch it on.
+	activationCost = 20000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 0.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 30
+	#Cooldown in seconds after it ends.
+	cooldown = 90
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 0.1
+
+[GuraKaishin]
+	#Magicule cost.
+	magiculeCost = 20000.0
+	#Cooldown in seconds.
+	cooldown = 10
+	#Damage (Mes: share of the target's max health).
+	damage = 260.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 10.0
+
+[GuraShimaYurashi]
+	#Magicule cost.
+	magiculeCost = 60000.0
+	#Cooldown in seconds.
+	cooldown = 45
+	#Damage (Mes: share of the target's max health).
+	damage = 420.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 16.0
+
+[GuraGekishin]
+	#Magicule cost.
+	magiculeCost = 25000.0
+	#Cooldown in seconds.
+	cooldown = 14
+	#Damage (Mes: share of the target's max health).
+	damage = 520.0
+	#Radius, reach or range in blocks, whichever the move uses.
+	radius = 4.0
+
+[GuraQuakeBubble]
+	#Magicule cost to switch it on.
+	activationCost = 15000.0
+	#Magicules drained every second while on.
+	magiculePerSecond = 300.0
+	#The longest it stays on in seconds; 0 for no limit.
+	maxSeconds = 0
+	#Cooldown in seconds after it ends.
+	cooldown = 10
+	#Strength of its bonus (damage share, or flat damage for the Quake Bubble).
+	bonus = 60.0

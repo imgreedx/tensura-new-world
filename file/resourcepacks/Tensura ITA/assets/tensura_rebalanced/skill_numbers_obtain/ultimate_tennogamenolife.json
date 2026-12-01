@@ -1,0 +1,30 @@
+{
+ "ultimateRoutes": {
+  "tennogamenolife:far_cry": [
+   "Parti come Lesser Dragonia; evolvi in Middle Dragonia (55.000 EP più cinque boss uccisi), poi in Higher Dragonia (100.000 EP).",
+   "Raggiungi la forma finale Aranreivu o Reginreivu (800,000 EP), o Hartyleif (1,500,000 EP), e impara la sua abilità innata di razza.",
+   "Nel pack attuale availability.far_cry=true e destructiveSkillsDisabled=false. La manutenzione nativa toglie Far Cry fuori da quelle tre razze finali.",
+   "preventTerrainDamage=true protegge il terreno in questo pack; non disattiva il colpo nativo che danneggia le entità.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): race:tennogamenolife:lesser_dragonia.",
+   "Abilità innata di razza: finché la possiedi come abilità innata della razza giusta non paghi la normale tassa permanente di acquisizione. L'uso ha costi in MP e ricariche documentati a parte.",
+   "Fonte per race:tennogamenolife:lesser_dragonia: razza iniziale selezionabile con un personaggio nuovo."
+  ],
+  "tennogamenolife:godly_smite": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. L'interruttore di disponibilità individuale è su false in tennogamenolife-common.toml.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "tennogamenolife:reisen": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. L'interruttore di disponibilità individuale è su false in tennogamenolife-common.toml.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "tennogamenolife:tengeki": [
+   "Parti come Flugel, poi evolvi in Higher Flugel (150.000 EP e cinque boss uccisi, ciascuno pesa il 50% nei requisiti nativi di evoluzione); anche i livelli IFlugel successivi mantengono l'abilità innata.",
+   "Il Flugel di base NON riceve Tengeki. Il gestore delle razze concede istanze in apprendimento alle razze IFlugel evolute e la toglie a tutte le altre.",
+   "Nel pack attuale availability.tengeki=true e destructiveSkillsDisabled=false. L'apprendimento nativo parte da padronanza -100 e aggiunge TengekiLearningVersion=1; è una fase di apprendimento voluta.",
+   "La progressione Higher Flugel/Jibril/Raphael/Azril è un percorso di razza finito che parte da una razza iniziale selezionabile; non servono libri Ultimate né interventi di un operatore.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): race:tennogamenolife:flugel.",
+   "Abilità innata di razza: finché la possiedi come abilità innata della razza giusta non paghi la normale tassa permanente di acquisizione. L'uso ha costi in MP e ricariche documentati a parte.",
+   "Fonte per race:tennogamenolife:flugel: razza iniziale selezionabile con un personaggio nuovo."
+  ]
+ }
+}

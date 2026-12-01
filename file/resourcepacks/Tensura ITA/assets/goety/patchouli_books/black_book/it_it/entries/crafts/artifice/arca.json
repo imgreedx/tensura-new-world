@@ -1,0 +1,47 @@
+{
+  "name": "L'Arca",
+  "icon": "goety:arca",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dopo varie ricerche, hai trovato il modo di creare una versione più potente e versatile della $(l:intro/cursed_cage)Cursed Cage$(). L'Arca conserva e distribuisce la tua Energia delle anime, così non dovrai più usare né portarti dietro un Totem of Souls."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:arca"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Arca è uno dei blocchi più resistenti che tu abbia mai visto: grazie all'acqua che la preserva e all'Obsidian aggiuntiva, la sua durezza e la sua resistenza alle esplosioni superano quasi ogni materiale, Bedrock a parte."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando piazzi un'Arca, questa ti riconosce come suo proprietario. In quanto tale, puoi romperla all'istante cliccandoci col tasto destro da accovacciato, cosa molto comoda visto quanto è dura. Inoltre l'Arca custodisce tutta l'Energia delle anime che il proprietario raccoglie e consuma, e ha la precedenza su qualsiasi Totem of Souls in suo possesso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per questo conviene usare le $(l:crafts/soul_transfer_gem)Transfer Gem$() per alimentare le Cursed Cage, dato che riempire un Totem con un'Arca può essere complicato."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/arca.png"
+      ],
+      "border": true,
+      "text": "Le rune indicano quale Arca è in uso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi avere UNA sola Arca: piazzarne un'altra farà sì che la nuova sostituisca la precedente. Se l'Arca viene distrutta, l'Energia delle anime al suo interno evaporerà lentamente, provocandoti la Fame d'anime, che ti indebolisce e ti rallenta finché l'Energia non si esaurisce o non piazzi un'altra Arca. Se ci sono più Arche, cliccando col tasto destro a mano vuota su una inutilizzata la renderai quella attiva."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:waystone",
+      "text": "Puoi scegliere dove l'Arca ti farà ricomparire quando ti salva dalla morte. Clicca col tasto destro sull'Arca con una Waystone che abbia registrato una posizione entro 8 blocchi da essa, e l'Arca tenterà di rianimarti lì anziché accanto a sé."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:arca": 1
+  }
+}

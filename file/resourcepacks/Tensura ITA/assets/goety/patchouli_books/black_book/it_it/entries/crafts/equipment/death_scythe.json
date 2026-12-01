@@ -1,0 +1,20 @@
+{
+  "name": "Death Scythe",
+  "icon": "goety:death_scythe",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/kill_a_apostle",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La Death Scythe è la più potente della sua specie: le sue lame sono così affilate che i fendenti non solo viaggiano nell'aria, colpendo esseri lontani da chi la impugna, ma li rendono anche più vulnerabili. Si ripara da sola usando l'Energia delle anime del suo portatore."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:death_scythe"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:death_scythe": 1
+  }
+}

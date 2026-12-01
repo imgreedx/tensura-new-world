@@ -1,0 +1,22 @@
+{
+  "name": "Ring of Force",
+  "icon": "goety:ring_of_force",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo Telekinesis è divertente, ma se volessi ferire chi stai sollevando senza doverlo sbattere a terra di continuo?"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_force"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciando l'incantesimo con questo anello al dito, l'essere che stai trattenendo perderà lentamente il respiro, soffocando finché non muore o finché non perdi la presa."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_force": 1
+  }
+}

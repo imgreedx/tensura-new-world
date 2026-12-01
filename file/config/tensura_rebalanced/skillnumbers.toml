@@ -1,0 +1,62 @@
+#Skill Numbers: corrected skill descriptions, and live numbers read from the running config.
+[general]
+	#Master switch. False turns the whole package off and leaves every description as the mods wrote it.
+	enabled = true
+	#Phase 1: replace the wiki entries this pack has made wrong with corrected text.
+	correctedText = true
+	#Give every skill this pack describes a wiki page, including the 44 Resistances and Nullifications and the
+	#magic, battlewill and addon skills the wiki mod never covered (1.7.0: about 900 skills).
+	#Side effects the design doc accepts: new 'unread' markers, and clicking their description box opens the wiki.
+	wikiPagesForResistances = true
+	#Phase 2: append the numbers block, resolved from the running config and your own stats.
+	liveNumbers = true
+	#Draw the one-line summary in the Tensura skill menu's description box.
+	summaryLineInMenu = false
+	#Show the full numbers block as a tooltip while Shift is held over the description box.
+	shiftTooltip = true
+	#Append the full numbers block to the wiki page as well.
+	numbersOnWikiPage = true
+	#1.6.0: a 'How to obtain' section for every Resistance and Nullification (training, price, the races and
+	#skills that give it, conversion), on the wiki page, in the Codex and in Tensura's skill-menu Shift tooltip.
+	obtainSection = true
+
+#How the client learns the server's numbers.
+[sync]
+	#On login the server sends the config files the providers read, and the client applies them to the
+	#mods' own config objects so every displayed number is the server's. Optional channel: a client
+	#without this mod can still join, and this client can still join a server without it.
+	serverConfigSync = true
+	#Ask the server for values the client cannot see (element boosts, the magic cost multiplier).
+	perPlayerValues = true
+	#On a server without this mod, label the block 'from your local config, may differ'.
+	labelUnsyncedNumbers = true
+	#Server-side flood guard on the per-player value request.
+	# Default: 4
+	# Range: 1 ~ 64
+	maxValueRequestsPerTick = 4
+
+#Display limits.
+[display]
+	#Hard cap on the numbers block, so a bad data file cannot fill the screen.
+	# Default: 16
+	# Range: 1 ~ 64
+	maxBlockLines = 16
+	#The skill menu's description box is 7 lines of about 16 characters; the summary is allowed two.
+	# Default: 32
+	# Range: 8 ~ 96
+	summaryMaxChars = 32
+	#Decision D6: correct the English text only, and drop the number-bearing lines from the Chinese wiki
+	#text of the entries we correct, so a stale number never sits next to a correct one.
+	stripNumbersFromChinese = true
+
+#What the numbers block says about the defence rules. These mirror WP-F's
+#config/tensura_rebalanced/defence.toml and change TEXT ONLY - they do not change any damage.
+#If WP-F's config class is on the classpath its values win and these are ignored.
+[defence]
+	#WP-F D4: only the strongest matching Resistance applies per hit.
+	strongestResistanceOnly = true
+	#WP-F D4: only the strongest matching Nullification applies per hit.
+	strongestNullificationOnly = true
+	#WP-F D1: awakening nullifications are switched on automatically (only effective once N1+N2 ship).
+	#True makes the block say 'on'; false makes it say 'OFF: switch it on'.
+	autoEnableAwakeningNullifications = true

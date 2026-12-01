@@ -1,0 +1,38 @@
+#
+#Blacklisted blocks for fish tank parts.
+#Specify the parts (frame, glass, sand) and the blocks/tags to blacklist.
+#Blocks in these lists will not be used for the corresponding fish tank parts.
+#
+#Example entries:
+#[[fishTankPartBlacklists]]
+#    parts = ["frame"]
+#    blocks = ["minecraft:stone", "#minecraft:logs"]
+#
+#[[fishTankPartBlacklists]]
+#    parts = ["frame", "glass", "sand"]
+#    blocks = ["minecraft:bedrock"]
+#
+[[fishTankPartBlacklists]]
+	blocks = ["fishtastic:fish_tank"]
+	parts = ["frame", "glass", "sand"]
+
+# 
+#  Model path overrides for blocks or block tags.
+#  Use this when blocks have models in non-standard locations (e.g., in subdirectories).
+#  Supports both individual blocks and block tags.
+#      
+#  The {name} placeholder will be replaced with the block's registry name (without namespace).
+#      
+[[blockModelPathOverrides]]
+	modelPath = "fishtastic:block/glass/{name}"
+	pattern = "fishtastic:*_borderless_stained_glass"
+# 
+#  Model path overrides for blocks or block tags.
+#  Use this when blocks have models in non-standard locations (e.g., in subdirectories).
+#  Supports both individual blocks and block tags.
+#      
+#  The {name} placeholder will be replaced with the block's registry name (without namespace).
+#      
+[[blockModelPathOverrides]]
+	modelPath = "fishtastic:block/glass/{name}"
+	pattern = "fishtastic:*_clear_stained_glass"

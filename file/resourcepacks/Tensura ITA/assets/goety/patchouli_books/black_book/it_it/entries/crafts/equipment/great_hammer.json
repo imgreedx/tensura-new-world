@@ -1,0 +1,22 @@
+{
+  "name": "Great Hammer",
+  "icon": "goety:great_hammer",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fabbri e soldati usano il Great Hammer per la sua forza, sia alla forgia sia in battaglia. Se la barra di ricarica dell'attacco è piena, il martello colpisce gli esseri in un ampio raggio, ma la barra impiegherà parecchio a ricaricarsi; puoi ridurre l'attesa non tenendo nulla nella mano secondaria."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:great_hammer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il martello scava un'area di 3x3, ma più lentamente di un piccone. Essendo un attrezzo da forgia, cliccando col tasto destro su un Block of Iron lo trasformerai in un'incudine molto danneggiata. Si ripara sull'incudine con un Iron Ingot."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:great_hammer": 1
+  }
+}

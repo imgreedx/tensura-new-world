@@ -1,0 +1,164 @@
+#The Cost for the Ultimate Skill: Ma'at, Lord of Judgement.
+mpAcquirement = 600000.0
+#Whether Ma'at, Lord of Judgement can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Karma into Ma'at, Lord of Judgement.
+minEp = 400000.0
+#Kills while in Bad Time (with Karma) to evolve.
+badTimeKills = 200
+#Targets finished off by Slam to evolve.
+slamTakedowns = 50
+#Good Study: Learning added while you hold Ma'at.
+learningBonus = 8.0
+#Good Study: Mastery added while you hold Ma'at.
+masteryBonus = 8.0
+#Ticks a radial mode key must be held before its radial menu opens.
+radialHoldTicks = 6
+#Mode: cooldown in ticks after swapping between Normal and Bad Time.
+swapLockTicks = 30
+#Dodge Charges: perfect dodges stored while in Bad Time.
+dodgeCharges = 20
+#Dodge Charges: seconds to refill one charge.
+dodgeRefillSeconds = 3.0
+#Dodge Charges: extra charges when the Karma tree's Sidestep is owned.
+sidestepBonusCharges = 4
+#Drowsy: charges needed before Drowsy wears off after running dry.
+drowsyRecoverCharges = 5
+#Drowsy: movement speed lost (0.3 = 30% slower).
+drowsySpeedPenalty = 0.3
+#Drowsy: multiplier on blaster charge time.
+drowsyChargeMultiplier = 1.75
+#Line Sweep: blasters in the line.
+lineSweepBlasters = 5
+#Line Sweep: blocks between neighbouring blasters.
+lineSweepSpacing = 2.2
+#Line Sweep: Gravity damage of each beam.
+lineSweepDamage = 30.0
+#Line Sweep: beam reach in blocks.
+lineSweepRange = 40.0
+#Line Sweep: ticks between each blaster firing in turn.
+lineSweepStagger = 3
+#Line Sweep: cooldown in seconds.
+lineSweepCooldownSeconds = 14
+#Crossfire: blaster pairs per wave.
+crossfirePairs = 3
+#Crossfire: distance in blocks of the blasters from the target.
+crossfireRadius = 6.0
+#Crossfire: Gravity damage of each beam.
+crossfireDamage = 30.0
+#Crossfire: ticks between the two waves.
+crossfireWaveDelay = 12
+#Crossfire: cooldown in seconds.
+crossfireCooldownSeconds = 18
+#White Bones: rows of bones in one wave.
+boneRows = 10
+#White Bones: length in blocks the wave travels.
+boneLength = 16.0
+#White Bones: width in blocks of each row.
+boneWidth = 5.0
+#White Bones: height in blocks of the bones.
+boneHeight = 2.0
+#White Bones: ticks between rows rising.
+boneRowTicks = 2
+#White Bones: Gravity damage of a row.
+boneDamage = 30.0
+#White Bones: spiritual (SHP) damage of a row.
+boneSpiritualDamage = 15.0
+#White Bones: cooldown in seconds.
+boneCooldownSeconds = 6
+#White Bones: seconds the last row stays up as a bone wall.
+boneWallSeconds = 8.0
+#Blue/Orange Bones: Gravity damage of a row.
+colouredBoneDamage = 60.0
+#Blue/Orange Bones: spiritual (SHP) damage of a row.
+colouredBoneSpiritualDamage = 30.0
+#Blue/Orange Bones: cooldown in seconds.
+colouredBoneCooldownSeconds = 8
+#Blue/Orange Bones: blocks per tick a target must move to count as moving.
+moveThreshold = 0.04
+#Bone Cage: reach in blocks used to pick a target.
+cageRange = 24.0
+#Bone Cage: seconds the target stays caged.
+cageSeconds = 5.0
+#Bone Cage: extra radius in blocks around the target's width.
+cageRadius = 0.8
+#Bone Cage: Gravity damage when the cage closes.
+cageDamage = 40.0
+#Bone Cage: cooldown in seconds.
+cageCooldownSeconds = 20
+#Blue Soul: works in Normal Mode as well as Bad Time.
+blueSoulAnyMode = true
+#Blue Soul: seconds the target stays gravity-locked after the slams end.
+gravityLockSeconds = 4.0
+#Blue Soul: Slowness amplifier while gravity-locked.
+gravityLockSlowness = 3
+#Wall Slam: sideways speed in blocks per tick.
+wallSlamSpeed = 1.6
+#Wall Slam: most ticks of a throw before the impact is forced.
+wallSlamTicks = 12
+#Wall Slam: damage multiplier of a wall impact.
+wallSlamDamageMultiplier = 1.5
+#Wall Slam: blocks within which a bone wall is aimed at.
+boneWallSearchRadius = 14.0
+#Heavy Gravity Field: radius in blocks around the Blue Soul target.
+gravityFieldRadius = 6.0
+#Heavy Gravity Field: share of each slam's damage dealt to everything in the field.
+gravityFieldDamageShare = 0.5
+#Shortcut: blink distance in blocks.
+shortcutRange = 12.0
+#Shortcut: cooldown in seconds.
+shortcutCooldownSeconds = 3
+#Shortcut Chain: blinks in a Bad Time chain.
+shortcutChainBlinks = 3
+#Shortcut Chain: seconds to use the next blink of a chain.
+shortcutChainWindowSeconds = 2.5
+#Shortcut Chain: cooldown in seconds after a chain.
+shortcutChainCooldownSeconds = 6
+#Karmic Retribution: stacks added by each hit.
+krStacksPerHit = 1
+#Karmic Retribution: most stacks on one target.
+krMaxStacks = 30
+#KR Overdose: most stacks on one target.
+krOverdoseMaxStacks = 60
+#Karmic Retribution: ticks between damage pulses.
+krPulseTicks = 10
+#Karmic Retribution: seconds the stacks keep ticking after the last hit.
+krSeconds = 6.0
+#Karmic Retribution: damage per stack per pulse.
+krDamagePerStack = 1.0
+#Karmic Retribution: extra damage share per LV above 1.
+krLvScaling = 0.15
+#KR Overdose: extra damage share per LV above 1.
+krOverdoseLvScaling = 0.35
+#Sin: weight of each human kill.
+sinPerHumanKill = 5.0
+#Sin: weight of each mob kill (players only).
+sinPerMobKill = 0.05
+#Sin: base sin of hostile monsters (they have no kill records).
+sinHostileMob = 20.0
+#Sin needed per LV step (LV = 1 + sqrt(sin / step)).
+sinPerLvStep = 4.0
+#Highest LV.
+maxLv = 20
+#Judge: reach in blocks to read a target's LV.
+judgeRange = 32.0
+#Judgement Hall: length in blocks of the corridor.
+hallLength = 32.0
+#Judgement Hall: width in blocks of the corridor.
+hallWidth = 12.0
+#Judgement Hall: height in blocks of the corridor.
+hallHeight = 9.0
+#Judgement Hall: seconds before Sans's Special Attack ends it.
+hallSeconds = 20.0
+#Judgement Hall: magicules spent to open it.
+hallMagiculeCost = 50000.0
+#Judgement Hall: attack speed added at the end of the hall (ramps up over time).
+hallAttackSpeed = 1.0
+#Judgement Hall: share of blaster charge time removed at the end of the hall (ramps up over time).
+hallChargeSpeed = 0.5
+#Sans's Special Attack: seconds everyone inside skips their turn.
+specialAttackSeconds = 6.0
+#Judgement Hall: cooldown in seconds.
+hallCooldownSeconds = 600
+#Judgement Hall: seconds of Weakness, Slowness and empty Dodge Charges afterwards.
+hallExhaustionSeconds = 20.0

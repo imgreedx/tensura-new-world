@@ -1,0 +1,96 @@
+#Whether anyone who falls into the void below an End boss's arena is pulled back up instead of being lost.
+voidRescue = true
+#How far (blocks) below the arena floor a falling fighter is caught and pulled back up.
+voidRescueDepth = 10.0
+#Fraction (0..1) of the fighter's max health taken when they are pulled back up; the pull never kills on its own.
+voidRescuePenalty = 0.3
+#The Gardener max health.
+gardenerHealth = 15000.0
+#The Gardener max spiritual health.
+gardenerSpiritualHealth = 16500.0
+#The Gardener attack damage; every move scales from it.
+gardenerAttack = 230.0
+#The Gardener armour.
+gardenerArmor = 85.0
+#Health fraction (0..1) at which the Gardener grafts its garden onto its own body.
+gardenerGraftHealth = 0.5
+#Most chorus grafts the Gardener keeps growing at once.
+gardenerGrafts = 6
+#Hits a chorus graft takes before it breaks.
+gardenerGraftHits = 3
+#How far from where the Gardener was placed (in blocks) it plants and roams.
+gardenerArena = 15.0
+#Lock max health.
+lockHealth = 9500.0
+#Lock max spiritual health.
+lockSpiritualHealth = 10000.0
+#Lock attack damage; every move scales from it.
+lockAttack = 240.0
+#Lock armour.
+lockArmor = 92.0
+#Fraction (0..1) of damage Lock still takes from the front while its vault door is shut.
+lockFrontDamage = 0.3
+#Key max health.
+keyHealth = 8000.0
+#Key max spiritual health.
+keySpiritualHealth = 8500.0
+#Key attack damage; every move scales from it.
+keyAttack = 220.0
+#Key armour.
+keyArmor = 80.0
+#Fraction (0..1) of Key's max health that, dealt while it turns inside Lock, knocks it loose and cancels the unlock.
+keyUnlockBreak = 0.04
+#How far from where they were placed (in blocks) Lock and Key roam.
+vaultArena = 15.0
+#Astrolabe Engine max health.
+astrolabeHealth = 16000.0
+#Astrolabe Engine max spiritual health.
+astrolabeSpiritualHealth = 17500.0
+#Astrolabe Engine attack damage; every move scales from it.
+astrolabeAttack = 250.0
+#Astrolabe Engine armour.
+astrolabeArmor = 88.0
+#Health fraction (0..1) at which its rings break off and fight on their own.
+astrolabeRingHealth = 0.5
+#Stars in one constellation volley before its rings break off.
+astrolabeStars = 5
+#Stars in one constellation volley after its rings break off.
+astrolabeRingStars = 7
+#Fraction (0..1) of damage dealt to a broken-off ring that passes on to the Engine.
+astrolabeRingShare = 0.6
+#Radius (blocks) of the observatory floor, measured from where the Engine was placed.
+astrolabeArena = 15.0
+#The Unmade King max health.
+kingHealth = 24000.0
+#The Unmade King max spiritual health.
+kingSpiritualHealth = 30000.0
+#The Unmade King attack damage; every move scales from it.
+kingAttack = 450.0
+#The Unmade King armour.
+kingArmor = 95.0
+#Health fraction (0..1) in each phase at which the Unmade King moves to the next.
+kingPhaseHealth = 0.5
+#Radius (blocks) of the floor of tiles the Unmade King lays over his sanctum, measured from where he was placed.
+kingCourtRadius = 14.0
+#Most floor tiles erased at the same time before his last phase.
+kingMaxErased = 6
+#Ticks an erased floor tile stays gone before it is remade.
+kingEraseTicks = 160
+#Ticks a floor tile warns before it is erased.
+kingEraseWarning = 40
+#Deepest (blocks) the Unmade King erases a column of floor; the floor comes back when he is done with it or defeated.
+kingEraseDepth = 6
+#Islands left floating in his last phase (one in the middle, the rest in a ring).
+kingIslands = 8
+#Distance (blocks) from the middle island to the ring of islands in his last phase.
+kingIslandRadius = 7.0
+#Most islands erased at the same time in his last phase.
+kingMaxErasedIslands = 2
+#Most shadow duplicates alive at once.
+kingShadows = 4
+#Max health of a shadow duplicate.
+kingShadowHealth = 500.0
+#Fraction of the Unmade King's attack a shadow duplicate deals.
+kingShadowDamage = 0.3
+#Ticks a shadow duplicate lasts before it comes apart.
+kingShadowTicks = 600

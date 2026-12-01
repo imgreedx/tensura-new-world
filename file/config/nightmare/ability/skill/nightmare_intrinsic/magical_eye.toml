@@ -1,0 +1,32 @@
+#EP obtainment cost.
+epAcquirement = 20000.0
+#Learning cost.
+learningCost = 1000.0
+#Dodge chance when not mastered (0–1).
+dodgeChanceNormal = 0.5
+#Dodge chance when mastered.
+dodgeChanceMastered = 0.7
+#Incoming damage multiplier when not mastered (retain this fraction).
+takenDamageMultiplierNormal = 0.7
+#Incoming damage multiplier when mastered.
+takenDamageMultiplierMastered = 0.5
+#Critical chance attribute bonus when not mastered.
+criticalChanceBonusNormal = 33
+#Critical chance attribute bonus when mastered.
+criticalChanceBonusMastered = 50
+#Future Vision duration (ticks) when not mastered.
+futureVisionDurationNormal = 200
+#Future Vision duration (ticks) when mastered.
+futureVisionDurationMastered = 400
+#Analysis level when not mastered.
+analysisLevelNormal = 1
+#Analysis level when mastered.
+analysisLevelMastered = 2
+#Analysis distance when not mastered.
+analysisDistanceNormal = 5
+#Analysis distance when mastered.
+analysisDistanceMastered = 10
+#Mastery tick interval while analyzing.
+masteryTickInterval = 6
+#Minimum analysis distance for canTick check.
+canTickMinAnalysisDistance = 5.0

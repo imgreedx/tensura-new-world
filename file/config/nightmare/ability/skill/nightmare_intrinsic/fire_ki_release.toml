@@ -1,0 +1,14 @@
+#Multiplier on matching elemental damage while released.
+elementDamageMultiplier = 2.0
+#Flat bonus when battlewill + released (not mastered).
+battlewillFlatBonus = 200.0
+#Flat bonus when battlewill + released (mastered).
+battlewillFlatBonusMastered = 400.0
+#Durability break uses max(1, damage / this).
+durabilityFromDamageDivisor = 6.0
+#Multiplier after divisor for durability loss.
+durabilityBreakBaseMultiplier = 4
+#Extra durability multiplier when mastered (multiplicative).
+durabilityMasterMultiplier = 2
+#Skip durability break if stack custom EP is at least this.
+itemEpBypassThreshold = 1000000.0

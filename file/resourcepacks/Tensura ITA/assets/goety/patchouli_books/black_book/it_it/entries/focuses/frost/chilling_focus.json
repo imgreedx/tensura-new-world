@@ -1,0 +1,19 @@
+{
+  "name": "Chilling Focus",
+  "icon": "goety:chilling_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus non solo aumenta i tuoi punti armatura, ma congela anche chiunque ti attacchi in mischia. Puoi lanciare l'incantesimo anche su una creatura alleata guardandola mentre lo lanci da accovacciato."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/chilling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() l'effetto si estenderà anche agli alleati vicini a te o al bersaglio."
+    }
+  ]
+}

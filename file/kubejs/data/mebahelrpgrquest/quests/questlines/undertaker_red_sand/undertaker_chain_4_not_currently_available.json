@@ -1,0 +1,208 @@
+{
+  "title": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.title",
+    "fallback": "Not Currently Available"
+  },
+  "summary": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.summary",
+    "fallback": "Amar has one final burial to arrange: his own. Help him mark the death of the man he was, then let him decide whether the grave needs an occupant."
+  },
+  "recruit_companion": true,
+  "required_completed_quests": [
+    "mebahelrpgrquest:undertaker_chain_3_where_the_dead_were_sent"
+  ],
+  "required_traits": [
+    "amar_accepts_his_death"
+  ],
+  "sequential_objectives": true,
+  "offer_intro_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_intro_line",
+    "fallback": "Amar has already measured the ground. Of course he has."
+  },
+  "offer_dialogue_steps": [
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.0.choice",
+        "fallback": "I thought you said the grave was not meant to hold you."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.0.line",
+        "fallback": "Correct. A grave can mark a death without becoming storage."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.1.choice",
+        "fallback": "What are we burying?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.1.line",
+        "fallback": "The account. The expectation. The part of me that has spent a century waiting for someone to notice the undertaker also died."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.2.choice",
+        "fallback": "What do you need?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.2.line",
+        "fallback": "Stone around the cut, a proper marker, one light, and enough sand to close what we do not intend to fill."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.3.choice",
+        "fallback": "You have planned this carefully."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.offer_dialogue_steps.3.line",
+        "fallback": "I am an undertaker. Improvised burial is how this entire problem began."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "id": "set_the_grave_border",
+      "type": "place_block",
+      "block": "minecraft:cut_sandstone",
+      "amount": 2,
+      "completion_range": 30,
+      "stage": 0
+    },
+    {
+      "id": "raise_amars_marker",
+      "type": "place_block",
+      "block": "minecraft:chiseled_sandstone",
+      "amount": 1,
+      "completion_range": 30,
+      "stage": 0
+    },
+    {
+      "id": "light_the_grave",
+      "type": "place_block",
+      "block": "minecraft:lantern",
+      "amount": 1,
+      "completion_range": 30,
+      "stage": 0
+    },
+    {
+      "id": "close_the_empty_grave",
+      "type": "place_block",
+      "block": "minecraft:sand",
+      "amount": 1,
+      "completion_range": 30,
+      "stage": 0,
+      "auto_advance": true,
+      "completion_dialogue_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.objectives.3.completion_dialogue_line",
+        "fallback": "Good. Straight edges, stable marker, no exposed void. I would have accepted this work from an apprentice."
+      }
+    },
+    {
+      "id": "stand_with_amar",
+      "type": "wait_time",
+      "amount": 10,
+      "stage": 1,
+      "completion_dialogue_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.objectives.4.completion_dialogue_line",
+        "fallback": "Ten seconds pass. Amar remains standing beside the grave."
+      }
+    }
+  ],
+  "return_dialogue_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_line",
+    "fallback": "There. It is a respectable grave. Irritatingly empty."
+  },
+  "return_dialogue_steps": [
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.0.choice",
+        "fallback": "Are you going to lie down?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.0.line",
+        "fallback": "That was the intention."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.1.choice",
+        "fallback": "And now?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.1.line",
+        "fallback": "I find that I do not want to."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.2.choice",
+        "fallback": "Then don't."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.2.line",
+        "fallback": "That seems disrespectful."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.3.choice",
+        "fallback": "It's your grave."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.3.line",
+        "fallback": "...An excellent point."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.4.choice",
+        "fallback": "What will you put on the marker?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.4.line",
+        "fallback": "Amar. Undertaker. Not currently available."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.5.choice",
+        "fallback": "Where will you go?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.5.line",
+        "fallback": "I have spent a very long time making certain the dead do not travel alone. It may be time I extend the courtesy to the living."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.6.choice",
+        "fallback": "Come with me."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.return_dialogue_steps.6.line",
+        "fallback": "Very well. But if you die somewhere inaccessible, I reserve the right to be annoyed."
+      }
+    }
+  ],
+  "reward_dialogue_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.reward_dialogue_line",
+    "fallback": "The ledger is closed. The grave is marked. I am, against expectation, still employed."
+  },
+  "already_completed_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_4_not_currently_available.already_completed_line",
+    "fallback": "The grave remains empty. I check occasionally. Professional habit."
+  },
+  "rewards": {
+    "xp": 100,
+    "items": {
+      "minecraft:emerald": 10,
+      "minecraft:bone": 16
+    }
+  },
+  "traits_on_complete": [
+    "amar_recruited",
+    "amar_grave_marked"
+  ]
+}

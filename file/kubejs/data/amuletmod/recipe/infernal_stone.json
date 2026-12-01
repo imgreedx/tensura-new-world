@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "tensura:fire_elemental_shard"
+    },
+    "E": {
+      "item": "minecraft:ghast_tear"
+    },
+    "G": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:infernal_stone"
+  }
+}

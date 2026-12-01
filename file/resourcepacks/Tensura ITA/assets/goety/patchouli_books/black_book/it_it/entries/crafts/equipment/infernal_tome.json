@@ -1,0 +1,23 @@
+{
+  "name": "Infernal Tome",
+  "icon": "goety:infernal_tome",
+  "category": "goety:crafts/equipment",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Eretici possono lasciar cadere o barattare un Infernal Tome, che puoi leggere per replicare i loro canti infernali; ma chi non è degno dei doni del Nether ne uscirà ustionato e nauseato..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:infernal_tome"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Infernal Tome si ripara sull'incudine con della carta (non chiedere perché si usi un'incudine per riparare un libro...)."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:infernal_tome": 1
+  }
+}

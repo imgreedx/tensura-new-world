@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 12
+#Magicule cost to cast.
+magiculeCost = 13000.0
+#Cooldown in seconds.
+cooldown = 10
+#The length of the cone in blocks.
+length = 12.0
+#The full width of the cone in degrees.
+coneDegrees = 40.0
+#Number of damage pulses.
+pulses = 4
+#Ticks between two pulses.
+pulseTicks = 5
+#Total damage of each pulse.
+pulseDamage = 60.0
+#Pulses that must land on one enemy before crystal encases it.
+encasePulses = 3
+#Ticks an enemy stays encased.
+encaseTicks = 30

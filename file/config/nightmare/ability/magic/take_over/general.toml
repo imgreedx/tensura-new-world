@@ -1,0 +1,22 @@
+#Chance (0-1) of absorbing the soul of a boss that matches a known Take Over tier. Replaces the tier's normal chance.
+bossChance = 0.03
+#When true, kill credit (the last player who hurt the mob) also counts, not only the killing blow.
+killCreditCounts = true
+#EP a soul needs for its strength multiplier to reach 1 + strengthScale. Costs grow with log10(1 + EP / this).
+strengthReferenceEP = 1000.0
+#How strongly a soul's EP raises its activation and upkeep costs.
+strengthScale = 0.6
+#Highest cost multiplier a strong soul can reach.
+maxStrengthMultiplier = 4.0
+#Cost multiplier once the tier spell is mastered.
+masteredCostMultiplier = 0.75
+#Ticks before a form can be taken again after it ends or swaps.
+formCooldownTicks = 20
+#Seconds between uses of a form's special.
+specialCooldownSeconds = 6
+#Extra magicules drained every second while flying in a form.
+flightDrainPerSecond = 20.0
+#Ticks of fall damage immunity after a flying form ends.
+fallImmunityTicks = 60
+#Every this many seconds spent transformed grants one mastery point to the tier spell. 0 disables it.
+masteryIntervalSeconds = 30

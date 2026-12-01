@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 15
+#How far away the sphere can be placed, in blocks.
+aimRange = 32.0
+#How high above the aimed ground the sphere hangs, in blocks.
+hoverHeight = 1.5
+#Ticks the sphere pulls before it implodes.
+pullTicks = 60
+#Enemies within this many blocks are pulled inward.
+pullRadius = 8.0
+#Pull strength in blocks per tick. Entities tagged no_forced_move are never moved.
+pullStrength = 0.32
+#Radius of the implosion in blocks.
+implosionRadius = 5.0
+#Gravity damage of the implosion.
+damage = 217.5

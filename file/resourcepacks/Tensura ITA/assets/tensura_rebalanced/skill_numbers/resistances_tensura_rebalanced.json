@@ -1,0 +1,474 @@
+{
+ "tensura:abnormal_condition_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: alterazioni di stato, più di quante ne copra la sua Resistance.",
+   "Attivarla rimuove anche qualsiasi effetto corrispondente già presente su di te.",
+   "Mentre è attiva, Abnormal Condition Resistance è inattiva."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:abnormal_condition_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: alterazioni di stato.",
+   "Le blocca del tutto. Il testo originale di Tensura dice che ne riduce gravità o durata, ma il codice non fa questo.",
+   "Finché Abnormal Condition Nullification è attiva, questa resistenza non fa nulla, e torna a funzionare nell'istante in cui la disattivi.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla, quindi deve restare; però, mentre il suo annullamento è attivo, l'elenco delle abilità nasconde la riga e la mostra di nuovo appena lo disattivi."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:cold_nullification": {
+  "scales": "none",
+  "text": [
+   "Copre: danni da freddo.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Quando è attiva, Cold Resistance è inattiva e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:cold_resistance": {
+  "scales": "none",
+  "text": [
+   "Copre: danni da freddo.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Quando Cold Nullification è attiva, questa resistenza non ha effetto. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:corrosion_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da corrosione.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Corrosion Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:corrosion_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da corrosione.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Quando Corrosion Nullification è attiva, questa resistenza non ha effetto. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:darkness_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da oscurità.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Quando è attiva, Darkness Attack Resistance è inattiva e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:darkness_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da oscurità.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Darkness Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:earth_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da terra.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Finché è attiva, Earth Attack Resistance è disattivata, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:earth_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da terra.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Earth Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:electricity_nullification": {
+  "scales": "none",
+  "text": [
+   "Copre: danni elettrici.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkLightning|Vale anche per gli incantesimi del fulmine di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Electricity Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:electricity_resistance": {
+  "scales": "none",
+  "text": [
+   "Copre: danni elettrici.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkLightning|Vale anche per gli incantesimi del fulmine di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Electricity Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:flame_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da fiamme.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks e per le zone in fiamme che lasciano. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Flame Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:flame_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da fiamme.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks e per le zone in fiamme che lasciano. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Flame Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra già dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:gravity_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Copre: danni da gravità.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Gravity Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:gravity_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Copre: danni da gravità.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Gravity Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:heat_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da calore.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks e per le zone in fiamme che lasciano. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Heat Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:heat_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da calore.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks e per le zone in fiamme che lasciano. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Con Heat Nullification attiva, questa resistenza non fa nulla. Disattivala e questa subentra già dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:holy_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni sacri.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Holy Attack Resistance non si disattiva con questa. Una resistenza si fa da parte solo per il proprio annullamento, e Holy Attack Resistance non ne ha uno, quindi chi le possiede entrambe le ha entrambe attive."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:holy_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni sacri.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Non ha una forma di annullamento, quindi non si disattiva mai: chi possiede sia questa sia Holy Attack Nullification le ha entrambe insieme.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:light_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da luce.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Light Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:light_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da luce.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Finché Light Attack Nullification è attivo, questa resistenza non fa nulla. Disattivalo e lei subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:magic_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni magici.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Magic Resistance non si disattiva con questa. Una resistenza si fa da parte solo per il proprio annullamento, e Magic Resistance non ne ha, quindi chi le possiede entrambe le ha attive tutte e due."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:magic_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni magici.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Non ha una forma di annullamento, quindi non diventa mai inattiva: chi possiede sia questa sia Magic Nullification le ha entrambe attive insieme.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:pain_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: niente. Pain Nullification non blocca alcun danno.",
+   "Rimuove il suono del colpo subito, il lampo rosso sullo schermo e il tremolio della visuale."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:pain_resistance": {
+  "scales": "none",
+  "text": [
+   "Copre: niente. Pain Resistance non riduce alcun danno.",
+   "Serve solo a evitare che la visuale tremi quando vieni colpito.",
+   "Pain Nullification, la sua versione migliorata, elimina anche il suono del colpo subito e il lampo rosso sullo schermo. Anche questa non blocca danni."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:paralysis_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: Paralisi, e più alterazioni di quante ne copra la sua Resistenza.",
+   "Attivarla rimuove anche qualsiasi effetto corrispondente già presente su di te.",
+   "Finché è attiva, Paralysis Resistance è disattivata."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:paralysis_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: Paralisi.",
+   "Le blocca del tutto. Il testo originale di Tensura dice che ne riduce gravità o durata, ma il codice non fa questo.",
+   "Con Paralysis Nullification attiva, questa resistenza non fa nulla, e torna a funzionare nell'istante in cui la disattivi.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla, quindi deve restare; però, mentre il suo annullamento è attivo, l'elenco delle abilità nasconde la riga e la mostra di nuovo appena lo disattivi."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:physical_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni fisici.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Physical Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:physical_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni fisici.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Physical Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra già dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:pierce_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni perforanti.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Pierce Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:pierce_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni perforanti.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Finché Pierce Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:poison_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da veleno.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Poison Resistance è inattiva, e le due non si cumulano."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:poison_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da veleno.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Finché Poison Nullification è attivo, questa resistenza non fa nulla. Disattivalo e lei subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:spatial_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni spaziali.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkEnder|Vale anche per gli incantesimi dell'End di Iron's Spellbooks e per le pozze di soffio di drago. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Quando è attiva, Spatial Attack Resistance è inattiva e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:spatial_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni spaziali.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkEnder|Vale anche per gli incantesimi dell'End di Iron's Spellbooks e per le pozze di soffio di drago. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Spatial Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra già dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:spiritual_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni spirituali.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "La salute spirituale è l'eccezione: Spiritual Attack Nullification blocca del tutto i danni alla salute spirituale, anche quando l'aggressore è un altro giocatore.",
+   "Mentre è attiva, Spiritual Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:spiritual_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni spirituali.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "La salute spirituale è gestita da un codice diverso: un colpo spirituale fino a metà della tua salute attuale viene ignorato, e quelli più forti vengono ridotti.",
+   "Quando Spiritual Attack Nullification è attiva, questa resistenza non ha effetto. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:thermal_fluctuation_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni termici.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di fuoco e di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire&!rule:defence.ironsLinkIce|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "{if:mod:irons_spellbooks&!rule:defence.ironsLinkFire&rule:defence.ironsLinkIce|Copre anche gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a tutte le difese elementali di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Thermal Fluctuation Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:thermal_fluctuation_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni termici.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di fuoco e di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkFire&!rule:defence.ironsLinkIce|Vale anche per gli incantesimi di fuoco di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "{if:mod:irons_spellbooks&!rule:defence.ironsLinkFire&rule:defence.ironsLinkIce|Copre anche gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a tutte le difese elementali di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Thermal Fluctuation Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:water_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da acqua.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Water Attack Resistance è inattiva, e le due non si cumulano."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:water_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da acqua.",
+   "{if:mod:irons_spellbooks&rule:defence.ironsLinkIce|Vale anche per gli incantesimi di ghiaccio di Iron's Spellbooks. Prima sfuggivano a ogni difesa elementale di Tensura, ora non più.}",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Water Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:wind_attack_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da vento.",
+   "Il testo originale di Tensura dice che annulla del tutto quei danni. Contro mob, boss e ambiente è così. Contro un altro giocatore, o l'evocazione o il sottoposto di un giocatore, no: parte del colpo arriva comunque.",
+   "Un attacco che aggira le resistenze la riduce al livello di una Resistenza. Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude.",
+   "Mentre è attiva, Wind Attack Resistance è inattiva, e le due non si cumulano mai."
+  ],
+  "wiki": "replace"
+ },
+ "tensura:wind_attack_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da vento.",
+   "Riduce i danni, non li elimina. Il testo originale di Tensura promette che \"ignorerai i danni deboli\", cosa non più vera dalla 1.1.0: ora vengono annullati solo i colpi molto inferiori alla tua salute attuale.",
+   "Mentre Wind Attack Nullification è attiva, questa resistenza non fa nulla. Disattivala e questa subentra già dal colpo successivo.",
+   "Non viene mai rimossa. Togliere una delle resistenze iniziali la riporta allo stato di apprendimento invece di cancellarla. Mentre il suo annullamento è attivo l'elenco delle abilità nasconde la riga, e la mostra di nuovo appena lo disattivi.",
+   "Gli attacchi che ignorano le resistenze e Great Mage la colpiscono in pieno, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ }
+}

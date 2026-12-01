@@ -1,0 +1,14 @@
+#Percent of HP and SHP damage taken while enduring. 0.05 = 5%
+endureDamageTaken = 0.05
+#The Water Damage of the blast.
+blastDamage = 200.0
+#The speed of the blast (blocks per tick).
+blastSpeed = 0.45
+#The radius of the blast in blocks.
+blastRadius = 1.75
+#The duration of the blast in ticks.
+blastLifetimeTicks = 80
+#Magicule cost of the blast.
+blastMagiculeCost = 200.0
+#The Cooldown of the blast in seconds.
+blastCooldownSeconds = 3

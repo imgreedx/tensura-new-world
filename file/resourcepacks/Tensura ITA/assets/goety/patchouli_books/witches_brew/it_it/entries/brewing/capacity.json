@@ -1,0 +1,20 @@
+{
+  "name": "Capacità",
+  "icon": "minecraft:crimson_fungus",
+  "category": "goety:brewing",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un Infuso può contenere più effetti e potenziamenti delle solite vecchie pozioni, ma deve avere abbastanza capacità per reggerli! Metti più ingredienti di quanti ne regga e ti ritroverai con un pasticcio bollente! Di solito un Infuso semplice regge 4 ingredienti! Ma ci sono modi per aumentarne la capacità!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sia chiaro! Questi ingredienti vanno aggiunti in ordine per aumentare la capacità dell'Infuso, quindi niente scorciatoie buttando dentro solo l'ultimo! E ricordati che la prima cosa da mettere nel calderone per iniziare è una $(item)Nether Wart$()!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ordine della capacità$()$(br)$(li)$(item)Crimson Fungus$() - +2 $(li)$(item)Snap Warts$() - +2 $(li)$(item)Awakened Emerald$() - +2 $(li)$(item)Concentrated Emerald$() - +2 $(li)$(item)Ruby of Souls$() - +4"
+    }
+  ]
+}

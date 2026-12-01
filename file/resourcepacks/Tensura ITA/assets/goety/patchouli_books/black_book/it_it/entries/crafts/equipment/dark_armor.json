@@ -1,0 +1,39 @@
+{
+  "name": "Dark Armor",
+  "icon": "goety:dark_helmet",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/craft_dark_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La Dark Alloy si presta a forgiare normali strumenti, ma quando si tratta di armature sembra richiedere procedimenti più... elaborati. L'armatura non somiglia a nessun'altra tu abbia forgiato, più ricercata e al tempo stesso minacciosa, ma offre comunque protezione e robustezza da diamante, oltre a un po' di resistenza al contraccolpo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come il set di Black Iron Armor, anche questa armatura riduce il consumo di Energia delle anime e attenua leggermente i danni magici, da fuoco e da esplosione."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_helmet": 2,
+    "goety:dark_chestplate": 3,
+    "goety:dark_leggings": 4,
+    "goety:dark_boots": 5
+  }
+}

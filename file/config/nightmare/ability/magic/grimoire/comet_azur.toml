@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to start the beam.
+magiculeCost = 30000.0
+#Magicules spent each second while the beam fires.
+magiculePerSecond = 15000.0
+#Cooldown in seconds, once the beam ends.
+cooldown = 45
+#How far the beam reaches, in blocks.
+range = 48.0
+#Half width of the beam, in blocks.
+width = 1.2
+#Longest the beam can fire, in ticks.
+maxBeamTicks = 200
+#Ticks between damage pulses.
+pulseTicks = 4
+#Damage of each pulse to everything along the beam.
+damagePerPulse = 110.0

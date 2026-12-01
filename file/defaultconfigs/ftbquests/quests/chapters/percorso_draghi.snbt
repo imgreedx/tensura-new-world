@@ -1,0 +1,129 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_draghi"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "wyrmroost:dragon_staff"
+	}
+	id: "5A6F0E0000000000"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70030100000005"]
+			id: "5A6F0E0000000001"
+			rewards: [{
+				id: "5A6F0E0000000003"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F0E0000000002"
+				item: { count: 1, id: "wyrmroost:raw_platinum" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E0000000001"]
+			id: "5A6F0E0000000004"
+			rewards: [{
+				id: "5A6F0E0000000006"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F0E0000000005"
+				item: { count: 1, id: "wyrmroost:platinum_ingot" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E0000000004"]
+			id: "5A6F0E0000000007"
+			rewards: [{
+				id: "5A6F0E0000000009"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F0E0000000008"
+				item: { count: 1, id: "wyrmroost:raw_common_meat" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E0000000007"]
+			id: "5A6F0E000000000A"
+			rewards: [{
+				id: "5A6F0E000000000C"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5A6F0E000000000B"
+				item: { count: 1, id: "wyrmroost:dragon_egg" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E000000000A"]
+			id: "5A6F0E000000000D"
+			rewards: [{
+				id: "5A6F0E000000000F"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F0E000000000E"
+				item: { count: 1, id: "wyrmroost:dragon_staff" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E000000000D"]
+			id: "5A6F0E0000000010"
+			rewards: [{
+				id: "5A6F0E0000000012"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5A6F0E0000000011"
+				item: { count: 1, id: "wyrmroost:platinum_dragon_armor" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0E0000000010"]
+			id: "5A6F0E0000000013"
+			rewards: [{
+				id: "5A6F0E0000000015"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F0E0000000014"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Transfer Scroll",
+  "icon": "goety:transfer_scroll",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Che sia per commercio o per aiutare i tuoi alleati, hai ideato una pergamena che trasferisce la proprietà di uno dei tuoi Servi al destinatario."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:transfer_scroll"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per cominciare, clicca col tasto sinistro sul servo con la pergamena per firmarla. Una volta firmata, qualsiasi essere come te può usarla per far sì che il servo indicato serva lui, quindi fai attenzione a come usi e custodisci queste pergamene firmate."
+    }
+  ]
+}

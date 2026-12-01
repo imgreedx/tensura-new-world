@@ -1,0 +1,20 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 800.0
+#Cooldown in seconds.
+cooldown = 8
+#Radius of the burst in blocks.
+radius = 6.0
+#Gravity damage dealt to every enemy in the burst.
+damage = 25.31
+#Outward throw strength. Entities tagged no_forced_move are never moved.
+knockback = 1.8
+#Upward lift added to the throw.
+lift = 0.45
+#Whether enemy projectiles inside the burst are affected at all.
+affectProjectiles = true
+#Whether non-spell projectiles are turned back outward instead of deleted. Tensura spell projectiles are always deleted.
+deflectProjectiles = true
+#Speed multiplier for deflected projectiles.
+deflectSpeedMultiplier = 1.0

@@ -1,0 +1,19 @@
+{
+  "name": "Poison Dart Focus",
+  "icon": "goety:poison_dart_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scaglia un aculeo velenoso lungo la linea di vista di chi lo lancia. Le creature colpite verranno avvelenate."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/poison_dart_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() scaglierai un aculeo che trapassa più bersagli."
+    }
+  ]
+}

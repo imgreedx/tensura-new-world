@@ -1,0 +1,31 @@
+{
+  "name": "Wild Robe",
+  "icon": "goety:wild_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Wild Robe ti permettono di sfruttare il potere della natura con molta più efficacia. I servi che sputano veleno, per esempio, infliggeranno invece Acid Venom, che colpisce persino i non morti. Di conseguenza, le vesti ti rendono immune sia al veleno sia a quel veleno acido!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wild_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se l'evocatore indossa questa veste, le creature nate dalla magia della Selva potranno curarsi lentamente usando la sua Energia delle anime."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wild_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Wild Crown dimezza il tempo di lancio degli incantesimi della Selva e impedisce ai tuoi servi selvaggi di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wild_robe": 1,
+    "goety:wild_crown": 3
+  }
+}

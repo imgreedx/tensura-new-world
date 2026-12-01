@@ -1,0 +1,29 @@
+{
+  "name": "Uragano",
+  "icon": "goety:hurricane_core",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/kill_a_hurricane",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nel profondo delle camere della prova, il vento stesso ha imparato a reagire. Quello che un nucleo pesante fa a una tempesta puoi farlo di proposito a uno dei tuoi Servi Breeze: lega la raffica a un nucleo, nutrila con uno spirito e crescerà fino a diventare un Uragano ai tuoi ordini."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_breezes_to_hurricane"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:hurricane_servant",
+      "scale": 0.6
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Servo Uragano balza da una parte all'altra del campo di battaglia, scaglia il pugno contro chiunque minacci il suo padrone, richiama cicloni e atterra con uno schianto che spazza via tutto ciò che ha intorno. Ogni colpo che subisce esplode in una folata che respinge gli aggressori, e le frecce gli rimbalzano addosso. Come un Servo Breeze, si rigenera nel tempo finché il suo padrone indossa la Wind Robe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "È troppo grande per essere congedato da un colpo distratto di bacchetta: il primo colpo serve solo da avvertimento. Quando cade lascia un Hurricane Core, che custodisce ancora la tempesta e ricorda il suo padrone; usalo su un Breeze, o su uno dei tuoi Servi Breeze, e al suo posto comparirà lo stesso Servo Uragano. Occupa quattro slot di un Esoteric Tesseract."
+    }
+  ]
+}

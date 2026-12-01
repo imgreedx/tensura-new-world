@@ -1,0 +1,40 @@
+{
+  "name": "Golem della burrasca",
+  "icon": "goety:jade_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I santuari sulle vette sembrano custodire la copia di un progetto per costruire golem alimentati dal vento. In effetti questi golem sono ben diversi dagli altri della loro specie, perché a quanto pare hanno bisogno di un'energia esterna per funzionare."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:squall_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:squall_golem",
+      "text": "Clicca con il tasto destro il Jade Block al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Appena creato, il golem sarà inattivo, immobile e, chissà come, invulnerabile. Per funzionare ha bisogno dell'energia di un blocco chiamato $(l:goety:crafts/artifice/resonance_crystal)Resonance Crystal$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:resonance_crystal",
+      "text": "Per attivare il golem devi prima registrarlo, cliccandolo con il tasto sinistro con il cristallo. Una volta registrato, il $(l:goety:crafts/artifice/resonance_crystal)cristallo$() deve essere alimentato da un Wind Blower che gli soffi addosso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando è alimentato, il cristallo attiva il golem. Se il cristallo viene rotto o disattivato, il golem si spegne e torna inattivo.$(br2)Il golem può solo Seguire o Restare fermo: non può Vagare come gli altri servi. Se danneggiato, puoi ripararlo con Jade o Jade Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando è disattivato, cliccalo con il tasto destro a mano vuota per ruotarlo verso di te."
+    }
+  ]
+}

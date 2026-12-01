@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 78000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the night can fall on in blocks.
+range = 32.0
+#The radius of the night in blocks.
+radius = 11.0
+#Ticks the night lasts.
+durationTicks = 70
+#Number of damage pulses while the night lasts.
+pulses = 7
+#Total damage to every enemy caught, spread over the pulses.
+damage = 760.0
+#How hard the night drags enemies toward its center each tick.
+pull = 0.05
+#Seconds of True Blindness from each pulse.
+blindSeconds = 3.0

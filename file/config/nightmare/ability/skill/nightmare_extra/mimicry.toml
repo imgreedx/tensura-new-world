@@ -1,0 +1,8 @@
+#Maximum EP difference allowed between you and the target to analyze/mimic (fraction).
+mimicryEpMaxDifference = 0.3
+#Allow Mimicry to copy Unique and Ultimate skills when enabled.
+mimicryAllowUniqueAndUltimate = false
+#Number of learn points required to fully analyze a target (matches other imitator/artist configs).
+learnRequired = 100
+#Skill ids that are allowed to mimic.
+allowedSkillIds = ["tensura:predator", "tensura:gluttony", "tensura:beelzebuth"]

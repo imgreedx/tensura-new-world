@@ -1,0 +1,40 @@
+{
+  "name": "Haunted Broom",
+  "icon": "goety:haunted_broom",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le leggende narrano di streghe che cavalcavano scope e volavano nel cielo. Dopo varie ricerche, hai trovato il modo di costruirne una tutta tua."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:haunted/haunted_broom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Haunted Broom è in sostanza una Bacchetta privata della capacità di lanciare incantesimi, ma dotata della forza di trasportarti in volo. La scopa risponde solo al comando avanti e vola nella direzione in cui guardi; per rallentare dovrai voltarti indietro. Attento a non volare troppo veloce: schiantarti contro un blocco solido può ferirti e rompere la scopa nell'impatto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Purtroppo c'è un prezzo. Ogni 8 blocchi percorsi (di default), in verticale o in orizzontale, la scopa deve nutrirsi dell'Energia delle anime di chi la cavalca. Se non ne riceve abbastanza per volare, si romperà, facendo precipitare te e la scopa. Se non hai abbastanza Energia delle anime, non potrai salire sull'Haunted Broom."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Incantesimi della scopa",
+      "text": "Le Haunted Broom hanno incantesimi tutti loro. Hardy le rende meno inclini a rompersi, mentre Fealty le fa tornare da chi le ha piazzate quando si rompono e impedisce ad altri di usarle una volta piazzate dopo averle incantate."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sorprendentemente, le Haunted Broom accettano anche due $(l:focuses/focus_enchantments)incantesimi dei Focus$(). Velocity, ovviamente, ne aumenta la velocità. Burning invece ha un effetto speciale: se la scopa si rompe schiantandosi contro un blocco solido, esplode! La potenza dell'esplosione dipende dalla velocità a cui andava."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Secondo alcune tue ricerche, le scope erano in realtà i bastoni delle streghe camuffati con una spazzola. E probabilmente le cavalcavano con la spazzola davanti, ma in questo mondo sembra una moda vecchia e superata."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:haunted_broom": 1
+  }
+}

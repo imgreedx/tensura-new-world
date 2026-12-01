@@ -1,0 +1,22 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1200.0
+#Cooldown in seconds.
+cooldown = 4
+#Travel speed of the orb in blocks per tick.
+speed = 0.6
+#Maximum travel distance in blocks before the orb pops on its own.
+range = 28.0
+#Enemies within this many blocks of the orb are dragged along toward its centre.
+dragRadius = 3.0
+#Strength of the drag toward the orb centre, in blocks per tick. Entities tagged no_forced_move are never moved.
+dragStrength = 0.18
+#Extra reach around the orb that counts as a direct hit, in blocks.
+hitRadius = 0.45
+#Gravity damage of the pop.
+damage = 75.94
+#Radius of the pop in blocks.
+blastRadius = 3.5
+#Knockback of the pop.
+blastKnockback = 0.4

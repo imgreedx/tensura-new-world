@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 22000.0
+#Cooldown in seconds.
+cooldown = 45
+#Ticks the creature lasts before it breaks apart.
+lifetimeTicks = 400
+#The creature's maximum health.
+maxHealth = 90.0
+#The creature's armor.
+armor = 6.0
+#The creature's movement speed attribute.
+speed = 0.3
+#The damage of each basic attack.
+meleeDamage = 24.0
+#The damage of the creature's special move.
+specialDamage = 70.0
+#Least ticks between two special moves.
+specialIntervalTicks = 90
+#Ticks of the special move's effect (Thorn Serpent's bind, Scorpion's paralysis).
+specialEffectTicks = 0

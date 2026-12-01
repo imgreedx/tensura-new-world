@@ -1,0 +1,20 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1200.0
+#Cooldown in seconds.
+cooldown = 5
+#Reach of the main beam in blocks.
+range = 24.0
+#Reach of each split beam in blocks.
+splitRange = 16.0
+#How many beams the main beam splits into.
+splitCount = 3
+#Angle between neighbouring split beams, in degrees.
+splitAngle = 30.0
+#Earth damage of the main beam to the first enemy it strikes.
+damage = 67.5
+#Earth damage of each split beam. Split beams pierce, hitting each enemy at most once per beam, and skip the enemy the main beam struck.
+splitDamage = 42.19
+#Extra reach around the beam line that still counts as a hit, in blocks.
+beamRadius = 0.35

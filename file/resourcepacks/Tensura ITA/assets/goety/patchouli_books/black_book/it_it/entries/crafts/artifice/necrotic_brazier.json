@@ -1,0 +1,26 @@
+{
+  "name": "Necrotic Brazier",
+  "icon": "goety:necro_brazier",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Deep Dark trabocca di energie necrotiche, come dimostra l'abbondanza di Sculk che ricopre questo bioma sotterraneo. Infondendo elementi necrotici in uno Shade Brazier hai creato un congegno capace di incanalare le energie oscure del bioma per creare ogni sorta di oggetto."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_brazier"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Necrotic Brazier arde di una fiamma verde che pare non nuocere ai non morti, e può bruciare solo se piazzato nel Deep Dark. Il braciere richiede più oggetti per crearne uno, che puoi inserire a mano o lasciar cadere sopra di esso. Mentre sta creando qualcosa, non accetterà oggetti gettati sopra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Necrotic Brazier assorbe lentamente l'Energia delle anime dai $(l:crafts/artifice/soul_candlestick)Soul Candlestick$() circostanti, e completa la creazione, sputando fuori l'oggetto risultante, solo dopo averne assorbita abbastanza consumando tutti gli oggetti inseriti. Se rompi tutti i $(l:crafts/artifice/soul_candlestick)candelabri$(), se questi non hanno abbastanza Energia delle anime o se provi a inserire o togliere un oggetto dal braciere, questo sputerà fuori tutto il contenuto, sprecando l'Energia delle anime già consumata."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_brazier": 1
+  }
+}

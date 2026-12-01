@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost to cast.
+magiculeCost = 70000.0
+#Cooldown in seconds, started when the realm collapses.
+cooldown = 90
+#Ticks the realm stays open.
+durationTicks = 200
+#Radius of the realm in blocks.
+radius = 8.0
+#How far above and below the caster the realm reaches, in blocks.
+height = 4.0
+#The dark damage of each cut.
+damage = 50.0
+#The fewest ticks between two cuts on the same target.
+cutIntervalTicks = 10
+#Barrier bypass level of each cut. 1.0 ignores Tensura barriers completely.
+barrierBypass = 1.0
+#Whether enemy spell projectiles inside the realm are cut and destroyed.
+cutsSpells = true

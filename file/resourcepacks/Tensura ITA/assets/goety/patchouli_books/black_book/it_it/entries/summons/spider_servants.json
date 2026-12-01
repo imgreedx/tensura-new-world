@@ -1,0 +1,64 @@
+{
+  "name": "Servo ragno",
+  "icon": "minecraft:cobweb",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Creature semplici ma voraci, questi artropodi giganti possono essere preziosi in battaglia, anche se alla luce intensa diventano praticamente ciechi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le pagine seguenti descrivono le varianti di ragno che un Spider Nest può addestrare."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il classico Ragno che si incontra al buio, solo che è fedele a te. Fa tutto quello che fa un Ragno."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cave_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una sottospecie di Ragno più piccola e velenosa. Se indossi le Wild Robe, questi ragni infliggono Veleno acido al posto del normale Veleno."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:web_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A differenza dei loro cugini più bruti, i Ragni tessitori non attaccano subito i nemici: prima sparano una palla di ragnatela che, se va a segno, li intrappola per un po', poi si lanciano su di loro a tutta velocità."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:icy_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi aracnidi gelidi rallentano il bersaglio a ogni morso e camminano sulla Powder Snow senza problemi. Se il loro padrone indossa una Frost Robe, i loro morsi congelano il bersaglio."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bone_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un ragno ricoperto di ossa che scaglia Bone Shard contro i nemici da lontano, passando al corpo a corpo solo quando il bersaglio è vicino."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare ogni ragno fedele cliccandolo con il tasto destro con un pezzo di carne."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+#Magicule cost to go critical.
+activationCost = 20000.0
+#Magicules drained every second while critical.
+magiculePerSecond = 0.0
+#Share of max health each Nuclear God spell burns while critical (0.04 = 4%); it never takes you below 1 health.
+healthShare = 0.04
+#Extra damage on Nuclear God spells while critical (0.4 = +40%).
+damageBonus = 0.4
+#Multiplier for the Irradiated stacks every Nuclear hit adds while critical.
+stackMultiplier = 2

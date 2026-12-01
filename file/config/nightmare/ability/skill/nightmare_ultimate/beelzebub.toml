@@ -1,0 +1,36 @@
+#Magicule cost to acquire Beelzebub (evolution from Gourmet + Guardian).
+mpAcquirement = 120000.0
+#Total damage taken required for evolution.
+damageTakenRequired = 100000.0
+#Subordinates required for evolution.
+subordinateCountRequired = 25
+#Whether Beelzebub evolution is allowed.
+enableUltimateEvolution = true
+#Ultraspeed Regeneration HP per tick.
+ultraspeedRegenHpPerTick = 2.0
+#Ultraspeed Regeneration MP drain.
+ultraspeedRegenMpDrain = 500.0
+#Guardian damage redirection fraction (0-1).
+guardianRedirectFraction = 0.5
+#Predation mist radius in blocks.
+predationRadius = 2.0
+#Predation mist duration in ticks.
+predationDuration = 200
+#Predation MP cost.
+predationMpCost = 10000.0
+#Corrosion AoE radius in blocks.
+corrosionRadius = 10.0
+#Corrosion damage per tick.
+corrosionDamagePerTick = 50.0
+#Corrosion MP drain per tick.
+corrosionMpDrain = 200.0
+#Military Power (Food Chain) MP cost.
+foodChainMpCost = 5000.0
+#Stomach (Spatial Storage) MP cost.
+stomachMpCost = 1000.0
+#Chaos Control projectile MP cost.
+chaosControlMpCost = 2000.0
+#Chaos Control cooldown in seconds.
+chaosControlCooldown = 5
+#Food Chain Range.
+foodChainRange = 5

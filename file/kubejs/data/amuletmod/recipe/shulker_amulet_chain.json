@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "N N",
+    "N N",
+    "NMN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:shulker_shell"
+    },
+    "M": {
+      "item": "tensura:mithril_ingot"
+    }
+  },
+  "result": {
+    "id": "amuletmod:shulker_amulet_chain"
+  }
+}

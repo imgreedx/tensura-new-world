@@ -1,0 +1,216 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_mari"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "myths_of_the_sea:kraken_tentacle"
+	}
+	id: "5A6F170000000000"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70040100000008"]
+			id: "5A6F170000000001"
+			rewards: [{
+				id: "5A6F170000000003"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				entity: "myths_of_the_sea:bunyip"
+				id: "5A6F170000000002"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F170000000001"]
+			id: "5A6F170000000004"
+			rewards: [{
+				id: "5A6F170000000006"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F170000000005"
+				item: { count: 1, id: "myths_of_the_sea:bunyip_claw" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F170000000004"]
+			id: "5A6F170000000007"
+			rewards: [{
+				id: "5A6F170000000009"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F170000000008"
+				item: { count: 1, id: "myths_of_the_sea:abaia_fin" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F170000000007"]
+			id: "5A6F17000000000A"
+			rewards: [{
+				id: "5A6F17000000000C"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "5A6F17000000000B"
+				item: { count: 1, id: "myths_of_the_sea:abaia_tail_boots" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F17000000000A"]
+			id: "5A6F17000000000D"
+			rewards: [{
+				id: "5A6F17000000000F"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				id: "5A6F17000000000E"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F17000000000D"]
+			id: "5A6F170000000010"
+			rewards: [{
+				id: "5A6F170000000012"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "5A6F170000000011"
+				item: { count: 1, id: "myths_of_the_sea:hippocampus_eye" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F170000000010"]
+			id: "5A6F170000000013"
+			rewards: [{
+				id: "5A6F170000000015"
+				type: "xp"
+				xp: 7
+			}]
+			tasks: [{
+				entity: "myths_of_the_sea:bake_kujira"
+				id: "5A6F170000000014"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F170000000013"]
+			id: "5A6F170000000016"
+			rewards: [{
+				id: "5A6F170000000018"
+				type: "xp"
+				xp: 8
+			}]
+			tasks: [{
+				id: "5A6F170000000017"
+				item: { count: 1, id: "myths_of_the_sea:bake_kujira_chestplate" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F170000000016"]
+			id: "5A6F170000000019"
+			rewards: [{
+				id: "5A6F17000000001B"
+				type: "xp"
+				xp: 9
+			}]
+			tasks: [{
+				entity: "myths_of_the_sea:leviathan"
+				id: "5A6F17000000001A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F170000000019"]
+			id: "5A6F17000000001C"
+			rewards: [{
+				id: "5A6F17000000001E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/eat_myths_of_the_sea_leviathan_heart"
+				criterion: ""
+				icon: {
+					id: "myths_of_the_sea:leviathan_heart"
+				}
+				id: "5A6F17000000001D"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F17000000001C"]
+			id: "5A6F17000000001F"
+			rewards: [{
+				id: "5A6F170000000021"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				entity: "myths_of_the_sea:kraken"
+				id: "5A6F170000000020"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F17000000001F"]
+			id: "5A6F170000000022"
+			rewards: [{
+				id: "5A6F170000000024"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5A6F170000000023"
+				item: { count: 1, id: "myths_of_the_sea:kraken_tentacle" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 1.75d
+		}
+	]
+}

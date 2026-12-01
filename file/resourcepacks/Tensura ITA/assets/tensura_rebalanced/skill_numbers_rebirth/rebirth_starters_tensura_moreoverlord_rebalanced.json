@@ -1,0 +1,34 @@
+{
+ "tensuramoreoverlord:undead_body": {
+  "activation": "Toggle",
+  "summary": "Ignora Veleno, Fame e Wither; cura un non morto di basso livello quando ha poca salute (correzione di questo pack); mangia carne marcia per curarti.",
+  "text": "Un corpo mosso da energia negativa anziché dalla vita.",
+  "facts": [
+   [
+    "Use",
+    "Attiva/disattiva (solo razze non morte)"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Cleanses",
+    "Veleno, Fame, Avvizzimento e Debolezza breve vengono rimossi in pochi secondi"
+   ],
+   [
+    "Salute bassa",
+    "Undead, Zombie, Skeleton, Ghoul o Wight sotto il 25% di salute: cura 7 HP ogni 5 s finché è attiva, ma solo grazie alla correzione di questo pack ([tensuramoreoverlord] undeadBodyLowHealthHeal in skillfixes.toml, attiva di base); il codice della mod da solo non la attiva mai"
+   ],
+   [
+    "Devour",
+    "Premi con Carne marcia in mano: sotto il 35% di salute cura 14 HP. Ricarica 30 s (Ancient Bone Relic 60 s, Condensed Death Soul 120 s)"
+   ]
+  ],
+  "warn": [
+   "Non impedisce di bruciare al sole, non ti fa respirare e non ferma la fame."
+  ],
+  "verified": "companion",
+  "evidence": "correzione finale dal vivo 2026-09-26 (final_ub_undead_body ON/OFF): un Undead (HP massimi 62) a 12.8 HP si è curato di +7.0 al tick di abilità successivo (19.8), poi si è fermato sopra il 25%; interruttore spento: nessuna cura in 420 tick. test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify undead_body_*: Veleno/Fame/Wither 600 tick e Debolezza 100 tick spariti al controllo successivo (<20 tick); Carne marcia a 5 HP -> 19 HP (+14), ricarica 30, una seconda pressione in ricarica non ha fatto nulla; umano: attivazione rifiutata; la cura codificata di +7 HP sotto il 25% degli HP non è mai partita in circa 1.180 tick a salute bassa (tickCount % 80 dentro un tick di abilità da 100 tick; correzione finale 2026-09-26: il companion [tensuramoreoverlord] undeadBodyLowHealthHeal (MixinUndeadBodyHealCadence) la esegue a ogni tick di abilità = ogni 100 tick, solo razze isLowUndead), la razza non morta bruciava alla luce del giorno (death.attack.onFire). UndeadBodySkill.java, OverlordUndeadHandler.java 1.6.0 (pacchetto d, O7 riga 51): la ricerca del round 1.6.0 dava questa cura per rotta in base al test 1.5.0 precedente alla correzione; ora la riga sulla salute bassa cita la correzione da cui dipende (nessun cambiamento al gameplay)."
+ }
+}

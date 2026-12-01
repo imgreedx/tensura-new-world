@@ -1,0 +1,20 @@
+{
+ "ascension:blood_nullification": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni di attributo sangue.",
+   "Contro mob, boss e ambiente è immunità totale. Contro un altro giocatore, o un'evocazione o un sottoposto di un giocatore, parte del colpo arriva comunque.",
+   "Un attacco che ignora le resistenze la riduce al livello di una Resistance; Law Degradation e Great Mage la superano del tutto, e così Anti Skill, ma solo con un colpo a mani nude."
+  ],
+  "wiki": "replace"
+ },
+ "ascension:blood_resistance": {
+  "scales": "none",
+  "text": [
+   "Cosa copre: danni da sangue, cioè Blood Drain e Blood Ray, l'effetto Sanguinamento, Blood Blade, Deus Sanguis, Blood Mist e i morsi di vampiri o Pipistrelli giganti.",
+   "Segue le stesse regole di ogni resistenza di Tensura, perché lo è: riduce i danni invece di eliminarli, e annulla solo i colpi molto inferiori alla tua salute attuale.",
+   "Quando Blood Nullification è attiva, questa resistenza non ha effetto."
+  ],
+  "wiki": "replace"
+ }
+}

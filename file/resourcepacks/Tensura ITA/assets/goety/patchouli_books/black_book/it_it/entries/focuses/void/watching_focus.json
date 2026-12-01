@@ -1,0 +1,22 @@
+{
+  "name": "Watching Focus",
+  "icon": "goety:watching_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Senti questo focus ricambiare il tuo sguardo. Con esso evocherai una creatura dell'End, $(l:summons/enderling_servants#watchling)una grottesca massa umanoide fatta di occhi e oscurità$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/watching_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() evocherai più Watchling alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:watching_focus": 1
+  }
+}

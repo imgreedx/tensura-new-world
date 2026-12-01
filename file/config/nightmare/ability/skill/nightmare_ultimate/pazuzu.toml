@@ -1,0 +1,16 @@
+#Magicule cost to acquire Pazuzu (evolution from Deal Maker).
+mpAcquirement = 1000000.0
+#Whether Pazuzu evolution is allowed.
+enableUltimateEvolution = true
+#Magicule cost to activate (general).
+magiculeCost = 1000.0
+#Magicule cost for Skill Crystallize mode.
+magiculeCostCrystallize = 5000.0
+#Magicule cost for Enter Mind mode.
+magiculeCostEnterMind = 10000.0
+#Cooldown in seconds for Enter Mind mode.
+cooldownEnterMind = 120
+#Maximum number of active deals a player can have.
+maxActiveDeals = 200
+#Whether Pazuzu can work on king-class ultimates (false = blocked).
+allowKingClassUltimates = false

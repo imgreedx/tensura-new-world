@@ -1,0 +1,50 @@
+#Magicule obtainment cost.
+mpAcquirement = 900000.0
+#Absolute Superiority magic cost modifier (ADD_MULTIPLIED_TOTAL).
+absoluteSuperiorityMagicCostModifier = -0.5
+#Complete Concealment critical attack chance bonus.
+concealCritBonus = 25.0
+#Complete Concealment melee auto-dodge chance bonus.
+concealMeleeDodgeBonus = 25.0
+#Complete Concealment projectile auto-dodge chance bonus.
+concealProjectileDodgeBonus = 25.0
+#Soul Protect active window (ticks).
+soulProtectActiveTicks = 600
+#Soul Protect cooldown window (ticks).
+soulProtectCooldownTicks = 200
+#Dominion Bullet targeting range (blocks).
+dominionBulletTargetRange = 32.0
+#Dominion Bullet low-EP threshold ratio vs user EP.
+dominionBulletLowEpThresholdRatio = 0.5
+#Dominion Bullet bonus damage if target EP is below threshold.
+dominionBulletLowEpBonus = 2500.0
+#Dominion Bullet bonus damage if target is not awakened.
+dominionBulletNonAwakenedBonus = 1000.0
+#Dominion Bullet bonus damage if target is not Majin.
+dominionBulletNonMajinBonus = 2000.0
+#Dominion Bullet bonus damage if target is not divine.
+dominionBulletNonDivineBonus = 1500.0
+#Dominion Bullet max capped damage.
+dominionBulletMaxDamage = 7000.0
+#Dominion Bullet pre-hit spiritual damage.
+dominionBulletPreambleDamage = 10.0
+#Dominion Bullet post-hit spiritual damage.
+dominionBulletPostambleDamage = 10.0
+#Dominion Bullet cooldown (Tensura seconds).
+dominionBulletCooldownSeconds = 30
+#Enemy Identification targeting range (blocks).
+enemyIdentificationRange = 24.0
+#Enemy Identification max target EP multiplier vs user.
+enemyIdentificationMaxEpMultiplier = 2.0
+#Parallel Existence max active clone count.
+parallelMaxClones = 3
+#Parallel Existence cooldown (Tensura seconds).
+parallelCooldownSeconds = 5
+#Subjugation Conquest cooldown set on release (Tensura seconds).
+subjugationReleaseCooldownSeconds = 5
+#Subjugation Conquest holy damage per pulse when not mastered.
+subjugationHolyDamage = 50.0
+#Subjugation Conquest holy damage per pulse when mastered.
+subjugationHolyDamageMastered = 100.0
+#Whether Alternative evolution is allowed.
+enableUltimateEvolution = true

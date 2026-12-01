@@ -1,0 +1,27 @@
+{
+  "name": "Animator",
+  "icon": "goety:animator",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_animation_core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evocare golem e costrutti con un $(l:crafts/cores)Animation Core$() può diventare una gran seccatura, soprattutto se lo fai di continuo. Dopo un po' di ricerche ed esperimenti, sei riuscito a creare un congegno che anima i golem al posto tuo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:animator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Animator non solo va piazzato sopra una $(l:intro/cursed_cage)Cursed Cage$() piena, ma richiede anche una $(l:crafts/waystone)Waystone$() legata inserita al suo interno. Animare un golem o un costrutto consuma Energia delle anime, in quantità proporzionale alla distanza tra la posizione legata e l'Animator. La posizione legata deve essere il punto in cui l'evocatore avrebbe usato un Animation Core per evocare il golem. Per attivare la macchina serve un segnale di redstone, a patto che entrambi i requisiti siano soddisfatti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Waystone si inserisce nella macchina come i Totem nelle Cursed Cage. Guardando un Animator pieno da accovacciato vedrai le coordinate, il proprietario e l'Energia delle anime richiesta. Cliccando col tasto destro a mano vuota da accovacciato visualizzerai la posizione legata."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:animator": 1
+  }
+}

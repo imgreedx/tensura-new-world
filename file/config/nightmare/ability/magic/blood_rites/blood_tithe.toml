@@ -1,0 +1,14 @@
+#Radius in blocks around the caster in which Bleeding enemies that die drop a blood orb.
+radius = 16.0
+#Ticks a blood orb hovers before homing in on the caster.
+hoverTicks = 10
+#Fraction (0..1) of the caster's max health each orb restores.
+healFraction = 0.04
+#Magicules each orb restores.
+magicule = 500.0
+#Most orbs a caster can draw in each window.
+maxOrbs = 6
+#Length of the orb window in ticks.
+windowTicks = 200
+#Ticks before an orb that never reaches its caster evaporates.
+orbLifeTicks = 200

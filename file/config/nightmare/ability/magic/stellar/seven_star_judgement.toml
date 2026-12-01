@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 63000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the pattern can be centred, in blocks.
+aimRange = 40.0
+#Half the width of the Big Dipper pattern, in blocks.
+spread = 7.0
+#How high above the aimed ground the magic circles appear, in blocks.
+height = 14.0
+#Radius of each pillar of starlight, in blocks. Overlapping pillars stack their damage.
+pillarRadius = 2.5
+#Space damage of each pillar.
+damage = 160.0
+#Ticks after the cast before the first pillar falls.
+firstPillarDelay = 24
+#Ticks between pillars.
+pillarInterval = 4

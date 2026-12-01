@@ -1,0 +1,48 @@
+#Magicule cost to acquire True Hero, Lord of Heroes.
+mpAcquirement = 900000.0
+#Minimum EP required for courage evolution tasks.
+evolutionMinEp = 5000000.0
+#Raid wins required for the first courage trial.
+courageRaidWinsRequired = 25
+#Enemy EP multiplier for courage trials.
+courageEpMultiplier = 2.0
+#Max HP ratio (0-1) required for the second courage trial.
+courageLowHpRatio = 0.8
+#Max distance (blocks) allowed from the courage target for the third trial.
+courageMaxRetreatBlocks = 30.0
+#Ticks within range required to complete the third courage trial.
+courageStandTicksRequired = 60
+#Named subordinates required for the True Love trial.
+trueLoveMinSubordinates = 50
+#Squared distance for True Love subordinate death.
+trueLoveNearDistanceSq = 64.0
+#Hero's Boons ally scan radius.
+heroBoonsRadius = 16.0
+#Hero of the Village amplifier for Hero's Boons.
+heroBoonsHotvLevel = 9
+#Luck amplifier for Hero's Boons.
+heroBoonsLuckLevel = 9
+#Critical hit chance bonus for Hero's Boons.
+heroBoonsCritChance = 100.0
+#Auto-dodge chance for Hero's Boons.
+heroBoonsDodgeChance = 25.0
+#Fraction of each memory stat granted as a player stat bonus. 0.10 = 10%.
+memoryStatBonusPercent = 0.1
+#Maximum total HP bonus from active heroic memories.
+memoryMaxHealthBonus = 750.0
+#Maximum total attack damage bonus from active heroic memories.
+memoryMaxAttackDamageBonus = 100.0
+#Maximum total armor bonus from active heroic memories.
+memoryMaxArmorBonus = 100.0
+#Lucky Field scan radius.
+luckyFieldRadius = 16.0
+#Base luck amplifier for Lucky Field.
+luckyFieldBaseLuck = 2
+#Extra luck when the user is well-fed (happy mood proxy).
+luckyFieldHappyBonus = 2
+#Minimum ally EP to receive Inspiration from Lucky Field.
+luckyFieldAllyMinEp = 100000.0
+#Attacker EP must be below this fraction of the user's EP to nullify damage.
+luckyFieldNullifyEpRatio = 0.5
+#Whether True Hero evolution is allowed.
+enableUltimateEvolution = true

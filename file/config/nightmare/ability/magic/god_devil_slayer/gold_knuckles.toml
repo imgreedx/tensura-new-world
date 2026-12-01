@@ -1,0 +1,12 @@
+#Magicule cost to cast.
+magiculeCost = 6000.0
+#Cooldown in seconds, counted from the cast.
+cooldown = 25
+#Seconds the empowered fists last.
+durationSeconds = 15
+#Extra damage of this element added to every melee hit.
+bonusDamage = 40.0
+#Share of each melee hit added on top as this element (0.3 = 30%).
+bonusShare = 0.3
+#Seconds of this school's affliction from every melee hit.
+effectSeconds = 3.0

@@ -1,0 +1,18 @@
+#Magicule acquirement cost.
+mpAcquirement = 600000.0
+#Unique item types engraved through Godly Craftsman required for evolution.
+uniqueEngravedItemRequirement = 100
+#Whether Amatsumara evolution is allowed.
+enableUltimateEvolution = true
+#Bonus enchantment levels for Amatsumara craftsmen engrave tab.
+maxBonusLevel = 2
+#Enchantment blacklist for Amatsumara craftsmen.
+enchantmentBlacklist = ["tensura:dead_end_rainbow", "tensura:holy_coat", "tensura:magic_interference", "tensura:tsukumogami", "tensura:enervation", "tensura:lethargy", "tensura:sealing", "tensura:stagnation", "tensura:ruination", "tensura:vitality", "tensura:vigor", "tensura:transcendence", "tensura:growth", "tensura:restoration"]
+#Enchantments that cannot exceed vanilla max level.
+maxBonusBlacklist = []
+#Curse chance per engraving.
+curseChance = 0.03
+#Default EP applied to gear crafted through Amatsumara modes.
+craftEpBonus = 500000.0
+#Skills that cannot be engraved through Amatsumara skill engrave.
+skillEngraveBlacklist = ["tensura:creator", "trnightmare:astral_light", "trnightmare:akashic_records", "trnightmare:asmodues", "trnightmare:beelzebuth", "trnightmare:leviathan", "trnightmare:lucifer", "trnightmare:mammon", "trnightmare:belphegor", "trnightmare:azazel", "trnightmare:gabriel", "trnightmare:michael", "trnightmare:raguel", "trnightmare:sariel", "trnightmare:haniel", "trnightmare:astarte", "trnightmare:abbadon", "trnightmare:astaroth", "trnightmare:cthugha", "trnightmare:cthulhu", "trnightmare:hamiel", "trnightmare:shub_niggurath", "trnightmare:surya", "trnightmare:azathoth", "trnightmare:nodens", "trnightmare:yog-sotohort"]

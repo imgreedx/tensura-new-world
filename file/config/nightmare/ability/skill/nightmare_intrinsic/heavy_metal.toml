@@ -1,0 +1,18 @@
+#Magicule cost to transform.
+magiculeCost = 5000.0
+#Heavy Metal effect duration (ticks) when not mastered.
+effectDurationTicks = 3600
+#Heavy Metal effect duration (ticks) when mastered.
+effectDurationMasteredTicks = 7200
+#Cooldown (ticks) after removing the transformation early.
+removeEarlyCooldownTicks = 600
+#Cooldown (ticks) after applying transformation.
+applyCooldownTicks = 780
+#Cooldown (ticks) after applying transformation when mastered.
+applyCooldownMasteredTicks = 960
+#Heavy Metal mob effect amplifier.
+effectLevel = 0
+#Resistance amplifier when not mastered (0 = I).
+resistanceLevelNormal = 0
+#Resistance amplifier when mastered.
+resistanceLevelMastered = 2

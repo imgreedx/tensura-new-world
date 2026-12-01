@@ -1,0 +1,50 @@
+#The Cost for the Ultimate Skill: World Map.
+mpAcquirement = 510000.0
+#Whether World Map can be obtained naturally
+enableUltimateEvolution = true
+#Blocks travelled in the Overworld to evolve Traveler into World Map.
+overworldBlocksRequired = 20000
+#Blocks travelled in the Nether to evolve Traveler into World Map.
+netherBlocksRequired = 10000
+#The Spatial Damage multiplier of Spatial Domination.
+spatialBoost = 4.0
+#The EP needed for Spatial Domination to degrade Spatial Resistance and Nullification.
+degradationEp = 800000.0
+#The level of Warp Shot.
+warpShot = 1.0
+#Magicule cost per block of Instant Motion.
+magiculePerBlockMotion = 1.0
+#The range of Instant Motion (in blocks).
+motionRange = 400.0
+#Cooldown of Instant Motion in seconds.
+motionCooldown = 5
+#Magicule cost per block of a Teleport warp.
+magiculePerBlockWarp = 1.0
+#Magicule cost per block of a Teleport portal.
+magiculePerBlockPortal = 15.0
+#Cooldown of Teleport in seconds.
+teleportCooldown = 5
+#The Damage of Stardust Arrow.
+arrowDamage = 120.0
+#Magicule cost of Stardust Arrow.
+arrowMagiculeCost = 100.0
+#Aura cost of Stardust Arrow.
+arrowAuraCost = 100.0
+#The Damage of each arrow of Stardust Rain.
+rainDamage = 140.0
+#Spell Radius
+rainRange = 30.0
+#The least arrows of Stardust Rain.
+rainMinArrows = 12
+#The most arrows of Stardust Rain.
+rainMaxArrows = 24
+#Magicule cost of Stardust Rain.
+rainMagiculeCost = 15000.0
+#Aura cost of Stardust Rain.
+rainAuraCost = 15000.0
+#Cooldown of Stardust Rain in seconds.
+rainCooldown = 5
+#Cooldown of Stardust Rain when mastered in seconds.
+rainCooldownMastered = 4
+#The range of Map of the World (in chunks).
+mapChunkRadius = 128

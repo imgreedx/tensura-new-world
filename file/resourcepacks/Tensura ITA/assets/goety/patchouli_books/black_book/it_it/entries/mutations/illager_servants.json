@@ -1,0 +1,256 @@
+{
+  "name": "Servi Illager",
+  "icon": "goety:magic_emerald",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Approfondendo la storia degli Illager, nati da un'antica lotta in cui i loro antenati Villici impugnarono le armi per difendersi, hai trovato il modo di instillare la violenza nel cuore dei Villici... e, con essa, l'obbedienza."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_neollager"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:neollager"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sei riuscito a spingere il pacifico Villico verso la violenza, ma l'odio va imparato. Gli Illager non sanno da subito tirare con la balestra o menare colpi d'ascia. Per crescere un Illager come si deve, devi allestire per lui un $(l:goety:crafts/artifice/ominous_pyre)vero campo d'addestramento$(). Se hai uno $(l:goety:mutations/illager_servants#banner)stendardo registrato$(), dai a un Neollager uno stendardo qualsiasi che non sia già una replica e, se ha un Telaio vicino, si metterà al lavoro per crearne una copia. I Neollager bambini si addestrano più in fretta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:neollager{Magic: 1b}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Detto questo, non tutti gli Illager nascono uguali. Solo chi nasce con il dono della magia può sperare di diventare un incantatore, e lo si riconosce, guarda caso, dalle vesti viola."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:pillager_servant{HandItems:[{Count:1,id:\"minecraft:crossbow\"},{}]}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Armati della sofisticata balestra, questi Illager affrontano il combattimento in modo piuttosto semplice. Per fortuna i tuoi servi sanno arretrare quando il bersaglio si avvicina troppo. Accettano frecce personalizzate se li clicchi con il tasto destro tenendone fino a uno stack, e le consumano quando tirano."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:imperial_guard_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Predoni altamente addestrati a proteggere i loro superiori, bersagliando i nemici con frecce potenti da dietro gli scudi. Hai concepito questo ruolo con un po' di fantasia, studiando i rotoli del deserto."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:piker_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Questi Illager, addestrati e disciplinati a dovere, sanno colpire di punta i bersagli anche a una certa distanza."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:signaler_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Disprezzati dagli altri perché privi di magia e di abilità marziali, questi Illager sono utilissimi per avvistare da lontano le minacce in arrivo, soprattutto se appostati in alto, e per suonare un corno che spinge all'attacco i servi in modalità Guardia in un ampio raggio. Le minacce possono essere un Giocatore ostile, un mostro ostile con almeno il doppio della salute massima del Segnalatore, oppure un'orda di nemici, la cui dimensione dipende da chi la compone e dal fatto che abbiano più salute massima del Segnalatore."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vindicator_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tra gli Illager più letali in assoluto, ora ai tuoi ordini: questi bruti disattivano gli scudi con le loro asce e infliggono danni enormi. Meglio non chiamarli 'Johnny', se vuoi che restino obbedienti."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vindicator_chef_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Vendicatore specializzato che raccoglie ingredienti, come la carne cruda, e li cuoce in un Affumicatore o in una Fornace vicini, oppure li assembla su un Banco da lavoro vicino per preparare un vero pasto. Cliccalo con il tasto destro da accovacciato a mano vuota per farti dare il primo cibo del suo inventario."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mountaineer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi scalatori di montagna sono un po' più robusti dei loro vendicativi cugini, sia in salute sia nella resistenza alle raffiche di vento."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crusher_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Di solito sono loro a forgiare le armi per gli altri Illager, ma sanno anche fare a pezzi i nemici con il loro poderoso martello. Prendono il minerale da una cassa a cui sono legati e lo fondono in una Fornace o in un Altoforno vicini; forgiano armi per gli Illager che ne sono rimasti senza, o una versione migliore se hanno le risorse e l'Illager in questione non ha un'arma incantata. Sanno anche creare Repair Putty, che usano per riparare i golem danneggiati nelle vicinanze."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:royal_guard_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Illager di alto rango incaricati di proteggere i superiori con l'intimidazione e i colpi possenti delle loro mazze. Se restano senza scudo, cliccali con il tasto destro tenendo un Iron Ingot quando non stanno attaccando per restituirglielo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:evoker_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un adepto delle arti oscure, limitato a due soli incantesimi, che però esegue piuttosto bene. In battaglia adora correre in giro per non farsi infilzare. Se il suo padrone ha appreso $(l:rumors/ravaging)l'arte della devastazione$(), può trasformare un Villico in un Devastato o un Predone in un Trampler: serve $(l:goety:focuses/command_focus)comandare$() un Evocatore $(l:goety:mutations/illager_servants#banner)capo$() verso il bersaglio, oppure verso un Villico vicino se hai $(l:goety:crafts/grimoire_of_grudges)messo i Villici nel mirino$(), e avere altri due Evocatori nei paraggi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:enchanter_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi studiosi incantano gli alleati vicini quando si trovano di fronte a un nemico, potenziandone le statistiche e la resistenza ai danni. Possono mantenere il legame solo per un certo tempo, e si spezza se l'alleato incantato si allontana troppo dall'Incantatore."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:geomancer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Capaci di manipolare la terra stessa, questi incantatori cenciosi fanno emergere dal suolo pilastri di pietra per sbarrare la strada ai nemici o per farli saltare in aria."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:iceologer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi gelidi evocatori del ghiaccio spaccano la testa ai nemici con i loro blocchi di ghiaccio."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cryologer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sempre in lacrime, questi sacerdoti del gelo soffiano brina, evocano muri di ghiaccio per ostacolare i nemici e richiamano nubi di grandine sopra di loro."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wind_caller_servant",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Signori dei cieli, questi sciamani dalla chioma esagerata scagliano i nemici in aria o li spazzano via con il vento."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:storm_caster_servant",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Che diano la caccia ai tesori o li custodiscano, questi Illager fulminano senza pietà i nemici fino a ridurli in cenere."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:red_bed",
+      "title": "Cibo, riproduzione e cure",
+      "text": "Puoi dare agli Illager certi tipi di cibo direttamente o lanciandoglielo addosso: lo mangeranno per recuperare salute quando sono feriti o per riprodursi. Se sono in piena salute, non combattono, non sono in modalità Seguire e c'è un letto raggiungibile nei paraggi, il cibo li aiuterà ad accoppiarsi tra loro, proprio come i Villici, e ne nascerà un Neollager bambino."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se hanno cibo in eccesso nell'inventario, ne condivideranno un po' con gli Illager che ne hanno meno. Accettano carne cotta, verdure, frutta e Rotten Flesh; quest'ultima non la mangiano, ma la usano per nutrire i $(l:goety:mutations/ravaged)Devastati o i Devastatori feriti$(). Puoi anche dar loro armature da indossare e le armi adatte da impugnare."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:black_banner",
+      "anchor": "banner",
+      "title": "Stendardo personale",
+      "text": "Gli Illager hanno il loro stendardo minaccioso, ma sarebbe divertente e anche utile avere uno stendardo tutto tuo che simboleggi il tuo dominio. Per registrare il tuo stendardo personale, piazza uno stendardo e cliccalo con il tasto destro con una bacchetta o un bastone che non abbia un incantesimo basato sui blocchi (ad esempio $(l:goety:focuses/geomancy/pulverize_focus)Polverizzare$())."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Capitano Illager",
+      "anchor": "captain",
+      "entity": "goety:pillager_servant{HandItems:[{Count:1,id:\"minecraft:crossbow\"},{}], ArmorItems:[{},{},{},{Count:1,id:\"minecraft:black_banner\"}]}",
+      "scale": 0.5,
+      "text": "Gli Illager come i Servi Predoni possono diventare capitani."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se dai a un Illager il tuo $(l:goety:mutations/illager_servants#banner)stendardo personale$(), diventerà un capitano. Usando un Focus di $(l:goety:focuses/command_focus)Comando$() / $(l:goety:focuses/order_focus)Ordine$() per comandare gli Illager e alcuni altri servi da razzia, come i Devastatori addomesticati, verso un Illager capo, questi seguiranno lui invece di te. Cambiando la loro postura di movimento smetteranno di seguire il capo. Clicca il capitano con il tasto destro a mano vuota per fargli lasciar cadere lo stendardo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se clicchi un capitano con il tasto destro tenendo un Taglock Kit con una creatura marchiata, lui e i servi da razzia vicini che lo seguono (o che non hanno un capitano) daranno la caccia a quella creatura, tornando dal padrone solo dopo averla uccisa. Se nella banda di caccia ci sono razziatori che non seguivano nessun Illager, inizieranno a seguire il capitano con cui sono partiti."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:waystone",
+      "anchor": "raid",
+      "title": "Razzie",
+      "text": "Clicca con il tasto destro un capitano Illager con una Waystone che abbia memorizzato una posizione in un Villaggio con chunk caricati, tenendo nella mano secondaria un Corno di capra o un Raiding Horn: partirà all'assalto del Villaggio, attaccando tutti i Villici adulti. Come con il taglock, il capitano trascinerà con sé i razziatori vicini senza un capo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se la razzia va a buon fine, torneranno dal padrone e gli lasceranno il bottino, dato che gli Illager ottengono Smeraldi e altro bottino uccidendo i Villici. Non partiranno all'assalto se il loro padrone ha registrato i Villici nel loro insieme come $(l:goety:crafts/grimoire_of_goodwill)alleati$(). Per fermare la razzia, registra i Villici come tuoi $(l:goety:crafts/grimoire_of_goodwill)alleati$() oppure premi il tasto Cessate il fuoco $(l)tenendo uno stendardo nella mano principale o secondaria$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tutti gli Illager raccolgono il bottino delle loro uccisioni e lo lanciano al padrone quando gli sono vicini e lontani dalla battaglia, a meno che non si tratti di cibo che possono mangiare."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_shackles",
+      "anchor": "capture",
+      "title": "Cattura",
+      "text": "Clicca con il tasto destro un Razziatore tenendo degli Ominous Shackles per mandarlo in Modalità Cattura: invece di uccidere i Villici, li trasformerà in $(l:goety:mutations/prisoners)Prigionieri$() che seguiranno chi li ha catturati e che potrai comandare. Clicca il razziatore in cattura con il tasto destro usando delle Cesoie per farlo uscire dalla Modalità Cattura."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come per tutto il resto, tutti i razziatori entrano in Modalità Cattura se il loro capitano è in quella modalità. Durante le razzie, se tutti i Villici sopravvissuti sono Prigionieri, la razzia si considera riuscita. Puoi incatenare a te il Prigioniero cliccandolo con il tasto destro, oppure incatenarlo a un capitano cliccando quest'ultimo con il tasto destro a mano vuota. C'è la possibilità che alcuni Villici non vengano catturati e muoiano come di consueto."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chest",
+      "anchor": "chest",
+      "title": "Interazione con le casse",
+      "text": "Clicca con il tasto destro un Illager con una Waystone che porta a una Cassa non bloccata: la registrerà come contenitore valido da cui prendere cibo, o in cui riporre cibo e bottino in eccesso, quando si trova nei paraggi. Se l'Illager è un capo, anche i suoi seguaci registreranno la stessa cassa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:raiding_chest",
+      "text": "Un Illager può registrare anche una seconda cassa oltre a quella normale. Quando è registrato a questa, l'Illager cercherà di depositarvi il bottino a preferenza dell'altra cassa, e non prenderà oggetti da essa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi dare armature agli Illager (se l'opzione è attiva nella configurazione) e un Totem of Undying, purché abbiano la mano secondaria libera. Cliccali con il tasto destro tenendo un Stick per fargli lasciar cadere il Totem dalla mano secondaria."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_healer",
+      "title": "Amuleti",
+      "text": "Alcuni oggetti possono essere dati a un Illager per conferirgli abilità aggiuntive. Clicca con il tasto destro su un Illager per equipaggiarlo con un amuleto; cliccalo con il tasto destro con un Stick per togliergli gli amuleti che indossa (se non tiene, o non tiene più, un Totem nella mano secondaria)."
+    }
+  ]
+}

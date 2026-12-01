@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 6
+#Magicule cost to cast.
+magiculeCost = 8000.0
+#Cooldown in seconds.
+cooldown = 3
+#How far the note reaches, in blocks.
+range = 28.0
+#Damage of each note.
+damage = 150.0
+#Notes needed to break a barrier.
+notesToBreak = 3
+#Seconds before built-up notes fade.
+noteSeconds = 12
+#How close a barrier must be to the note's end to take it, in blocks.
+barrierReach = 4.0

@@ -1,0 +1,32 @@
+#Magicule cost to enter Iron Shadow Dragon Mode.
+magiculeCost = 40000.0
+#Seconds the mode lasts when cast.
+durationSeconds = 30
+#Seconds the mode lasts when entered by eating a shadow.
+eatenDurationSeconds = 20
+#Cooldown in seconds. It starts when the mode ends.
+cooldown = 120
+#Share of incoming damage removed while the mode is active.
+damageReduction = 0.25
+#Extra reach in blocks for Iron Dragon's Club, Iron Dragon's Sword and Iron God Sword while the mode is active.
+extraReach = 3.0
+#Chance for a melee hit to raise a shadow iron spike under the target.
+spikeChance = 0.25
+#Total damage of a shadow iron spike.
+spikeDamage = 60.0
+#Ticks between the melee hit and the spike breaking out of the ground.
+spikeDelayTicks = 4
+#Distance of the sneak and jump shadow dash in blocks.
+dashDistance = 6.0
+#Cooldown of the shadow dash in ticks.
+dashCooldownTicks = 60
+#Iron Shadow Dragon's Roar: the length of the cone in blocks.
+roarLength = 16.0
+#Iron Shadow Dragon's Roar: the half angle of the cone in degrees.
+roarConeAngle = 22.0
+#Iron Shadow Dragon's Roar: ticks the cone lasts. Each enemy is struck once.
+roarDurationTicks = 20
+#Iron Shadow Dragon's Roar: total damage per enemy, dealt as an iron hit and a shadow hit of equal size.
+roarDamage = 1000.0
+#Iron Shadow Dragon's Roar: the push along the cone. Entities tagged no_forced_move are never moved, bosses are pushed less.
+roarKnockback = 0.8

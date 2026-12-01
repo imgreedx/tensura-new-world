@@ -1,0 +1,22 @@
+{
+  "name": "Bouncy Bubble Focus",
+  "icon": "goety:bouncy_bubble_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Uno strano incantesimo che evoca una bolla capace di rimbalzare su superfici e creature, ferendole come se fosse tagliente o fatta di acido. Dopo una serie di rimbalzi la bolla scoppia, colpendo le creature non alleate nei dintorni."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/bouncy_bubble_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() evocherai più Bouncy Bubble anziché una sola."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:bouncy_bubble_focus": 1
+  }
+}

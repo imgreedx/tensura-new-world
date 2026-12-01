@@ -1,0 +1,15 @@
+{
+  "name": "Repair Putty",
+  "icon": "goety:repair_putty",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una sostanza miracolosa che si applica su un costrutto vivente o un golem di qualsiasi materiale per ripararlo, purché tu tenga un martello nella mano secondaria."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:repair_putty"
+    }
+  ]
+}

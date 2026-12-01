@@ -1,0 +1,60 @@
+#The Cost for the Ultimate Skill: Camael, Lord of Courage.
+mpAcquirement = 2600000.0
+#Whether Camael, Lord of Courage can be obtained naturally.
+enableUltimateEvolution = true
+#Courageous Blade: multiplier on damage from in front of the user.
+bladeFrontTaken = 0.5
+#Courageous Blade: multiplier on damage from behind the user.
+bladeBackTaken = 2.0
+#Blade Warp: magicule cost.
+warpCost = 20000.0
+#Blade Warp: cooldown in seconds.
+warpCooldown = 8
+#Blade Warp: damage as a multiple of attack damage.
+warpDamage = 1.5
+#Blade Warp: projectile speed.
+warpSpeed = 2.5
+#Blade Storm: magicule cost.
+stormCost = 30000.0
+#Blade Storm: cooldown in seconds.
+stormCooldown = 15
+#Blade Storm: spatial blades fired.
+stormBlades = 8
+#Blade Storm: range in blocks.
+stormRange = 30.0
+#Blade Storm: damage of each blade as a multiple of attack damage.
+stormBladeDamage = 1.0
+#Blade Storm: severance cutter damage as a multiple of attack damage.
+stormCutterDamage = 3.0
+#World of Swords: range in blocks to pull a target from.
+worldRange = 24.0
+#World of Swords: seconds it lasts.
+worldSeconds = 60
+#World of Swords: percent of maximum MP spent to open it.
+worldOpenPercent = 10.0
+#World of Swords: cooldown in seconds.
+worldCooldown = 300
+#World of Swords: radius in blocks.
+worldRadius = 28.0
+#World of Swords: height in blocks.
+worldHeight = 18.0
+#Heavenly Cutting: magicule cost per second held.
+heavenlyCostPerSecond = 15000.0
+#Heavenly Cutting: ticks between severance cutters.
+heavenlyTicks = 4
+#Heavenly Cutting: cutter damage as a multiple of attack damage.
+heavenlyDamage = 1.0
+#World Cut: magicule cost.
+cutCost = 200000.0
+#World Cut: cooldown in seconds.
+cutCooldown = 60
+#World Cut: uses of World of Swords needed to unlock it.
+cutWorldUses = 50
+#World Cut: damage as a multiple of attack damage.
+cutDamage = 8.5
+#World Cut: maximum health cut as a multiple of the damage dealt.
+cutHpMultiplier = 1.0
+#World Cut: length in blocks.
+cutLength = 42.0
+#World Cut: width in blocks.
+cutWidth = 3.0

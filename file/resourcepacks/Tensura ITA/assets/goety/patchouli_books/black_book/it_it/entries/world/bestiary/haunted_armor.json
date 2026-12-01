@@ -1,0 +1,37 @@
+{
+  "name": "Armature infestate",
+  "icon": "goety:cursed_knight_helmet",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_haunted_armor",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Guardiani e sentinelle delle Cripte, senza dubbio animati dalla magia necroturgica. Essendo costrutti empi, sono immuni a quasi tutti gli effetti negativi e non bruciano tra le fiamme. Si sciolgono comunque nella lava, però, e subiscono più danni da Anatema."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:haunted_armor{ArmorItems:[{Count:1,id:\"goety:cursed_knight_boots\"},{Count:1,id:\"goety:cursed_knight_leggings\"},{Count:1,id:\"goety:cursed_knight_chestplate\"},{Count:1,id:\"goety:cursed_knight_helmet\"}]}",
+      "scale": 0.75,
+      "text": "Puoi disattivare i loro scudi con un'ascia."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:fell_blade",
+      "title": "Fell Blade",
+      "text": "La lama impugnata dalle Armature infestate ha una proprietà speciale: può dimezzare i punti armatura di una creatura. Si ripara con dei Cursed Metal Ingot su un'Incudine"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:cursed_knight_helmet",
+      "title": "Cursed Knight Armor",
+      "text": "Questa armatura sembra più o meno una versione ornata in Cursed Metal della normale armatura di ferro, con due eccezioni. Primo, offre un po' di robustezza. Secondo, indossare il set completo dà 4 punti armatura aggiuntivi."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:fell_blade": 2,
+    "goety:cursed_knight_helmet": 3,
+    "goety:cursed_knight_chestplate": 3,
+    "goety:cursed_knight_leggings": 3,
+    "goety:cursed_knight_boots": 3
+  }
+}

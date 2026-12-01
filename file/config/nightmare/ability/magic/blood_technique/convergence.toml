@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 500.0
+#Health cost, paid as blood.
+healthCost = 2.0
+#Cooldown in seconds.
+cooldown = 1
+#Most charges that can be stored at once.
+maxCharges = 3
+#Seconds the stored charges last after the last one was added.
+chargeSeconds = 60
+#Piercing Blood damage bonus per charge it consumes (0.4 = +40%).
+piercingDamagePerCharge = 0.4
+#Piercing Blood range bonus per charge it consumes (0.25 = +25%).
+piercingRangePerCharge = 0.25
+#Blood Armory melee damage bonus per charge the next hit consumes (0.3 = +30%).
+meleeDamagePerCharge = 0.3
+#Radius in blocks of the blood burst a charged melee hit releases.
+meleeBurstRadius = 2.5
+#Fraction (0..1) of the charged melee hit dealt to every other enemy inside the burst.
+meleeBurstShare = 0.35

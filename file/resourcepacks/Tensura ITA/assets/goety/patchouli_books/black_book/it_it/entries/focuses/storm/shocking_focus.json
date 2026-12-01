@@ -1,0 +1,19 @@
+{
+  "name": "Shocking Focus",
+  "icon": "goety:shocking_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una scarica di elettricità si sprigiona da te, folgorando qualsiasi creatura davanti a te. Se non lo lanci con lo $(l:crafts/staff/storm_staff)Storm Staff$(), l'elettricità verrà attirata dal Lightning Rod più vicino."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/shocking_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con lo $(l:crafts/staff/storm_staff)Storm Staff$() infliggerà anche un effetto di fulmine a catena e avrà più probabilità di infliggere l'effetto Spasms."
+    }
+  ]
+}

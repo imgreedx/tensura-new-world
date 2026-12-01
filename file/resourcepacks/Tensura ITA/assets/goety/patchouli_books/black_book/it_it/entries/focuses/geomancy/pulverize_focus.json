@@ -1,0 +1,19 @@
+{
+  "name": "Pulverize Focus",
+  "icon": "goety:pulverize_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Inserendo questo focus in una bacchetta o in un bastone potrai polverizzare certi blocchi facendo clic destro su di essi: diventeranno la loro versione crepata, oppure ghiaia e poi sabbia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/pulverize_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() polverizzerai un'area di 3x3 blocchi anche senza incantamenti."
+    }
+  ]
+}

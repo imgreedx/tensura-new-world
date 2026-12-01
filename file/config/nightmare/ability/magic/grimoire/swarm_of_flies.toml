@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 12
+#Magicule cost to cast.
+magiculeCost = 10000.0
+#Cooldown in seconds.
+cooldown = 6
+#Reach of the swarm, in blocks.
+range = 9.0
+#Width of the cone. 1 is a line, 0.8 is about a 37 degree half angle.
+coneDot = 0.8
+#Number of pulses per cast.
+pulses = 4
+#Ticks between pulses.
+pulseTicks = 5
+#Damage of each pulse.
+damagePerPulse = 35.0
+#Blood loss built up by each pulse.
+bleedPerPulse = 20.0
+#Blood loss needed to burst.
+bleedThreshold = 100.0
+#Share of max health a burst deals, 0 to 1.
+bleedHealthShare = 0.15
+#Most damage a burst can deal.
+bleedMaxDamage = 800.0

@@ -1,0 +1,18 @@
+#Cast time in seconds.
+castTime = 2
+#Cooldown in seconds.
+cooldown = 8
+#Magicule Cost to cast.
+magiculeCost = 3000.0
+#How far away (in blocks) the rift can be opened.
+range = 24.0
+#Damage the rift deals to whatever it swallows.
+damage = 30.0
+#Damage the rift deals to whatever it swallows (Mastered).
+damageMastered = 60.0
+#How far (in blocks) the rift flings whatever it swallows.
+scatter = 10.0
+#How long the rift stays open, in seconds.
+duration = 8
+#Rifts opened per cast once mastered.
+riftsMastered = 3

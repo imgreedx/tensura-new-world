@@ -1,0 +1,19 @@
+{
+  "name": "Thunderbolt Focus",
+  "icon": "goety:thunderbolt_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Invece di tante scintille elettriche, ne spari una sola, enorme, che infligge più danni. Se non lo lanci con lo $(l:crafts/staff/storm_staff)Storm Staff$(), la saetta verrà attirata dai Lightning Rod."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/thunderbolt_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con lo $(l:crafts/staff/storm_staff)Storm Staff$() infliggerà anche un effetto di fulmine a catena e avrà più probabilità di infliggere l'effetto Spasms."
+    }
+  ]
+}

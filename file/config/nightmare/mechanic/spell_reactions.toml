@@ -1,0 +1,24 @@
+#Whether elemental magic marks its target and a second, different element sets off a reaction.
+enabled = true
+#Seconds an element mark stays on a target.
+markSeconds = 6
+#Seconds before the same target can react again.
+reactionCooldownSeconds = 2
+#Conduct (Water + Lightning): share of the hit that arcs to nearby enemies.
+conductShare = 0.4
+#Conduct: how many nearby enemies the arc reaches.
+conductTargets = 4
+#Conduct: arc reach in blocks.
+conductRange = 6.0
+#Shatter (Ice + Earth): bonus damage as a share of the hit.
+shatterShare = 0.6
+#Wildfire (Fire + Wind): share of the hit splashed onto enemies nearby, who also catch fire.
+wildfireShare = 0.25
+#Wildfire: splash radius in blocks.
+wildfireRadius = 4.0
+#Melt (Fire + Ice): bonus damage as a share of the hit.
+meltShare = 0.5
+#Eclipse (Light or Holy + Dark): bonus damage as a share of the hit.
+eclipseShare = 0.4
+#Echo (Time + any element): share of the hit repeated one second later.
+echoShare = 0.5

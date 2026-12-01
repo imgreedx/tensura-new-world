@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_cavalieri"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "magistuarmory:armet"
+	}
+	id: "5A6F130000000000"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70010100000004"]
+			id: "5A6F130000000001"
+			rewards: [{
+				id: "5A6F130000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F130000000002"
+				item: { count: 1, id: "magistuarmory:bronze_claymore" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F130000000001"]
+			id: "5A6F130000000004"
+			rewards: [{
+				id: "5A6F130000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F130000000005"
+				item: { count: 1, id: "magistuarmory:armet" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F130000000004"]
+			id: "5A6F130000000007"
+			rewards: [{
+				id: "5A6F130000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F130000000008"
+				item: { count: 1, id: "magistuarmory:brigandine_chestplate" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F130000000007"]
+			id: "5A6F13000000000A"
+			rewards: [{
+				id: "5A6F13000000000C"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F13000000000B"
+				item: { count: 1, id: "magistuarmory:gothic_chestplate" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+	]
+}

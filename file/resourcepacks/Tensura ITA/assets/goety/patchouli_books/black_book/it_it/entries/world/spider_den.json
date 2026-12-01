@@ -1,0 +1,23 @@
+{
+  "name": "Tana dei ragni",
+  "icon": "goety:spider_sac",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Da tempo circolano leggende e voci su grandi alberi cavi infestati dai ragni, che forse sarebbero stati piantati sopra una vecchia miniera abbandonata..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/spider_den.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/spider_den"
+    }
+  ]
+}

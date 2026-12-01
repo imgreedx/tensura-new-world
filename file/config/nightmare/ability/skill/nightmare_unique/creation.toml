@@ -1,0 +1,74 @@
+#Magicules spent to obtain Creation.
+epAcquirement = 60000.0
+#Power multiplier on every Creation technique once the skill is mastered.
+masteredPower = 1.5
+#Ticks between Envy stacks gained from blows that deal no damage.
+envyGainTicks = 20
+
+[stoneGuard]
+	#Knockback resistance granted, and share of fall damage ignored.
+	knockbackResistance = 0.6
+	fallReduction = 0.6
+	#Extra reach in blocks at normal size, and extra reach per point of size above normal.
+	reach = 0.5
+	reachPerSize = 1.5
+	#Melee damage multiplier bonus at normal size, and extra bonus per point of size above normal.
+	melee = 0.1
+	meleePerSize = 0.5
+
+[envy]
+	#Bonus damage per 100% of EP the target has over the user, and the cap on that bonus.
+	bonusPerGap = 0.25
+	maxBonus = 1.0
+	#Most Envy stacks, and the power each stack adds to the next Double Hammer.
+	maxStacks = 5
+	perStack = 0.15
+	#Seconds after the last stack was gained before all Envy fades.
+	fadeSeconds = 30
+
+[hammer]
+	#Magicule cost, cooldown in seconds, and ticks of charge for a full Double Hammer.
+	cost = 1500.0
+	cooldownSeconds = 8
+	chargeTicks = 40
+	#First slam: radius in blocks, damage at full charge and upward launch speed.
+	slamRadius = 5.0
+	slamDamage = 60.0
+	launch = 1.1
+	#Second slam: ticks after the first, cone length in blocks, cone half-angle in degrees and damage at full charge.
+	shockDelay = 12
+	shockLength = 14.0
+	shockAngle = 40.0
+	shockDamage = 90.0
+	#Share of full power a minimum charge deals.
+	minCharge = 0.35
+
+[sandWhirl]
+	#Magicule cost, cooldown in seconds, ticks of hand signs before it forms, and range in blocks.
+	cost = 2500.0
+	cooldownSeconds = 20
+	castTicks = 20
+	range = 24.0
+	#Pool radius in blocks, seconds it lasts, damage each second to those caught and the final damage to those swallowed.
+	radius = 4.0
+	seconds = 6
+	damagePerSecond = 15.0
+	swallowDamage = 80.0
+
+[rushRock]
+	#Magicule cost, cooldown in seconds, rocks per cast, damage per rock, ticks they hover before hurling and their speed.
+	cost = 1200.0
+	cooldownSeconds = 6
+	rocks = 8
+	damage = 25.0
+	hoverTicks = 12
+	speed = 2.2
+
+[jetHammer]
+	#Magicule cost, cooldown in seconds, damage, speed, size and knockback of the rocky fist.
+	cost = 1800.0
+	cooldownSeconds = 5
+	damage = 70.0
+	speed = 3.5
+	size = 2.5
+	knockback = 2.5

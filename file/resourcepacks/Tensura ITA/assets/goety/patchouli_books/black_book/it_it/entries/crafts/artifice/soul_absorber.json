@@ -1,0 +1,23 @@
+{
+  "name": "Soul Absorber",
+  "icon": "goety:soul_absorber",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_arca",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ora che hai l'$(l:crafts/artifice/arca)Arca$(), ti chiedi cosa fare del tuo vecchio Totem of Souls. Potresti metterlo da parte, ma ti domandi se ci sia un modo per trasferire tutta l'Energia delle anime che contiene nella tua Arca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con il Soul Absorber puoi prosciugare l'Energia delle anime non solo dal tuo Totem of Souls, ma anche da altri oggetti come i Totem degli Evoker e la Soul Sand, per riversarla nella tua $(l:crafts/artifice/arca)Arca$(). Mentre il Totem of Souls viene svuotato poco a poco, gli altri oggetti bruciano e scompaiono non appena il Soul Absorber ne ha assorbito l'Energia delle anime."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:soul_absorber"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_absorber": 2
+  }
+}

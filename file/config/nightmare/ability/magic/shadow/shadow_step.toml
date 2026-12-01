@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 6
+#How far away the target can be, in blocks.
+range = 24.0
+#Gap left between the target's back and the caster, in blocks.
+gap = 0.4
+#Damage multiplier of the caster's next melee hit after stepping.
+ambushMultiplier = 1.4
+#How long the empowered melee hit stays ready, in ticks.
+ambushTicks = 40

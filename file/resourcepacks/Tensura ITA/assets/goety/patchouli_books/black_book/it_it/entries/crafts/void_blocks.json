@@ -1,0 +1,142 @@
+{
+  "name": "Blocchi e liquido del Vuoto",
+  "icon": "goety:void_block",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito parlare di curiosi blocchi e liquidi dell'End che fanno del male a chi li calpesta, a meno che non si tratti di creature nate dall'End stesso..."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_bottle",
+      "text": "Per ottenere una Bottle of Void devi usare una Glass Bottle vuota sotto l'altezza minima di costruzione della dimensione: Y -64 nell'Overworld, 0 sia nel Nether sia nell'End. Va detto che nell'End è più facile, visto che non c'è Bedrock a bloccare il Vuoto."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:void_block"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_bucket",
+      "text": "Per ottenere un Bucket of Liquid Void, riempi un calderone con delle Bottle of Void e usaci sopra un secchio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sia i Void Block sia il liquido infliggono ogni secondo danni pari al 5%% della salute massima, oltre a conferire e amplificare l'effetto Void Touched alle creature che li attraversano. Enderman, Endermite ed Enderling sono immuni a questi effetti, ma stranamente gli Shulker no."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:void_barrel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Void Barrel è un blocco instabile che, quando innescato, scatena un'esplosione di vuoto distruggendosi nel processo. Per innescarlo, cliccaci col tasto destro, attivalo con la redstone o colpiscilo con un proiettile."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Liquid Void può anche creare blocchi decorativi quando entra in contatto con acqua o lava. Versando acqua su una sorgente di Liquid Void la trasformerai in un Void Block."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_basalt_slab",
+      "recipe2": "goety:end/end_basalt_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_basalt_bricks",
+      "recipe2": "goety:end/end_basalt_brick_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_basalt_brick_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_rock_slab",
+      "recipe2": "goety:end/end_rock_bricks"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_rock_brick_slab",
+      "recipe2": "goety:end/end_rock_brick_wall"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_rock_brick_fence",
+      "recipe2": "goety:end/end_rock_chiseled"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:end_soil",
+      "text": "Quando l'acqua corrente incontra il vuoto corrente si forma l'End Soil. Non solo ci possono crescere i Chorus Flower, ma se ci scorre sopra della lava con del Blue Ice adiacente si crea Obsidian rinnovabile. Usandoci la Bone Meal crescono alcune piante che sembrano imparentate con le Chorus Plant."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:chorus/chorus_sapling",
+      "text": "Dal vuoto si può anche ottenere un arboscello, che fornisce una nuova serie di blocchi simili al legno ma non infiammabili. Si può piantare solo sull'End Soil."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:chorus_sapling",
+      "text": "Facendo crescere 4 Chorus Sapling in un'area 2x2 otterrai un gigantesco Chorus Tree con Corrupted Chorus Log, che forniscono un'altra serie di blocchi simili al legno, oppure Liquid Void al suo interno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:chorus/chorus_growth",
+      "text": "Hai scoperto un modo per creare un ecosistema sfruttando questa crescita. Puoi usarla per creare, o applicarla col tasto destro su alcuni blocchi dell'End, per far spuntare vegetazione."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:chorus/chorus_grass_block",
+      "recipe2": "goety:chorus/chorus_grass_block2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:chorus/chorus_grass_block_slab",
+      "recipe2": "goety:chorus/chorus_grass_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:chorus/cobbled_chorus_grass_block"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:bone_meal",
+      "text": "Usando la Bone Meal su questi blocchi, ci cresceranno sopra Chorus Fern e Chorus Tall Grass. I Chorus Grass Block possono propagarsi sulle Smooth End Stone adiacenti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_growth_block",
+      "text": "Hai scoperto anche un altro tipo di vegetazione da introdurre nell'End: dall'aspetto carnoso, con la Bone Meal sembra far crescere rampicanti simili alle Twisting Vines del Nether. Gli End Growth Block possono propagarsi sulle End Rock adiacenti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:end/end_dirt",
+      "text": "Applicando il Vuoto direttamente sulla terra, questa diventa viola e non si può più arare, ma con la Bone Meal ci crescono alcuni Chorus Stalk e può servire da decorazione per il terreno. Può propagarsi su altra terra."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:chorus_blossom_leaves",
+      "text": "I Chorus Sapling si possono piantare sia sugli End Growth Block sia sull'End Dirt ma, una volta cresciuti, invece delle foglie gialle avranno foglie più simili ai Chorus Flower."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:end_mud",
+      "text": "Usando una Water Bottle sull'End Soil lo trasformerai in End Mud. Usandoci una Glass Bottle tornerà End Soil, ma otterrai una End Mud Bottle, che puoi versare in un calderone per ottenere un calderone di End Mud."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:end_mud_bucket",
+      "text": "Riempiendo un secchio con il contenuto di un calderone pieno otterrai un Bucket of Liquid End Mud, che funziona come l'acqua, tranne per il fatto che non danneggia le creature dell'End e si espande un po' più lentamente."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_bottle": 1,
+    "goety:void_bucket": 3,
+    "goety:end_soil": 11,
+    "goety:chorus_blossom_leaves": 21,
+    "goety:end_mud_bottle": 22,
+    "goety:end_mud_bucket": 23
+  }
+}

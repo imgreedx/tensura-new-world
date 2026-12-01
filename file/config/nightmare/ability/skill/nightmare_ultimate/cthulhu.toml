@@ -1,0 +1,74 @@
+#Magicule cost to acquire Cthulhu (paid via skill obtainment, not evolution conditions).
+mpAcquirement = 3000000.0
+#Whether Gabriel and Leviathan may evolve into Cthulhu.
+enableUltimateEvolution = true
+#Mob kills required to evolve into Cthulhu.
+mobKillsRequired = 15000
+#Minimum Insanity amplifier required (level IV = amplifier 3).
+insanityMinAmplifier = 3
+#Magicule cost per purge attempt while Envious Fortune is toggled on.
+fortunePurgeCost = 1000.0
+#Luck level while Envious Fortune is toggled on.
+fortuneLuckLevel = 10
+#Effect registry ids purged by Envious Fortune.
+CthulhuEffectPurge = ["minecraft:slowness", "minecraft:mining_fatigue", "minecraft:instant_damage", "minecraft:nausea", "minecraft:blindness", "minecraft:hunger", "minecraft:weakness", "minecraft:poison", "minecraft:wither", "minecraft:unluck", "minecraft:bad_omen", "minecraft:darkness"]
+#Chance for Serpent's Jealousy to siphon magicule on hit while in-slot.
+serpentSiphonChance = 0.15
+#Half-size of Heat Death kill cube (30x30x30 = 15).
+heatDeathHalfSize = 15
+#Snowflake particles per tick during Heat Death.
+heatDeathParticlesPerTick = 120
+#Heat Death cooldown in seconds.
+heatDeathCooldownSeconds = 30
+#Heat Death debuff duration in ticks on survivors.
+heatDeathEffectDurationTicks = 600
+#Counter Freeze window in ticks.
+counterFreezeWindowTicks = 60
+#Cooldown in seconds after activating Counter Freeze.
+counterFreezeCooldownSeconds = 15
+#White Lock duration from Counter Freeze (unmastered).
+counterFreezeLockTicks = 100
+#White Lock duration from Counter Freeze when mastered.
+counterFreezeLockTicksMastered = 200
+#Chill duration from Counter Freeze.
+counterFreezeChillTicks = 80
+#Eternal World field radius in blocks.
+eternalWorldRadius = 16
+#Snow Crystal shell half-size (10x10x10 = 5).
+snowCrystalHalfSize = 5
+#Snow Crystal hollow interior half-size (4x4x4 = 2).
+snowCrystalInteriorHalf = 2
+#Fraction of current magicule drained per second from targets inside Snow Crystal field.
+snowCrystalMpDrainPerSecond = 0.025
+#Inferior duration in ticks (unmastered).
+inferiorDuration = 1200
+#Inferior duration in ticks when mastered.
+inferiorDurationMastered = 2000
+#Maximum damage taken per hit while Inferior is active.
+inferiorDamageCap = 1000.0
+#Inferior cooldown in seconds (unmastered).
+inferiorCooldown = 240
+#Inferior cooldown in seconds when mastered.
+inferiorCooldownMastered = 240
+#Envied effect duration from Crushing Jealousy.
+enviedDuration = 200
+#MP/AP drain percent when Envied triggers.
+enviedDrainPercent = 0.02
+#Stolen Luck duration from Crushing Jealousy.
+stolenLuckDuration = 200
+#Stolen Luck amplifier level.
+stolenLuckLevel = 1
+#Complete Fixation duration in ticks (15 seconds = 300).
+completeFixationDurationTicks = 300
+#Complete Fixation field half-width (64x64x64 = 32).
+completeFixationHalfWidth = 32
+#Complete Fixation cooldown in seconds.
+completeFixationCooldownSeconds = 120
+#Whiteout Absorb freeze duration in ticks (3 seconds = 60).
+whiteoutDurationTicks = 60
+#Whiteout Absorb field half-width.
+whiteoutHalfWidth = 16
+#Fraction of target max magicule drained per second during Whiteout (bypasses time-stop immunity).
+whiteoutMpDrainPerSecond = 0.15
+#Whiteout Absorb cooldown in seconds.
+whiteoutCooldownSeconds = 90

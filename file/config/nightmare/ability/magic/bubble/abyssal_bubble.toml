@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 70000.0
+#Cooldown in seconds.
+cooldown = 90
+#How far away the bubble can be centred, in blocks.
+aimRange = 32.0
+#Radius of the bubble in blocks.
+radius = 7.0
+#How long the bubble holds before it implodes, in ticks.
+durationTicks = 120
+#Total damage per second to every enemy inside.
+damagePerSecond = 48.0
+#Total damage of the implosion.
+implosionDamage = 400.0
+#Fraction of horizontal speed floating enemies keep each tick. Lower means more helpless.
+horizontalDamping = 0.35
+#Inward pull of the implosion. Entities tagged no_forced_move and bosses are never moved.
+implosionPull = 0.9

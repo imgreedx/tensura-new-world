@@ -1,0 +1,92 @@
+#The Cost for the Ultimate Skill: Trebes, Immortal Castle.
+mpAcquirement = 600000.0
+#Whether Trebes, Immortal Castle can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Snatch into Trebes, Immortal Castle.
+minEp = 400000.0
+#Whether evolving needs a True Demon Lord or True Hero awakening.
+requireAwakening = false
+#Organs robbed with Fox Hunt or Crazy Hunt (with Snatch) to evolve.
+organsRobbed = 100
+#Items stolen with Fox Hunt (with Snatch) to evolve.
+itemsStolen = 50
+#Total EP and health drained with Physical Hunt or Hunter Fest (with Snatch) to evolve.
+physicalDrained = 500000
+#Times the holder survived after dropping under the low-health threshold (with Snatch) to evolve.
+lowHealthSurvivals = 10
+#Fraction of max health that counts as low health for the survival feat.
+lowHealthFraction = 0.1
+#Seconds the holder must stay alive after dropping to low health for it to count.
+lowHealthSurviveSeconds = 10
+#Minimum seconds between two counted low-health survivals.
+lowHealthCountCooldownSeconds = 60
+#Multiplier applied to Snatch's mastered Fox Hunt and Physical Hunt ranges.
+rangeMultiplier = 2.0
+#Fox Hunt cooldown in seconds.
+foxCooldown = 8
+#The holder's EP counts as this much higher in every Hunt chance formula.
+epAdvantage = 1.5
+#Extra multiplier on organ steal chance, on top of Snatch's mastered multiplier.
+organChanceMultiplier = 1.25
+#Magicule paid per point of overkill damage when Immortal Castle denies a lethal hit.
+castleMagiculePerOverkill = 2000.0
+#Flat magicule paid each time Immortal Castle denies a lethal hit.
+castleBaseMagiculeCost = 5000.0
+#Health the holder is left at after Immortal Castle denies a lethal hit.
+castleSurviveHealth = 1.0
+#Seconds without dealing or taking damage before Immortal Castle regeneration starts.
+castleRegenDelaySeconds = 8
+#Percent of max health regenerated per second out of combat while Immortal Castle is on.
+castleRegenPercentPerSecond = 5.0
+#Greed's Hoard: maximum hoard points.
+hoardMax = 200.0
+#Greed's Hoard: points gained per Physical Hunt drain pulse on one target.
+hoardPerDrain = 1.0
+#Greed's Hoard: points gained per organ robbed.
+hoardPerOrgan = 10.0
+#Greed's Hoard: points gained per item stolen.
+hoardPerItem = 5.0
+#Greed's Hoard: points gained per successful Soul Hunt.
+hoardPerSoul = 15.0
+#Greed's Hoard: points gained per successful Skill Hunt.
+hoardPerSkill = 10.0
+#Greed's Hoard: attack damage bonus at a full hoard.
+hoardAttackCap = 10.0
+#Greed's Hoard: max health bonus at a full hoard.
+hoardHealthCap = 20.0
+#Greed's Hoard: movement speed bonus (fraction of base) at a full hoard.
+hoardSpeedCap = 0.2
+#Greed's Hoard: seconds without new drains before the hoard starts fading.
+hoardDecayDelaySeconds = 60
+#Greed's Hoard: points lost per second while fading.
+hoardDecayPerSecond = 0.5
+#Skill Hunt cooldown in seconds after a roll.
+skillHuntCooldown = 60
+#Seconds a skill copied by Skill Hunt lasts.
+skillHuntDurationSeconds = 180
+#Skill Hunt base success chance (percent) at equal EP.
+skillHuntBaseChance = 50.0
+#Exponent applied to the EP ratio in Skill Hunt's chance.
+skillHuntEpExponent = 1.0
+#Minimum Skill Hunt success chance (percent).
+skillHuntChanceMin = 5.0
+#Maximum Skill Hunt success chance (percent).
+skillHuntChanceMax = 95.0
+#Maximum number of copied skills held at once.
+skillHuntMaxCopies = 3
+#Soul Hunt cooldown in seconds.
+soulHuntCooldown = 30
+#Percent of the target's current magicule or aura (whichever is higher) taken by Soul Hunt.
+soulHuntPercent = 10.0
+#Ban's Gift cooldown in seconds.
+giftCooldown = 30
+#Ban's Gift flat heal.
+giftHealFlat = 10.0
+#Ban's Gift heal as percent of the ally's max health.
+giftHealPercent = 40.0
+#Fraction of your current Greed's Hoard bonus shared with the ally.
+giftShareFraction = 0.5
+#Seconds the shared Greed's Hoard bonus lasts on the ally.
+giftDurationSeconds = 60
+#Fraction of your Greed's Hoard consumed by Ban's Gift.
+giftHoardCost = 0.25

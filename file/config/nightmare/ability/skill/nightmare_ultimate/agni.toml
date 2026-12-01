@@ -1,0 +1,14 @@
+#Magicule cost to acquire Agni.
+mpAcquirement = 5000000.0
+#Blaze powder uses required to evolve Raguel into Agni.
+evolutionBlazePowderEaten = 10
+#Target max EP must be below this fraction of owner max EP to instakill (has ultimate). 0.5 = 50%.
+blastBlowKillEpRatioUltimate = 0.5
+#Target max EP must be below this fraction of owner max EP to instakill (no ultimate). 0.6 = 60%.
+blastBlowKillEpRatioNoUltimate = 0.6
+#Flame damage on non-instakill Blast Blow hit (unmastered).
+blastBlowFlameDamage = 50.0
+#Flame damage on non-instakill Blast Blow hit (mastered).
+blastBlowFlameDamageMastered = 100.0
+#Whether Agni can be obtained naturally
+enableUltimateEvolution = true

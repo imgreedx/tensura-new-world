@@ -1,0 +1,24 @@
+{
+  "name": "Rituale del cielo",
+  "icon": "minecraft:feather",
+  "category": "goety:rituals",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Altare a quota 128 o superiore $(br)$(l)OPPURE$()$() $(li)8 blocchi di Marble $(li)16 Jade Tile $(li)4 Indented Gold Block"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/sky_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale se l'Altare si trova sotto la quota richiesta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Piazzando l'Altare in alto nel cielo, potrai attingere ai venti e al firmamento stesso per alimentare le tue magie."
+    }
+  ]
+}

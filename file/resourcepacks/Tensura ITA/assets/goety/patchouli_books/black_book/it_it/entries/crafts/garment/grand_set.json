@@ -1,0 +1,37 @@
+{
+  "name": "Set Grandioso",
+  "icon": "goety:grand_turban",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/get_ruby",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Anche il Vizier ha delle vesti niente male, e pure un bel turbante. Con il suo Ruby puoi replicare questi indumenti e ottenere alcune delle sue abilità speciali!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tanto vale, no? Hai già rubato lo stile dell'Evoker, perché non salire di grado?"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grand_turban"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando subisci danni indossando il Turban, hai il 50%% di probabilità, o il 100%% se sei a metà della salute massima o meno, di generare un Irk fedele che ti difenderà. Se usi l'incantesimo Vexing da accovacciato, ucciderai i tuoi Irk e recupererai un cuore per ognuno."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grand_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "All'inizio la Robe sembra solo una ricolorazione delle Dark Robe, ma lanciando un incantesimo con la bacchetta scopri che ti conferisce lo scudo del Vizier, dimezzando tutti i danni subiti finché stai lanciando incantesimi."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grand_turban": 2,
+    "goety:grand_robe": 4
+  }
+}

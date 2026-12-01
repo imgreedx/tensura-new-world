@@ -1,0 +1,70 @@
+#Whether Asriel Dreemurr can be obtained naturally
+enableUltimateEvolution = true
+#The max magicules consumed to evolve Plant into Asriel Dreemurr.
+mpAcquirement = 5000000.0
+#Majin kills required to evolve Plant into Asriel Dreemurr.
+requiredMajinKills = 250
+#The amount of stars in each volley of Chaos Saber.
+chaosSaberStarCount = 5
+#The Gravity Damage of each star of Chaos Saber.
+chaosSaberStarDamage = 40.0
+#The Cooldown of Chaos Saber's volleys in ticks.
+chaosSaberStarCooldownTicks = 20
+#The Cost of Awaken.
+awakenMagiculeCost = 100000.0
+#The EP multiplier while awakened.
+awakenEpMultiplier = 8.0
+#The duration of Spiritual Anti-Heal and Necrosis while awakened in ticks.
+attackDebuffTicks = 600
+#The radius of the boss bar and music while awakened in blocks.
+presenceRadius = 50.0
+#The Cost of Fire Magic.
+fireMagicMagiculeCost = 20000.0
+#The Cooldown of Fire Magic in seconds.
+fireMagicCooldownSeconds = 12
+#The Flame Damage of each fireball of Fire Magic.
+fireMagicDamage = 100.0
+#The amount of fireballs of Fire Magic.
+fireMagicFireballs = 100
+#The duration of Fire Magic in ticks.
+fireMagicDurationTicks = 200
+#The radius of Fire Magic in blocks.
+fireMagicRadius = 16.0
+#The explosion radius of each fireball of Fire Magic.
+fireMagicBlastRadius = 2.5
+#The Cost of Star Blazing.
+starBlazingMagiculeCost = 20000.0
+#The Cooldown of Star Blazing in seconds.
+starBlazingCooldownSeconds = 8
+#The Gravity Damage of each star of Star Blazing.
+starBlazingDamage = 100.0
+#The amount of stars of Star Blazing.
+starBlazingStars = 15
+#The impact radius of each star of Star Blazing.
+starBlazingBlastRadius = 2.5
+#The amount of smaller stars each star of Star Blazing shatters into.
+starBlazingShards = 6
+#The Gravity Damage of each smaller star of Star Blazing.
+starBlazingShardDamage = 75.0
+#The impact radius of each smaller star of Star Blazing.
+starBlazingShardBlastRadius = 1.5
+#The Cost of Shocker Breaker.
+shockerBreakerMagiculeCost = 30000.0
+#The Cooldown of Shocker Breaker in seconds.
+shockerBreakerCooldownSeconds = 15
+#The Lightning Damage of each bolt of Shocker Breaker.
+shockerBreakerBoltDamage = 200.0
+#The Lightning Damage of the final bolt of Shocker Breaker.
+shockerBreakerFinalDamage = 400.0
+#The amount of waves of Shocker Breaker.
+shockerBreakerWaves = 3
+#The amount of bolts per wave of Shocker Breaker.
+shockerBreakerBoltsPerWave = 6
+#The radius of Shocker Breaker in blocks.
+shockerBreakerRadius = 10.0
+#The form drain multiplier while Angel of Death or Hyperbeam is held.
+hyperDeathHeldBurnRate = 5
+#Seconds taken off the form when Asriel is hit.
+hitTimePenaltySeconds = 10
+#The Cooldown of the hit penalty in seconds.
+hitTimePenaltyCooldownSeconds = 3

@@ -1,0 +1,45 @@
+#EP obtainment cost to acquire Boundless.
+epAcquirement = 180000.0
+#Never Zero cost formula multiplier: C = A * blockCostMultiplier.
+blockCostMultiplier = 25.0
+#Mastered Never Zero damage reduction when the skill absorbs a hit.
+masteredDamageReduction = 0.5
+#Magicule drain per point of damage when nullifying a mastered hit.
+masteredDrainPerDamage = 10.0
+#The Cost of Ao.
+aoMagiculeCost = 30000.0
+#The Cost of Ao at verse 1, 2 and 3.
+aoVerse1Cost = 60000.0
+aoVerse2Cost = 120000.0
+aoVerse3Cost = 240000.0
+#The Cost of Aka.
+akaMagiculeCost = 60000.0
+#The Cost of Aka at verse 1, 2 and 3.
+akaVerse1Cost = 120000.0
+akaVerse2Cost = 240000.0
+akaVerse3Cost = 480000.0
+#The Cost of Murasaki.
+murasakiMagiculeCost = 720000.0
+#The Cooldown of Ao and Aka after Murasaki in seconds.
+murasakiCooldown = 60
+#Ao Shift magicule cost.
+aoShiftMagiculeCost = 500.0
+#Magicule drained per second while Never Zero is held (mastered).
+neverZeroHeldDrainPerSecond = 3000.0
+#Ticks of holding needed to fully chant Ao / Aka.
+chantTicks = 200
+#Ticks needed to fully chant Ao with Six Eyes.
+sixEyesChantTicks = 100
+#Ao pull damage per half second at full chant.
+aoMaxDamage = 120.0
+#Aka explosion damage at full chant.
+akaMaxDamage = 300.0
+#Murasaki damage at full power (split between gravity and spatial, cannot be resisted).
+murasakiDamage = 800.0
+#Ao Shift teleport range (unmastered / mastered).
+aoShiftRange = 15.0
+aoShiftRangeMastered = 30.0
+#Skill id of the intrinsic Six Eyes. Its perks are skipped while no such skill is registered.
+sixEyesSkillId = "trnightmare:six_eyes"
+#Skill id of Absolute. Requirements on it are skipped while no such skill is registered.
+absoluteSkillId = "trnightmare:absolute"

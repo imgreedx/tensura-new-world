@@ -1,0 +1,20 @@
+{
+  "name": "Night Beacon",
+  "icon": "goety:night_beacon",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/gain_night_beacon",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Night Beacon è un antico congegno narrato nelle leggende dei villager. Si dice che i Piglin lo posero su un Portale del Nether, facendo piombare l'Overworld in una notte perpetua."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ma le leggende parlano anche della sua distruzione. Forse ciò che hai ottenuto è una replica di quell'arcano congegno, che proprio come nelle antiche leggende può far calare una notte eterna sul mondo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:night_beacon": 0
+  }
+}

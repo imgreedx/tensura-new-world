@@ -1,0 +1,17 @@
+{
+  "name": "Esperimenti con l'ancora",
+  "icon": "minecraft:respawn_anchor",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Respawn Anchor hanno il potere di riportare i morti nel Nether senza le catastrofi esplosive dei letti. Inizi a chiederti quali altri poteri nascondano questi blocchi..."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/respawn_miniboss",
+      "text": "Cosa succederebbe usando l'ancora sul $(l)vaso saccheggiato$() di un signore delle cripte, o usando una $(l)sfera di cristallo$() nei loro $(l)luoghi d'origine$()?"
+    }
+  ]
+}

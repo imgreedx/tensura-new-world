@@ -1,0 +1,30 @@
+#Magicules spent to obtain the Commandment of Selflessness.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Selflessness naturally.
+tenCommandmentOnly = true
+#Domain of Selflessness: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Selflessness: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Domain of Selflessness: whether creative-mode players are spared. The user is never spared otherwise.
+sparesCreative = true
+#Selfishness: seconds the stacks last; gaining a stack refreshes them.
+selfishnessSeconds = 30
+#Selfishness: stacks that judge a creature Selfish.
+selfishStacks = 3
+#Selfishness: heals smaller than this share of max HP are ignored, so natural regeneration doesn't count (0.02 = 2%).
+healThreshold = 0.02
+#Selfishness: minimum ticks between two stacks for the same creature.
+stackIntervalTicks = 20
+#Judged Selfish: seconds of Anti Skill per judgement that day (3 = 3s, 6s, 9s...).
+antiSkillSecondsPerJudgement = 3
+#Burden of Selflessness: cooldown in seconds after taking a blow for an ally.
+burdenCooldown = 120
+#Burden of Selflessness: seconds of Selfless gained.
+selflessSeconds = 15
+#Selfless: share of max HP restored each second (0.1 = 10%).
+selflessHealth = 0.1
+#Selfless: share of max MP restored each second (0.15 = 15%).
+selflessMagicule = 0.15
+#Selfless: share of max AP restored each second (0.15 = 15%).
+selflessAura = 0.15

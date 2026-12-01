@@ -1,0 +1,33 @@
+{
+  "name": "Mini Ghast",
+  "icon": "goety:mini_ghast_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Più piccoli dei loro cugini giganti, questi ghast in miniatura non riescono a sputare enormi bombe di lava, ma scagliano piccole palle di fuoco come i Blaze."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mini_ghast",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Questi esseri giganti ma fragili fluttuano attorno al loro evocatore vomitando bombe di lava, e guardano davvero in faccia i loro bersagli, a differenza dei loro simili selvatici che fissano sempre dritto davanti a sé."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "entity": "goety:ghast_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "recipe": "goety:thrall/summon_ghast_servant_thrall"
+    }
+  ]
+}

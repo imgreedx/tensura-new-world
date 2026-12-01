@@ -1,0 +1,24 @@
+{
+  "name": "Rituale magico",
+  "icon": "minecraft:enchanting_table",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)16 Bookshelf o fonti di potere d'incantamento $(li)1 Enchanting Table $(li)1 Lectern con un libro"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/magic_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Circondare l'Altare di grandi quantità di libri aiuta a creare certi Oggetti magici."
+    }
+  ]
+}

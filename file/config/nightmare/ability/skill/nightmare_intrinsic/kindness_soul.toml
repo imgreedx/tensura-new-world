@@ -1,0 +1,18 @@
+#Magicules lost per damage blocked by the shield.
+mpPerDamage = 25.0
+#Magicules lost per spiritual damage blocked by the shield.
+mpPerSpiritualDamage = 100.0
+#Percent of max magicules the shield drains per second. 0.01 = 1%
+shieldDrainPerSecond = 0.01
+#The size of the shield in blocks.
+shieldSize = 3.0
+#The Cooldown of the shield after it breaks in seconds.
+shieldBreakCooldown = 5
+#The size of the guardian aura in blocks.
+auraSize = 50.0
+#The duration of immortality from a death save in seconds.
+deathSaveImmortalSeconds = 5
+#Percent of max aura and magicules restored by a death save. 0.5 = 50%
+deathSaveEpRestore = 0.5
+#The time before used damage types reset in seconds.
+deathTypeReset = 1200

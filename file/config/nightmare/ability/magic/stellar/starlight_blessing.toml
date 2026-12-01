@@ -1,0 +1,18 @@
+#Cast time in ticks.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 1500.0
+#Cooldown in seconds.
+cooldown = 40
+#How long the blessing lasts in seconds.
+durationSeconds = 30
+#Movement speed bonus while blessed. 0.25 means +25%.
+speedBonus = 0.25
+#Space damage of each piercing sparkle.
+sparkleDamage = 16.88
+#How many enemies behind the target a sparkle can pierce.
+sparkleTargets = 2
+#How far behind the target sparkles reach, in blocks.
+sparkleRange = 6.0
+#Half-width of the sparkle line behind the target, in blocks.
+sparkleWidth = 1.25

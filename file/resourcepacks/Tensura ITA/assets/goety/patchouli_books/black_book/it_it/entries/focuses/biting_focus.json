@@ -1,0 +1,15 @@
+{
+  "name": "Biting Focus",
+  "icon": "goety:biting_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evoca una fila di Zanne magiche davanti a te che infliggono danni capaci di ignorare l'armatura del bersaglio (a meno che non sia incantata). Se sei accovacciato, le Zanne compariranno in cerchio tutto intorno a te."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/biting_focus"
+    }
+  ]
+}

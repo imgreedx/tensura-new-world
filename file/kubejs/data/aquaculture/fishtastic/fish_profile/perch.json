@@ -1,0 +1,23 @@
+{
+  "base_weight": 15,
+  "size": {
+    "mean": 25.0,
+    "std_dev": 5.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "day",
+      "multiplier": 1.3
+    }
+  ],
+  "temperament": "fishtastic:docile"
+}

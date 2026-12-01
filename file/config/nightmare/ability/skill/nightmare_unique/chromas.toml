@@ -1,0 +1,148 @@
+#Magicules needed to acquire Chromas.
+magiculeAcquirement = 1.0
+#Ticks between hand refreshes sent to nearby players while the hands are out.
+handsRefreshTicks = 20
+#While Chromas or Pelios is toggled on, normal melee attacks are delivered by a hand slapping the target.
+handStrikeEnabled = true
+#Ticks between clicking and the hand landing the attack.
+handStrikeDelayTicks = 3
+#Ticks the radial must be held before it opens on Chromatic Hands.
+radialHoldTicks = 5
+#Reach in blocks used to pick a target for Chromatic Hands.
+handsRange = 32.0
+#Share of each Chromatic Hands hit also dealt as spiritual (SHP) damage.
+spiritualShare = 0.3
+#Gaster Blaster: Gravity damage of the beam.
+blasterDamage = 30.0
+#Gaster Blaster: size of the skull.
+blasterScale = 1.0
+#Gaster Blaster: ticks between the blaster appearing and firing.
+blasterChargeTicks = 16
+#Gaster Blaster: ticks the beam stays visible.
+blasterBeamTicks = 14
+#Gaster Blaster: reach in blocks.
+blasterRange = 40.0
+#Gaster Blaster: cooldown in seconds.
+blasterCooldownSeconds = 4
+#Red: damage as a multiple of the Gaster Blaster damage.
+redMultiplier = 2.0
+#Red Overcharge: extra damage multiplier on Red.
+redOverchargeMultiplier = 1.5
+#Red: Chromatic Hands cooldown in seconds.
+redCooldownSeconds = 6
+#Green: share of incoming damage the shield blocks.
+greenReduction = 0.5
+#Green Bulwark: share of incoming damage the shield blocks.
+greenBulwarkReduction = 0.8
+#Green: reach in blocks to pick an ally to shield.
+greenRange = 16.0
+#Green: Magicules drained every second while the shield is up.
+greenBaseDrain = 200.0
+#Green: extra Magicules per second added for every second the shield has been up.
+greenDrainGrowth = 100.0
+#Green Bulwark: share of the drain growth kept (0.5 = grows half as fast).
+greenBulwarkGrowthShare = 0.5
+#Green: longest time in seconds the shield can stay up.
+greenMaxSeconds = 60
+#Green: Chromatic Hands cooldown in seconds after the shield drops.
+greenCooldownSeconds = 8
+#Orange: dots placed around the target.
+orangeDots = 6
+#Orange Fireworks: dots placed around the target.
+orangeFireworksDots = 10
+#Orange: radius in blocks of the dot cloud.
+orangeRadius = 2.5
+#Orange: ticks before the dots explode.
+orangeFuseTicks = 30
+#Orange: blast radius in blocks of each dot.
+orangeBlastRadius = 1.6
+#Orange: Fire damage of each dot.
+orangeDamage = 14.0
+#Orange: Chromatic Hands cooldown in seconds.
+orangeCooldownSeconds = 6
+#Blue: homing discs thrown.
+blueDiscs = 1
+#Blue Twin Edge: homing discs thrown.
+blueTwinDiscs = 2
+#Blue: Severer Blade damage of each disc.
+blueDamage = 40.0
+#Blue: disc speed in blocks per tick.
+blueSpeed = 0.9
+#Blue: Chromatic Hands cooldown in seconds.
+blueCooldownSeconds = 5
+#Yellow: bullets in one burst.
+yellowBullets = 12
+#Yellow Barrage: bullets in one burst.
+yellowBarrageBullets = 20
+#Yellow: magic bullet damage of each bullet.
+yellowDamage = 6.0
+#Yellow: bullet speed in blocks per tick.
+yellowSpeed = 2.4
+#Yellow: Chromatic Hands cooldown in seconds.
+yellowCooldownSeconds = 5
+#Cyan: ropes thrown at the target.
+cyanRopes = 2
+#Cyan Lattice: ropes thrown at the target.
+cyanLatticeRopes = 4
+#Cyan: longest hold in seconds.
+cyanMaxSeconds = 12
+#Cyan: the ropes snap if the target gets this many blocks from you.
+cyanBreakDistance = 20.0
+#Cyan: damage the target must take to cut one rope.
+cyanRopeCutDamage = 60.0
+#Cyan: Chromatic Hands cooldown in seconds after the ropes are gone.
+cyanCooldownSeconds = 10
+#Purple: spikes that impale the target.
+purpleSpikes = 5
+#Purple: Darkness damage of the spikes.
+purpleDamage = 45.0
+#Purple: seconds the target is rooted.
+purpleRootSeconds = 1.5
+#Purple: Chromatic Hands cooldown in seconds.
+purpleCooldownSeconds = 6
+#Void Touched: seconds a skill attack used on you stays copyable.
+voidWindowSeconds = 60
+#Void Touched: most damage a copied attack can deal before multipliers.
+voidMaxDamage = 300.0
+#Rainbow: seconds the beam stays locked on.
+rainbowSeconds = 3.0
+#Rainbow: ticks between beam hits.
+rainbowTickInterval = 5
+#Rainbow: damage of each beam hit.
+rainbowDamage = 12.0
+#Rainbow: beam reach in blocks; the lock breaks beyond it.
+rainbowRange = 32.0
+#Rainbow Split: homing shards when Shift is held.
+rainbowShards = 7
+#Rainbow Split: damage of each shard.
+rainbowShardDamage = 25.0
+#Rainbow: Chromatic Hands cooldown in seconds.
+rainbowCooldownSeconds = 15
+#Monotone: power multiplier of the next Chromatic Hands attack.
+monotoneMultiplier = 7.0
+#Monotone: cooldown in seconds, counted from when it is armed.
+monotoneCooldownSeconds = 30
+#DUALITY: duration in seconds.
+dualitySeconds = 20
+#DUALITY: power multiplier of Chromatic Hands attacks from the giant hands.
+dualityMultiplier = 2.5
+#DUALITY: cooldown in seconds, counted from when it ends.
+dualityCooldownSeconds = 90
+#Polychromatism: duration in seconds.
+polySeconds = 30
+#Polychromatism: extra power multiplier on top of DUALITY's.
+polyMultiplier = 1.5
+#Polychromatism: size of the huge Gaster Blaster.
+polyBlasterScale = 4.0
+#Polychromatism: Gravity damage of the huge Gaster Blaster.
+polyBlasterDamage = 120.0
+#Polychromatism: seconds between huge Gaster Blaster shots.
+polyBlasterIntervalSeconds = 3.0
+#Polychromatism: reach in blocks of the huge Gaster Blaster.
+polyBlasterRange = 40.0
+#Polychromatism: seconds of Weakness and Slowness when it ends.
+polyExhaustSeconds = 10
+#Polychromatism: share of your maximum Magicules drained when it ends.
+polyMagiculeShare = 0.3
+#Polychromatism: cooldown in seconds, counted from when it ends.
+polyCooldownSeconds = 300

@@ -1,0 +1,38 @@
+{
+  "name": "Visir",
+  "icon": "goety:soul_ruby",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_vizier",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tra gli Illager di rango più alto in assoluto, i Visir sembrano possedere un potente rubino che amplifica incantesimi e magia."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vizier",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In battaglia caricano più volte il bersaglio con una spada di ferro, poi fanno spuntare Zanne sotto i suoi piedi. Quando vengono feriti, evocano un Irk, un cugino del Vessatore che attacca a distanza, per difendere il suo padrone."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:irk"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando è abbastanza ferito, o quando ha attorno molti Irk, il Visir lancia un incantesimo che risucchia la forza vitale di tutti gli Irk vicini, curandosi."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_ruby",
+      "title": "Ruby of Souls",
+      "text": "Quando viene ucciso, chi lo ha abbattuto viene colpito da Cattivo presagio al livello massimo. Si dice che i Visir concedano frammenti del loro potente rubino a certi Evocatori."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_ruby": 5
+  }
+}

@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 30
+#How far a corpse can be, in blocks.
+radius = 14.0
+#How long a corpse stays usable, in seconds.
+corpseSeconds = 60
+#Corpses raised per cast before Soul Toll.
+thralls = 3
+#Most thralls one caster can have at once.
+maxThralls = 6
+#How long a thrall lasts, in ticks.
+lifeTicks = 600

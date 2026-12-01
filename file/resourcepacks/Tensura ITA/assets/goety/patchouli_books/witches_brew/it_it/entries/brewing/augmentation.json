@@ -1,0 +1,44 @@
+{
+  "name": "Potenziamento",
+  "icon": "minecraft:glowstone_dust",
+  "category": "goety:brewing",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ci sono tanti modi per potenziare un Infuso! Anche un novellino sa che la Redstone aumenta la durata e la Glowstone la potenza, ma c'è molto di più! Proprio come per la capacità, gli ingredienti vanno aggiunti in ordine!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Durata$()$(br)$(li)$(item)Redstone Dust$()$(li2)Aumento costo - x1.25 $(li)$(item)Prismarine Block$()$(li2)Aumento costo - x1.5 $(li)$(item)Chorus Flower$()$(li2)Aumento costo - x2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Amplificare gli effetti$()$(br)$(li)$(item)Glowstone Dust$()$(li2)Aumento costo - x2 $(li)$(item)Blaze Rod$()$(li2)Aumento costo - x2.5 $(li)$(item)Mystic Core$()$(li2)Aumento costo - x3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Area d'effetto$()$(br)$(li)$(item)Charcoal$()$(li2)Aumento costo - x1.25 $(li)$(item)Firework Star$()$(li2)Aumento costo - x1.5 $(li)$(item)Tall Skull$()$(li2)Aumento costo - x2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Persistenza$()$(br)$(li)$(item)Hanging Roots$()$(li2)Aumento costo - x1.25 $(li)$(item)Big Dripleaf$()$(li2)Aumento costo - x1.25 $(li)$(item)Spore Blossom$()$(li2)Aumento costo - x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Velocità di bevuta$()$(br)$(li)$(item)Honey Bottle$()$(li2)Aumento costo - x1.25 $(li)$(item)Glow Lichen$()$(li2)Aumento costo - x1.25 $(li)$(item)Turtle Egg$()$(li2)Aumento costo - x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Velocità di lancio$()$(br)$(li)$(item)Snowball$()$(li2)Aumento costo - x1.25 $(li)$(item)Bow$()$(li2)Aumento costo - x1.25 $(li)$(item)Crossbow$()$(li2)Aumento costo - x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Extra$()$(br)$(li)$(item)Gunpowder$()$(li2)Rende l'Infuso da lancio $(li)$(item)Dragon's Breath$()$(li2)Rende l'Infuso persistente $(li2)L'Infuso deve essere già da lancio. $(li)$(item)Wind Core$()$(li2)Rende l'Infuso gassoso $(li2)L'Infuso deve essere già persistente. $(li)$(item)Eye of Ender$()$(li2)Nasconde le particelle dell'effetto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Extra$()$(br)$(li)$(item)Tube Coral$()$(li2)Gli Infusi lanciati non risentono più dell'acqua. $(li)$(item)Netherite Scrap$()$(li2)Gli Infusi non risentono di lava e fuoco."
+    }
+  ]
+}

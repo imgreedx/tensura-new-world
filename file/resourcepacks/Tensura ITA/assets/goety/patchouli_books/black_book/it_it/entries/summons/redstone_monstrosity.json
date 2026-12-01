@@ -1,0 +1,41 @@
+{
+  "name": "Mostruosità di redstone",
+  "icon": "goety:redstone_monstrosity_head",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In tempi antichi un sovrano forgiò un'arma potentissima, ancora più forte e terrificante dei Golem di redstone, guidato da una forza esterna, per poi esiliarla per ragioni sconosciute. Il procedimento di creazione però fu messo per iscritto, forse in segreto, e ora puoi replicare questa terrificante mostruosità."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_monstrosity",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_monstrosity",
+      "text": "Clicca con il tasto destro il $(l:goety:crafts/monstrous_core)Monstrous Core$() al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per lo stampo, le Stone Bricks possono essere sostituite da blocchi simili, come le Deepslate Bricks. La Mostruosità è forse uno degli esseri più potenti che tu abbia mai creato, con una forza che nessun altro servo può eguagliare. Puoi ripararla cliccandola con il tasto destro con dei Redstone Block."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:redstone_monstrosity_head",
+      "text": "Se la Mostruosità cade in battaglia o viene congedata, lascerà cadere la sua testa. Con la Testa puoi far rivivere la Mostruosità a un costo minore. La Testa però ricorda il suo creatore e padrone originale, e la Mostruosità rianimata obbedirà soltanto ai suoi comandi."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_monstrosity_revive",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le Mostruosità di redstone possono far parte di una $(l:goety:mutations/illager_servants)banda di razziatori$(), ma non possono guidarla."
+    }
+  ]
+}

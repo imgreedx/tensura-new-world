@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost.
+magiculeCost = 70000.0
+#Cooldown in seconds.
+cooldown = 240
+#Least Reserve seconds needed. The spell fails without cost below this.
+minReserveSeconds = 10.0
+#Reserve seconds spent per second of stopped time.
+reservePerSecond = 5.0
+#Longest the stop can last, in seconds.
+maxSeconds = 12.0
+#Radius of stopped time around the caster, in blocks.
+radius = 20.0
+#Damage dealt to stopped entities is stored and dealt all at once when time resumes, multiplied by this.
+storedDamageMultiplier = 1.25
+#Whether stopped time ends early when the caster dies or leaves.
+endOnCasterLoss = true

@@ -1,0 +1,26 @@
+#Velgaia's Egg: seconds a placed egg needs to hatch on its own, with nobody feeding it magicules.
+hatchSeconds = 1800.0
+#Velgaia's Egg: players within this many blocks feed it magicules and speed up hatching.
+mpRadius = 6.0
+#Velgaia's Egg: every this much MP held by players in range adds +100% hatching speed.
+mpPerSpeedBonus = 20000.0
+#Velgaia's Egg: the most extra hatching speed MP can add (9.0 = up to 10x as fast).
+maxMpSpeedBonus = 9.0
+#Velgaia's Egg: MP drained per second from each player in range while it absorbs magicules. 0 turns the drain off. Creative players are never drained.
+mpDrainPerSecond = 25.0
+#Velgaia's Egg: an egg with no placer hatches to the nearest player within this many blocks, and waits if there is none.
+ownerlessHatchRadius = 16.0
+#Velgaia: starts walking after its owner once they are farther than this many blocks.
+followStartDistance = 4.0
+#Velgaia: stops walking once it is this close to its owner.
+followStopDistance = 2.0
+#Velgaia: takes off and flies after its owner once they are farther than this many blocks.
+flyDistance = 10.0
+#Velgaia: takes off when its owner is this many blocks or more above it.
+flyHeight = 3.0
+#Velgaia: lands once it is this close to an owner standing on the ground.
+landDistance = 3.0
+#Velgaia: teleports next to its owner once they are farther than this many blocks.
+teleportDistance = 28.0
+#Velgaia: flight speed in blocks per tick.
+flySpeed = 0.32

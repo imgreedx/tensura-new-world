@@ -1,0 +1,22 @@
+#Exterminate Ray: magicule cost to open the beam.
+rayMagiculeCost = 15000.0
+#Exterminate Ray: magicules drained each second while the beam is held.
+rayDrainPerSecond = 6000.0
+#Exterminate Ray: beam length in blocks.
+rayRange = 96.0
+#Exterminate Ray: beam radius in blocks for hitting targets.
+rayRadius = 0.6
+#Exterminate Ray: magic damage per hit at the start of the hold.
+rayDamage = 30.0
+#Exterminate Ray: ticks between hits on everything in the beam.
+rayHitIntervalTicks = 4
+#Exterminate Ray: damage growth added per second of holding (0.6 = +60% per second).
+rayGrowthPerSecond = 0.6
+#Exterminate Ray: maximum damage multiplier reached by holding.
+rayMaxGrowth = 4.0
+#Exterminate Ray: maximum ticks the beam can be held.
+rayMaxHoldTicks = 200
+#Exterminate Ray: hits' worth of damage dealt by the single burst used by Projection and Spell Weave.
+rayBurstHits = 6.0
+#Exterminate Ray: cooldown in seconds after the beam ends.
+rayCooldown = 12

@@ -1,0 +1,24 @@
+{
+  "name": "Servi Breeze",
+  "icon": "goety:breeze_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "minecraft:adventure/minecraft_trials_edition",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Breeze delle camere della prova sono raffiche viventi vincolate a uno scopo. Con abbastanza verghe e una traccia di ectoplasma per ancorarne lo spirito, quello scopo si può riscrivere: un Servo Breeze balza e scivola attorno ai nemici del suo padrone, bersagliandoli di cariche di vento."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:breeze_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi Breeze non subiscono danni da caduta, rimandano indietro la maggior parte dei proiettili e non vengono feriti dalle proprie cariche di vento. Le loro raffiche sbalzano via i nemici, attivano pulsanti e leve e aprono le porte, ma non feriscono mai il padrone né i suoi alleati. Clicca con il tasto destro su un Servo Breeze fedele con una Breeze Rod o una Wind Charge per curarlo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_breeze_servant_thrall"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+#Chant time in ticks.
+castTicks = 80
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 90
+#The range to the aimed point in blocks.
+aimRange = 48.0
+#The radius of the cloud in blocks. 8 covers a 16-block area.
+radius = 8.0
+#How far above and below the cloud's centre it reaches in blocks.
+height = 6.0
+#The fire damage of the detonation. Ignores armour.
+damage = 300.0
+#Share of the damage dealt to allies inside the cloud.
+allyMultiplier = 0.5
+#Share of the damage dealt to the caster when inside the cloud.
+selfMultiplier = 1.0
+#The reach of the shockwave as a multiple of the cloud radius.
+shockwaveReach = 1.75
+#The knockback of the shockwave.
+shockwaveKnockback = 2.5
+#The radius of blocks broken by the detonation when terrain damage is on.
+terrainRadius = 4.0
+#The longest the cloud lingers before it detonates on its own, in ticks.
+maxLingerTicks = 200
+#Ticks the cloud follows a locked enemy when mastered.
+followTicks = 60
+#Ticks the ground burns after the detonation when mastered.
+burnTicks = 100
+#The fire damage per second of the burning ground.
+burnDamagePerSecond = 15.0

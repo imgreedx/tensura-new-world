@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 25
+#Ticks the clone lasts.
+lifetimeTicks = 400
+#Share of the caster's melee damage the clone deals.
+damageShare = 0.5
+#Share of the caster's max health the clone gets.
+healthShare = 0.5
+#The least max health the clone gets.
+minHealth = 20.0
+#The radius in blocks in which the collapsing clone roots enemies.
+collapseRadius = 4.0
+#Ticks enemies are rooted by the collapsing clone.
+collapseBindTicks = 30

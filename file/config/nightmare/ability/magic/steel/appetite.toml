@@ -1,0 +1,10 @@
+#Whether a caster who learned Iron Dragon's Appetite can eat iron to restore magicules and health.
+enabled = true
+#Whether a player with no Dragon Slayer origin who knows any Steel Magic spell can still eat iron without learning Iron Dragon's Appetite.
+legacySteelFallback = true
+#Magicules restored by eating one iron ingot or raw iron. Nuggets restore a ninth, blocks nine times as much.
+magiculePerIngot = 2000.0
+#Health restored by eating one iron ingot or raw iron. Nuggets restore a ninth, blocks nine times as much.
+healthPerIngot = 2.0
+#Ticks between two bites.
+cooldownTicks = 20

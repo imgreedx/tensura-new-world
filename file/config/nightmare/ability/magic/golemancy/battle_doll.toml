@@ -1,0 +1,22 @@
+#Battle Doll: base max health.
+battleHealth = 90.0
+#Battle Doll: base attack damage before its weapon.
+battleDamage = 12.0
+#Battle Doll: base armor.
+battleArmor = 8.0
+#Battle Doll: movement speed.
+battleSpeed = 0.34
+#Battle Doll: Core Charge drain multiplier.
+battleDrainMultiplier = 1.1
+#Battle Doll: seconds between dash strikes.
+battleDashCooldownSeconds = 4
+#Battle Doll: a dash strike starts when the target is between 3 blocks and this many blocks away.
+battleDashRange = 10.0
+#Battle Doll: damage multiplier of a dash strike.
+battleDashDamageMultiplier = 1.5
+#Battle Doll: Core Charge spent per dash strike.
+battleDashChargeCost = 6.0
+#Battle Doll: seconds between uses of its learned battlewill art.
+battleArtCooldownSeconds = 10
+#Battle Doll: Core Charge spent each time it uses its battlewill art.
+battleArtChargeCost = 20.0

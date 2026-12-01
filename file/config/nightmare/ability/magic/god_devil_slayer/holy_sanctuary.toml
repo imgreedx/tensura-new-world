@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 14
+#Magicule cost to cast.
+magiculeCost = 15000.0
+#Cooldown in seconds.
+cooldown = 18
+#The radius of the sanctuary in blocks.
+radius = 7.0
+#Ticks the sanctuary stands.
+durationTicks = 100
+#Number of pulses while the sanctuary stands.
+pulses = 5
+#Total damage to enemies inside, spread over the pulses.
+damage = 220.0
+#Share of max health restored to the caster and allies each pulse (0.04 = 4%).
+healShare = 0.04

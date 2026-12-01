@@ -1,0 +1,16 @@
+{
+  "name": "Empty Soul Jar",
+  "icon": "goety:empty_soul_jar",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un po' di Shade Stone puoi creare un'ampolla capace di contenere l'anima di alcuni Servi e che, usata su certe creature, le riporta in vita."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:empty_soul_jar"
+    }
+  ]
+}

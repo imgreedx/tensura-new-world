@@ -1,0 +1,18 @@
+#Cooldown in seconds between changing armor. Dismissing has no cooldown.
+swapCooldown = 1
+#Ticks of full damage immunity from Flash Change when you change armor.
+flashInvulnerableTicks = 10
+#Multiplier on your next hit after a Flash Change.
+flashBonus = 1.5
+#Ticks the Flash Change next-hit bonus waits for a hit before it fades.
+flashBonusTicks = 60
+#Ticks before Flash Change can trigger again.
+flashCooldownTicks = 80
+#Durability a form regains per second while it isn't worn (0 to 1, where 1 is a full bar).
+durabilityRegenPerSecond = 0.02
+#Seconds a form stays locked after it shatters. It returns at full durability.
+breakLockoutSeconds = 45
+#Seconds between automatic Reflex Requip swaps.
+reflexCooldownSeconds = 20
+#Multiplier on Heaven's Wheel and Blumenblatt blade counts while wearing Heaven's Wheel.
+wheelFormBladeBonus = 1.5

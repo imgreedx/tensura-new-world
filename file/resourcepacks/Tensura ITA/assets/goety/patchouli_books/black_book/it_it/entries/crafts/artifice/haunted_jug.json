@@ -1,0 +1,31 @@
+{
+  "name": "Haunted Jug",
+  "icon": "goety:haunted_jug",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_dark_altar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A volte a un mago oscuro servono più di due sorgenti d'acqua per avere acqua infinita: qualcosa di più compatto e gestibile, magari."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:haunted/haunted_jug"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Haunted Jug contiene una riserva infinita d'acqua che chiunque può prelevare con secchi, ampolle e perfino tubi! Ma ciò che lo rende davvero speciale è che, come suggerisce il nome, è infestato da energie spirituali."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La brocca cercherà di riempire d'acqua ogni contenitore valido nelle vicinanze, come i calderoni, e spegnerà persino le creature che prendono fuoco accanto a lei."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cliccando col tasto destro sulla brocca con una Bacchetta o un Bastone ci metterai sopra un coperchio, disattivando questa funzione, oppure lo toglierai se è già chiusa."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:haunted_jug": 1
+  }
+}

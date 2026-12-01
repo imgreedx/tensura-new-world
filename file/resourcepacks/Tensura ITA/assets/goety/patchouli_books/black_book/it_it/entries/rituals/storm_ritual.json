@@ -1,0 +1,24 @@
+{
+  "name": "Rituale della tempesta",
+  "icon": "minecraft:lightning_rod",
+  "category": "goety:rituals",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Gli stessi del Rituale del cielo $(li)L'Altare deve essere esposto a un temporale $(li)4 Lightning Rod $(li)20 Chain $(li)12 blocchi di rame di qualsiasi tipo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/storm_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il potere della tempesta alimenterà le tue arti magiche come nient'altro! I blocchi di rame possono essere di qualsiasi tipo."
+    }
+  ]
+}

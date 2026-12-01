@@ -1,0 +1,22 @@
+{
+  "name": "Snaring Focus",
+  "icon": "goety:snaring_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Al tatto il focus sembra viscido, eppure non pare secernere alcuna melma. Non si può dire lo stesso della creatura che è in grado di evocare: $(l:summons/enderling_servants#snareling)una grottesca caricatura dell'essere umano, dalle braccia lunghissime, con una mascella sul petto e una sacca luminosa sulla schiena$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/snaring_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() evocherai più Snareling alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:snaring_focus": 1
+  }
+}

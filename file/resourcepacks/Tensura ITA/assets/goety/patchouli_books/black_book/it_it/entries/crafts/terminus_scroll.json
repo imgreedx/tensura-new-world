@@ -1,0 +1,21 @@
+{
+  "name": "Terminus Scroll",
+  "icon": "goety:terminus_scroll",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/get_shrouded_blueprint",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il progetto ha alcune somiglianze con la Warred Scroll, il che ti fa pensare che per trascriverlo in uno schema leggibile serva qualcosa nato da una creazione simile."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:terminus_scroll"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shrouded_blueprint": 0,
+    "goety:terminus_scroll": 1
+  }
+}

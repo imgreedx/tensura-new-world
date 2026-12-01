@@ -1,0 +1,23 @@
+{
+  "name": "Geo Robe",
+  "icon": "goety:geo_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fatta di pelli e qualche tessuto magico, questa semplice veste sciamanica dimezza il costo in anime degli incantesimi di Geomanzia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:geo_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le ametiste sono potenti conduttori della magia geomantica. Creando e indossando questa collana, il tempo di lancio degli incantesimi di Geomanzia sarà dimezzato."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:amethyst_necklace"
+    }
+  ]
+}

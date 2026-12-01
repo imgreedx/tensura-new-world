@@ -1,0 +1,56 @@
+#The Cost for the Ultimate Skill: Synthetic Mammon.
+mpAcquirement = 2500000.0
+#Magicule cost of Overwrite Loyalty.
+overwriteLoyaltyCost = 50000.0
+#Duration of Overwrite Loyalty in seconds.
+overwriteLoyaltySeconds = 300
+#Cooldown of Overwrite Loyalty in seconds.
+overwriteLoyaltyCooldown = 10
+#EP threshold for Overwrite Loyalty (targetEP < ownerEP * threshold).
+overwriteLoyaltyEpRatio = 0.8
+#EP threshold for Overwrite Loyalty on targets with Spiritual Attack Resistance.
+overwriteLoyaltyResistanceEpRatio = 0.5
+#EP threshold for Overwrite Loyalty on targets with Spiritual Attack Nullification.
+overwriteLoyaltyNullificationEpRatio = 0.25
+#Magicule cost of Soul Plunder.
+soulPlunderCost = 25000.0
+#Cooldown of Soul Plunder in seconds.
+soulPlunderCooldown = 5
+#Percent SHP Soul Plunder removes from subordinates with Spiritual Attack Resistance.
+soulPlunderResistanceFraction = 0.5
+#Percent SHP Soul Plunder removes from subordinates with Spiritual Attack Nullification.
+soulPlunderNullificationFraction = 0.25
+#Magicule cost of stealing an Intrinsic skill.
+stealIntrinsicCost = 1500.0
+#Cooldown of stealing an Intrinsic skill in seconds.
+stealIntrinsicCooldown = 5
+#Magicule cost of stealing a Common skill.
+stealCommonCost = 3000.0
+#Cooldown of stealing a Common skill in seconds.
+stealCommonCooldown = 8
+#Magicule cost of stealing an Extra skill.
+stealExtraCost = 5000.0
+#Cooldown of stealing an Extra skill in seconds.
+stealExtraCooldown = 10
+#Magicule cost of stealing a Unique skill, before the skill's own acquisition cost.
+stealUniqueCost = 150000.0
+#Cooldown of stealing a Unique skill in seconds.
+stealUniqueCooldown = 600
+#Magicule cost of stealing an Ultimate skill.
+stealUltimateCost = 2500000.0
+#Cooldown of stealing an Ultimate skill in seconds.
+stealUltimateCooldown = 2400
+#Magicule cost of Steal Life.
+stealLifeCost = 50000.0
+#Cooldown of Steal Life in seconds.
+stealLifeCooldown = 30
+#EP threshold for Steal Life to kill (targetEP < ownerEP * threshold).
+stealLifeEpRatio = 0.5
+#EP threshold for Steal Life to kill while Anti Skill is active.
+stealLifeAntiSkillEpRatio = 0.75
+#The SHP Damage of Steal Life when it fails to kill.
+stealLifeSpiritualDamage = 3000.0
+#Skill IDs that Synthetic Mammon cannot steal. Format: modid:skill_name
+stealBlacklist = ["tensura:great_sage", "tensura:infinity_prison", "tensura:unyielding", "tensura:pride", "tensura:wrath", "tensura:greed", "tensura:envy", "tensura:gluttony", "tensura:sloth", "tensura:lust", "trnightmare:dominator", "trnightmare:saint", "trnightmare:stasis", "trnightmare:cadence", "trnightmare:uriel_lord_of_oath", "trnightmare:uriel_lord_of_vow", "trnightmare:michael", "trnightmare:raphael_knowledge", "trnightmare:raphael_wisdom", "trnightmare:sariel", "trnightmare:metatron", "trnightmare:raguel", "trnightmare:gabriel", "trnightmare:lucifer", "trnightmare:satanael", "trnightmare:mammon", "trnightmare:synthetic_mammon", "trnightmare:leviathan", "trnightmare:beelzebuth", "trnightmare:belphegor", "trnightmare:asmodeus", "trnightmare:cthugha", "trnightmare:cthulhu"]
+#Whether stealing a Unique or Ultimate skill also costs that skill's own acquisition Magicules, on top of the costs below.
+stealAddsSkillCost = true

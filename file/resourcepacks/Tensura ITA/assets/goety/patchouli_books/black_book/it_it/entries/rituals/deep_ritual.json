@@ -1,0 +1,24 @@
+{
+  "name": "Rituale degli abissi",
+  "icon": "minecraft:prismarine_bricks",
+  "category": "goety:rituals",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Altare in un bioma di Oceano profondo e sotto il livello del mare $(br)$(l)OPPURE$()$() $(li)4 Sea Lantern $(li)16 blocchi di Prismarine di qualsiasi tipo $(li)16 blocchi di Granite di qualsiasi tipo $(br)L'Altare deve essere immerso nell'acqua$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/deep_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il potere dell'oceano scorre attraverso l'Altare, permettendoti di piegare le maree stesse ai tuoi scopi diabolici."
+    }
+  ]
+}

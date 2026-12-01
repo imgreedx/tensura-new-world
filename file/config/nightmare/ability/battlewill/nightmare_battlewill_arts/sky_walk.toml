@@ -1,0 +1,12 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura cost per air jump.
+auraCostPerJump = 300.0
+#Air jumps per airtime.
+maxJumps = 3
+#Air jumps per airtime once mastered.
+maxJumpsMastered = 4
+#Upward velocity of an air jump.
+jumpVelocity = 0.6
+#Minimum ticks between air jumps.
+jumpSpacingTicks = 4

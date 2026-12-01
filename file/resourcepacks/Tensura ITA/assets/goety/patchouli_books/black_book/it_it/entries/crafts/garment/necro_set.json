@@ -1,0 +1,27 @@
+{
+  "name": "Set del Negromante",
+  "icon": "goety:necro_cape",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Comandare Zombie e Scheletri sembra già magnifico, ma con il potere della Necro Cape le tue capacità di Necrurgia crescono ancora. Indossandola, le frecce dei tuoi Scheletri attraversano le creature alleate e i tuoi Zombie possono trasformare gli Zombie selvatici in nuovi Servi ai tuoi ordini."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_cape"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Necro Crown impedisce alla tua orda di non morti di decomporsi come i Vex e dimezza il tempo di lancio degli incantesimi di Negromanzia. Attenzione: indossare una Necro Crown alla luce del giorno infligge Debolezza, e anche Fame se indossi la Cape."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_cape": 1,
+    "goety:necro_crown": 2
+  }
+}

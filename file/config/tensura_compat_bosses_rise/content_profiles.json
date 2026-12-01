@@ -1,0 +1,238 @@
+{
+  "_readme": "Profiles owned by block_factorys_bosses only. Increment revision to migrate existing mobs without refilling health/resources.",
+  "mobs": {
+    "block_factorys_bosses:yeti": {
+      "revision": 1,
+      "ep": 350000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1.4,
+      "attackMultiplier": 1.25,
+      "noRewards": false,
+      "skills": [
+        "tensura:cold_nullification",
+        "tensura:water_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Glacial giant; retains frost attacks and physical blows. Fire stays a counter.",
+      "regenerationPercentPerSecond": 0.5
+    },
+    "block_factorys_bosses:infernal_dragon": {
+      "revision": 1,
+      "ep": 650000,
+      "auraFraction": 0.45,
+      "healthMultiplier": 1.6,
+      "attackMultiplier": 1.35,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:heat_nullification",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Infernal arena dragon; cold and holy remain useful, native phases retained.",
+      "regenerationPercentPerSecond": 0.5
+    },
+    "block_factorys_bosses:underworld_knight": {
+      "revision": 1,
+      "ep": 550000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:physical_attack_resistance",
+        "tensura:pierce_resistance",
+        "tensura:poison_nullification",
+        "tensura:pain_nullification",
+        "tensura:darkness_attack_resistance"
+      ],
+      "rationale": "Armoured undead knight with magical rifts; retains holy vulnerability.",
+      "regenerationPercentPerSecond": 0.5
+    },
+    "block_factorys_bosses:sandworm": {
+      "revision": 1,
+      "ep": 200000,
+      "auraFraction": 0.75,
+      "healthMultiplier": 1.4,
+      "attackMultiplier": 1.2,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:earth_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Burrowing venomous boss; lower tier than the arena bosses.",
+      "regenerationPercentPerSecond": 0.5
+    },
+    "block_factorys_bosses:kraken": {
+      "revision": 1,
+      "ep": 850000,
+      "auraFraction": 0.5,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:water_attack_nullification",
+        "tensura:physical_attack_resistance",
+        "tensura:poison_resistance",
+        "tensura:pain_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Largest multi-phase encounter; lightning stays a counter, native tentacles and cannon mechanics retained.",
+      "regenerationPercentPerSecond": 0.5
+    },
+    "block_factorys_bosses:dragon_guard_sword": {
+      "revision": 1,
+      "ep": 18000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:heat_resistance",
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:flaming_skeleton_guard_sword": {
+      "revision": 1,
+      "ep": 30000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:poison_nullification",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:flaming_skeleton_guard_fireball": {
+      "revision": 1,
+      "ep": 25000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:soul_skeleton": {
+      "revision": 1,
+      "ep": 16000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:soul_knight_wither_skeleton": {
+      "revision": 1,
+      "ep": 35000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_nullification",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:pirate_captain": {
+      "revision": 1,
+      "ep": 50000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:physical_attack_resistance",
+        "tensura:water_attack_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:pirate_rook": {
+      "revision": 1,
+      "ep": 14000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:water_attack_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:crossbow_pirate": {
+      "revision": 1,
+      "ep": 12000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:water_attack_resistance"
+      ],
+      "rationale": "Encounter guard/minion; owned summons cannot yield EP."
+    },
+    "block_factorys_bosses:kraken_tentacle": {
+      "revision": 1,
+      "ep": 40000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:water_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Boss appendage/summon; no independent EP reward."
+    },
+    "block_factorys_bosses:ghost_tentacle": {
+      "revision": 1,
+      "ep": 18000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:water_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Boss appendage/summon; no independent EP reward."
+    },
+    "block_factorys_bosses:cinematic_kraken": {
+      "revision": 1,
+      "ep": 1,
+      "auraFraction": 0.5,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [],
+      "rationale": "Technical living entity: cinematic or bone-pile prop. Minimal internal EP, no reward or stat buffs."
+    },
+    "block_factorys_bosses:pile_of_bones": {
+      "revision": 1,
+      "ep": 1,
+      "auraFraction": 0.5,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [],
+      "rationale": "Technical living entity: cinematic or bone-pile prop. Minimal internal EP, no reward or stat buffs."
+    }
+  },
+  "_regenerationDefaults": 2
+}

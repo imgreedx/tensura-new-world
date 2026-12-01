@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 42000.0
+#Cooldown in seconds.
+cooldown = 45
+#Length of the cut in blocks. It passes through walls.
+length = 40.0
+#How far from the line of the cut a target can stand and still be hit, in blocks.
+hitRadius = 1.75
+#The dark damage dealt to every enemy on the line.
+damage = 400.0
+#Barrier bypass level of the cut. 1.0 ignores Tensura barriers completely.
+barrierBypass = 1.0
+#Whether enemy magic shields on the line are cut apart.
+cutsShields = true
+#Visual width of the crescent in blocks.
+crescentWidth = 7.0

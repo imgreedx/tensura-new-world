@@ -1,0 +1,20 @@
+#EP obtainment cost.
+epAcquirement = 500.0
+#Learning cost.
+learningCost = 500.0
+#Max mastery.
+maxMastery = 5000
+#Physical hit damage multiplier while toggled (non-fire).
+physicalHitMultiplier = 1.5
+#Fire ticks applied on physical proc.
+igniteTicks = 60
+#Multiplier for fire/lightning/light while flame+thunder.
+elementalBoostMultiplier = 10.0
+#Magicule cost per on-touch proc.
+touchOnHitMagiculeCost = 5.0
+#Black burn duration (ticks).
+blackBurnDurationTicks = 200
+#Black burn amplifier when not mastered.
+blackBurnLevelNormal = 1
+#Black burn amplifier when mastered.
+blackBurnLevelMastered = 2

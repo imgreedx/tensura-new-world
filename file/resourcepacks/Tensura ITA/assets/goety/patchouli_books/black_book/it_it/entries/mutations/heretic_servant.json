@@ -1,0 +1,21 @@
+{
+  "name": "Servo eretico",
+  "icon": "minecraft:blaze_powder",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/craft_unholy_robe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Di solito, quando un Villico dorme vicino a un Portale del Nether, c'è la possibilità che diventi un Eretico. Se però gli stai vicino indossando un Unholy Hat e una Unholy Robe, non solo abbraccerà l'eresia, ma ti servirà come accolito fedele."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heretic_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche commerciare con il tuo Servo eretico dandogli uno Smeraldo, senza bisogno di indossare l'abbigliamento adatto. Puoi commerciare anche con altri Servi eretici, purché tu sia alleato del loro padrone (se ne hanno uno) e indossi l'abbigliamento adatto."
+    }
+  ]
+}

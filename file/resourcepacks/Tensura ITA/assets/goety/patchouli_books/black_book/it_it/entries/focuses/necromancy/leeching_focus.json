@@ -1,0 +1,22 @@
+{
+  "name": "Leeching Focus",
+  "icon": "goety:leeching_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Strappare la vita ai nemici è una cosa, divorarla è un'altra. L'incantesimo prosciuga il bersaglio non alleato che stai fissando, ferendolo e curandoti di quanta salute ha perso."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/leeching_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() il bersaglio subirà anche l'effetto Debolezza."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:leeching_focus": 1
+  }
+}

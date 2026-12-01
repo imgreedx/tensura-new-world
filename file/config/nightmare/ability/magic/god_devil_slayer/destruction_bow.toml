@@ -1,0 +1,16 @@
+#Draw time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 14
+#Blocks the arrow travels each tick.
+speed = 3.0
+#The farthest the arrow flies in blocks.
+range = 48.0
+#How close the arrow must pass to an enemy to pierce it.
+hitRadius = 0.8
+#Total damage to every enemy pierced.
+damage = 280.0
+#Ticks every pierced enemy stays frozen.
+freezeTicks = 40

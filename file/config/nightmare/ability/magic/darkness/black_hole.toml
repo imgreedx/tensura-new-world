@@ -1,0 +1,30 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 16000.0
+#Cooldown in seconds, started when the vortex closes.
+cooldown = 20
+#Ticks the vortex stays open before it releases on its own.
+durationTicks = 80
+#Distance of the vortex in front of the caster's eyes, in blocks.
+distance = 2.5
+#Radius of the vortex in blocks.
+radius = 1.8
+#The most projectiles one vortex can hold. Anything past this is still swallowed but only feeds the dark bolts.
+maxStored = 32
+#Whether swallowed projectiles are rebuilt and flung back with their own power. When false every swallow becomes a dark bolt.
+returnProjectiles = true
+#The slowest speed a returned projectile is flung at, in blocks per tick.
+minReturnSpeed = 1.6
+#The fastest speed a returned projectile is flung at, in blocks per tick.
+maxReturnSpeed = 4.0
+#Spread of returned projectiles. Higher is wider.
+returnSpread = 4.0
+#The most dark bolts fired on release.
+maxBolts = 12
+#The dark damage of each dark bolt.
+boltDamage = 54.38
+#The speed of dark bolts in blocks per tick.
+boltSpeed = 2.2
+#The range of dark bolts in blocks.
+boltRange = 48.0

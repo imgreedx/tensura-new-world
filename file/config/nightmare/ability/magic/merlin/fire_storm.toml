@@ -1,0 +1,26 @@
+#Fire Storm: magicule cost.
+stormMagiculeCost = 25000.0
+#Fire Storm: range in blocks to the storm's spot.
+stormRange = 40.0
+#Fire Storm: whirlwind radius in blocks.
+stormRadius = 4.5
+#Fire Storm: whirlwind height in blocks.
+stormHeight = 9.0
+#Fire Storm: ticks the whirlwind lasts.
+stormDurationTicks = 160
+#Fire Storm: ticks between damage pulses.
+stormPulseTicks = 10
+#Fire Storm: fire damage per pulse before magic scaling.
+stormDamage = 40.0
+#Fire Storm: extra damage per pulse for every 1,000,000 maximum magicules of the caster.
+stormDamagePerMillionMagicules = 20.0
+#Fire Storm: maximum damage per pulse after magic scaling.
+stormMaxDamage = 200.0
+#Fire Storm: strength of the pull toward the eye of the storm.
+stormPull = 0.25
+#Fire Storm: seconds targets keep burning.
+stormBurnSeconds = 5
+#Fire Storm: whether the storm sets the ground alight (still needs skill griefing enabled).
+stormIgnitesGround = true
+#Fire Storm: cooldown in seconds.
+stormCooldown = 18

@@ -1,0 +1,168 @@
+﻿# Aggiorna Tensura New World
+# Confronta i file del modpack con l'elenco pubblicato su GitHub e scarica solo quelli cambiati.
+# Le mod di CurseForge arrivano da CurseForge, i file nostri da GitHub. Ogni file sostituito o tolto
+# finisce prima in "aggiornamenti-backup" dentro la cartella del modpack.
+
+$ErrorActionPreference = 'Stop'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+$Base = 'https://raw.githubusercontent.com/imgreedx/tensura-new-world/main'
+$Dati = [IO.Path]::Combine($env:APPDATA, 'TensuraUpdater')
+$FileImpost = [IO.Path]::Combine($Dati, 'impostazioni.json')
+$FileStato = [IO.Path]::Combine($Dati, 'stato.json')
+[void][IO.Directory]::CreateDirectory($Dati)
+$Host.UI.RawUI.WindowTitle = 'Aggiorna Tensura New World'
+
+function Scrivi([string]$testo, [string]$colore = 'White') { Write-Host $testo -ForegroundColor $colore }
+
+function Leggi-Json([string]$percorso) {
+    $testo = [IO.File]::ReadAllText($percorso, [Text.Encoding]::UTF8)
+    return $testo | ConvertFrom-Json
+}
+
+function Salva-Json($oggetto, [string]$percorso) {
+    $testo = $oggetto | ConvertTo-Json -Depth 4 -Compress
+    [IO.File]::WriteAllText($percorso, $testo, (New-Object Text.UTF8Encoding($false)))
+}
+
+function Trova-Istanza {
+    if ([IO.File]::Exists($FileImpost)) {
+        $salvata = (Leggi-Json $FileImpost).istanza
+        if ($salvata -and [IO.Directory]::Exists([IO.Path]::Combine($salvata, 'mods'))) { return $salvata }
+    }
+    $radice = [IO.Path]::Combine($env:USERPROFILE, 'curseforge\minecraft\Instances')
+    $trovate = @()
+    if ([IO.Directory]::Exists($radice)) {
+        $trovate = @([IO.Directory]::GetDirectories($radice) | Where-Object { [IO.Path]::GetFileName($_).StartsWith('Tensura New World') })
+    }
+    if ($trovate.Count -eq 1) {
+        $scelta = $trovate[0]
+    } else {
+        Scrivi 'Non trovo da solo la cartella del modpack: sceglila nella finestra che si apre.' Yellow
+        Add-Type -AssemblyName System.Windows.Forms
+        $finestra = New-Object System.Windows.Forms.FolderBrowserDialog
+        $finestra.Description = 'Scegli la cartella del modpack Tensura New World (quella che contiene la cartella mods)'
+        if ($finestra.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { throw 'Nessuna cartella scelta.' }
+        $scelta = $finestra.SelectedPath
+    }
+    if (-not [IO.Directory]::Exists([IO.Path]::Combine($scelta, 'mods'))) { throw "Nella cartella $scelta non c'è la cartella mods." }
+    Salva-Json @{ istanza = $scelta } $FileImpost
+    return $scelta
+}
+
+$Sha = [Security.Cryptography.SHA1]::Create()
+function Sha1([string]$percorso) {
+    $flusso = [IO.File]::OpenRead($percorso)
+    try { return (($Sha.ComputeHash($flusso) | ForEach-Object { $_.ToString('x2') }) -join '') }
+    finally { $flusso.Dispose() }
+}
+
+function Metti-Da-Parte([string]$percorso, [string]$relativo, [string]$cartellaBackup) {
+    $copia = [IO.Path]::Combine($cartellaBackup, $relativo.Replace('/', '\'))
+    [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($copia))
+    if ([IO.File]::Exists($copia)) { [IO.File]::Delete($copia) }
+    [IO.File]::Move($percorso, $copia)
+}
+
+try {
+    Scrivi '=== Aggiorna Tensura New World ===' Cyan
+    $istanza = Trova-Istanza
+    Scrivi "Cartella del modpack: $istanza" DarkGray
+
+    while (Get-Process -Name javaw -ErrorAction SilentlyContinue) {
+        Scrivi 'Minecraft è ancora aperto. Chiudilo, poi premi Invio.' Yellow
+        [void](Read-Host)
+    }
+
+    Scrivi 'Controllo se ci sono aggiornamenti...' Cyan
+    $client = New-Object Net.WebClient
+    $client.Encoding = [Text.Encoding]::UTF8
+    $client.Headers.Add('User-Agent', 'TensuraUpdater')
+    $elenco = $client.DownloadString("$Base/manifest.json?t=" + [DateTime]::UtcNow.Ticks) | ConvertFrom-Json
+    $avvisato = $false
+
+    $stato = @{}
+    if ([IO.File]::Exists($FileStato)) {
+        $letto = Leggi-Json $FileStato
+        if ($letto.istanza -eq $istanza) {
+            foreach ($voce in $letto.file.PSObject.Properties) {
+                $stato[$voce.Name] = @{ s = $voce.Value.s; l = [long]$voce.Value.l; t = [long]$voce.Value.t }
+            }
+        }
+    }
+
+    $cartellaBackup = [IO.Path]::Combine($istanza, 'aggiornamenti-backup', (Get-Date -Format 'yyyy-MM-dd_HH-mm'))
+    $scaricati = 0; $tenuti = 0; $tolti = 0; $errori = @()
+    $totale = $elenco.file.Count; $contati = 0
+
+    foreach ($f in $elenco.file) {
+        $contati++
+        if ($contati % 100 -eq 0) { Write-Progress -Activity 'Controllo i file' -Status "$contati di $totale" -PercentComplete ([int]($contati * 100 / $totale)) }
+        $relativo = [string]$f.p
+        $destinazione = [IO.Path]::Combine($istanza, $relativo.Replace('/', '\'))
+        $prima = $stato[$relativo]
+
+        if ([IO.File]::Exists($destinazione)) {
+            $info = New-Object IO.FileInfo($destinazione)
+            if ($prima -and $prima.s -eq $f.s -and $prima.l -eq $info.Length -and $prima.t -eq $info.LastWriteTimeUtc.Ticks) { continue }
+            $locale = Sha1 $destinazione
+            $registra = @{ s = $f.s; l = $info.Length; t = $info.LastWriteTimeUtc.Ticks }
+            if ($locale -eq $f.s) { $stato[$relativo] = $registra; continue }
+            # una config cambiata dal giocatore resta com'è, finché non la cambiamo noi
+            if ($prima -and $prima.s -eq $f.s -and -not $relativo.StartsWith('mods/')) { $stato[$relativo] = $registra; $tenuti++; continue }
+        }
+
+        if (-not $avvisato) { Scrivi 'È disponibile un aggiornamento. Lo scarico...' Yellow; $avvisato = $true }
+        $temporaneo = $destinazione + '.scaricamento'
+        try {
+            [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($destinazione))
+            $client.Headers.Set('User-Agent', 'TensuraUpdater')
+            $client.DownloadFile([string]$f.u, $temporaneo)
+            if ((Sha1 $temporaneo) -ne $f.s) { throw 'il file scaricato non corrisponde' }
+            if ([IO.File]::Exists($destinazione)) { Metti-Da-Parte $destinazione $relativo $cartellaBackup }
+            [IO.File]::Move($temporaneo, $destinazione)
+            $info = New-Object IO.FileInfo($destinazione)
+            $stato[$relativo] = @{ s = $f.s; l = $info.Length; t = $info.LastWriteTimeUtc.Ticks }
+            $scaricati++
+        } catch {
+            if ([IO.File]::Exists($temporaneo)) { [IO.File]::Delete($temporaneo) }
+            $errori += "$relativo ($($_.Exception.Message))"
+        }
+    }
+    Write-Progress -Activity 'Controllo i file' -Completed
+
+    foreach ($relativo in $elenco.rimuovi) {
+        $percorso = [IO.Path]::Combine($istanza, ([string]$relativo).Replace('/', '\'))
+        if ([IO.File]::Exists($percorso)) {
+            if (-not $avvisato) { Scrivi 'È disponibile un aggiornamento. Lo scarico...' Yellow; $avvisato = $true }
+            Metti-Da-Parte $percorso $relativo $cartellaBackup
+            $stato.Remove([string]$relativo)
+            $tolti++
+        }
+    }
+
+    Salva-Json @{ istanza = $istanza; file = $stato } $FileStato
+
+    Scrivi ''
+    if ($errori.Count -gt 0) {
+        Scrivi "Non sono riuscito a scaricare tutto l'aggiornamento. Controlla la connessione e riprova tra qualche minuto." Red
+        $errori | Out-File -FilePath ([IO.Path]::Combine($Dati, 'ultimo-errore.txt')) -Encoding UTF8
+    } else {
+        if ($scaricati -eq 0 -and $tolti -eq 0) { Scrivi 'Il modpack è aggiornato.' Green }
+        else { Scrivi 'Aggiornamento completato: il modpack è aggiornato.' Green }
+        Scrivi ("Ultimo aggiornamento: " + $elenco.data) White
+        $curseforge = [IO.Path]::Combine($env:LOCALAPPDATA, 'Programs\CurseForge Windows\CurseForge.exe')
+        if ([IO.File]::Exists($curseforge)) {
+            Scrivi 'Apro CurseForge: premi Gioca su Tensura New World.' Cyan
+            Start-Process -FilePath $curseforge
+        } else {
+            Scrivi 'Ora apri il tuo launcher e premi Gioca su Tensura New World.' Cyan
+        }
+    }
+} catch {
+    Scrivi ''
+    Scrivi ("Qualcosa è andato storto: " + $_.Exception.Message) Red
+    Scrivi 'Il modpack non è stato toccato oltre a questo punto. Riprova, o manda questo messaggio a chi gestisce il server.' Red
+}
+Scrivi ''
+[void](Read-Host 'Premi Invio per chiudere')

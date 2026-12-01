@@ -1,0 +1,16 @@
+{
+  "name": "Wind Blower",
+  "icon": "goety:wind_blower",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il potere del Wind Core permette di creare potenti soffiatori, capaci di spingere via qualsiasi creatura tranne le più robuste. Accovacciandoti ridurrai la spinta su di te e potrai avanzare controvento. La potenza del soffiatore dipende dal segnale di redstone che riceve: più è alto, più soffia forte."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:wind_blower",
+      "recipe2": "goety:marble_wind_blower"
+    }
+  ]
+}

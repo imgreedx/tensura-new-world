@@ -1,0 +1,10 @@
+#Whether dungeon bosses execute whatever they have hit enough times.
+executeEnabled = true
+#Hits a dungeon floor guardian must land on the same target to execute it.
+guardianHitsToKill = 50
+#Hits a dungeon final boss must land on the same target to execute it.
+finalHitsToKill = 25
+#Ticks between two hits that count on the same target, so damage-over-time zones count at most this often.
+hitCooldownTicks = 10
+#Whether creative and spectator players are spared.
+spareCreative = true

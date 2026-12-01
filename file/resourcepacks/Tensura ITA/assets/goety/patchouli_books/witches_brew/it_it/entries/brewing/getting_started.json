@@ -1,0 +1,30 @@
+{
+  "name": "Per cominciare",
+  "icon": "minecraft:glass_bottle",
+  "category": "goety:brewing",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Salve, verme! Se stai leggendo, o sei un piccolo mascalzone fortunato, o un vero cercatore di conoscenza! Ho tanti nomi, ma puoi chiamarmi Nonna, o Signora Fungodipiede se vuoi fare l'educato, ehehehehe! Allora vuoi diventare un maestro nell'arte degli Infusi, eh? Beh, allora lascia perdere quei Brewing Stand! Una vera strega crea le sue opere nel calderone!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:witch_cauldron",
+      "text": "Ma non va bene un calderone qualsiasi! Ti serve un vero Witch's Cauldron! Piazzalo su un focolare, un falò, quei Magma Block o quel che ti pare, e riempilo d'acqua!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per preparare Infusi come si deve, il calderone ha bisogno anche del potere del mondo degli spiriti, quindi deve avere attorno dei Soul Candlestick capaci di assorbire le energie dei morti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cauldron_ladle",
+      "text": "Ti serve anche un Cauldron Ladle per preparare gli Infusi come si deve! Durante la preparazione dovrai cliccare col tasto destro sul calderone con il mestolo per avviare la fase di Completamento!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se il tuo Infuso è fallito o non ti soddisfa, clicca col tasto destro da accovacciato sul calderone con una Bacchetta o un Bastone magico e ne svuoterai tutto il contenuto!"
+    }
+  ]
+}

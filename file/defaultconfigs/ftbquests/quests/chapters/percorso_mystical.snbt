@@ -1,0 +1,185 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_mystical"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "mysticalagriculture:inferium_seeds"
+	}
+	id: "5A6F090000000000"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70020100000009"]
+			id: "5A6F090000000001"
+			rewards: [{
+				id: "5A6F090000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 16L
+				id: "5A6F090000000002"
+				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F090000000001"]
+			id: "5A6F090000000004"
+			rewards: [{
+				id: "5A6F090000000006"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F090000000005"
+				item: { count: 1, id: "mysticalagriculture:inferium_seeds" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F090000000004"]
+			id: "5A6F090000000007"
+			rewards: [{
+				id: "5A6F090000000009"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F090000000008"
+				item: { count: 1, id: "mysticalagriculture:prosperity_shard" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F090000000007"]
+			id: "5A6F09000000000A"
+			rewards: [{
+				id: "5A6F09000000000C"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_mysticalagriculture_infusion_altar"
+				criterion: ""
+				icon: {
+					id: "mysticalagriculture:infusion_altar"
+				}
+				id: "5A6F09000000000B"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F09000000000A"]
+			id: "5A6F09000000000D"
+			rewards: [{
+				id: "5A6F09000000000F"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F09000000000E"
+				item: { count: 1, id: "mysticalagriculture:iron_seeds" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F09000000000D"]
+			id: "5A6F090000000010"
+			rewards: [{
+				id: "5A6F090000000012"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F090000000011"
+				item: { count: 1, id: "mysticalagriculture:silver_seeds" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F090000000010"]
+			id: "5A6F090000000013"
+			rewards: [{
+				id: "5A6F090000000015"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F090000000014"
+				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F090000000013"]
+			id: "5A6F090000000016"
+			rewards: [{
+				id: "5A6F090000000018"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F090000000017"
+				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F090000000016"]
+			id: "5A6F090000000019"
+			rewards: [{
+				id: "5A6F09000000001B"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F09000000001A"
+				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F090000000019"]
+			id: "5A6F09000000001C"
+			rewards: [{
+				id: "5A6F09000000001E"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F09000000001D"
+				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+	]
+}

@@ -1,0 +1,76 @@
+#Frieren's Staff: magicule cost multiplier on Zoltraak, Field of Flowers, Vollzanbel and Judradjim while held (0.7 = 30% cheaper).
+frierenSpellCost = 0.7
+#Frieren's Staff: extra damage on those four spells while held (0.3 = +30%).
+frierenSpellDamage = 0.3
+#Frieren's Staff: damage of the staff's own Zoltraak.
+frierenZoltraakDamage = 120.0
+#Frieren's Staff: range of the staff's Zoltraak in blocks.
+frierenZoltraakRange = 40.0
+#Frieren's Staff: magicules spent per Zoltraak.
+frierenZoltraakCost = 1500.0
+#Frieren's Staff: cooldown of Zoltraak in ticks.
+frierenZoltraakCooldown = 20
+#Frieren's Staff: damage Defensive Magic can absorb before it shatters.
+frierenShieldHealth = 600.0
+#Frieren's Staff: shield taken off Defensive Magic by each projectile it stops.
+frierenShieldPerProjectile = 40.0
+#Frieren's Staff: radius of Defensive Magic in blocks.
+frierenShieldRadius = 2.2
+#Frieren's Staff: seconds Defensive Magic lasts.
+frierenShieldSeconds = 5
+#Frieren's Staff: magicules spent to raise Defensive Magic.
+frierenShieldCost = 3000.0
+#Frieren's Staff: cooldown of Defensive Magic in ticks.
+frierenShieldCooldown = 300
+#Frieren's Staff: Presence Concealment level kept on you while held (0 = level I). Set to -1 to turn Mana Concealment off.
+frierenConcealment = 1
+#Fern's Staff: bolts in each barrage.
+fernBolts = 6
+#Fern's Staff: damage of each bolt.
+fernBoltDamage = 40.0
+#Fern's Staff: range the barrage looks for its target in, in blocks.
+fernRange = 32.0
+#Fern's Staff: magicules spent per barrage.
+fernBarrageCost = 1200.0
+#Fern's Staff: cooldown of the barrage in ticks.
+fernBarrageCooldown = 40
+#Fern's Staff: seconds your presence stays hidden after going dark.
+fernHideSeconds = 8
+#Fern's Staff: Presence Concealment level while hidden (0 = level I).
+fernHideLevel = 3
+#Fern's Staff: damage multiplier on the first barrage fired while hidden.
+fernAmbushMultiplier = 1.75
+#Fern's Staff: radius in blocks in which mobs lose track of you.
+fernHideRadius = 24.0
+#Fern's Staff: cooldown of going dark in ticks.
+fernHideCooldown = 400
+#Megumin's Staff: ticks of chanting before Explosion can be released.
+meguminChantTicks = 60
+#Megumin's Staff: damage of Explosion.
+meguminDamage = 1500.0
+#Megumin's Staff: radius of Explosion in blocks.
+meguminRadius = 12.0
+#Megumin's Staff: how far away Explosion can be aimed, in blocks.
+meguminRange = 48.0
+#Megumin's Staff: whether Explosion breaks blocks. It also follows mob griefing, the skill grief rule and nation protection.
+meguminBreaksBlocks = true
+#Megumin's Staff: seconds you stay collapsed after Explosion.
+meguminCollapseSeconds = 10
+#Megumin's Staff: whether Explosion can only be used once per in-game day.
+meguminOncePerDay = true
+#Staff of Ainz Ooal Gown: damage of each gem's bolt.
+ainzBoltDamage = 180.0
+#Staff of Ainz Ooal Gown: range of the gem bolts in blocks.
+ainzBoltRange = 40.0
+#Staff of Ainz Ooal Gown: magicules spent per bolt.
+ainzBoltCost = 2000.0
+#Staff of Ainz Ooal Gown: cooldown of the gem bolts in ticks.
+ainzBoltCooldown = 30
+#Staff of Ainz Ooal Gown: seconds a primal elemental stays.
+ainzElementalSeconds = 30
+#Staff of Ainz Ooal Gown: magicules spent to summon a primal elemental.
+ainzElementalCost = 20000.0
+#Staff of Ainz Ooal Gown: cooldown of the elemental summon in ticks.
+ainzElementalCooldown = 1200
+#Staff of Ainz Ooal Gown: radius in blocks in which your undead subordinates are empowered while you hold it.
+ainzUndeadRadius = 32.0

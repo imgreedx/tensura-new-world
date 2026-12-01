@@ -1,0 +1,42 @@
+#Magicule cost of the revolver and Verdict.
+magiculeCostWeapon = 100.0
+#Magicule cost per revolver shot.
+magiculeCostShot = 100.0
+#Magic damage per revolver shot.
+magicDamage = 150.0
+#Magic damage per revolver shot when mastered.
+magicDamageMastered = 300.0
+#The Spatial Damage of the beam.
+spatialDamage = 50.0
+#The Cooldown of the revolver in ticks.
+shotCooldownTicks = 40
+#The Cooldown of the revolver when mastered in ticks.
+shotCooldownTicksMastered = 0
+#The range of the beam in blocks.
+beamRange = 64.0
+#The range of Verdict in blocks.
+verdictTargetRange = 48.0
+#The Magic Damage of Verdict.
+verdictMagicDamage = 200.0
+#The burst radius of Verdict in blocks.
+verdictBurstRadius = 6.0
+#The Cooldown of Verdict in seconds.
+verdictCooldown = 2
+#The Cooldown of Verdict when mastered in seconds.
+verdictCooldownMastered = 1
+#Melee dodge chance while toggled.
+meleeDodge = 20.0
+#Projectile dodge chance while toggled.
+projectileDodge = 20.0
+#Dodge negation chance while toggled.
+dodgeNegation = 75.0
+#Presence Sense level while toggled.
+presenceSense = 3.0
+#Space Attack Boost multiplier while toggled.
+spaceBoost = 3.0
+#The level of Warp Shot.
+warpShot = 1.0
+#The range of Warp Shot in blocks.
+warpShotDistance = 64.0
+#Magicule cost of Warp Shot.
+magiculeCostWarpShot = 50.0

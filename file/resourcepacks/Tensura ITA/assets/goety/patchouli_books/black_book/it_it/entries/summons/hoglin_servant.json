@@ -1,0 +1,38 @@
+{
+  "name": "Servi Hoglin",
+  "icon": "minecraft:porkchop",
+  "advancement": "minecraft:story/enter_the_nether",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Hoglin sono ottimi servi per scaraventare in aria i tuoi nemici con le loro possenti zanne. Sono anche una buona cavalcatura, e chissà perché non serve nemmeno la sella, se chiudi un occhio sulla loro lentezza."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per quanto fedeli e coraggiosi, questi Hoglin odiano ancora i Warped Fungus e i Portali del Nether. Inoltre, fuori dal Nether si zombificano, trasformando la creatura fedele in uno Zoglin che vuole sterminare tutto e tutti, e che di fedele NON ha nulla. Puoi richiamare un hoglin fedele con un $(l:focuses/wild/mauling_focus)Mauling Focus$() mentre ti trovi nel Nether, oppure con un rituale che ne evoca o converte uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_hoglin_servant_thrall"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_hoglin_to_hoglin_servant"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:hoglin_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clicca con il tasto destro su un Servo Hoglin fedele con Crimson Roots o Weeping Vines per curarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Procurarti e indossare una $(l:crafts/garment/nether_robe)Nether Robe$() impedirà ai tuoi Hoglin di zombificarsi. Usando il $(l:focuses/wild/mauling_focus)Mauling Focus$() con un $(l:crafts/staff/nether_staff)Nether Staff$() potrai evocarli in qualunque dimensione ti trovi."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+#How many of each essence (Dragon, Holy, Daemon) must be eaten to gain Curse Gatherer.
+essencesEach = 10
+#Claw path: extra melee damage from rending, as a share of the hit.
+rendBonus = 0.1
+#Claw path: ticks of Bleeding from rending.
+rendBleedTicks = 60
+#Claw path: damage of the claw sweep to nearby enemies, as a share of the hit.
+sweepShare = 0.5
+#Claw path: radius of the claw sweep around the target, in blocks.
+sweepRadius = 3.0
+#Sense path: range for seeing spirits and hidden entities, in blocks.
+spiritSightRange = 24.0
+#Sense path: range for sensing life through walls, in blocks.
+lifeSenseRange = 16.0
+#Sense path: range for marking a target to track, in blocks.
+trackMarkRange = 48.0
+#Vitality path: regrowth starts below this share of max health.
+regrowBelow = 0.25
+#Wellbeing path: ticks between cleansing harmful effects.
+cleanseInterval = 600
+#Survivor's path: damage resistance starts below this share of max health.
+lowHealthBelow = 0.3
+#Survivor's path: multiplier on damage taken while below that health.
+lowHealthTaken = 0.75
+#Survivor's path: Weak Heart needed to survive a killing blow, as a share of its capacity. All of it burns.
+lastStandMinShare = 0.25
+#Survivor's path: share of max health restored by surviving a killing blow.
+lastStandHeal = 0.3
+#Survivor's path: share of max health restored by reviving.
+reviveHeal = 0.5
+#Survivor's path: ticks between revives.
+reviveCooldown = 12000

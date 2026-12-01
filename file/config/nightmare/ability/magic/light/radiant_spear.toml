@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 10000.0
+#Cooldown in seconds.
+cooldown = 8
+#Spear speed in blocks per tick.
+speed = 2.2
+#Spear range in blocks.
+range = 40.0
+#Light damage to the first enemy the spear impales.
+pierceDamage = 90.63
+#Light damage of the burst to every other enemy in range.
+burstDamage = 72.5
+#Radius of the burst in blocks. The burst never breaks blocks.
+burstRadius = 3.5
+#Knockback of the burst. Entities tagged no_forced_move are never moved.
+burstKnockback = 0.6

@@ -1,0 +1,25 @@
+{
+  "name": "Haunted Glass",
+  "icon": "goety:haunted_glass",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con l'ectoplasma hai creato un vetro intangibile solo per te e i tuoi compagni, che potete attraversare come fosse aria. Creature e oggetti non possono passarci, e il vetro può essere oscurato per bloccare persino la luce."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:haunted_glass",
+      "recipe2": "goety:haunted_glass_tinted"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche invertirne il funzionamento, lasciando passare tutto tranne te e i tuoi compagni."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:haunted_glass_mob",
+      "recipe2": "goety:haunted_glass_mob_tinted"
+    }
+  ]
+}

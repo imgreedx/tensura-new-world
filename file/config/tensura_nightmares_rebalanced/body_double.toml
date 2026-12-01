@@ -1,0 +1,21 @@
+#Limit Body Double, Parallel Existence and Einherjar host spectator scouting. Full Manas and spectators of other races are unaffected.
+enabled = true
+#Maximum three-dimensional spectator distance from the active living host. Crossing dimensions follows the host instead of permitting remote scouting.
+# Default: 32.0
+# Range: 1.0 ~ 256.0
+hostViewRadius = 32.0
+#Maximum continuous host spectator session in seconds. Relogging or changing hosts does not reset it.
+# Default: 60
+# Range: 1 ~ 3600
+hostViewSeconds = 60
+#Cooldown after any host spectator session ends, including voluntary detach, host loss or expiration.
+# Default: 60
+# Range: 0 ~ 3600
+hostViewCooldownSeconds = 60
+#Fraction of maximum magicules consumed per second while bodiless and unhosted. Uses actual current magicules, bypassing spectator attack immunity; exhaustion kills the unhosted spirit.
+# Default: 0.01
+# Range: 0.0 ~ 1.0
+unhostedMagiculeFractionPerSecond = 0.01
+# Default: 10.0
+# Range: 0.0 ~ 1000000.0
+minimumUnhostedMagiculesPerSecond = 10.0

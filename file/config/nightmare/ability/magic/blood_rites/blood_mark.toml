@@ -1,0 +1,14 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 400.0
+#Health the caster spills to cast.
+healthCost = 1.0
+#Cooldown in seconds.
+cooldown = 5
+#Range in blocks to the looked-at entity.
+range = 32.0
+#How long a mark lasts, in ticks.
+durationTicks = 1200
+#Most marks a caster can hold at once; the oldest is replaced.
+maxMarks = 3

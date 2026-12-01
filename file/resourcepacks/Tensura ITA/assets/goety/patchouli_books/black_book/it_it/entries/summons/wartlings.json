@@ -1,0 +1,19 @@
+{
+  "name": "Wartling",
+  "icon": "minecraft:nether_wart",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Wartling hanno le stesse proprietà dei Ragni, ma sono molto più piccoli e deboli. Un Wartling può esistere solo per 9 secondi, poi muore o torna da chi l'ha evocato, dove svanisce restituendogli la salute che aveva."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wartling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se chi li evoca ha addosso un effetto negativo, il Wartling successivo lo assorbe e lo 'custodisce' in sé, e quando muore lascia una nube di quell'effetto. L'effetto custodito non ha effetto su di loro, e non possono subire lo stesso effetto che custodiscono. Questi Wartling non tornano dal loro evocatore."
+    }
+  ]
+}

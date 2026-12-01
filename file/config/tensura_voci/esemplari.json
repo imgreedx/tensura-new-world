@@ -1,0 +1,275 @@
+{
+  "_nota": "Esemplari unici: creature che nascono speciali, con titolo, più vita/forza/EP e abilità di Tensura. probabilita = possibilità per ogni nascita (0.05 = 5%). vita e danno = moltiplicatori. abilita = passive, attive = usate in combattimento.",
+  "probabilita": 0.03,
+  "gruppi": {
+    "draghi_fuoco": {
+      "creature": [
+        "wyrmroost:royal_red",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:lesser_desertwyrm"
+      ],
+      "probabilita": 0.06,
+      "titoli": [
+        "Drago Cremisi della Calamità",
+        "Wyrm della Fiamma Eterna",
+        "Tiranno delle Ceneri",
+        "Drago Re del Vulcano"
+      ],
+      "ep": 40000,
+      "vita": 2.5,
+      "danno": 1.8,
+      "abilita": [
+        "tensura:dragon_skin",
+        "tensura:dragon_eye",
+        "tensura:magic_sense",
+        "tensura:heat_nullification",
+        "tensura:self_regeneration"
+      ],
+      "attive": [
+        "tensura:flame_breath",
+        "tensura:haki"
+      ]
+    },
+    "draghi_cielo": {
+      "creature": [
+        "wyrmroost:silver_glider",
+        "wyrmroost:alpine",
+        "wyrmroost:canari_wyvern"
+      ],
+      "probabilita": 0.06,
+      "titoli": [
+        "Signore dei Cieli in Tempesta",
+        "Drago del Tuono Argentato",
+        "Viverna del Vento Gelido",
+        "Ala della Bufera"
+      ],
+      "ep": 30000,
+      "vita": 2.2,
+      "danno": 1.6,
+      "abilita": [
+        "tensura:dragon_skin",
+        "tensura:dragon_eye",
+        "tensura:magic_sense",
+        "tensura:cold_nullification"
+      ],
+      "attive": [
+        "tensura:thunder_breath",
+        "tensura:ice_breath",
+        "tensura:wind_manipulation"
+      ]
+    },
+    "draghi_mare": {
+      "creature": [
+        "wyrmroost:butterfly_leviathan"
+      ],
+      "probabilita": 0.08,
+      "titoli": [
+        "Leviatano degli Abissi",
+        "Sovrano delle Maree"
+      ],
+      "ep": 45000,
+      "vita": 2.5,
+      "danno": 1.8,
+      "abilita": [
+        "tensura:dragon_skin",
+        "tensura:water_breathing",
+        "tensura:magic_sense",
+        "tensura:self_regeneration"
+      ],
+      "attive": [
+        "tensura:water_manipulation",
+        "tensura:thunder_breath"
+      ]
+    },
+    "bestie": {
+      "creature": [
+        "goety:warg",
+        "goety:hellhound",
+        "goety:hostile_black_wolf",
+        "minecraft:polar_bear",
+        "minecraft:ravager",
+        "alexsmobs:grizzly_bear",
+        "alexsmobs:tiger",
+        "alexsmobs:crocodile",
+        "alexsmobs:komodo_dragon",
+        "alexsmobs:snow_leopard",
+        "twilightforest:winter_wolf",
+        "twilightforest:hostile_wolf"
+      ],
+      "probabilita": 0.04,
+      "titoli": [
+        "Re della Foresta",
+        "Bestia della Calamità",
+        "Zanna della Tempesta",
+        "Divoratore delle Valli",
+        "Signore del Branco"
+      ],
+      "ep": 8000,
+      "vita": 2.0,
+      "danno": 1.5,
+      "abilita": [
+        "tensura:strength",
+        "tensura:self_regeneration",
+        "tensura:physical_attack_resistance",
+        "tensura:magic_sense"
+      ],
+      "attive": [
+        "tensura:haki"
+      ]
+    },
+    "non_morti": {
+      "creature": [
+        "minecraft:zombie",
+        "minecraft:skeleton",
+        "minecraft:wither_skeleton",
+        "minecraft:husk",
+        "minecraft:stray",
+        "goety:wraith",
+        "goety:wight",
+        "goety:zombie_vindicator",
+        "goety:skeleton_pillager",
+        "goety:skeletal_warg",
+        "dwarfs_tyranny:skeleton_dwarf_guard",
+        "dwarfs_tyranny:skeleton_dwarf_villager",
+        "twilightforest:wraith"
+      ],
+      "probabilita": 0.015,
+      "titoli": [
+        "Cavaliere della Morte",
+        "Lich Senza Nome",
+        "Signore della Cripta",
+        "Il Non Sepolto",
+        "Re Caduto"
+      ],
+      "ep": 10000,
+      "vita": 2.2,
+      "danno": 1.5,
+      "abilita": [
+        "tensura:pain_nullification",
+        "tensura:darkness_attack_resistance",
+        "tensura:poison_resistance",
+        "tensura:self_regeneration"
+      ],
+      "attive": [
+        "tensura:corrosion",
+        "tensura:paralysis"
+      ]
+    },
+    "maghi_oscuri": {
+      "creature": [
+        "minecraft:evoker",
+        "minecraft:witch",
+        "minecraft:illusioner",
+        "goety:necromancer",
+        "goety:warlock",
+        "goety:sorcerer",
+        "goety:heretic",
+        "goety:crone",
+        "goety:storm_caster",
+        "goety:cryologer"
+      ],
+      "probabilita": 0.04,
+      "titoli": [
+        "Arcimago dell'Abisso",
+        "Strega della Luna Nera",
+        "Saggio Rinnegato",
+        "Profeta del Fulmine Nero"
+      ],
+      "ep": 15000,
+      "vita": 1.8,
+      "danno": 1.4,
+      "abilita": [
+        "tensura:magic_sense",
+        "tensura:multilayer_barrier",
+        "tensura:magic_aura"
+      ],
+      "attive": [
+        "tensura:lightning_manipulation",
+        "tensura:earth_manipulation",
+        "tensura:water_manipulation",
+        "tensura:black_lightning"
+      ]
+    },
+    "guerrieri": {
+      "creature": [
+        "minecraft:vindicator",
+        "minecraft:pillager",
+        "minecraft:piglin_brute",
+        "goety:piker",
+        "goety:conquillager",
+        "dwarfs_tyranny:dwarf_guard"
+      ],
+      "probabilita": 0.04,
+      "titoli": [
+        "Campione di Dwargon",
+        "Lama Insanguinata",
+        "Generale Senza Paura",
+        "Ascia del Massacro"
+      ],
+      "ep": 12000,
+      "vita": 2.0,
+      "danno": 1.6,
+      "abilita": [
+        "tensura:strength",
+        "tensura:body_armor",
+        "tensura:physical_attack_resistance",
+        "tensura:unyielding"
+      ],
+      "attive": [
+        "tensura:haki"
+      ]
+    },
+    "veri_draghi_minori": {
+      "creature": [
+        "veildragons:anchorjaw_isopod",
+        "veildragons:bellveil_ray",
+        "veildragons:briarloom",
+        "veildragons:brineglass",
+        "veildragons:cathedral_nautilus",
+        "veildragons:cinderquill",
+        "veildragons:coalheart",
+        "veildragons:copperlash",
+        "veildragons:crownwake",
+        "veildragons:dawnglass",
+        "veildragons:galehook",
+        "veildragons:gravemantle",
+        "veildragons:hollowtide",
+        "veildragons:ironplume",
+        "veildragons:kilnvein",
+        "veildragons:mirelung",
+        "veildragons:mosslight",
+        "veildragons:nightbloom",
+        "veildragons:prismwake",
+        "veildragons:rainveil",
+        "veildragons:reefvault",
+        "veildragons:rimeveil",
+        "veildragons:sablechime",
+        "veildragons:threadwing"
+      ],
+      "probabilita": 0.05,
+      "titoli": [
+        "Vero Drago Minore della Tempesta",
+        "Vero Drago Minore delle Fiamme",
+        "Vero Drago Minore del Gelo",
+        "Vero Drago Minore degli Abissi",
+        "Vero Drago Minore della Terra"
+      ],
+      "ep": 50000,
+      "vita": 2.0,
+      "danno": 1.6,
+      "abilita": [
+        "tensura:dragon_skin",
+        "tensura:dragon_eye",
+        "tensura:dragon_mode",
+        "tensura:magic_sense",
+        "tensura:self_regeneration"
+      ],
+      "attive": [
+        "tensura:flame_breath",
+        "tensura:thunder_breath",
+        "tensura:ice_breath",
+        "tensura:haki"
+      ]
+    }
+  }
+}

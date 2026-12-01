@@ -1,0 +1,609 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ascension_catalyst"
+	group: "33322506917678CD"
+	icon: {
+		id: "ascension:awakening_altar"
+	}
+	id: "09373210CD006BF2"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5B8BAAC4F79AD5D6"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.0d
+			x: 6.25d
+			y: 10.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "050958E8AF889B80"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.0d
+			x: 6.25d
+			y: 8.25d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70050100000002"]
+			icon: {
+				id: "ascension:ultimate_catalyst"
+			}
+			id: "4F98E56FEF61FA04"
+			rewards: [{
+				id: "0FAFCD60B69F5B78"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "0A9131211510D1AA"
+				item: { count: 1, id: "ascension:ultimate_catalyst" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 4.75d
+		}
+		{
+			dependencies: ["4F98E56FEF61FA04"]
+			icon: {
+				id: "ascension:awakening_altar"
+			}
+			id: "392DFBA23AB02386"
+			rewards: [
+				{
+					id: "6B3C217C7BAB5AC9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					count: 4
+					id: "5D52F3184FFC0449"
+					item: {
+						count: 1
+						id: "minecraft:crying_obsidian"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:awaken"
+				criterion: ""
+				icon: {
+					id: "ascension:awakening_altar"
+				}
+				id: "6CA7101B4EC03E08"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "20E3DAFAE858275E"
+			rewards: [{
+				id: "0EBE7FB2A8BFD2FA"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_blood_sovereign"
+				criterion: ""
+				icon: {
+					id: "minecraft:redstone_block"
+				}
+				id: "5A4606B79AFEB7A6"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			icon: {
+				id: "ascension:majin_candy"
+			}
+			id: "1748B1C0A104310B"
+			rewards: [{
+				id: "0F9626E6812E4422"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_evil_majin"
+				criterion: ""
+				icon: {
+					id: "ascension:majin_candy"
+				}
+				id: "2CF6D3E740F6A242"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6521E87C4F95328A"
+			rewards: [{
+				id: "27F22BB5D0822660"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_god_of_fortune"
+				criterion: ""
+				icon: {
+					id: "minecraft:gold_block"
+				}
+				id: "0EF6ADCB6FE62FF8"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ascension:sealing_stone"
+			}
+			id: "354E237F9CA99DC4"
+			rewards: [{
+				id: "45AA00E9FE4D980D"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_one_who_seals"
+				criterion: ""
+				icon: {
+					id: "ascension:sealing_stone"
+				}
+				id: "40D6164AC7DBD76A"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "67D648551D100694"
+			rewards: [{
+				id: "2B8F122D19B1DC87"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_ruler_of_death"
+				criterion: ""
+				icon: {
+					id: "minecraft:wither_skeleton_skull"
+				}
+				id: "4C006E9C371C63DA"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "51B07E4698780448"
+			rewards: [{
+				id: "354B288D98C98F9D"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_shadow_monarch"
+				criterion: ""
+				icon: {
+					id: "minecraft:wither_skeleton_skull"
+				}
+				id: "4D0D8C212AA7FEFD"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "15A24C79CD76967C"
+			rewards: [{
+				id: "4633970087E97256"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_slayer_of_dragons"
+				criterion: ""
+				icon: {
+					id: "minecraft:dragon_head"
+				}
+				id: "4E479DC34303CA2E"
+				type: "advancement"
+			}]
+			x: 9.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "07F18BBEB1552F1A"
+			rewards: [{
+				id: "0BBE93B004A81E81"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_timeless_mage"
+				criterion: ""
+				icon: {
+					id: "minecraft:clock"
+				}
+				id: "74F9DADAB5948B0A"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["07F18BBEB1552F1A"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "714D958EB438454E"
+			rewards: [
+				{
+					id: "4DC5DC7B691790FC"
+					type: "xp"
+					xp: 8
+				}
+				{
+					id: "59CB4405450A077C"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:zoltraak_kill"
+				criterion: ""
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "518F728F1D83AD11"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DFBA23AB02386"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:jack_o_lantern"
+			}
+			id: "7908389A28D74CB1"
+			rewards: [{
+				id: "51524BFEEA3F2D10"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:ultimate_unbound_jester"
+				criterion: ""
+				icon: {
+					id: "minecraft:jack_o_lantern"
+				}
+				id: "79B494975944CE3C"
+				type: "advancement"
+			}]
+			x: 9.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4F98E56FEF61FA04"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "311E3338904C750D"
+			rewards: [{
+				id: "06EA59C2FCE74527"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				advancement: "ascension:witness"
+				criterion: ""
+				icon: {
+					id: "minecraft:ender_eye"
+				}
+				id: "1FEE850E67E16E63"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "1852E23107C00CCA"
+			rewards: [{
+				id: "4BC972A64DCC1068"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1C1591F5470A6C0C"
+				type: "checkmark"
+			}]
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "3CCE24E7D2737A83"
+			rewards: [{
+				id: "3E7372A3DB0E73D4"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5BFE0F3978AE82A9"
+				type: "checkmark"
+			}]
+			x: 16.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "3604E7F1D0B81960"
+			rewards: [{
+				id: "4054065972E59ACB"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6EAFFB1B64933344"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3604E7F1D0B81960"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "661E7C55FA149489"
+			rewards: [{
+				id: "01A8A966789A32EF"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0D78F0046BB224C4"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3604E7F1D0B81960"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "352B4FEF6A1DBAB9"
+			rewards: [{
+				id: "029E38909B2C454D"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "15C2074F2744197C"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3604E7F1D0B81960"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "6AB76593B6674438"
+			rewards: [{
+				id: "45C2FB0A84FA3D67"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "684DA58BB293A7B5"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3604E7F1D0B81960"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "179B0518347932B0"
+			rewards: [{
+				id: "57D6F63BE330B6DE"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "22B8C1536C78C494"
+				type: "checkmark"
+			}]
+			x: 5.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3604E7F1D0B81960"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "5EF8CB10521F13FF"
+			rewards: [{
+				id: "73F4FDA898A0F0EC"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2656608BB9FCFABF"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3D292D945D896660"
+			rewards: [{
+				id: "74305DFABD4C5DEA"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6CEDDC4F1826F3DC"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3D292D945D896660"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "42C0FFAEE3DA8A6E"
+			rewards: [{
+				id: "3091500B674257A5"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6264753C83044226"
+				type: "checkmark"
+			}]
+			x: 9.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3D292D945D896660"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "734C6BCE729503CF"
+			rewards: [{
+				id: "6D53AAAE700438C6"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0A4B359879C28E01"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3D292D945D896660"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3446471CE7282D71"
+			rewards: [{
+				id: "529243913ACD324A"
+				type: "xp"
+				xp: 2
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "35FF6B7F11129EB5"
+				type: "checkmark"
+			}]
+			x: 13.25d
+			y: 2.25d
+		}
+	]
+}

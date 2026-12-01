@@ -1,0 +1,49 @@
+{
+  "name": "Golem sepolcrale",
+  "icon": "goety:skull_pile",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_and_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con i progetti di un'antica macchina da guerra e un modo per possedere le armature, ti si è accesa una lampadina. Dopo qualche tentativo andato a vuoto, hai scoperto come creare il Servo non morto definitivo: il Golem sepolcrale."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:grave_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_golem",
+      "text": "Clicca con il tasto destro la Skull Pile al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Crypt Stone e Shade Stone possono essere sostituite dalle loro varianti, come Crypt Bricks o Shade Bricks. Il Golem dispone di tutta una serie di abilità: schianta le mani al suolo, scaglia Teschi infestati ed evoca Haunt in suo aiuto. Con una bacchetta/bastone puoi ordinargli di seguirti, vagare o restare in posizione. Puoi ripararlo cliccandolo con il tasto destro con Bone Block o Bone, ma si rigenera anche da solo se il suo evocatore indossa un Necro Cape."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_mold_block",
+      "text": "Dark Alloy e Crypt Stone servono a creare uno stampo potente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Golem possiede anche un'altra abilità speciale: se il suo Evocatore muore entro 64 blocchi da lui, i suoi oggetti e il suo equipaggiamento vengono assorbiti dal Golem, che si illumina di un rosso aranciato per segnalare che custodisce qualcosa. Per riavere gli oggetti, all'Evocatore basta cliccarlo con il tasto destro con una pala. Il Golem li lascia cadere anche quando viene ucciso. Ovviamente funziona solo se l'Evocatore perde davvero i suoi oggetti alla morte. (Suggerito da JoTurtleGuy21)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:grave_golem_skull",
+      "text": "Se il Golem cade in battaglia o viene congedato, lascerà cadere il suo 'teschio'. Con il Teschio puoi far rivivere il Golem a un costo minore. Il Teschio però ricorda il suo creatore e padrone originale, e il Golem rianimato obbedirà soltanto ai suoi comandi."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_golem_revive",
+      "enable_visualize": false
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_golem_skull": 6
+  }
+}

@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 10000.0
+#Health cost, paid as blood.
+healthCost = 6.0
+#Cooldown in seconds.
+cooldown = 15
+#Number of blood droplets scattered round the caster.
+droplets = 12
+#Radius in blocks of the sphere the droplets scatter over.
+radius = 4.0
+#Ticks before the droplets burst on their own. Pressing the spell again bursts them early.
+fuseTicks = 20
+#How far each droplet looks for the nearest enemy, in blocks.
+seekRange = 10.0
+#Damage per jet.
+damage = 54.38
+#Seconds of Bleeding every jet inflicts.
+bleedSeconds = 4

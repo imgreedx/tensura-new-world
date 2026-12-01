@@ -1,0 +1,39 @@
+#Percent of max magicule drained every 5s while unbound (informational body).
+informationalDrainPercent = 0.01
+#Passive mastery speed bonus while Divine Wisdom Core is active.
+passiveMasteryBonus = 14.0
+#Passive learning speed bonus while Divine Wisdom Core is active.
+passiveLearningBonus = 14.0
+#Mastery speed granted to the host while attached.
+hostMasteryBonus = 14.0
+#Learning speed granted to the host while attached.
+hostLearningBonus = 14.0
+#Cast speed multiplier bonus for the host (chant speed attribute).
+hostCastSpeedBonus = 0.4
+hijackResistanceMultiplier = 0.5
+hijackHpMultiplier = 0.35
+hijackShpMultiplier = 0.35
+hijackEpMultiplier = 0.5
+hijackMaxAttack = 5000.0
+hijackMaxHealth = 5000.0
+hijackRange = 12.0
+hijackMinMinutes = 5
+hijackMaxHours = 5
+bodyDespawnTicks = 6000
+hostRange = 32.0
+#Cooldown (seconds) after locking an ego boost before you can pick again.
+egoBoostCooldownSeconds = 300
+#Minimum MP transferred per second while Energy Optimization is set to Magicule.
+energyOptimizationMinimumMagiculePerSecond = 500.0
+#Percent of max MP transferred per second while Energy Optimization is set to Magicule.
+energyOptimizationMagiculePercentPerSecond = 0.01
+#Minimum AP transferred per second while Energy Optimization is set to Aura.
+energyOptimizationMinimumAuraPerSecond = 100.0
+#Percent of max AP transferred per second while Energy Optimization is set to Aura.
+energyOptimizationAuraPercentPerSecond = 0.01
+#Holy Power (Spiritrons) generated per second while Energy Optimization is set to Holy Power.
+energyOptimizationSpiritronsPerSecond = 50
+#Nihility generated per second while Energy Optimization is set to Nihility.
+energyOptimizationNihilityPerSecond = 100.0
+#Unique/Ultimate skill IDs that cannot be boosted via ego/host locks (blacklist). Example: tensura:water_blade
+egoBoostBlacklist = ["tensura:water_blade"]

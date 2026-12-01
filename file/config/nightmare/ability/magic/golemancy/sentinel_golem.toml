@@ -1,0 +1,12 @@
+#Sentinel Golem: base max health.
+sentinelHealth = 180.0
+#Sentinel Golem: base attack damage.
+sentinelDamage = 15.0
+#Sentinel Golem: base armor.
+sentinelArmor = 14.0
+#Sentinel Golem: Core Charge drain multiplier.
+sentinelDrainMultiplier = 0.6
+#Sentinel Golem: in Guard mode it engages outsiders, raiders and war enemies within this many blocks of its post.
+sentinelGuardRadius = 12.0
+#Sentinel Golem: raid chance reduction each sentinel adds while it guards a post in its owner's claims (0.01 = 1%).
+sentinelRaidReduction = 0.01

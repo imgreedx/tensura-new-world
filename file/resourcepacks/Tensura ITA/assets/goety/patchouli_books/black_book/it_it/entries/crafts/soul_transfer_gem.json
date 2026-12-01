@@ -1,0 +1,20 @@
+{
+  "name": "Transfer Gem",
+  "icon": "goety:soul_transfer",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le $(l:intro/cursed_cage)Cursed Cage$() vanno benissimo, ma inizi a stufarti di dover continuamente inserire e togliere il tuo prezioso totem."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_transfer",
+      "text": "Per fortuna, con il potere degli Activated Emerald hai trovato il modo di trasferire l'Energia delle anime da un'$(l:crafts/artifice/arca)Arca$() a una $(l:intro/cursed_cage)Cursed Cage$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Basta cliccare col tasto destro con la Transfer Gem sull'$(l:crafts/artifice/arca)Arca$() e la gemma si legherà a essa e al suo proprietario. Poi inserisci la Transfer Gem nella $(l:intro/cursed_cage)Cursed Cage$() e, quando la gabbia è in uso, preleverà Energia delle anime dall'$(l:crafts/artifice/arca)Arca$()."
+    }
+  ]
+}

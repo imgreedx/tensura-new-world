@@ -1,0 +1,19 @@
+{
+  "base_weight": 15,
+  "size": {
+    "mean": 30.0,
+    "std_dev": 6.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:mushroom_fields"
+      ],
+      "multiplier": 5.0
+    }
+  ],
+  "temperament": "fishtastic:metronome"
+}

@@ -1,0 +1,12 @@
+#Whether every entity in the trnightmare:bosses tag has its base stats raised to at least the values below.
+enabled = true
+#Minimum base max health. Tensura's Hinata has 3000 and fully heals once; Gazel Dwargo has 3000 plus 1897.
+minHealth = 6000.0
+#Minimum base attack damage. Hinata has 60 and Gazel Dwargo 80.
+minAttack = 100.0
+#Minimum base armor. Hinata has 50 (70 in her last phase) and Gazel Dwargo 60.
+minArmor = 70.0
+#Whether TRNightmare raises Tensura's global max-health cap (tensura attribute_config maxHP, 10000 by default) so bosses keep their listed health.
+raiseHealthCap = true
+#The lowest the max-health cap may be when raiseHealthCap is on. A higher Tensura setting is left alone.
+healthCap = 100000.0

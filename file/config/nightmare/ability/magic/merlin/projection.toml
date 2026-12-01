@@ -1,0 +1,12 @@
+#Projection: magicule cost.
+projectionMagiculeCost = 40000.0
+#Projection: ticks the projected image lasts.
+projectionDurationTicks = 600
+#Projection: share of the caster's max health given to the image.
+projectionHealthShare = 0.5
+#Projection: power of the spells the image mirrors (0.5 = half).
+projectionPower = 0.5
+#Projection: radius in blocks in which enemies are lured onto the image.
+projectionAggroRadius = 24.0
+#Projection: cooldown in seconds.
+projectionCooldown = 60

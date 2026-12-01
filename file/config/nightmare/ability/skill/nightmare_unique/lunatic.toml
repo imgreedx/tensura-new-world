@@ -1,0 +1,36 @@
+#MP cost to obtain Lunatic.
+mpAcquirement = 85000.0
+#Max mastery.
+maxMastery = 1000
+#Fractured Mind: Insanity level applied while toggled.
+fracturedMindInsanityLevel = 3
+#Fractured Mind: Insanity level applied while toggled when mastered.
+fracturedMindMasteredInsanityLevel = 5
+#Hysterical Strength: Strengthened levels gained per Insanity level.
+hystericalStrengthPerInsanity = 1
+#Hysterical Strength: Strengthened levels gained per Insanity level when mastered.
+hystericalStrengthMasteredPerInsanity = 2
+#Lucid Mind: HP restored per consumed Insanity level.
+lucidMindHpPerInsanity = 50.0
+#Lucid Mind: SHP restored per consumed Insanity level.
+lucidMindShpPerInsanity = 100.0
+#Lucid Mind: HP restored per consumed Insanity level when mastered.
+lucidMindMasteredHpPerInsanity = 100.0
+#Lucid Mind: SHP restored per consumed Insanity level when mastered.
+lucidMindMasteredShpPerInsanity = 200.0
+#Lucid Mind cooldown in seconds.
+lucidMindCooldownSeconds = 10
+#Induce Delirium: chance to apply Delirium on hit while the user has Insanity.
+induceDeliriumChance = 0.25
+#Induce Delirium: Delirium duration in ticks.
+induceDeliriumDurationTicks = 600
+#Induce Delirium: Delirium amplifier.
+induceDeliriumAmplifier = 0
+#Induce Delirium: Delirium amplifier when mastered.
+induceDeliriumMasteredAmplifier = 1
+#Psychosis: radius in blocks.
+psychosisRange = 12.0
+#Psychosis: ticks between Insanity pulses while held.
+psychosisIntervalTicks = 600
+#Psychosis: maximum Insanity level it can build targets to.
+psychosisMaxInsanityLevel = 5

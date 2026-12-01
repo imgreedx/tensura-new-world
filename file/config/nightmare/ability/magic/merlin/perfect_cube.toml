@@ -1,0 +1,14 @@
+#Perfect Cube: magicule cost to raise the cube.
+cubeMagiculeCost = 20000.0
+#Perfect Cube: magicules drained each second while the key is held to sustain the cube.
+cubeDrainPerSecond = 4000.0
+#Perfect Cube: range in blocks to pick a target.
+cubeRange = 24.0
+#Perfect Cube: ticks the cube stands without being held.
+cubeDurationTicks = 100
+#Perfect Cube: maximum ticks the cube can be sustained by holding.
+cubeMaxHoldTicks = 400
+#Perfect Cube: blocks of space between the occupant and the cube's walls.
+cubePadding = 0.6
+#Perfect Cube: cooldown in seconds.
+cubeCooldown = 20

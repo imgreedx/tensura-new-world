@@ -1,0 +1,70 @@
+#Magicules spent to obtain Trace.
+epAcquirement = 50000.0
+#Weapons that can never be traced (item ids). Items in the trnightmare:untraceable tag are refused too.
+untraceable = ["trnightmare:gilgamesh_ea", "trnightmare:nodens_scythe", "trnightmare:nodens_the_world", "trnightmare:noble_phantasm_avalon", "trnightmare:noble_phantasm_avalon_lionheart", "trnightmare:noble_phantasm_holy_grail", "trnightmare:noble_phantasm_jeweled_sword_zelretch"]
+#Most weapons Trace Storage remembers.
+storageSize = 64
+
+[tracing]
+	#Ticks of tracing per analysis level (100 = 5 seconds, so 20 seconds reaches level 4).
+	ticksPerLevel = 100
+	#Highest analysis level.
+	maxLevel = 4
+	#Magicules spent each time a trace is recorded.
+	cost = 500.0
+	#Charge time multiplier for trace and projection while the user has Thought Acceleration, and while Heroic Arm is awakened.
+	thoughtAccelerationScale = 0.75
+	heroicArmScale = 0.75
+
+[projection]
+	#Ticks a projection must be held before it can be released (600 = 30 seconds).
+	chargeTicks = 600
+	#Magicule cost: base + attack damage x perDamage + the weapon's stored EP x perEp, then x the level's cost scale.
+	baseCost = 2000.0
+	perDamage = 250.0
+	perEp = 0.5
+	levelCostScale = [0.4, 0.6, 0.85, 1.0]
+	#Attribute and EP multiplier, and durability multiplier, for analysis levels 1 and 2 (level 3 and up is a perfect replica).
+	level1Attributes = 0.5
+	level1Durability = 0.25
+	level2Attributes = 0.75
+	level2Durability = 0.5
+	#Seconds a projection lasts at analysis levels 1-4 before it fades (0 = never fades).
+	lifetimeSeconds = [180, 300, 600, 1200]
+	#Seconds a projection lying on the ground lasts before it fades.
+	groundSeconds = 30
+
+[reinforce]
+	#Body: magicule cost, cooldown and duration in seconds, Resistance level and extra health in half-hearts.
+	bodyCost = 3000.0
+	bodyCooldownSeconds = 45
+	bodySeconds = 30
+	bodyResistance = 1
+	bodyHealth = 20.0
+	#Weapon: magicule cost, cooldown and duration in seconds, attack damage bonus as a share of the weapon's damage, and durability multiplier while reinforced.
+	weaponCost = 2000.0
+	weaponCooldownSeconds = 30
+	weaponSeconds = 45
+	weaponDamageBonus = 0.3
+	weaponDurability = 1.5
+	#Multiplier on the weapon reinforcement bonuses for projected weapons once Heroic Arm is awakened.
+	heroicProjectionBonus = 1.5
+
+[passives]
+	#Avalon's Blessing: share of max health under which the countdown runs, seconds below it before the blessing starts, seconds it lasts and cooldown in seconds.
+	avalonThreshold = 0.25
+	avalonDelaySeconds = 10
+	avalonSeconds = 8
+	avalonCooldownSeconds = 180
+	#Avalon's Blessing: share of max health restored each second while it lasts.
+	avalonHealPerSecond = 0.12
+	#Heroic Arm: share of max health under which a mastered Trace awakens it while fighting a boss, and how close the boss must be in blocks.
+	heroicThreshold = 0.25
+	heroicBossRange = 32.0
+	#Trace Memory: analysis levels a re-traced weapon starts with.
+	memoryBonus = 1
+
+[archer]
+	#Archer's Arm: magicule cost and cooldown in seconds of summoning Kanshou and Bakuya.
+	cost = 8000.0
+	cooldownSeconds = 20

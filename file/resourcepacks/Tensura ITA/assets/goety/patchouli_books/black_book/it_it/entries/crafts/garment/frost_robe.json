@@ -1,0 +1,28 @@
+{
+  "name": "Frost Robe",
+  "icon": "goety:frost_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Frost Robe infondono in chi le indossa il potere di tutto ciò che è gelido. Non congelerai mai, resisterai agli attacchi congelanti e potrai muoverti liberamente nella Powder Snow. Le vesti rendono inoltre meno costosi gli incantesimi del Gelo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:frost_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:frost_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Frost Crown dimezza il tempo di lancio degli incantesimi del Gelo e impedisce ad alcuni servi del gelo di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frost_robe": 1,
+    "goety:frost_robe_cryo": 1,
+    "goety:frost_crown": 2
+  }
+}

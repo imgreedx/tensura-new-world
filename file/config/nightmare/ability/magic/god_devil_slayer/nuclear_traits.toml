@@ -1,0 +1,26 @@
+#Irradiated stacks that make a target melt down.
+meltdownStacks = 10
+#Seconds without a Nuclear hit before a target's stacks fade.
+decaySeconds = 10
+#Damage of a meltdown to the melting target.
+meltdownDamage = 160.0
+#Radius a meltdown spreads its radiation over, in blocks.
+meltdownRadius = 4.0
+#Stacks a meltdown adds to every other enemy in its radius.
+spreadStacks = 4
+#Whether Divine Aura gives a Nuclear God Slayer a Cherenkov field that burns nearby enemies.
+cherenkov = true
+#Radius of the Cherenkov field in blocks.
+cherenkovRadius = 5.0
+#Damage the Cherenkov field deals every second.
+cherenkovDamage = 14.0
+#Whether a Nuclear God Slayer with the Appetite eats explosions for magicules instead of being hurt by them.
+eatExplosions = true
+#Magicules restored per point of explosion damage eaten.
+magiculePerDamage = 40.0
+#The most magicules one explosion can restore.
+maxPerExplosion = 4000.0
+#Blocks of aim range Reactor Collapse and Mushroom Cloud gain per 1,000,000 EP the caster has, on top of their base range.
+secretArtRangePerMillionEp = 4.0
+#The farthest Reactor Collapse and Mushroom Cloud can ever be aimed, in blocks.
+secretArtMaxRange = 72.0

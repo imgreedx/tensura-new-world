@@ -1,0 +1,32 @@
+#Magicule cost required to acquire Susanoo.
+mpAcquirement = 600000.0
+#Enable evolution from Cook to Susanoo.
+enableUltimateEvolution = true
+#HP reduction multiplier for True Chaotic Fate.
+fateHpReductionMultiplier = 1.0
+#HP reduction multiplier applied when True Chaotic Fate triggers via onTouchEntity.
+hpReducedMultiplier = 1.1
+#Cooldown for activating True Chaotic Fate.
+trueChaoticFateCooldown = 3
+#Cooldown for activating Minus Break.
+minusBreakCooldown = 25
+#EP threshold ratio for barrier shatter immunity.
+barrierEPThreshold = 1.5
+#Critical chance bonus while Susanoo is toggled on.
+toggleCritBonus = 100.0
+#Dodge negate chance bonus while Susanoo is toggled on.
+toggleDodgeBonus = 1.0
+#Ability learning gain bonus while Susanoo is toggled on.
+toggleLearnBonus = 8.0
+#Ability mastery gain bonus while Susanoo is toggled on.
+toggleMasteryBonus = 8.0
+#Resistance degradation bonus while Susanoo is toggled on.
+toggleResistBonus = 1.0
+#Multi-Dimensional Barrier non-mastered
+barrierNormal = 4.0
+#Multi-Dimensional Barrier mastered
+barrierMastered = 6.0
+#Mobs Killed to evolve Susanoo.
+SusanooMobKills = 350.0
+#Skills Mastered to evolve Susanoo.
+SusanooSkillsMastered = 45.0

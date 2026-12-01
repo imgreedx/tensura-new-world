@@ -1,0 +1,22 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura cost per pulse.
+auraCost = 20000.0
+#Radius of the pulse in blocks.
+radius = 16.0
+#Mobs at or below this fraction of the caster's EP flee.
+fleeRatio = 0.3
+#Mobs at or below this fraction of the caster's EP are stunned.
+stunRatio = 0.1
+#Flee duration in ticks.
+fleeTicks = 120
+#Stun duration in ticks.
+stunTicks = 60
+#Weakness and Slowness duration in ticks on stronger targets.
+debuffTicks = 100
+#Weakness amplifier on stronger targets (1 = Weakness II).
+weaknessAmplifier = 1
+#Slowness amplifier on stronger targets (0 = Slowness I).
+slownessAmplifier = 0
+#Cooldown in seconds.
+cooldownSeconds = 30

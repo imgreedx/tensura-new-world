@@ -1,0 +1,23 @@
+{
+  "name": "Magma Bomb Focus",
+  "icon": "goety:magma_bomb_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antiche leggende dei villici narrano di gigantesche creature simili agli hoglin che scagliavano Magma Cube contro i loro nemici, seminando devastazione. Preso dall'ispirazione, e con qualche ritocco, hai creato un focus che spara una sfera di magma: all'impatto lascia un'esplosione... e un paio di fedeli Magma Cube."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/magma_bomb_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() il raggio dell'esplosione aumenta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:magma_bomb_focus": 1
+  }
+}

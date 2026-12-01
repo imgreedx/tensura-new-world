@@ -1,0 +1,281 @@
+[authority]
+	#Elemental damage multiplier every Grace's Authority grants for its element. Replaces (never stacks with) the matching Manipulation or Domination.
+	multiplier = 4.5
+	#Whether Authority degrades the target's nullification/resistance to its element the way a mastered Domination does.
+	degradeResistances = true
+	#Minimum max EP the holder needs before Authority degrades resistances (0 = always).
+	degradeMinEp = 0.0
+
+[sunshine]
+	#Max MP needed to hold Grace: Sunshine.
+	mpAcquirement = 1000000.0
+	#Whether Grace: Sunshine can be obtained.
+	enableUltimateEvolution = true
+	#Power multiplier once the Grace is mastered.
+	masteredPower = 1.5
+	#Sun power multiplier at midnight, in skyless dimensions and in fixed-time dimensions.
+	nightPower = 0.5
+	#Sun power multiplier at noon.
+	noonPower = 2.0
+	#Extra attack damage (fraction of base) per point of sun power above 1.
+	attackPerSunPower = 0.5
+	#Heat aura: radius in blocks.
+	auraRadius = 4.0
+	#Heat aura: Flame damage per second to enemies before sun power.
+	auraDamage = 8.0
+	#Heat aura and every Sunshine mode: damage multiplier against Majin and undead.
+	unholyMultiplier = 2.0
+	#Greatest Sun: MP drained per second while the sun is held and growing.
+	greatestSunCostPerSecond = 25000.0
+	#Greatest Sun: cooldown in seconds after it is hurled.
+	greatestSunCooldown = 12
+	#Greatest Sun: ticks it must be held before it can be hurled (released earlier, it fizzles).
+	greatestSunMinTicks = 10
+	#Greatest Sun: ticks of holding until it reaches full size (it is hurled automatically then).
+	greatestSunMaxTicks = 200
+	#Greatest Sun: radius in blocks of the sun when it first forms.
+	greatestSunMinSize = 0.6
+	#Greatest Sun: radius in blocks of the sun at full size.
+	greatestSunMaxSize = 8.0
+	#Greatest Sun: reach in blocks it is hurled toward.
+	greatestSunRange = 48.0
+	#Greatest Sun: blocks travelled per tick once hurled.
+	greatestSunSpeed = 1.2
+	#Greatest Sun: explosion radius in blocks per block of sun radius.
+	greatestSunBlastPerSize = 1.6
+	#Greatest Sun: Flame damage per block of sun radius, before sun power.
+	greatestSunDamagePerSize = 160.0
+	#Greatest Sun: block explosion power per block of sun radius (only when skill griefing is allowed).
+	greatestSunGriefPerSize = 0.6
+	#Greatest Sun: highest block explosion power.
+	greatestSunGriefMax = 6.0
+	#Helios Fair: MP cost.
+	heliosCost = 60000.0
+	#Helios Fair: cooldown in seconds.
+	heliosCooldown = 8
+	#Helios Fair: ticks the fist must gather sunlight before the punch fires.
+	heliosChargeTicks = 15
+	#Helios Fair: length in blocks of the fire torrent.
+	heliosRange = 24.0
+	#Helios Fair: radius in blocks of the fire torrent.
+	heliosWidth = 2.5
+	#Helios Fair: blocks the torrent's fist travels per tick.
+	heliosSpeed = 2.0
+	#Helios Fair: Flame damage before sun power.
+	heliosDamage = 700.0
+	#Helios Fair: knockback along the torrent.
+	heliosPush = 2.0
+	#Halo of Warmth: MP cost.
+	haloCost = 50000.0
+	#Halo of Warmth: cooldown in seconds.
+	haloCooldown = 30
+	#Halo of Warmth: duration in ticks.
+	haloTicks = 200
+	#Halo of Warmth: radius in blocks.
+	haloRadius = 8.0
+	#Halo of Warmth: health healed per second on allies before sun power.
+	haloHeal = 6.0
+	#Halo of Warmth: Flame damage per second to Majin and undead before sun power.
+	haloUnholyDamage = 40.0
+	#Grace Ascension: MP cost.
+	ascensionCost = 200000.0
+	#Grace Ascension: cooldown in seconds.
+	ascensionCooldown = 600
+	#Grace Ascension: ticks the forced noon lasts.
+	ascensionTicks = 600
+
+[tornado]
+	#Max MP needed to hold Grace: Tornado.
+	mpAcquirement = 1000000.0
+	#Whether Grace: Tornado can be obtained.
+	enableUltimateEvolution = true
+	#Power multiplier once the Grace is mastered.
+	masteredPower = 1.5
+	#Wind Veil: chance for an incoming projectile to be turned aside.
+	veilDeflectChance = 0.75
+	#Wind Veil: movement speed bonus (fraction).
+	veilSpeed = 0.15
+	#Wind Veil: flying speed bonus (fraction).
+	veilFlySpeed = 0.5
+	#Tsunzaku Kamakaze: MP cost.
+	kamakazeCost = 50000.0
+	#Tsunzaku Kamakaze: cooldown in seconds.
+	kamakazeCooldown = 8
+	#Tsunzaku Kamakaze: distance in blocks the crescent flies.
+	kamakazeRange = 48.0
+	#Tsunzaku Kamakaze: blocks the crescent travels per tick.
+	kamakazeSpeed = 2.5
+	#Tsunzaku Kamakaze: height in blocks of the crescent.
+	kamakazeHeight = 14.0
+	#Tsunzaku Kamakaze: half-thickness in blocks of the cutting edge.
+	kamakazeWidth = 1.5
+	#Tsunzaku Kamakaze: Wind damage to everything it passes through.
+	kamakazeDamage = 650.0
+	#Tsunzaku Kamakaze: whether the crescent cuts leaves and plants it passes through (also needs skill griefing).
+	kamakazeCutsFoliage = true
+	#Twin Wind Blade: MP cost.
+	twinCost = 35000.0
+	#Twin Wind Blade: cooldown in seconds.
+	twinCooldown = 6
+	#Twin Wind Blade: Wind damage of each disc's cut.
+	twinDamage = 180.0
+	#Twin Wind Blade: Wind damage of each disc's burst.
+	twinBurstDamage = 240.0
+	#Twin Wind Blade: radius in blocks of each disc's burst.
+	twinBurstRadius = 3.5
+	#Twin Wind Blade: blocks travelled per tick.
+	twinSpeed = 1.3
+	#Twin Wind Blade: ticks a disc flies before bursting on its own.
+	twinLife = 50
+	#Twin Wind Blade: radius in blocks within which a disc hunts a target.
+	twinSeek = 24.0
+	#Wind Sphere: MP cost.
+	sphereCost = 40000.0
+	#Wind Sphere: cooldown in seconds.
+	sphereCooldown = 25
+	#Wind Sphere: duration in ticks.
+	sphereTicks = 160
+	#Wind Sphere: radius in blocks.
+	sphereRadius = 3.5
+	#Wind Sphere: fraction of incoming damage it removes.
+	sphereReduction = 0.6
+	#Wind Sphere: Wind damage dealt to enemies touching it, twice a second, and to anyone striking into it.
+	sphereDamage = 60.0
+	#Storm Dominion: MP cost.
+	stormCost = 250000.0
+	#Storm Dominion: cooldown in seconds.
+	stormCooldown = 120
+	#Storm Dominion: duration in ticks.
+	stormTicks = 300
+	#Storm Dominion: radius in blocks.
+	stormRadius = 20.0
+	#Storm Dominion: Wind damage per second to enemies inside.
+	stormDamage = 80.0
+	#Storm Dominion: pull toward the eye per tick.
+	stormPull = 0.06
+
+[ocean]
+	#Max MP needed to hold Grace: Ocean.
+	mpAcquirement = 1000000.0
+	#Whether Grace: Ocean can be obtained.
+	enableUltimateEvolution = true
+	#Power multiplier once the Grace is mastered.
+	masteredPower = 1.5
+	#Body of Water: fraction of physical damage that passes through the body harmlessly.
+	bodyPhysicalReduction = 0.5
+	#Body of Water: health healed per second while in water or rain.
+	bodyHeal = 4.0
+	#Ugatsu Mizubashira: MP cost.
+	mizubashiraCost = 50000.0
+	#Ugatsu Mizubashira: cooldown in seconds.
+	mizubashiraCooldown = 6
+	#Ugatsu Mizubashira: reach in blocks.
+	mizubashiraRange = 40.0
+	#Ugatsu Mizubashira: ticks of warning ripples before the pillar falls.
+	mizubashiraDelay = 14
+	#Ugatsu Mizubashira: radius in blocks of the pillar's piercing core.
+	mizubashiraCoreRadius = 1.5
+	#Ugatsu Mizubashira: Water damage to those pierced by the core (ignores barriers and dodges).
+	mizubashiraDamage = 750.0
+	#Ugatsu Mizubashira: radius in blocks of the splash.
+	mizubashiraSplashRadius = 5.0
+	#Ugatsu Mizubashira: Water damage of the splash.
+	mizubashiraSplashDamage = 220.0
+	#Ugatsu Mizubashira: knockback of the splash.
+	mizubashiraSplashPush = 1.2
+	#Ugatsu Mizubashira: ticks the soaked ground slows enemies afterwards.
+	mizubashiraPuddleTicks = 80
+	#Ocean Prison: MP cost.
+	prisonCost = 60000.0
+	#Ocean Prison: cooldown in seconds.
+	prisonCooldown = 18
+	#Ocean Prison: reach in blocks.
+	prisonRange = 24.0
+	#Ocean Prison: duration in ticks.
+	prisonTicks = 100
+	#Ocean Prison: Water damage per second while drowning.
+	prisonDamage = 70.0
+	#Liquid Body: MP cost.
+	liquidCost = 50000.0
+	#Liquid Body: cooldown in seconds.
+	liquidCooldown = 30
+	#Liquid Body: ticks of full physical immunity.
+	liquidTicks = 100
+	#Boundless Ocean: MP cost.
+	oceanCost = 250000.0
+	#Boundless Ocean: cooldown in seconds.
+	oceanCooldown = 120
+	#Boundless Ocean: duration in ticks.
+	oceanTicks = 300
+	#Boundless Ocean: radius in blocks.
+	oceanRadius = 20.0
+	#Boundless Ocean: Water damage per second to enemies inside.
+	oceanDamage = 70.0
+	#Boundless Ocean: current strength per tick.
+	oceanCurrent = 0.08
+
+[flash]
+	#Max MP needed to hold Grace: Flash.
+	mpAcquirement = 1000000.0
+	#Whether Grace: Flash can be obtained.
+	enableUltimateEvolution = true
+	#Power multiplier once the Grace is mastered.
+	masteredPower = 1.5
+	#Passive: chance to flash out of an attack's path.
+	dodgeChance = 0.2
+	#Passive: movement speed bonus while sprinting (fraction).
+	sprintSpeed = 0.4
+	#Passive: chant speed bonus added to the Tensura chant speed attribute.
+	chantSpeed = 3.0
+	#Flash Step: MP cost.
+	stepCost = 10000.0
+	#Flash Step: cooldown in seconds.
+	stepCooldown = 2
+	#Flash Step: reach in blocks.
+	stepRange = 32.0
+	#Flash Step: Light damage to enemies the flash passes through.
+	stepDamage = 120.0
+	#Golden Shining: MP cost.
+	goldenCost = 45000.0
+	#Golden Shining: cooldown in seconds.
+	goldenCooldown = 8
+	#Golden Shining: radius in blocks.
+	goldenRadius = 12.0
+	#Golden Shining: Light damage.
+	goldenDamage = 420.0
+	#Golden Shining: damage multiplier against Majin and undead.
+	goldenUnholyMultiplier = 1.5
+	#Ruby Shine: MP cost.
+	rubyCost = 30000.0
+	#Ruby Shine: cooldown in seconds.
+	rubyCooldown = 14
+	#Ruby Shine: radius in blocks.
+	rubyRadius = 10.0
+	#Ruby Shine: Light damage.
+	rubyDamage = 90.0
+	#Ruby Shine: ticks of blindness.
+	rubyBlindTicks = 120
+	#Crystal Sanctuary: MP cost.
+	sanctuaryCost = 80000.0
+	#Crystal Sanctuary: cooldown in seconds.
+	sanctuaryCooldown = 45
+	#Crystal Sanctuary: duration in ticks.
+	sanctuaryTicks = 240
+	#Crystal Sanctuary: radius in blocks.
+	sanctuaryRadius = 5.0
+	#Crystal Sanctuary: fraction of damage from outside the barrier it stops for those inside.
+	sanctuaryReduction = 0.8
+
+[enlil]
+	#Whether Storm Dominion and Boundless Ocean fuse into Enlil's Divine Punishment.
+	enabled = true
+	#Furthest the two allied casters may stand apart, in blocks.
+	casterDistance = 16.0
+	#Ticks between the two casts within which they fuse.
+	window = 100
+	#Duration of the fused superstorm in ticks.
+	ticks = 240
+	#Wind damage every half second to enemies sealed inside.
+	windDamage = 160.0
+	#Water damage every half second to enemies sealed inside.
+	waterDamage = 160.0

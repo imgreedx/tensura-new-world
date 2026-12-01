@@ -1,0 +1,31 @@
+{
+  "name": "Abyss Robe",
+  "icon": "goety:abyss_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Abyss Robe ti permettono di sfruttare il potere degli oceani con molta più efficacia. Fanno nuotare più veloce chi le indossa e riducono i danni da annegamento, fornendo persino un po' d'aria dopo aver subito danni."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:abyss_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se l'evocatore indossa questa veste, le creature acquatiche fedeli si cureranno lentamente usando la sua Energia delle anime."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:abyss_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Abyss Crown dimezza il tempo di lancio degli incantesimi dell'Abisso e impedisce ai tuoi servi acquatici di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:abyss_robe": 1,
+    "goety:abyss_crown": 2
+  }
+}

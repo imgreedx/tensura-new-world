@@ -1,0 +1,64 @@
+{
+  "name": "Ominous Stone",
+  "icon": "goety:chiseled_ominous_stone",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi blocchi sembrano risuonare in sintonia con gli Illager. Forse si possono considerare la pietra corrispondente al loro amato Dark Oak."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/ominous_stone",
+      "recipe2": "goety:ominous/polished_ominous_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/ominous_stone_bricks",
+      "recipe2": "goety:ominous/ominous_stone_tiles"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/ominous_stone_pavement",
+      "recipe2": "goety:ominous/ominous_stone_pillar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/chiseled_ominous_stone",
+      "recipe2": "goety:ominous/chiseled_polished_ominous_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/chiseled_ominous_stone_bricks",
+      "recipe2": "goety:mandala"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:cobbled_ominous_stone",
+      "title": "Cobbled Ominous Stone",
+      "text": "Rompendo l'Ominous Stone ottieni la sua versione grezza. Proprio come il normale cobblestone, puoi fonderla per riottenere l'Ominous Stone."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:cobbled_ominous_stone_path",
+      "title": "Cobbled Ominous Stone Path",
+      "text": "Usando un piccone sulla Cobbled Ominous Stone la trasformerai in un sentiero, come si fa con la pala per i sentieri di terra."
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "goety:wall_shrine",
+      "text": "I Wall Shrine si attaccano ai lati di un blocco e fungono da decorazione."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/ominous_statue",
+      "recipe2": "goety:ominous/ominous_brazier_statue"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_statue",
+      "title": "Ominous Statue",
+      "text": "Queste statue raffigurano un antico guerriero Illager. Le loro varianti a braciere si spengono o si accendono cliccandoci col tasto destro."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+#Rebuild: chant time in seconds.
+rebuildCastSeconds = 2
+#Rebuild: Magicules spent per cast.
+rebuildCost = 300.0
+#Rebuild: cooldown in seconds.
+rebuildCooldownSeconds = 3
+#Rebuild: share of max health one matching block restores.
+rebuildBlockHeal = 0.1
+#Rebuild: share of max health one matching ingot, crystal or small material restores.
+rebuildItemHeal = 0.03
+#Rebuild: share of max health a matching Doll Frame restores.
+rebuildFrameHeal = 0.5

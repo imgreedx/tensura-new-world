@@ -1,0 +1,12 @@
+#Mass Teleportation: magicule cost to teleport.
+teleportMagiculeCost = 30000.0
+#Mass Teleportation: extra magicule cost for each ally carried along.
+teleportPerPassengerCost = 2000.0
+#Mass Teleportation: magicule cost to set the mark.
+teleportMarkCost = 1000.0
+#Mass Teleportation: radius in blocks around the caster in which allies are carried.
+teleportRadius = 12.0
+#Mass Teleportation: maximum distance to the mark in blocks (0 = unlimited).
+teleportMaxDistance = 0.0
+#Mass Teleportation: cooldown in seconds after teleporting.
+teleportCooldown = 30

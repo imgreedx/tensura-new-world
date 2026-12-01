@@ -1,0 +1,6 @@
+#How many times Atom Splitter's nucleus splits; each split doubles the projectiles.
+generations = 3
+#Damage multiplier for each generation of split projectiles (0.7 = each split hits 70% as hard).
+falloff = 0.7
+#How far a split projectile looks for a new target, in blocks.
+seekRange = 12.0

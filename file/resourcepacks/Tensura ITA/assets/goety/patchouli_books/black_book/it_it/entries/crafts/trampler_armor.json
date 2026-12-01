@@ -1,0 +1,39 @@
+{
+  "name": "Trampler Armor",
+  "icon": "goety:iron_trampler_armor",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:crafts/ravager_armor)Corazzare$() i $(l:mutations/ravaged)Ravager$() è un buon passo avanti, ma ti sei reso conto che anche i loro cugini allampanati trarrebbero vantaggio da un'armatura."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Creare un'armatura per queste bestie costa meno di una per i Ravager, ma la loro forma e il loro modo di spostarsi richiedono un'armatura per cavalli per realizzarne la versione apposita. Hai sentito dire che, come per i Ravager, non sei il primo ad averci pensato..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:iron_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:gold_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:diamond_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:netherite_trampler_armor"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iron_trampler_armor": 2,
+    "goety:gold_trampler_armor": 3,
+    "goety:diamond_trampler_armor": 4,
+    "goety:netherite_trampler_armor": 5
+  }
+}

@@ -1,0 +1,12 @@
+#Whether a Gravity God Slayer in Divine Aura becomes Weightless: lighter falls, no fall damage and higher jumps.
+weightless = true
+#Share of gravity removed while Weightless (0.6 = 60% lighter).
+gravityShare = 0.6
+#Extra jump strength while Weightless.
+jumpBonus = 0.15
+#Whether holding sneak in the air hovers while Weightless.
+hover = true
+#Whether a Gravity God Slayer with the Appetite eats falling blocks and anvils that hit them instead of being hurt.
+eatFallingBlocks = true
+#Magicules restored by a falling block or anvil eaten this way.
+magiculePerFallingBlock = 1500.0

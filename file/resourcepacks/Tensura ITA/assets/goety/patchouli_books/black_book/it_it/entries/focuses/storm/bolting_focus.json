@@ -1,0 +1,22 @@
+{
+  "name": "Bolting Focus",
+  "icon": "goety:bolting_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo ti avvolge di elettricità e ti scaglia, come un tridente incantato con Riptide, nella direzione in cui guardi, folgorando lungo il percorso tutte le creature non alleate."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/bolting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con lo $(l:crafts/staff/storm_staff)Storm Staff$() aumentano l'area d'effetto e la probabilità di infliggere Spasms, e si aggiunge un effetto di fulmine a catena."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:bolting_focus": 1
+  }
+}

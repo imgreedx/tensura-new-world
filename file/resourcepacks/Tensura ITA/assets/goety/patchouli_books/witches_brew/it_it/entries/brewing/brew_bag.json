@@ -1,0 +1,17 @@
+{
+  "name": "Brew Bag",
+  "icon": "goety:brew_bag",
+  "category": "goety:brewing",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Troppi Infusi da tenere in mano?! E allora perché non ti fai una borsa? Una Brew Bag! Visto che oggi mi sento buona ti mostro come farla, ma ti avverto: la borsa può contenere solo $(bold)Infusi da lancio$()!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:brew_bag",
+      "text": "Premi il tasto Apri Brew Bag (predefinito: H) per aprire l'inventario della borsa, e il tasto Apri Cerchio degli Infusi (predefinito: J) per lanciarne uno."
+    }
+  ]
+}

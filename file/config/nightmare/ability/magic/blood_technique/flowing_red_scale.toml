@@ -1,0 +1,14 @@
+#Health paid as blood every second while active.
+healthPerSecond = 1.0
+#Fraction (0..1) of the paid health regenerated over the following second.
+regenShare = 0.5
+#The technique switches itself off once health drops below this.
+minHealth = 4.0
+#Movement speed bonus (0.2 = +20%).
+movementSpeed = 0.2
+#Attack damage bonus (0.25 = +25%).
+attackDamage = 0.25
+#Flat attack speed bonus.
+attackSpeed = 2.0
+#Seconds active per mastery point.
+masteryIntervalSeconds = 30

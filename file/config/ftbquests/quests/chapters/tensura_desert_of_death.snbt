@@ -1,0 +1,2417 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_desert_of_death"
+	group: "33322506917678CD"
+	icon: {
+		id: "tensura:monster_leather_b"
+	}
+	id: "12F1952DF1CD1E28"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70050100000009"]
+			icon: {
+				id: "tensura:palm_leaves"
+			}
+			id: "6F8A8CEEFD27570B"
+			rewards: [{
+				id: "12E0CF58FB561962"
+				type: "xp"
+				xp: 4
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:desert_of_death"
+				icon: {
+					id: "tensura:palm_leaves"
+				}
+				id: "61DF1A5727AF853A"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F8A8CEEFD27570B"]
+			icon: {
+				id: "tensura:armorsaurus_spawn_egg"
+			}
+			id: "2C38F874B7E1CBA4"
+			rewards: [{
+				id: "2733585769A500BF"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:armorsaurus_spawn_egg"
+				}
+				id: "7D3E545A204B06A3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:armorsaurus"
+				type: "observation"
+			}]
+			x: 2.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6F8A8CEEFD27570B"]
+			icon: {
+				id: "tensura:basilisk_spawn_egg"
+			}
+			id: "3C15FE906FBF6F2D"
+			rewards: [{
+				id: "743487FD066D7789"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:basilisk_spawn_egg"
+				}
+				id: "37BA4118E7E967C4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:basilisk"
+				type: "observation"
+			}]
+			x: 2.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F8A8CEEFD27570B"]
+			icon: {
+				id: "tensura:knight_spider_spawn_egg"
+			}
+			id: "5493769429B5BABA"
+			rewards: [{
+				id: "402DB1A2DA2C151B"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:knight_spider"
+				icon: {
+					id: "tensura:knight_spider_spawn_egg"
+				}
+				id: "24A23B37D5995D2F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3C15FE906FBF6F2D"]
+			id: "3C156B1DC766960D"
+			rewards: [{
+				id: "127EAC3C2832C000"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "45CCFB9A27D43D76"
+				item: { count: 1, id: "tensura:monster_leather_b" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5493769429B5BABA"]
+			id: "4E1BDCE7BDFA4585"
+			rewards: [{
+				id: "27717F3C23EDA29F"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "47A4677944D10B62"
+				item: { count: 1, id: "tensura:knight_spider_leg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2C38F874B7E1CBA4"]
+			id: "67494E65AC15696E"
+			rewards: [{
+				id: "49C021734E7DCC5E"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "1BFFEF5E58811F90"
+				item: { count: 1, id: "tensura:armorsaurus_scale" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"03057DACA18EBC79"
+				"5910CEEA14D69F88"
+				"5E6D158913F62D25"
+			]
+			id: "6A2E6B2466EC39CB"
+			rewards: [{
+				id: "5DE069DE51D73C55"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "2DA4E25DD35CF368"
+				item: { count: 1, id: "tensura:diamond_great_sword" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 6.25d
+		}
+		{
+			dependencies: ["6A2E6B2466EC39CB"]
+			id: "69860DA0C7E02761"
+			rewards: [{
+				id: "3E3E17F41FD1A71B"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "786BD62D38ECA4EE"
+				item: { count: 1, id: "tensura:netherite_great_sword" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"03057DACA18EBC79"
+				"40C43783E8B8ABDF"
+				"5E6D158913F62D25"
+			]
+			id: "5B26B006676CD4F9"
+			rewards: [{
+				id: "2CD57F9551DBF092"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "71DCAB39D185E994"
+				item: { count: 1, id: "tensura:diamond_long_sword" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 6.25d
+		}
+		{
+			dependencies: ["5B26B006676CD4F9"]
+			id: "342E99913718153E"
+			rewards: [{
+				id: "64328C59935DEFA6"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "7EA8022B2C794BEE"
+				item: { count: 1, id: "tensura:netherite_long_sword" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"422094B16FE4D32F"
+				"5910CEEA14D69F88"
+				"5E6D158913F62D25"
+			]
+			id: "5D4642C6A4859210"
+			rewards: [{
+				id: "41B395722E2353AC"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5989D7F51DAB656C"
+				item: { count: 1, id: "tensura:hihiirokane_great_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"422094B16FE4D32F"
+				"40C43783E8B8ABDF"
+				"5E6D158913F62D25"
+			]
+			id: "2CE9CF3DF69CB5FA"
+			rewards: [{
+				id: "2FA73029E3E6DC74"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "217151CA253BB78D"
+				item: { count: 1, id: "tensura:hihiirokane_long_sword" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2155F4CC1B4090C0"
+				"5910CEEA14D69F88"
+				"5E6D158913F62D25"
+			]
+			id: "032AD02C0BFDD62D"
+			rewards: [{
+				id: "4E176F307695D576"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "049C7CC628524429"
+				item: { count: 1, id: "tensura:iron_great_sword" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2155F4CC1B4090C0"
+				"40C43783E8B8ABDF"
+				"5E6D158913F62D25"
+			]
+			id: "185CC2A774B5E557"
+			rewards: [{
+				id: "7FFE064402D7B330"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "07D0A6B34F7F220A"
+				item: { count: 1, id: "tensura:iron_long_sword" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"5DDC4642D5362D84"
+				"5E6D158913F62D25"
+			]
+			id: "675CFEDF80FCA3DB"
+			rewards: [{
+				id: "14BC6DDB5A848934"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5F547D77B315404C"
+				item: { count: 1, id: "tensura:long_bow" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"47453A87BA3E1F8D"
+				"26520ACDBD4DDEF9"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:adamantite_helmet"
+			}
+			id: "319B73F064297B92"
+			rewards: [
+				{
+					id: "60FCDE7215F9D75D"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "66BCC941EB8464CE"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "65C74634D3491240"
+					item: { count: 1, id: "tensura:adamantite_helmet" }
+					type: "item"
+				}
+				{
+					id: "526840CD6173F3B8"
+					item: { count: 1, id: "tensura:adamantite_chestplate" }
+					type: "item"
+				}
+				{
+					id: "78FF2DDB96D06CEA"
+					item: { count: 1, id: "tensura:adamantite_leggings" }
+					type: "item"
+				}
+				{
+					id: "45BA811BF550AC41"
+					item: { count: 1, id: "tensura:adamantite_boots" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"26520ACDBD4DDEF9"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:adamantite_sword"
+			}
+			id: "0E791843294772DB"
+			rewards: [
+				{
+					id: "6412A21927E57AD8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "252CB86B7C4BCE52"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "115303656D65F8F1"
+					item: { count: 1, id: "tensura:adamantite_sword" }
+					type: "item"
+				}
+				{
+					id: "1231A60A791CEA57"
+					item: { count: 1, id: "tensura:adamantite_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "151F77971890E8A8"
+					item: { count: 1, id: "tensura:adamantite_axe" }
+					type: "item"
+				}
+				{
+					id: "494EECEB5BD830D5"
+					item: { count: 1, id: "tensura:adamantite_shovel" }
+					type: "item"
+				}
+				{
+					id: "7D6A543F86122DAE"
+					item: { count: 1, id: "tensura:adamantite_hoe" }
+					type: "item"
+				}
+				{
+					id: "214800AE00C16159"
+					item: { count: 1, id: "tensura:adamantite_spear" }
+					type: "item"
+				}
+				{
+					id: "27133FEFCC9070E8"
+					item: { count: 1, id: "tensura:adamantite_scythe" }
+					type: "item"
+				}
+				{
+					id: "68D8601CD62925F2"
+					item: { count: 1, id: "tensura:adamantite_sickle" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"12DEF50FA477B815"
+				"50DE47F265CC713F"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:ant_carapace_helmet"
+			}
+			id: "4527426A6DAEB047"
+			rewards: [
+				{
+					id: "51C0C94B1DD76AF8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "741B96011054B24C"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4CFA90CA26D49C5A"
+					item: { count: 1, id: "tensura:ant_carapace_helmet" }
+					type: "item"
+				}
+				{
+					id: "020C204288BB8640"
+					item: { count: 1, id: "tensura:ant_carapace_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6E2B0B48A75250AC"
+					item: { count: 1, id: "tensura:ant_carapace_leggings" }
+					type: "item"
+				}
+				{
+					id: "5A2A7297E0F242F8"
+					item: { count: 1, id: "tensura:ant_carapace_boots" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"03057DACA18EBC79"
+				"2717352399718B8B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:diamond_spear"
+			}
+			id: "3D361433E019052E"
+			rewards: [
+				{
+					id: "494F6B37590DCB81"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5A086201FDD8E8A8"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "38ACA3C288948957"
+					item: { count: 1, id: "tensura:diamond_spear" }
+					type: "item"
+				}
+				{
+					id: "7D30594B259CC975"
+					item: { count: 1, id: "tensura:diamond_scythe" }
+					type: "item"
+				}
+				{
+					id: "72C0BB14041CF82B"
+					item: { count: 1, id: "tensura:diamond_sickle" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 6.25d
+		}
+		{
+			dependencies: ["3D361433E019052E"]
+			icon: {
+				id: "tensura:netherite_spear"
+			}
+			id: "5FE5ABD685EB2DFD"
+			rewards: [
+				{
+					id: "70D2191B3E6CF9A5"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "0E395C2B76C03947"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "00878C01466693F1"
+					item: { count: 1, id: "tensura:netherite_spear" }
+					type: "item"
+				}
+				{
+					id: "4D7EF12F29476FE1"
+					item: { count: 1, id: "tensura:netherite_scythe" }
+					type: "item"
+				}
+				{
+					id: "15891181355DB73B"
+					item: { count: 1, id: "tensura:netherite_sickle" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2C5DAF3CDFA21975"
+				"2717352399718B8B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:golden_spear"
+			}
+			id: "31541C591D266090"
+			rewards: [
+				{
+					id: "52289BF82A851E9A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "179FBA922AD2AF09"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3C2C4DAC0933E08C"
+					item: { count: 1, id: "tensura:golden_spear" }
+					type: "item"
+				}
+				{
+					id: "30240F66988B0C5E"
+					item: { count: 1, id: "tensura:golden_scythe" }
+					type: "item"
+				}
+				{
+					id: "6BA5AE99C716CF08"
+					item: { count: 1, id: "tensura:golden_sickle" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"51B5ADC7C806C2B4"
+				"422094B16FE4D32F"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:hihiirokane_helmet"
+			}
+			id: "60437788E7EDBBC5"
+			rewards: [
+				{
+					id: "32996F4B2350D296"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6E1A7BA65C3153DC"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4435EB5ADAE3E135"
+					item: { count: 1, id: "tensura:hihiirokane_helmet" }
+					type: "item"
+				}
+				{
+					id: "1D3EFD0CFDB40224"
+					item: { count: 1, id: "tensura:hihiirokane_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7D7FC9D8544E463F"
+					item: { count: 1, id: "tensura:hihiirokane_leggings" }
+					type: "item"
+				}
+				{
+					id: "2F988A913778BF14"
+					item: { count: 1, id: "tensura:hihiirokane_boots" }
+					type: "item"
+				}
+			]
+			x: 21.25d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"422094B16FE4D32F"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:hihiirokane_sword"
+			}
+			id: "4AF0D42E6DBE0E7F"
+			rewards: [
+				{
+					id: "361347D86AC458EC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3F833A6B23F076ED"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2AB289F162BE7AFB"
+					item: { count: 1, id: "tensura:hihiirokane_sword" }
+					type: "item"
+				}
+				{
+					id: "64FD2EB8AEB89691"
+					item: { count: 1, id: "tensura:hihiirokane_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "289681CCEEFD02BA"
+					item: { count: 1, id: "tensura:hihiirokane_axe" }
+					type: "item"
+				}
+				{
+					id: "4E4E1BFD30B5E5AD"
+					item: { count: 1, id: "tensura:hihiirokane_shovel" }
+					type: "item"
+				}
+				{
+					id: "68E1AC3F4383FD3D"
+					item: { count: 1, id: "tensura:hihiirokane_hoe" }
+					type: "item"
+				}
+				{
+					id: "425BEFC375BB6A50"
+					item: { count: 1, id: "tensura:hihiirokane_spear" }
+					type: "item"
+				}
+				{
+					id: "6AC9ED2673948193"
+					item: { count: 1, id: "tensura:hihiirokane_scythe" }
+					type: "item"
+				}
+				{
+					id: "081F5651958FF9DF"
+					item: { count: 1, id: "tensura:hihiirokane_sickle" }
+					type: "item"
+				}
+			]
+			x: 21.25d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"2155F4CC1B4090C0"
+				"2717352399718B8B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:iron_spear"
+			}
+			id: "3D1A56CE02B7C063"
+			rewards: [
+				{
+					id: "0C091E99645049D9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "65715B78A677C38F"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "105163943CA3B1EF"
+					item: { count: 1, id: "tensura:iron_spear" }
+					type: "item"
+				}
+				{
+					id: "19261D053CCCE1C9"
+					item: { count: 1, id: "tensura:iron_scythe" }
+					type: "item"
+				}
+				{
+					id: "1BB69284C866B7D4"
+					item: { count: 1, id: "tensura:iron_sickle" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"2717352399718B8B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:stone_spear"
+			}
+			id: "712C8BBE2ED2D45C"
+			rewards: [
+				{
+					id: "3EB7A722CD8047FF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "28B261A4DA0A18D2"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "250359AA126A913C"
+					item: { count: 1, id: "tensura:stone_spear" }
+					type: "item"
+				}
+				{
+					id: "47AD50C523B0D0B3"
+					item: { count: 1, id: "tensura:stone_scythe" }
+					type: "item"
+				}
+				{
+					id: "5FB299D45C60A04A"
+					item: { count: 1, id: "tensura:stone_sickle" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2717352399718B8B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:wooden_spear"
+			}
+			id: "3B96A77F26C62251"
+			rewards: [
+				{
+					id: "038DF54D6DDDA4A2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "281DAC860D566E35"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "390F32CDE1F54C3B"
+					item: { count: 1, id: "tensura:wooden_spear" }
+					type: "item"
+				}
+				{
+					id: "65E78CF53C5F3946"
+					item: { count: 1, id: "tensura:wooden_scythe" }
+					type: "item"
+				}
+				{
+					id: "0DCC2A55B05346DB"
+					item: { count: 1, id: "tensura:wooden_sickle" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"03057DACA18EBC79"
+				"4B69CD5E2F5ED570"
+				"5E6D158913F62D25"
+			]
+			id: "4AC5AA455BE201C4"
+			rewards: [{
+				id: "25AB130A29549124"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "67AA450395225D1B"
+				item: { count: 1, id: "tensura:diamond_short_sword" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.25d
+		}
+		{
+			dependencies: ["4AC5AA455BE201C4"]
+			id: "3D1D3999E50C6E24"
+			rewards: [{
+				id: "055ECB4B582AAB08"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "05C8C9B46109A2F9"
+				item: { count: 1, id: "tensura:netherite_short_sword" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2C5DAF3CDFA21975"
+				"4B69CD5E2F5ED570"
+				"5E6D158913F62D25"
+			]
+			id: "2B12F7209D3CEE14"
+			rewards: [{
+				id: "4571E0CEF7896489"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "3A44D1C666B9086E"
+				item: { count: 1, id: "tensura:golden_short_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"422094B16FE4D32F"
+				"4B69CD5E2F5ED570"
+				"5E6D158913F62D25"
+			]
+			id: "51C0693373ECE337"
+			rewards: [{
+				id: "36598B2D8D9B1DB7"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "6B42DDA5D79B8112"
+				item: { count: 1, id: "tensura:hihiirokane_short_sword" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"2155F4CC1B4090C0"
+				"4B69CD5E2F5ED570"
+				"5E6D158913F62D25"
+			]
+			id: "1263A8D4A62EAA4F"
+			rewards: [{
+				id: "5F4FC1C703001BA0"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5B9019E5DEC9DE34"
+				item: { count: 1, id: "tensura:iron_short_sword" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"77F2C93DD0C8AD25"
+				"457CFAC364B19E7E"
+				"5E6D158913F62D25"
+			]
+			id: "4D8A3D3AF2A3D9F8"
+			rewards: [
+				{
+					id: "099B09B51F0397C5"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "7462A26A98D5D2DE"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0382277C341A5792"
+				item: { count: 1, id: "tensura:low_magic_staff" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"5E6D158913F62D25"
+				"77F2C93DD0C8AD25"
+			]
+			id: "067867BEA9756365"
+			rewards: [
+				{
+					id: "10640951CF9163BF"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "15907ED59CFE3621"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3AC7E7CAB426F96C"
+				item: { count: 1, id: "tensura:low_magisteel_great_sword" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"5E6D158913F62D25"
+				"77F2C93DD0C8AD25"
+			]
+			id: "1239EBF7B087BE3D"
+			rewards: [
+				{
+					id: "73BA21F71263726F"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "0DD01C2036D14F41"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "26BC288647A99A01"
+				item: { count: 1, id: "tensura:low_magisteel_long_sword" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"5E6D158913F62D25"
+				"77F2C93DD0C8AD25"
+			]
+			id: "3DBB95F82997AD27"
+			rewards: [
+				{
+					id: "5FE809446FB062AE"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "67CD634899E3C84C"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "01853E996E7DEBC4"
+				item: { count: 1, id: "tensura:low_magisteel_short_sword" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"77F2C93DD0C8AD25"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:low_magisteel_helmet"
+			}
+			id: "5DF886CB5795ABD5"
+			rewards: [
+				{
+					id: "375F805C55D5BF95"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "574138FA83B6B265"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "443A928F76BCBCDE"
+					item: { count: 1, id: "tensura:low_magisteel_helmet" }
+					type: "item"
+				}
+				{
+					id: "349020E4621FF63F"
+					item: { count: 1, id: "tensura:low_magisteel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3EFDA3163BEA574F"
+					item: { count: 1, id: "tensura:low_magisteel_leggings" }
+					type: "item"
+				}
+				{
+					id: "35ED829D7B7B0721"
+					item: { count: 1, id: "tensura:low_magisteel_boots" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"4AFACD3C16DADECE"
+				"77F2C93DD0C8AD25"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:low_magisteel_sword"
+			}
+			id: "20D4F25E9CAF1DFF"
+			rewards: [
+				{
+					id: "77BC4CEE9A8FB066"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3E600A01EA2C18CF"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "773F87D9D75F7689"
+					item: { count: 1, id: "tensura:low_magisteel_sword" }
+					type: "item"
+				}
+				{
+					id: "1BA6EAB12CC6F213"
+					item: { count: 1, id: "tensura:low_magisteel_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2AB8A748FB46CB1E"
+					item: { count: 1, id: "tensura:low_magisteel_axe" }
+					type: "item"
+				}
+				{
+					id: "29D448B09FFB1A91"
+					item: { count: 1, id: "tensura:low_magisteel_shovel" }
+					type: "item"
+				}
+				{
+					id: "3EB9EF1AE20ABCB5"
+					item: { count: 1, id: "tensura:low_magisteel_hoe" }
+					type: "item"
+				}
+				{
+					id: "433C9C0CFB706B09"
+					item: { count: 1, id: "tensura:low_magisteel_spear" }
+					type: "item"
+				}
+				{
+					id: "4D31CA3EEB417D61"
+					item: { count: 1, id: "tensura:low_magisteel_scythe" }
+					type: "item"
+				}
+				{
+					id: "1B5810F3E4477894"
+					item: { count: 1, id: "tensura:low_magisteel_sickle" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"4602FA0E0F93D0F1"
+			]
+			id: "77FD8E565F05E47C"
+			rewards: [
+				{
+					id: "2EE876F4CCD2D558"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "4015BF61BB01C197"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "223D2643D904924C"
+				item: { count: 1, id: "tensura:high_magisteel_great_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"4602FA0E0F93D0F1"
+			]
+			id: "50662EAF66EF8911"
+			rewards: [
+				{
+					id: "7ECCBE866ED027C8"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "1EBA34EACF051CED"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3001FF0D3FD01C2E"
+				item: { count: 1, id: "tensura:high_magisteel_long_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"4602FA0E0F93D0F1"
+			]
+			id: "3B49EC092D0AAB35"
+			rewards: [
+				{
+					id: "799DBE1E49437BB6"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "0240898272761AEC"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "30E3855B2782D019"
+				item: { count: 1, id: "tensura:high_magisteel_short_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"4602FA0E0F93D0F1"
+				"457CFAC364B19E7E"
+				"5E6D158913F62D25"
+			]
+			id: "4B523D177E05C370"
+			rewards: [
+				{
+					id: "449B8A4C54697E2C"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "21A374E15E128289"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2095A9E8CF5F3BDA"
+				item: { count: 1, id: "tensura:medium_magic_staff" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"549DBC7ABCACEE53"
+				"302189035859B4B7"
+				"5E6D158913F62D25"
+			]
+			id: "1971747ADD1A6938"
+			rewards: [{
+				id: "725148D27CE411D0"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "394C8632C2DF20C0"
+				item: { count: 1, id: "tensura:monster_leather_special_a" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 6.25d
+		}
+		{
+			dependencies: ["1971747ADD1A6938"]
+			id: "702ED6B656BED906"
+			rewards: [{
+				id: "3607AD180A20D336"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "14B97E68BAF77E86"
+				item: { count: 1, id: "tensura:monster_leather_boots_special_a" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1971747ADD1A6938"]
+			id: "5F0DA9ACC9238DD6"
+			rewards: [{
+				id: "54742E3D5F023FEC"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "3FDC762788C3329D"
+				item: { count: 1, id: "tensura:monster_leather_chestplate_special_a" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1971747ADD1A6938"]
+			id: "086285BEAD967AAB"
+			rewards: [{
+				id: "17030CA8C0A54B22"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "068FF96C91F0A5F1"
+				item: { count: 1, id: "tensura:monster_leather_helmet_special_a" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1971747ADD1A6938"]
+			id: "5254AB92BF1EF7CC"
+			rewards: [{
+				id: "459FD6577C9FCF86"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "39EE61D231FDE399"
+				item: { count: 1, id: "tensura:monster_leather_leggings_special_a" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"4602FA0E0F93D0F1"
+				"5E6D158913F62D25"
+			]
+			id: "60B28B49181A4AA1"
+			rewards: [
+				{
+					id: "76F81F5C941216E7"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "63340E5034B4FA09"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "47F258CC6636AAD8"
+				item: { count: 1, id: "tensura:sissie_tooth_pickaxe" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"49379D2BEB58D50A"
+			]
+			id: "76FCFE6A19259A2D"
+			rewards: [
+				{
+					id: "4144C8A56ED58D5E"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "23E6F192E40B5297"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "18CE3BCD0F997471"
+				item: { count: 1, id: "tensura:slime_staff" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"67494E65AC15696E"
+				"21B27CDD59254EBB"
+				"2CD041007721FE4B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:armorsaurus_scalemail_helmet"
+			}
+			id: "71768A6E6060BC48"
+			rewards: [
+				{
+					id: "465A49821481868A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "0162FE2DD9AC243E"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1C0D3DDB4FB7DD3E"
+					item: { count: 1, id: "tensura:armorsaurus_scalemail_helmet" }
+					type: "item"
+				}
+				{
+					id: "3B93DCC3D87BDD6E"
+					item: { count: 1, id: "tensura:armorsaurus_scalemail_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0AFC5E1397CFFB33"
+					item: { count: 1, id: "tensura:armorsaurus_scalemail_leggings" }
+					type: "item"
+				}
+				{
+					id: "6E7CEE145D78C557"
+					item: { count: 1, id: "tensura:armorsaurus_scalemail_boots" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"3C156B1DC766960D"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:dark_jacket"
+			}
+			id: "66FA587CCC5D05CF"
+			rewards: [
+				{
+					id: "76BB0606EA8EC55E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BD4BEC994EA32AD"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7A6D0923A3426227"
+					item: { count: 1, id: "tensura:dark_jacket" }
+					type: "item"
+				}
+				{
+					id: "17B4E87A2548B92B"
+					item: { count: 1, id: "tensura:dark_leggings" }
+					type: "item"
+				}
+				{
+					id: "61AB85634CC14F8E"
+					item: { count: 1, id: "tensura:dark_boots" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"4602FA0E0F93D0F1"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:high_magisteel_helmet"
+			}
+			id: "04F46E601C51FD45"
+			rewards: [
+				{
+					id: "76D9DCFFFF3BBDAE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7BF76025924E3228"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "21725B3A4F2D8D4B"
+					item: { count: 1, id: "tensura:high_magisteel_helmet" }
+					type: "item"
+				}
+				{
+					id: "528330444175BE15"
+					item: { count: 1, id: "tensura:high_magisteel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4E897200B9C4B832"
+					item: { count: 1, id: "tensura:high_magisteel_leggings" }
+					type: "item"
+				}
+				{
+					id: "4DA7F0D61670B8DE"
+					item: { count: 1, id: "tensura:high_magisteel_boots" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"4602FA0E0F93D0F1"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:high_magisteel_sword"
+			}
+			id: "75F722E1C8EA8A8E"
+			rewards: [
+				{
+					id: "50F2B520E1B50078"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6C93814208CB31AA"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "27ECDE4755E14BE8"
+					item: { count: 1, id: "tensura:high_magisteel_sword" }
+					type: "item"
+				}
+				{
+					id: "4F3E7186934D3DD4"
+					item: { count: 1, id: "tensura:high_magisteel_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "4F578B412123D4A2"
+					item: { count: 1, id: "tensura:high_magisteel_axe" }
+					type: "item"
+				}
+				{
+					id: "4641AFECFA08CA33"
+					item: { count: 1, id: "tensura:high_magisteel_shovel" }
+					type: "item"
+				}
+				{
+					id: "2E7EE89255935FB1"
+					item: { count: 1, id: "tensura:high_magisteel_hoe" }
+					type: "item"
+				}
+				{
+					id: "1AD9FD97A8B3FFE8"
+					item: { count: 1, id: "tensura:high_magisteel_spear" }
+					type: "item"
+				}
+				{
+					id: "71BF7DA49FE4C6DC"
+					item: { count: 1, id: "tensura:high_magisteel_scythe" }
+					type: "item"
+				}
+				{
+					id: "3A597A3D9244ECCF"
+					item: { count: 1, id: "tensura:high_magisteel_sickle" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"055AE6DDA3BC09ED"
+				"21B27CDD59254EBB"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:knight_spider_carapace_helmet"
+			}
+			id: "4C1E412D7455747B"
+			rewards: [
+				{
+					id: "5A55AC4C54C63D51"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3148170470682A9A"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "48322F9A8C9AFAB7"
+					item: { count: 1, id: "tensura:knight_spider_carapace_helmet" }
+					type: "item"
+				}
+				{
+					id: "314CEFD0B47541F4"
+					item: { count: 1, id: "tensura:knight_spider_carapace_chestplate" }
+					type: "item"
+				}
+				{
+					id: "60DC62C9EC6FC6B5"
+					item: { count: 1, id: "tensura:knight_spider_carapace_leggings" }
+					type: "item"
+				}
+				{
+					id: "330A374A07B69F8B"
+					item: { count: 1, id: "tensura:knight_spider_carapace_boots" }
+					type: "item"
+				}
+			]
+			x: 21.25d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"4E1BDCE7BDFA4585"
+				"1A54C38AF662BFFA"
+				"5E6D158913F62D25"
+			]
+			id: "19C423FA4169014A"
+			rewards: [{
+				id: "5B773DBDA06CE95F"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5478156148893C9C"
+				item: { count: 1, id: "tensura:long_spider_bow" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"1B14D1754FD8EFF2"
+				"5E6D158913F62D25"
+				"2A1E8F020C033799"
+			]
+			id: "7B57FF3ECAEF54D1"
+			rewards: [
+				{
+					id: "6E899CB2E41CD1F5"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "62703AD6FE57A995"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "78CF68471FBC4C60"
+				item: { count: 1, id: "tensura:mithril_great_sword" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1B14D1754FD8EFF2"
+				"5E6D158913F62D25"
+				"2A1E8F020C033799"
+			]
+			id: "478AC201BC7CA177"
+			rewards: [
+				{
+					id: "1854885010C4BA3B"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "74D8DA9B6A3BE869"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3E05A0506FF0D3C6"
+				item: { count: 1, id: "tensura:mithril_long_sword" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1B14D1754FD8EFF2"
+				"5E6D158913F62D25"
+				"2A1E8F020C033799"
+			]
+			id: "29B27E844B150A71"
+			rewards: [
+				{
+					id: "34F663D7EE6A4CB1"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "44D353765B8EAE53"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0595C5267348E0A3"
+				item: { count: 1, id: "tensura:mithril_short_sword" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"1B14D1754FD8EFF2"
+				"2A1E8F020C033799"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:mithril_helmet"
+			}
+			id: "00AFAD447A26938E"
+			rewards: [
+				{
+					id: "6AF382C02BCC58D3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "03895F069CF32B20"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5BC37FE42B3CF473"
+					item: { count: 1, id: "tensura:mithril_helmet" }
+					type: "item"
+				}
+				{
+					id: "45D6330C1EF7005D"
+					item: { count: 1, id: "tensura:mithril_chestplate" }
+					type: "item"
+				}
+				{
+					id: "660FD6455DF52B48"
+					item: { count: 1, id: "tensura:mithril_leggings" }
+					type: "item"
+				}
+				{
+					id: "789FC0A66B89E17E"
+					item: { count: 1, id: "tensura:mithril_boots" }
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"1B14D1754FD8EFF2"
+				"2A1E8F020C033799"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:mithril_sword"
+			}
+			id: "1DA74FC47912FCF2"
+			rewards: [
+				{
+					id: "43B6F842833E7CBE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2590CC4E0CD017E2"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5E350F8989E30531"
+					item: { count: 1, id: "tensura:mithril_sword" }
+					type: "item"
+				}
+				{
+					id: "294BC60E20E82DB7"
+					item: { count: 1, id: "tensura:mithril_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "530DCB7845F027B5"
+					item: { count: 1, id: "tensura:mithril_axe" }
+					type: "item"
+				}
+				{
+					id: "0A45F80474A2AD04"
+					item: { count: 1, id: "tensura:mithril_shovel" }
+					type: "item"
+				}
+				{
+					id: "624CAFCA0E4C466A"
+					item: { count: 1, id: "tensura:mithril_hoe" }
+					type: "item"
+				}
+				{
+					id: "19B86E0C8D4A5DB2"
+					item: { count: 1, id: "tensura:mithril_spear" }
+					type: "item"
+				}
+				{
+					id: "2DBBE42B2FFEAF68"
+					item: { count: 1, id: "tensura:mithril_scythe" }
+					type: "item"
+				}
+				{
+					id: "18EA4BC17763A6DA"
+					item: { count: 1, id: "tensura:mithril_sickle" }
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"2EC67E0D463330A1"
+				"56831ED55EE93992"
+				"5910CEEA14D69F88"
+				"5E6D158913F62D25"
+			]
+			id: "51E530FB959D8A27"
+			rewards: [
+				{
+					id: "4AED97C7155AE153"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "5EF4FBFD0A7DC04A"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "31FC1BCF6FC00B7C"
+				item: { count: 1, id: "tensura:orichalcum_great_sword" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2EC67E0D463330A1"
+				"56831ED55EE93992"
+				"40C43783E8B8ABDF"
+				"5E6D158913F62D25"
+			]
+			id: "0076349FF9FFB550"
+			rewards: [
+				{
+					id: "4473A47E9BAC4EA8"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "275533CABE10F264"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5A1D943193130D73"
+				item: { count: 1, id: "tensura:orichalcum_long_sword" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"2EC67E0D463330A1"
+				"56831ED55EE93992"
+				"4B69CD5E2F5ED570"
+				"5E6D158913F62D25"
+			]
+			id: "49F0F7812C9D0C35"
+			rewards: [
+				{
+					id: "250CAB7D044313E0"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "49BE7A3083B8507C"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "487EF3B749C0350E"
+				item: { count: 1, id: "tensura:orichalcum_short_sword" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"2EC67E0D463330A1"
+				"5E6D158913F62D25"
+				"549DBC7ABCACEE53"
+			]
+			icon: {
+				id: "tensura:orichalcum_helmet"
+			}
+			id: "123F45DD574A22E9"
+			rewards: [
+				{
+					id: "61AEBC2F59733A51"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "33F867CD1F04857B"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "057EF119681AAF4C"
+					item: { count: 1, id: "tensura:orichalcum_helmet" }
+					type: "item"
+				}
+				{
+					id: "2C28B4A6B990E3D2"
+					item: { count: 1, id: "tensura:orichalcum_chestplate" }
+					type: "item"
+				}
+				{
+					id: "51E04ED7E4917813"
+					item: { count: 1, id: "tensura:orichalcum_leggings" }
+					type: "item"
+				}
+				{
+					id: "6750845B6552EF82"
+					item: { count: 1, id: "tensura:orichalcum_boots" }
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"2EC67E0D463330A1"
+				"56831ED55EE93992"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:orichalcum_sword"
+			}
+			id: "6EFDE8E4485A9813"
+			rewards: [
+				{
+					id: "164B4D7BB800F65C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4144242F4B8600E8"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "25B9609326687B75"
+					item: { count: 1, id: "tensura:orichalcum_sword" }
+					type: "item"
+				}
+				{
+					id: "76BFF5D7CE07089F"
+					item: { count: 1, id: "tensura:orichalcum_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "61D494922850F954"
+					item: { count: 1, id: "tensura:orichalcum_axe" }
+					type: "item"
+				}
+				{
+					id: "6B015B545AFFDC50"
+					item: { count: 1, id: "tensura:orichalcum_shovel" }
+					type: "item"
+				}
+				{
+					id: "6F96971A1212DD56"
+					item: { count: 1, id: "tensura:orichalcum_hoe" }
+					type: "item"
+				}
+				{
+					id: "44F53ED20A5FBC39"
+					item: { count: 1, id: "tensura:orichalcum_spear" }
+					type: "item"
+				}
+				{
+					id: "3AFA55C4D79D561B"
+					item: { count: 1, id: "tensura:orichalcum_scythe" }
+					type: "item"
+				}
+				{
+					id: "46B563B9ADE8BB0A"
+					item: { count: 1, id: "tensura:orichalcum_sickle" }
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"3A87D652C3DFE1A7"
+				"0B67B66495D88898"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:serpent_scalemail_helmet"
+			}
+			id: "5CCE312B38FFFCA7"
+			rewards: [
+				{
+					id: "0454DDBC4715E20D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5FDBAAC7B7A2EA1A"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A28B965C79A8959"
+					item: { count: 1, id: "tensura:serpent_scalemail_helmet" }
+					type: "item"
+				}
+				{
+					id: "4711FFF634016C51"
+					item: { count: 1, id: "tensura:serpent_scalemail_chestplate" }
+					type: "item"
+				}
+				{
+					id: "08E78F4C51AC9E25"
+					item: { count: 1, id: "tensura:serpent_scalemail_leggings" }
+					type: "item"
+				}
+				{
+					id: "021B5D710664BD34"
+					item: { count: 1, id: "tensura:serpent_scalemail_boots" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"7293C0946752703B"
+				"457CFAC364B19E7E"
+				"5E6D158913F62D25"
+			]
+			id: "29B3F475501B6614"
+			rewards: [{
+				id: "165BEE01AE98C616"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "3C6036C35A32C3AF"
+				item: { count: 1, id: "tensura:high_magic_staff" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"7293C0946752703B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:pure_magisteel_helmet"
+			}
+			id: "4FF799BA4BE0BD46"
+			rewards: [
+				{
+					id: "56640179F1E7333B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E73B9FD50E6BF12"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "55F47330C70B50B0"
+					item: { count: 1, id: "tensura:pure_magisteel_helmet" }
+					type: "item"
+				}
+				{
+					id: "500BFABE907B22DF"
+					item: { count: 1, id: "tensura:pure_magisteel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "73DB5408BFB3939D"
+					item: { count: 1, id: "tensura:pure_magisteel_leggings" }
+					type: "item"
+				}
+				{
+					id: "4678E43F816754BD"
+					item: { count: 1, id: "tensura:pure_magisteel_boots" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"7293C0946752703B"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:pure_magisteel_sword"
+			}
+			id: "31C73E2A870FD378"
+			rewards: [
+				{
+					id: "64E37BF9A3719FA8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "57F3C7A968F964D0"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6D751211A2CED910"
+					item: { count: 1, id: "tensura:pure_magisteel_sword" }
+					type: "item"
+				}
+				{
+					id: "3D7B8CC7345B9CA4"
+					item: { count: 1, id: "tensura:pure_magisteel_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "65136C6F3F998EE1"
+					item: { count: 1, id: "tensura:pure_magisteel_axe" }
+					type: "item"
+				}
+				{
+					id: "593E959E86320F2A"
+					item: { count: 1, id: "tensura:pure_magisteel_shovel" }
+					type: "item"
+				}
+				{
+					id: "524EA45D6D4E4E02"
+					item: { count: 1, id: "tensura:pure_magisteel_hoe" }
+					type: "item"
+				}
+				{
+					id: "41074C4C6C312985"
+					item: { count: 1, id: "tensura:pure_magisteel_spear" }
+					type: "item"
+				}
+				{
+					id: "6E7315C6E325E251"
+					item: { count: 1, id: "tensura:pure_magisteel_scythe" }
+					type: "item"
+				}
+				{
+					id: "7306F34AC93CA2E4"
+					item: { count: 1, id: "tensura:pure_magisteel_sickle" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"1C2D57941164C471"
+				"4141F56EEAA19A17"
+			]
+			id: "207781179B4FDE48"
+			rewards: [
+				{
+					id: "7CA6200E41285CB2"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "1A6CF205CA04ED4F"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "153A06923C72283C"
+				item: { count: 1, id: "tensura:tempest_scale_shield" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"434BCB96FFE03CCC"
+				"5E6D158913F62D25"
+				"1C2D57941164C471"
+				"4141F56EEAA19A17"
+			]
+			id: "33238160650A667B"
+			rewards: [
+				{
+					id: "33F165E7AC98FA04"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "56DC75C5119AA938"
+					type: "xp"
+					xp: 3
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "69BEC609D501012D"
+				item: { count: 1, id: "tensura:tempest_scale_sword" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"1C2D57941164C471"
+				"4141F56EEAA19A17"
+				"5E6D158913F62D25"
+			]
+			icon: {
+				id: "tensura:charybdis_scalemail_helmet"
+			}
+			id: "3EFDA29D0C773CFD"
+			rewards: [
+				{
+					id: "7138FEF1695A5D21"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "614BB911BF950B22"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					id: "684F3B267C3F7F98"
+					item: { count: 1, id: "tensura:charybdis_scalemail_helmet" }
+					type: "item"
+				}
+				{
+					id: "7ADC54059B79B01E"
+					item: { count: 1, id: "tensura:charybdis_scalemail_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6A21396518CFB713"
+					item: { count: 1, id: "tensura:charybdis_scalemail_leggings" }
+					type: "item"
+				}
+				{
+					id: "1693E7269A65ECF9"
+					item: { count: 1, id: "tensura:charybdis_scalemail_boots" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 20.25d
+		}
+	]
+}

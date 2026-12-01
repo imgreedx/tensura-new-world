@@ -1,0 +1,23 @@
+{
+  "name": "Burrowing Focus",
+  "icon": "goety:burrowing_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus spara un raggio di energia magica capace di scavare la roccia viva; i materiali più duri richiedono più tempo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/burrowing_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'incantamento Potenza aumenta la velocità di scavo e, ai livelli più alti, permette all'incantesimo di estrarre blocchi che richiedono attrezzi di diamante o di netherite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() l'incantesimo scaverà un'area 3x3, purché i blocchi si possano estrarre con piccone o pala."
+    }
+  ]
+}

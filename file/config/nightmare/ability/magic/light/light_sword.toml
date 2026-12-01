@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds, starting when the blade fades.
+cooldown = 20
+#How long the blade lasts, in ticks.
+durationTicks = 400
+#Extra melee reach in blocks while the blade is up.
+extraReach = 1.5
+#Extra light damage on each melee hit, as a fraction of the hit.
+lightFraction = 0.25
+#Length of the light sweep sent ahead by each hit, in blocks.
+sweepLength = 4.0
+#Half-width of the light sweep, in blocks.
+sweepWidth = 1.6
+#Light damage of the sweep to each enemy in it, as a fraction of the hit.
+sweepFraction = 0.5

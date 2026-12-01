@@ -1,0 +1,28 @@
+{
+  "name": "Madre della covata",
+  "icon": "minecraft:cobweb",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con qualche reagente e un po' di magia oscura sei riuscito a trasformare un ragno in una terrificante Madre della covata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_spider_to_brood_mother"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:brood_mother_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le Madri della covata non sono solo potenti cavalcature: sparano raffiche di ragnatele e depongono uova di ragno da cui nascono servi ragno fedeli. Il servo che ne esce varia a seconda di dove si trova l'uovo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare l'aracnide nutrendolo con la carne come gli altri servi ragno, e si rigenera da solo se il suo padrone indossa una Wild Robe."
+    }
+  ]
+}

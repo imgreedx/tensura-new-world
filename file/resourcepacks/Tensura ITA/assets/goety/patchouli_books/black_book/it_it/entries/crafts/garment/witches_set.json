@@ -1,0 +1,33 @@
+{
+  "name": "Set della Strega",
+  "icon": "goety:witch_hat",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le streghe sono famose per il loro look con quegli enormi cappelli. Hai capito come farti il tuo cappello da strega con un po' di Dark Fabric, scoprendo che indossarlo ti dà una piccola probabilità di non consumare le pozioni."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:witch_hat"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:witch_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hai anche trovato il modo di replicare i poteri di una strega creando le tue Witches Robe. La veste è in pratica un Brewing Stand portatile (che puoi aprire premendo il tasto predefinito V mentre la indossi). Fornisce inoltre resistenza agli attacchi magici."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Indossare il Witches Hat insieme alle Witches Robe non solo fa preparare le pozioni più in fretta, ma rende anche streghe e Warlock neutrali nei tuoi confronti. Puoi persino barattare con loro cliccandoci col tasto destro con uno smeraldo, ma solo se non sono ostili e non tengono niente in mano. A differenza di quei bruti dei Piglin, non raccoglieranno gli smeraldi che lanci loro: devi consegnarglieli di persona."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:witch_hat": 1,
+    "goety:witch_hat_hedge": 1,
+    "goety:witch_robe": 2,
+    "goety:witch_robe_hedge": 2
+  }
+}

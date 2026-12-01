@@ -1,0 +1,44 @@
+#Magicule acquirement cost of Plant.
+mpAcquirement = 100000.0
+#The Cost of Vine Trap.
+vineTrapMagiculeCost = 5000.0
+#The Cooldown of Vine Trap in seconds.
+vineTrapCooldown = 40
+#The range of Vine Trap in blocks.
+vineTrapRange = 32.0
+#The half-width of the area Vine Trap grows vines from.
+vineTrapSearchRadius = 5
+#The depth below the target Vine Trap looks for blocks.
+vineTrapSearchDepth = 10
+#The max amount of vines of Vine Trap.
+vineTrapMaxVines = 5
+#The root duration of Vine Trap in seconds.
+vineTrapRootSeconds = 30
+#The Poison Damage of Vine Trap.
+vineTrapDamage = 50.0
+#The Lethal Poison duration of Vine Trap in seconds.
+vineTrapPoisonSeconds = 30
+#The Cost of Friendliness Pellets.
+pelletMagiculeCost = 1500.0
+#The Cooldown of Friendliness Pellets in seconds.
+pelletCooldown = 6
+#The range of Friendliness Pellets in blocks.
+pelletRange = 48.0
+#The amount of pellets of Friendliness Pellets.
+pelletCount = 12
+#The Poison Damage of each pellet.
+pelletDamage = 10.0
+#The Lethal Poison duration of Friendliness Pellets in seconds.
+pelletPoisonSeconds = 10
+#The level of Lethal Poison from Vine Trap and Friendliness Pellets.
+lethalPoisonAmplifier = 4
+#The max magicules Soul Harvest consumes to absorb a soul skill.
+soulSkillMaxMagiculeCost = 10000.0
+#The damage multiplier per soul collected.
+soulDamageMultiplierPerSoul = 1.15
+#The max damage multiplier from souls.
+soulDamageMultiplierCap = 2.66
+#The damage taken reduction per soul collected.
+soulDamageDivisorPerSoul = 1.1
+#The least percent of damage taken from souls.
+soulDamageTakenFloor = 0.51

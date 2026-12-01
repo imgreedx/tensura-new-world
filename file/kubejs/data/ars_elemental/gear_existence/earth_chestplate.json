@@ -1,0 +1,107 @@
+{
+  "type": "ars_elemental:earth_chestplate",
+  "epGain": 0.02,
+  "minEP": 30000,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 500,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:earth_boost",
+          "amount": 0.05,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1.5,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 1500,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:earth_boost",
+          "amount": 0.08,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "EP": 225000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 2,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 4000,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:earth_boost",
+          "amount": 0.12,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "EP": 750000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 3,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 3,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 10000,
+          "slot": "chest"
+        },
+        {
+          "type": "tensura:earth_boost",
+          "amount": 0.2,
+          "slot": "chest"
+        }
+      ]
+    }
+  ]
+}

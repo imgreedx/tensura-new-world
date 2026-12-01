@@ -1,0 +1,24 @@
+{
+  "name": "Rituale dell'animazione",
+  "icon": "goety:animation_core",
+  "category": "goety:rituals",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)15 Ladder $(li)15 Rail $(li)1 Carved Pumpkin"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/animalis_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dai tuoi studi hai ricavato un modo per creare rituali dedicati all'evocazione e al controllo delle creature. Binari e scale simboleggiano il movimento, la zucca la vita, perché è proprio una Carved Pumpkin a dare vita alla neve e al ferro. Curiosamente, nelle tue ricerche hai scoperto che le zucche, oltre a infondere la vita, hanno anche una proprietà magica: se ne indossi una, gli Enderman non si infuriano quando li fissi, e non perché tu li stia ingannando. "
+    }
+  ]
+}

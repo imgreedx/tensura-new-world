@@ -1,0 +1,18 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 8000.0
+#Health the caster spills to cast.
+healthCost = 4.0
+#Cooldown in seconds.
+cooldown = 10
+#Range in blocks to the looked-at target.
+range = 24.0
+#Base damage of the thorns.
+damage = 72.5
+#Extra damage fraction per Bleeding level (Bleeding I = 1 level) on the target.
+bonusPerBleedLevel = 0.25
+#Minimum flat extra damage if the target is Bleeding at all; the larger of this and the per-level bonus is used.
+bleedingFlatBonus = 29.0
+#If true, the thorns consume the target's Bleeding.
+consumeBleeding = true

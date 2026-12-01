@@ -1,0 +1,18 @@
+#The range to mark a block in blocks.
+markRange = 32.0
+#The max size of the marked area in blocks.
+maxSpan = 24
+#The range of Harvest in blocks.
+harvestRange = 64.0
+#Cast time in seconds.
+castTime = 1
+#Ores harvested per second.
+oresPerSecond = 8.0
+#Ores harvested per second when mastered.
+oresPerSecondMastered = 16.0
+#Magicule cost per ore.
+magiculePerOre = 250.0
+#Cooldown in seconds.
+cooldown = 3
+#Whether Excavation ignores the skill grief gamerule.
+ignoreGriefGamerule = false

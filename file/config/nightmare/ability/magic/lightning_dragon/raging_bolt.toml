@@ -1,0 +1,14 @@
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 12
+#The range at which a target can be marked, in blocks.
+range = 32.0
+#Ticks between the mark and the strike.
+delayTicks = 30
+#Total damage to the marked target.
+damage = 300.0
+#The radius of the splash around the strike in blocks.
+splashRadius = 3.0
+#Total damage of the splash to every other enemy inside it.
+splashDamage = 80.0

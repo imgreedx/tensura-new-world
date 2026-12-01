@@ -1,0 +1,10 @@
+#Magicule cost to cast.
+magiculeCost = 16000.0
+#Cooldown in seconds, counted from the cast.
+cooldown = 30
+#Seconds it lasts.
+durationSeconds = 12
+#Share of incoming damage absorbed (0.35 = 35%).
+damageReduction = 0.3
+#Share of a melee hit thrown back at the attacker (0.15 = 15%).
+thornShare = 0.1

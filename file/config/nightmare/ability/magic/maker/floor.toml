@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 20
+#The range to the aimed point in blocks.
+aimRange = 32.0
+#The radius of the floor in blocks.
+radius = 8.0
+#Ticks the floor lasts.
+durationTicks = 200
+#Slowness level applied to enemies on the floor, starting at 0.
+slownessAmplifier = 1
+#Ticks between two pulses of the variant's secondary effect (Wood, Sand and Steel).
+pulseTicks = 40
+#Damage of each pulse. 0 keeps the floor harmless.
+pulseDamage = 0.0
+#Strength of the sideways slip on an Ice Make floor.
+slideStrength = 0.3
+#Freeze ticks an Ice Make floor adds every half second.
+iceFreezeTicks = 12

@@ -1,0 +1,72 @@
+#Max health.
+health = 18000.0
+#Max spiritual health.
+spiritualHealth = 30000.0
+#Health he regenerates every second (doubled when he has not been hurt for 5 seconds).
+regenPerSecond = 25.0
+#Whether he spawns naturally in Tensura's Hell.
+hellSpawn = true
+#Chance (0..1) a natural spawn attempt in Hell that picked him goes through. Lower is rarer.
+hellSpawnChance = 0.01
+#Natural spawns fail if another Monspeet is within this many blocks. 0 turns the check off.
+spawnSpacing = 256
+#Whether he keeps the Domain of Reticence open, sealing anyone who leans on skills and spells too often.
+domain = true
+#Ticks between casting Absolute Silence. 0 turns it off.
+silenceCooldown = 900
+#Ticks Black Burn lasts on anything his Hellblaze touches. 0 turns it off.
+blackBurnTicks = 100
+#Damage of a Hellblaze bolt.
+boltDamage = 400.0
+#Ticks between Hellblaze bolts.
+boltCooldown = 50
+#Blocks a Hellblaze bolt travels each tick.
+boltSpeed = 1.6
+#Range in blocks at which he throws Hellblaze bolts.
+boltRange = 32.0
+#Splash radius of a Hellblaze bolt, in blocks.
+boltRadius = 1.5
+#Damage of each Hellblaze bird.
+birdDamage = 300.0
+#Fewest Hellblaze birds in a flock.
+flockMin = 3
+#Most Hellblaze birds in a flock.
+flockMax = 5
+#Ticks between flocks.
+flockCooldown = 260
+#Range in blocks at which he looses a flock.
+flockRange = 28.0
+#Top speed of a Hellblaze bird, in blocks per tick.
+birdSpeed = 1.1
+#Burst radius of a Hellblaze bird, in blocks.
+birdRadius = 2.5
+#Damage at the heart of Firestorm, halving toward its edge.
+firestormDamage = 500.0
+#Radius of Firestorm, in blocks.
+firestormRadius = 7.0
+#Ticks between Firestorms.
+firestormCooldown = 220
+#Firestorm goes off when at least this many foes stand within its radius.
+crowdedFoes = 2
+#Firestorm also goes off when any foe comes within this many blocks.
+crowdedRange = 3.0
+#Share of max health at which he feigns death and rises for his Encore, the second stage.
+feignHealth = 0.5
+#Whether a blow that would kill him before his Encore makes him feign death instead.
+feignOnLethal = true
+#Damage of the burst when he rises from his feigned death.
+riseDamage = 400.0
+#Radius of the burst when he rises from his feigned death, in blocks.
+riseRadius = 8.0
+#Encore stage: multiplier on all his damage.
+encoreDamageMultiplier = 1.3
+#Encore stage: multiplier on his spell cooldowns.
+encoreCooldownMultiplier = 0.75
+#Encore stage: extra Hellblaze birds in every flock.
+encoreExtraBirds = 2
+#Encore stage: Hellblaze bolts thrown per cast.
+encoreBolts = 3
+#A living Derieri within this many blocks fights beside him. 0 turns the partnership off.
+partnerRange = 32.0
+#Multiplier on his damage while Derieri fights beside him.
+partnerDamageMultiplier = 1.25

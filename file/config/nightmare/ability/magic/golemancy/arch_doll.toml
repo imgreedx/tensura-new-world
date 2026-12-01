@@ -1,0 +1,18 @@
+#Arch Doll: base max health.
+archHealth = 110.0
+#Arch Doll: base attack damage.
+archDamage = 11.0
+#Arch Doll: base armor.
+archArmor = 10.0
+#Arch Doll: Core Charge drain multiplier.
+archDrainMultiplier = 0.9
+#Arch Doll: owned spirit or demon subordinates within this many blocks can be led into it.
+archPossessRadius = 8.0
+#Arch Doll: share of the possessing spirit's EP added to the doll's core EP.
+archSpiritEpShare = 1.0
+#Arch Doll: max health multiplier while possessed.
+archPossessedHealthMultiplier = 1.5
+#Arch Doll: extra armor while possessed.
+archPossessedArmorBonus = 6.0
+#Arch Doll: seconds between uses of the possessing spirit's skills in combat.
+archSkillCooldownSeconds = 8

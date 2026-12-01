@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 8000.0
+#Cooldown in seconds.
+cooldown = 6
+#Maximum teleport distance in blocks.
+distance = 24.0
+#Light damage to every enemy along the path.
+damage = 54.38
+#How close to the path an enemy must be to be struck, in blocks.
+pathRadius = 1.5
+#How long the caster takes no fall damage after the step, in ticks.
+noFallTicks = 40

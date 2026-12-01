@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to throw a charge.
+magiculeCost = 600.0
+#Cooldown in seconds.
+cooldown = 4
+#The fire damage of each charge.
+damage = 40.0
+#The fire damage of each charge when mastered.
+masteredDamage = 60.0
+#The blast radius of each charge in blocks.
+radius = 2.5
+#The radius of blocks broken by each charge when terrain damage is on.
+terrainRadius = 1.5
+#The most charges a caster can have out at once. Throwing another detonates the oldest.
+maxCharges = 3
+#Ticks the key must be held to detonate every active charge.
+detonateHoldTicks = 20
+#Seconds a charge lasts before it fizzles out.
+lifetime = 60
+#The throw speed in blocks per tick.
+throwSpeed = 1.15
+#The gravity on a thrown charge in blocks per tick squared.
+gravity = 0.04

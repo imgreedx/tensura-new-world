@@ -1,0 +1,22 @@
+{
+  "name": "Iceology Focus",
+  "icon": "goety:iceology_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai appreso una branca della magia degli Illager chiamata Iceologia. Con questo focus puoi evocare un blocco di ghiaccio fluttuante sopra un bersaglio, che dopo pochi istanti gli si schianterà addosso stordendolo per qualche secondo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/iceology_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() gli Ice Chunk resteranno sospesi in aria per meno tempo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iceology_focus": 1
+  }
+}

@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost to cast.
+magiculeCost = 200000.0
+#Cooldown in seconds.
+cooldown = 300
+#Ticks the caster has to land a death spell.
+armedTicks = 600
+#Ticks between the death spell and the field striking.
+countdownTicks = 60
+#Radius of the field in blocks.
+radius = 20.0
+#Darkness damage to anyone who survives the field.
+damage = 800.0
+#A target under this share of the caster's EP dies. 0.25 is 25%.
+killEpRatio = 0.25
+#Whether the field can kill players outright. When false they only take the damage.
+killsPlayers = false
+#Whether the field can kill bosses outright. When false they only take the damage.
+killsBosses = false

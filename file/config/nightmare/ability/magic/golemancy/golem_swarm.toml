@@ -1,0 +1,10 @@
+#Golem Swarm: Magicules spent per cast.
+swarmCost = 1200.0
+#Golem Swarm: cooldown in seconds.
+swarmCooldownSeconds = 40
+#Golem Swarm: seconds the shards swarm before they reform.
+swarmSeconds = 10
+#Golem Swarm: each shard's attack damage as a share of the golem's.
+swarmShardDamageShare = 0.35
+#Golem Swarm: share of max health the golem keeps if every shard is destroyed.
+swarmDeathHealth = 0.25

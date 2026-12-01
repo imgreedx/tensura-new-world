@@ -1,0 +1,28 @@
+#Targeting range for Unity possession on non-player bodies.
+unityRange = 12.0
+#Targeting range for binding to a player host.
+hostRange = 32.0
+#Resistance multiplier passed to Tensura possession checks for Unity.
+unityResistanceMultiplier = 0.5
+#Health multiplier passed to Tensura possession checks for Unity.
+unityHpMultiplier = 0.35
+#Spiritual-health multiplier passed to Tensura possession checks for Unity.
+unityShpMultiplier = 0.35
+#EP multiplier passed to Tensura possession checks for Unity.
+unityEpMultiplier = 0.5
+#Maximum attack copied into a borrowed Unity body.
+unityMaxAttack = 5000.0
+#Maximum health copied into a borrowed Unity body.
+unityMaxHealth = 5000.0
+#Minimum Unity possession duration in minutes before mastery.
+unityMinMinutes = 5
+#Maximum Unity possession duration in minutes before mastery.
+unityMaxMinutes = 20
+#Minimum Unity possession duration in minutes after mastery.
+unityMinMinutesMastered = 10
+#Maximum Unity possession duration in minutes after mastery.
+unityMaxMinutesMastered = 40
+#Minimum magicule transferred per second while Optimize Energy is channeled.
+optimizeMinimumMagiculePerSecond = 100.0
+#Additional percent of the user's max magicule transferred per second while Optimize Energy is channeled.
+optimizeMagiculePercentPerSecond = 0.01

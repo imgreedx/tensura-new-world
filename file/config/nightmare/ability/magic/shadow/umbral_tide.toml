@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 63000.0
+#Cooldown in seconds.
+cooldown = 90
+#How far away the sea can be centred, in blocks.
+aimRange = 32.0
+#Radius of the shadow sea in blocks.
+radius = 12.0
+#How long the sea lasts, in ticks.
+durationTicks = 200
+#Total damage per second to every enemy inside.
+damagePerSecond = 32.0
+#Slowness amplifier for enemies inside. 2 means Slowness III.
+slownessAmplifier = 2
+#Blindness duration in ticks, refreshed while inside.
+blindnessTicks = 40
+#Ticks between tendril lashes.
+lashIntervalTicks = 20
+#Total damage of each tendril lash.
+lashDamage = 48.0
+#Downward pull on airborne enemies inside, in blocks per tick. Entities tagged no_forced_move and bosses are never pulled.
+sinkPull = 0.12

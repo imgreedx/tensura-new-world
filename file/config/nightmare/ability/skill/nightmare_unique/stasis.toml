@@ -1,0 +1,18 @@
+#EP / magicule obtainment cost to acquire Stasis.
+epAcquirement = 70000.0
+#Learning / mastery point cost.
+learningCost = 1000.0
+#Max mastery.
+maxMastery = 1000
+#Fixed State: cooldown in seconds
+fixedStateCooldownSeconds = 60
+#Fixed State: effect duration (ticks)
+fixedStateDurationTicks = 600
+#Air Wall: magicules drained per second while held.
+airWallMagiculePerSecond = 1000.0
+#Air Wall: horizontal half-size of the wall (blocks)
+airWallHalfSize = 2.5
+#Air Wall: distance in front of the caster (blocks)
+airWallCenterDistance = 2.75
+#Air Wall: thickness along the facing axis (blocks).
+airWallThickness = 0.35

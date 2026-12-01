@@ -1,0 +1,80 @@
+#Whether dungeon towers generate in Tensura's Hell.
+hellEnabled = true
+#Whether dungeon towers generate in the Nether.
+netherEnabled = true
+#Whether dungeon towers generate on the End's outer islands.
+endEnabled = true
+#Average distance between Hell towers, in chunks.
+hellSpacing = 48
+#Minimum distance between Hell towers, in chunks. Must be smaller than the spacing.
+hellSeparation = 20
+#Average distance between Nether towers, in chunks.
+netherSpacing = 56
+#Minimum distance between Nether towers, in chunks. Must be smaller than the spacing.
+netherSeparation = 24
+#Average distance between End towers, in chunks.
+endSpacing = 40
+#Minimum distance between End towers, in chunks. Must be smaller than the spacing.
+endSeparation = 16
+#End towers only generate at least this many blocks from the world origin, so they stay on the outer islands.
+endMinDistance = 1100
+#Seconds between a dungeon's final boss dying and the dungeon collapsing. Everyone inside is sent back to the tower when it ends.
+collapseSeconds = 600
+#Rooms per side of each dungeon floor (6-12). Only affects dungeons created after the change.
+gridSize = 9
+#Floors per theme (1-8). A dungeon has three themes plus a final sanctum floor. Only affects dungeons created after the change.
+floorsPerTheme = 5
+#How many floors below the deepest player are kept generated ahead of time.
+generationLookahead = 2
+#Milliseconds per server tick spent building dungeon floors.
+generationBudgetMs = 6.0
+#Signature halls (theme rooms built in code) placed per floor when room allows.
+signatureHallsPerFloor = 2
+#Seconds after a collapse before the dungeon's region files are deleted.
+deletionDelaySeconds = 30
+#Whether players who fall below a dungeon are caught and returned to its entrance instead of dying in the void.
+voidSafetyNet = true
+#Lowest existence points (EP) per rank band: A (Hazard), Special A (Calamity), S (Disaster), Special S (Catastrophe). Floors 1-5 are A, 6-10 Special A, 11-15 S and the sanctum Special S.
+rankMinEP = [10000, 100000, 400000, 800000]
+#Highest existence points (EP) per rank band, in the same order. EP rises floor by floor inside a band.
+rankMaxEP = [100000, 400000, 800000, 1600000]
+#Max health multiplier per rank band for regular dungeon mobs, on top of the labyrinth's per-floor scaling.
+rankHealthMultiplier = [1.0, 1.6, 2.4, 3.5]
+#Attack damage multiplier per rank band for regular dungeon mobs, on top of the labyrinth's per-floor scaling.
+rankDamageMultiplier = [1.0, 1.4, 2.0, 2.8]
+#Trap damage multiplier per rank band.
+rankTrapMultiplier = [1.5, 2.5, 4.0, 6.0]
+#Extra floor modifiers rolled per rank band, on top of the labyrinth's per-floor counts.
+rankExtraModifiers = [0, 1, 1, 2]
+#Blocks around a player in which idle dungeon mobs are pointed at them, so spirit and retaliate-only mobs still fight.
+aggroRange = 20.0
+#Guardians fought in the arena at the end of the Underworld Barrens (Hell floors 1-5). Leave empty for no guardian arena.
+underworldBarrensGuardians = ["trnightmare:hell_moth_empress"]
+#Guardians fought in the arena at the end of the Underworld Sand Sea (Hell floors 6-10).
+underworldSandSeaGuardians = ["trnightmare:grandmaw"]
+#Guardians fought in the arena at the end of the Underworld Spikes (Hell floors 11-15).
+underworldSpikesGuardians = ["trnightmare:garrow"]
+#Guardians fought at the end of the Soul Catacombs (Nether floors 1-5).
+soulCatacombsGuardians = ["trnightmare:cinder_ferryman"]
+#Guardians fought at the end of the Rotbloom Warrens (Nether floors 6-10).
+rotbloomWarrensGuardians = ["trnightmare:sporeking_mycelor"]
+#Guardians fought at the end of the Sunken Halls (Nether floors 11-15).
+sunkenHallsGuardians = ["trnightmare:magma_abbot"]
+#Guardians fought at the end of the Chorus Gardens (End floors 1-5).
+chorusGardensGuardians = ["trnightmare:chorus_gardener"]
+#Guardians fought at the end of the Purpur Vaults (End floors 6-10).
+purpurVaultsGuardians = ["trnightmare:vault_lock", "trnightmare:vault_key"]
+#Guardians fought at the end of the Void Observatory (End floors 11-15).
+voidObservatoryGuardians = ["trnightmare:astrolabe_engine"]
+#Final bosses of the Hell dungeon's sanctum. Their death starts the collapse timer; with none, use /trnightmare dungeon clear.
+hellFinalBosses = ["trnightmare:nameless_duke"]
+#Final bosses of the Nether dungeon's sanctum.
+netherFinalBosses = ["trnightmare:ignatia"]
+#Final bosses of the End dungeon's sanctum.
+endFinalBosses = ["trnightmare:unmade_king"]
+#Hell dungeon mob pool. Each entry is 'entity_id weightA weightSpecialA weightS weightSpecialS'.
+hellMobs = ["tensura:greater_daemon 8 6 4 2", "tensura:arch_daemon 1 3 5 7", "tensura:lesser_daemon 2 1 1 0", "tensura:hell_moth 1 1 0 0"]
+#Nether dungeon mob pool. Each entry is 'entity_id weightA weightSpecialA weightS weightSpecialS'.
+netherMobs = ["tensura:salamander 8 6 4 2", "tensura:ifrit 1 3 5 7", "minecraft:blaze 2 1 1 0", "minecraft:wither_skeleton 1 1 1 0"]
+#End dungeon mob pool. Each entry is 'entity_id weightA weightSpecialA weightS weightSpecialS'.
+endMobs = ["tensura:winged_cat 8 6 4 2", "tensura:akash 1 3 5 7", "minecraft:endermite 2 1 0 0", "minecraft:enderman 1 1 1 0"]

@@ -1,0 +1,12 @@
+#EP obtainment cost.
+epAcquirement = 20000.0
+#Cooldown (ticks) after activating burst.
+applyCooldownTicks = 1200
+#Effect duration (ticks) when not mastered.
+effectDurationTicks = 3600
+#Effect duration (ticks) when mastered.
+effectDurationMasteredTicks = 7200
+#Mob effect amplifier for burst state.
+effectAmplifier = 1
+#Grant mastery every N ticks while active.
+masteryPointEveryTicks = 6

@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 25000.0
+#Cooldown in seconds.
+cooldown = 60
+#Radius of the field, in blocks.
+radius = 14.0
+#How long the field lasts, in ticks.
+durationTicks = 400
+#Most souls one caster can hold.
+maxSouls = 10
+#How much stronger each soul makes the next necromancy spell. 0.1 is 10%.
+powerPerSoul = 0.1

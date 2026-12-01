@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "N N",
+    "N N",
+    "NMN"
+  ],
+  "key": {
+    "N": {
+      "item": "tensura:silver_nugget"
+    },
+    "M": {
+      "item": "tensura:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "amuletmod:iron_amulet_chain"
+  }
+}

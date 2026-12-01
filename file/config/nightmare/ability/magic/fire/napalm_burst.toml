@@ -1,0 +1,30 @@
+#Chant time in seconds.
+castTime = 6
+#Magicule Cost to cast.
+magiculeCost = 20000.0
+#The fire damage of the dragon.
+fireDamage = 650.0
+#The heat damage of the dragon.
+heatDamage = 250.0
+#The magic damage of the dragon.
+magicDamage = 100.0
+#Duration of the smoke area in seconds.
+smokeDuration = 8
+smokeRadius = 6.0
+slownessLevel = 1
+oxygenDamagePerTick = 0.1
+sleepDuration = 20
+#Chant time in seconds for daemon lords.
+castTimeDevilLord = 3
+#The radius of the dragon's impact.
+impactRadius = 3.0
+#The width of the smoke in blocks.
+smokeSize = 12.0
+#Oxygen drained per second by the flames and smoke.
+oxygenPerSecond = 2.0
+#Seconds of crouching to put the flames out.
+crouchSeconds = 2
+#The max duration of the flames in seconds.
+stickyFlameMaxSeconds = 60
+#The duration of Unconscious in seconds.
+unconsciousDuration = 20

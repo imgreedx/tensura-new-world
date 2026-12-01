@@ -1,0 +1,18 @@
+#Damage multiplier for every God and Devil Slayer spell once that spell is mastered.
+masteredDamageMultiplier = 1.5
+#Share (0..1) of every God and Devil Slayer spell's damage dealt as its element; the rest is magic damage.
+elementShare = 0.3
+#Whether the element share of God Slayer spells ignores the same element's resistance and nullification (black flame, black lightning, black wind).
+blackElementBypass = true
+#Damage multiplier for the apex schools (Nuclear God, Star Devil, Arcane Dragon) on top of everything else.
+apexDamageMultiplier = 1.25
+#Resistance bypass level of apex school spells. 2 gets past resistances and nullifications of their element.
+apexResistanceBypass = 2.0
+#Barrier bypass level of apex school spells. 3 or more also gets past Anti Skill.
+apexBarrierBypass = 2.0
+#Whether knowing an apex school counts as holding one Ultimate skill for Ultimate Authority, both when attacking and when defending.
+apexCountsAsUltimate = true
+#Whether learning an apex school needs a True Demon Lord, a True Hero, or apexEpThreshold EP. Creative players skip it.
+apexRequiresAwakening = true
+#EP that also opens the apex schools without awakening.
+apexEpThreshold = 2000000.0

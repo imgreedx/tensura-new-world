@@ -1,0 +1,19 @@
+{
+  "name": "Black Crystal",
+  "icon": "goety:black_crystal",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/kill_a_wight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un cristallo affamato d'anime che, una volta piazzato, si lega a te e prova a risucchiare Energia delle anime da qualsiasi creatura vicina che non ti sia alleata, ferendola finché non resta con poca salute."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_crystal"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:black_crystal": 1
+  }
+}

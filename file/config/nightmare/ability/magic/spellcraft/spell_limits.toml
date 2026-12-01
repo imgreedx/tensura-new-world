@@ -1,0 +1,86 @@
+#Magicules of a Star spell's price paid with one Stardust. Star spells cost Stardust instead of magicules, except Star Devil Slayer spells.
+magiculesPerStardust = 1000.0
+#Seconds a Time spell slows what it hits.
+timeSlowSeconds = 2.0
+#Time spell hits on one target, each within the window below, that lock it in Time Stop.
+timeFreezeHits = 3
+#Ticks between Time spell hits that still count toward the freeze.
+timeStackWindowTicks = 60
+#Ticks a target stays in Time Stop once frozen. Bosses are slowed but never frozen.
+timeFreezeTicks = 20
+#Share of the damage a Time barrier blocks that rewinds onto its caster as healing. 0.25 is 25%.
+timeRewindShare = 0.25
+#Extra power when a slayer school spell hits its prey: dragons, divine beings or demons. 0.25 is +25%.
+slayerPreyBonus = 0.25
+#Extra power for slayer school spells of your element while Dragon Force, Divine Aura or Devil Slayer Mode is on. 0.2 is +20%.
+slayerModeBonus = 0.2
+#Chance a wizard tower chest rolls a Lost Page, 0 to 1.
+pageTowerChance = 0.2
+#Chance a boss drops a Lost Page when a player kills it, 0 to 1.
+pageBossChance = 0.25
+#Spell Points a Lost Page gives once every page has been read.
+spentPagePoints = 2
+#Extra power on a player's Signature Spell. 0.1 is +10%.
+signaturePower = 0.1
+#Cost reduction on a player's Signature Spell. 0.1 is -10%.
+signatureCost = 0.1
+#Whether casting a Signature Spell shows its name on screen for nearby players.
+signatureTitle = true
+#Share of a sustained spell's cost drained each second. 0.04 is 4%.
+sustainUpkeep = 0.04
+#Multiplier on how much damage a Barrier spell absorbs.
+barrierPool = 1.0
+#Whether World spells (weather, day and night, terraforming and realms) can be cast at all.
+worldSpells = true
+#How long a Weather spell's weather lasts, in ticks.
+worldWeatherTicks = 6000
+#Largest radius a Terraform spell can change, in blocks.
+worldTerraformRadius = 16
+#How long terraformed ground lasts before it reverts, in ticks.
+worldTerraformTicks = 1200
+#Radius of a Pocket Realm's floor, in blocks.
+worldRealmRadius = 20
+#How long a Pocket Realm lasts, in ticks.
+worldRealmTicks = 600
+#Whether Pocket Realms can pull in bosses.
+worldRealmBosses = false
+#Extra power for your spells inside your own Pocket Realm. 0.25 is +25%.
+worldRealmPower = 0.25
+#How many spells a subordinate can learn from scrolls.
+subordinateSpells = 3
+#Share of a spell's magicule cost paid each time an inscribed item fires it.
+inscriptionCostShare = 0.25
+#Share of a spell's power when an inscribed item fires it.
+inscriptionPowerShare = 0.5
+#How many engraved runes a player can keep in each dimension.
+runeLimit = 6
+#How many times an engraved rune fires before it fades.
+runeCharges = 12
+#Casts of one design needed for its first proficiency tier. Tier N needs this times 1+2+...+N casts (60, 180, 360, 600, 900).
+proficiencyCastsPerTier = 60
+#Highest proficiency tier a design can reach.
+proficiencyMaxTier = 5
+#Extra power per proficiency tier (0.03 = +3% per tier).
+proficiencyPowerPerTier = 0.03
+#Magicule cost cut per proficiency tier (0.03 = 3% cheaper per tier).
+proficiencyCostPerTier = 0.03
+#How many casts of proficiency the Signature Spell earns per cast.
+signatureProficiencyRate = 2
+#Whether offensive runes fire on any player outside the owner's team or nation. When off they only fire on players at war with the owner's nation or who attacked the owner or their allies.
+runesHitUnalliedPlayers = false
+#Whether runes keep firing while their owner is offline or in another dimension.
+runesWorkWhileAway = true
+#How close, in blocks, casters must be to chant a spell in unison.
+unisonRadius = 12.0
+#How many other players can join one unison cast.
+unisonPartners = 3
+#Extra power for each player who joins a unison cast. 0.25 is +25%.
+unisonBonus = 0.25
+#Extra power for each subordinate who joins a unison cast. 0.1 is +10%.
+unisonSubordinateBonus = 0.1
+#Spell slots before the Spell Tree adds more.
+baseSpellSlots = 3
+#Modifier slots per spell before the Spell Tree adds more.
+baseModifierSlots = 2
+#Highest power level before the Spell Tree raises it.
+basePowerLevel = 2

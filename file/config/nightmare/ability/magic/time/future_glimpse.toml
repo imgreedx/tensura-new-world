@@ -1,0 +1,16 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 40
+#How long the glimpse lasts, in ticks.
+durationTicks = 200
+#Enemies within this many blocks show a telegraph when winding up to attack the caster.
+radius = 20.0
+#Extra reach beyond melee range at which an aggressive mob counts as winding up, in blocks.
+windupRange = 4.0
+#A hit at least this fraction of the caster's max health, or a lethal hit, is negated once.
+negateHealthFraction = 0.25
+#How far the caster blinks aside when a hit is negated, in blocks.
+blinkDistance = 3.0

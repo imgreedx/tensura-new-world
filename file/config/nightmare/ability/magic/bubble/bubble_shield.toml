@@ -1,0 +1,24 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 25
+#How long the shield lasts, in ticks.
+durationTicks = 200
+#Radius of the bubble around the caster, in blocks.
+radius = 1.8
+#Whether enemy arrows and other non-spell projectiles bounce off.
+deflectProjectiles = true
+#Whether enemy Tensura spell projectiles bounce off.
+deflectSpells = true
+#Speed multiplier for bounced projectiles.
+deflectSpeedMultiplier = 0.8
+#Fraction of incoming melee damage removed while the shield holds.
+meleeReduction = 0.4
+#Radius of the burst when the shield pops, in blocks.
+popRadius = 4.0
+#Total damage of the burst when the shield pops.
+popDamage = 43.5
+#Knockback of the burst. Entities tagged no_forced_move are never moved.
+popKnockback = 0.9

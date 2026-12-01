@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 800.0
+#Health cost, paid as blood.
+healthCost = 3.0
+#Cooldown in seconds.
+cooldown = 4
+#How far out the discs fly before curving back, in blocks.
+distance = 14.0
+#How wide each disc swings out to its side, in blocks.
+width = 3.5
+#Ticks a disc takes to fly out and return.
+flightTicks = 26
+#Damage per disc hit.
+damage = 37.13
+#Most times a single disc can hit the same target.
+maxHitsPerTarget = 2
+#Ticks before the same disc can hit the same target again.
+rehitTicks = 8
+#Hit radius of a disc in blocks.
+hitRadius = 1.2
+#Seconds of Bleeding every disc hit inflicts.
+bleedSeconds = 4

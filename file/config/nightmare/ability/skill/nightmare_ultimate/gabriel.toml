@@ -1,0 +1,62 @@
+#Magicule cost to acquire Gabriel (paid via skill obtainment, not evolution conditions).
+mpAcquirement = 1500000.0
+#Whether Cadence may evolve into Gabriel.
+enableUltimateEvolution = true
+#Hero raid wins required to evolve Cadence into Gabriel.
+gabrielHeroCount = 10
+#Time Freeze uses on Cadence required to evolve into Gabriel.
+timeFreezeUses = 50
+#Learning points required to unlock Time Freeze mode.
+learnPointsTimeFreeze = 500.0
+#Learning points required to unlock White Lock mode.
+learnPointsWhiteLock = 1000.0
+#Learning points required to unlock Block Accel mode.
+learnPointsBlockAccel = 750.0
+#Duration (ticks) of each Time Freeze pulse.
+timeFreezePulseDurationTicks = 100
+#Cooldown (seconds) for Time Freeze mode.
+timeFreezeCooldownSeconds = 20
+#Cooldown (seconds) for White Lock mode.
+whiteLockCooldownSeconds = 60
+#White Lock duration in ticks.
+whiteLockDurationTicks = 600
+#Cooldown (seconds) for Block Accel mode.
+blockAccelCooldownSeconds = 15
+#Magicules drained per second while holding Air Wall.
+airWallMagiculePerSecond = 50.0
+#Magicules drained per second while holding Time Control.
+timeControlMagiculePerSecond = 40.0
+#Time slow factor while holding Time Control (unmastered). 0.5 = 50% slower.
+timeControlSlowFactor = 0.5
+#Time slow factor while holding Time Control when mastered. 0.2 = 80% slower.
+timeControlSlowFactorMastered = 0.2
+#Radius of Eternal World field (blocks).
+eternalWorldRadius = 16
+#Half-width of Gabriel Time Freeze field (32x32 field = 16).
+timeFreezeHalfWidth = 16
+#Half-width of Gabriel Time Control field (8x8 field = 4).
+timeControlHalfWidth = 4
+#Half-size of Heat Death kill cube (30x30x30 = 15).
+heatDeathHalfSize = 15
+#Snowflake particles spawned per tick during Heat Death.
+heatDeathParticlesPerTick = 120
+#Cooldown in seconds for Heat Death.
+heatDeathCooldownSeconds = 30
+#Heat Death debuff duration in ticks on survivors.
+heatDeathEffectDurationTicks = 600
+#Counter Freeze active window in ticks.
+counterFreezeWindowTicks = 60
+#Cooldown in seconds after activating Counter Freeze.
+counterFreezeCooldownSeconds = 15
+#White Lock duration in ticks applied by Counter Freeze (unmastered).
+counterFreezeLockTicks = 100
+#White Lock duration in ticks applied by Counter Freeze when mastered.
+counterFreezeLockTicksMastered = 200
+#Chill duration in ticks applied by Counter Freeze.
+counterFreezeChillTicks = 80
+#Half-size of Snow Crystal shell (10x10x10 = 5).
+snowCrystalHalfSize = 5
+#Half-size of hollow interior (4x4x4 = 2).
+snowCrystalInteriorHalf = 2
+#Extra block distance used when checking if a crystal block should persist.
+snowCrystalHolderCheckPadding = 6

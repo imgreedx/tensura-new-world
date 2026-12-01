@@ -1,0 +1,24 @@
+{
+  "name": "Rituale del gelo",
+  "icon": "minecraft:packed_ice",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Altare in un bioma innevato $(br)$(l)OPPURE$()$() $(li)16 blocchi di ghiaccio di qualsiasi tipo $(li)8 Snow Block $(li)4 $(l:goety:crafts/artifice/freezing_lamp)Freezing Lamp$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/frost_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Circondando l'Altare di mattoni e blocchi gelati potrai sfruttare il freddo per creare ogni sorta di magia."
+    }
+  ]
+}

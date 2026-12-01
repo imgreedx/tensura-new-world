@@ -1,0 +1,4 @@
+#Skill ids that Skill Storage will NOT store when obtained (blacklist).
+excludedSkillIds = ["trnightmare:shub-niggurath", "trnightmare:nodens", "trnightmare:ultimate_arroganz"]
+#Skill ids that are allowed to be stored (empty = allow all not in exclusion list).
+allowedSkillIds = []

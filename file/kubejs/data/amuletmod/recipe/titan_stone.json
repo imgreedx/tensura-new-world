@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:obsidian"
+    },
+    "E": {
+      "item": "tensura:low_magisteel_ingot"
+    },
+    "G": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:titan_stone"
+  }
+}

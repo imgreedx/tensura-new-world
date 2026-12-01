@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 8
+#How far the beams reach, in blocks.
+range = 40.0
+#Great Blast: magicule cost.
+blastMagiculeCost = 3000.0
+#Great Blast: cooldown in seconds.
+blastCooldown = 3
+#Great Blast: damage to everything along the beam.
+blastDamage = 220.0
+#Great Blast: half width of the beam, in blocks.
+blastWidth = 0.8
+#Barrage: magicule cost.
+barrageMagiculeCost = 4000.0
+#Barrage: cooldown in seconds.
+barrageCooldown = 4
+#Barrage: number of shots.
+barrageShots = 6
+#Barrage: ticks between shots.
+barrageInterval = 3
+#Barrage: damage of each shot.
+barrageDamage = 60.0

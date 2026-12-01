@@ -1,0 +1,104 @@
+#The Cost for the Ultimate Skill: Leviathan.
+mpAcquirement = 1500000.0
+#Magicule cost per purge attempt while Envious Fortune is active.
+fortunePurgeCost = 1000.0
+#Luck level granted while Envious Fortune is toggled on.
+fortuneLuckLevel = 5
+#List of effect IDs that Envious Fortune will purge or block.
+LeviathanEffectPurge = ["minecraft:slowness", "minecraft:mining_fatigue", "minecraft:instant_damage", "minecraft:nausea", "minecraft:blindness", "minecraft:hunger", "minecraft:weakness", "minecraft:poison", "minecraft:wither", "minecraft:unluck", "minecraft:bad_omen", "minecraft:darkness"]
+#Magicule cost of Power Siphon.
+costPowerSiphon = 25000.0
+#Cooldown of Power Siphon (unmastered).
+powerSiphonCooldown = 60
+#Cooldown of Power Siphon (mastered).
+powerSiphonCooldownMastered = 30
+#Power Siphon drain factor relative to Absorption.
+powerSiphonFactor = 0.25
+#Ratio of Aura drained by Power Siphon.
+powerSiphonAuraRatio = 0.5
+#Ratio of Magicules drained by Power Siphon.
+powerSiphonMagiculeRatio = 0.5
+#Ratio of drained energy returned to the user.
+powerSiphonReturnRatio = 0.25
+#Duration of Slow Heal applied by Power Siphon.
+powerSiphonSlowHealDuration = 200
+#Level of Slow Heal applied by Power Siphon.
+powerSiphonSlowHealLevel = 1
+#Magicule cost of Festival.
+costFestival = 150000.0
+#Radius of Festival's AoE.
+festivalRadius = 60.0
+#MP % required to resist Festival (unmastered).
+festivalResistNormal = 0.6
+#MP % required to resist Festival (mastered).
+festivalResistMastered = 0.8
+#Duration of Festival's applied effects.
+festivalDuration = 200
+#Fragility level applied by Festival.
+festivalFragilityLevel = 1
+#Paralysis level applied by Festival.
+festivalParalysisLevel = 1
+#Chill level applied by Festival.
+festivalChillLevel = 1
+#Slow Heal level applied by Festival.
+festivalSlowHealLevel = 1
+#Magicule cost of Dragon Festival.
+costDragonFestival = 0.0
+#Radius of Dragon Festival's AoE.
+dragonFestivalRadius = 20.0
+#Maximum Resistance level the user can gain.
+dragonFestivalMaxResistance = 5
+#Unluck level applied (unmastered).
+dragonFestivalUnluckNormal = 1
+#Unluck level applied (mastered).
+dragonFestivalUnluckMastered = 2
+#Duration of Dragon Festival effects.
+dragonFestivalDuration = 200
+#Cooldown of Dragon Festival (unmastered).
+dragonFestivalCooldown = 10
+#Cooldown of Dragon Festival (mastered).
+dragonFestivalCooldownMastered = 10
+#Magicule cost of Inferior.
+costInferior = 15000.0
+#Duration of Inferior (unmastered).
+inferiorDuration = 1200
+#Duration of Inferior (mastered).
+inferiorDurationMastered = 2000
+#Damage cap while Inferior is active (unmastered).
+inferiorDamageCap = 1000.0
+#Damage cap while Inferior is active (mastered).
+inferiorDamageCapMastered = 1000.0
+#Flat Attack Damage bonus while Inferior is active (unmastered).
+inferiorAttackBonus = 8.0
+#Flat Attack Damage bonus while Inferior is active (mastered).
+inferiorAttackBonusMastered = 12.0
+#Flat Armor bonus while Inferior is active (unmastered).
+inferiorArmorBonus = 8.0
+#Flat Armor bonus while Inferior is active (mastered).
+inferiorArmorBonusMastered = 12.0
+#Cooldown of Inferior (unmastered).
+inferiorCooldown = 240
+#Cooldown of Inferior (mastered).
+inferiorCooldownMastered = 240
+#Magicule cost of Crushing Jealousy.
+costCrushingJealousy = 150.0
+#Duration of Envied effect applied by Crushing Jealousy.
+enviedDuration = 200
+#Maximum Magicule drained when Envied triggers.
+enviedDrainMax = 500.0
+#Duration of Stolen Luck effect.
+stolenLuckDuration = 200
+#Level of Stolen Luck effect.
+stolenLuckLevel = 1
+#Chance for Serpent's Jealousy to trigger on hit.
+serpentSiphonChance = 0.15
+#Minimum Magicule drained by Serpent's Jealousy.
+serpentSiphonMin = 50.0
+#Maximum Magicule drained by Serpent's Jealousy.
+serpentSiphonMax = 150.0
+#Magicules required to evolve Envy into Leviathan.
+leviathanMP = 1500000.0
+#Whether Leviathan evolution is allowed.
+enableUltimateEvolution = true
+#Leviathan evolution: required Raid Wins
+leviathanHeroCount = 5

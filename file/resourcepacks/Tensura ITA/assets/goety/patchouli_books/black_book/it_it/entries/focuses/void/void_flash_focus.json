@@ -1,0 +1,23 @@
+{
+  "name": "Void Flash Focus",
+  "icon": "goety:void_flash_focus",
+  "category": "goety:focuses/void",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Invece di evocare di continuo diversi proiettili, questo incantesimo scaglia un'enorme sfera di energia del vuoto che esplode in fiamme magiche, sparando diverse sfere a ricerca contro i nemici vicini."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/void_flash_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() evocherai più proiettili."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_flash_focus": 1
+  }
+}

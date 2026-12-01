@@ -1,0 +1,32 @@
+#Cast time in seconds.
+castTime = 8
+#Magicule Cost to cast.
+magiculeCost = 350000.0
+#Spiritron Cost to cast.
+spiritronCost = 110
+#The holy damage of the spell per damage tick.
+holyDamage = 350.0
+#Multi-Stage Disintegration (needs the caster to belong to a faith): cast time in seconds.
+multiStageCastTime = 12
+#Multi-Stage Disintegration: magicule cost.
+multiStageMagiculeCost = 600000.0
+#Multi-Stage Disintegration: spiritron cost.
+multiStageSpiritronCost = 140
+#Multi-Stage Disintegration: damage multiplier during the opening bind (stage one).
+multiStageBindMultiplier = 0.3
+#Multi-Stage Disintegration: damage multiplier during the second judgment (stage three).
+multiStageSecondJudgmentMultiplier = 1.75
+#Multi-Stage Disintegration: holy damage of the final burst dealt to everything still inside.
+multiStageFinalBurstDamage = 2500.0
+#Trinity Disintegration (needs several casters channelling it together): cast time in seconds.
+trinityCastTime = 10
+#Trinity Disintegration: casters that must be channelling it, fully charged, at the same time.
+trinityRequiredCasters = 3
+#Trinity Disintegration: how far apart the casters may stand, in blocks.
+trinityRange = 16.0
+#Trinity Disintegration: magicule cost paid by each caster.
+trinityMagiculeCost = 300000.0
+#Trinity Disintegration: spiritron cost paid by each caster.
+trinitySpiritronCost = 80
+#Trinity Disintegration: damage multiplier over the base spell.
+trinityDamageMultiplier = 3.0

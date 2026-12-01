@@ -1,0 +1,210 @@
+#Magicules needed to acquire Deliverer.
+magiculeAcquirement = 50000.0
+#Only Deliverer owners can take in Coreflame items.
+coreflameItemsNeedDeliverer = true
+#Lowest EP of an enemy that can win a Coreflame item when killed inside Ruinous Irontomb. Bosses always qualify.
+flameChaseEP = 200000.0
+#Minutes before another Coreflame item can be won by a kill.
+flameChaseCooldownMinutes = 30
+#Damage multiplier for Phaethon and Prometheus.
+evolvedDamageMultiplier = 1.25
+#Beginning of the End cooldown in seconds for Phaethon and Prometheus.
+evolvedBeginningCooldownSeconds = 30
+#How many seconds each piece of Burning Road lasts.
+roadSeconds = 10
+#Ticks spent on your own road for each Coreflame.
+roadCoreflameTicks = 100
+#How fast Ruinous Irontomb follows Phaethon and Prometheus, in blocks per tick.
+domeFollowSpeed = 0.2
+#Magicules for Sun Chariot.
+chariotCost = 3000.0
+#Sun Chariot charges.
+chariotCharges = 3
+#Seconds to regain one Sun Chariot charge.
+chariotRechargeSeconds = 12
+#How many ticks a Sun Chariot charge lasts.
+chariotTicks = 8
+#Sun Chariot speed in blocks per tick.
+chariotSpeed = 1.8
+#Sun Chariot damage, share of attack, unmastered.
+chariotMin = 1.0
+#Sun Chariot damage, share of attack, fully mastered.
+chariotMax = 2.2
+#Most minutes Prometheus's Everlasting Khaslana can last.
+everlastingMinutes = 5
+#Share of max health regrown after Prometheus's second killing blow.
+regrowHeal = 0.5
+#Seconds that regrowth takes.
+regrowSeconds = 5
+#Magicules for Gift of Fire.
+giftCost = 5000.0
+#Coreflame spent by Gift of Fire.
+giftCoreflame = 2
+#Gift of Fire cooldown in seconds.
+giftCooldownSeconds = 30
+#Seconds Gift of Fire's buffs last on allies.
+giftSeconds = 20
+#Authorities that can be loaded into one form.
+authoritySlots = 3
+#Magicules for an Authority.
+authorityCost = 5000.0
+#Authority cooldown in seconds.
+authorityCooldownSeconds = 20
+#Authority strike damage, share of attack, unmastered.
+authorityHitMin = 1.0
+#Authority strike damage, share of attack, fully mastered.
+authorityHitMax = 2.2
+#Seconds of Earth's Bedrock.
+authorityBedrockSeconds = 6
+#Share of damage taken during Bedrock.
+authorityBedrockTaken = 0.5
+#Seconds Sea floods the dome.
+authorityFloodSeconds = 8
+#Seconds Romance turns mobs on each other.
+authorityCharmSeconds = 5
+#Seconds of Trickery's Presence Concealment.
+authorityVanishSeconds = 5
+#Blocks Passage can blink.
+authorityBlink = 16.0
+#Seconds of Strife's attack bonus.
+authorityWarSeconds = 8
+#Strife's attack bonus, share of base attack.
+authorityWarAttack = 0.5
+#Coreflame needed to transform.
+coreflameNeeded = 12
+#Coreflame that can be held beyond the amount needed; it carries past the transformation.
+coreflameOverflow = 3
+#Minimum ticks between Coreflame gains from being hit.
+coreflameHitGapTicks = 30
+#Seconds the crit damage bonus lasts after another player buffs you.
+allyCritSeconds = 15
+#Crit damage added by an ally's buff, unmastered.
+allyCritMin = 0.15
+#Crit damage added by an ally's buff, fully mastered.
+allyCritMax = 0.33
+#Attack bonus per Coreflame while holding Dawn Maker, as a share of base attack.
+dawnMakerPerCoreflame = 0.015
+#Magicules for Let There Be Light.
+lightCost = 2000.0
+#Let There Be Light cooldown in seconds.
+lightCooldownSeconds = 8
+#Let There Be Light main target damage, share of attack, unmastered.
+lightMainMin = 1.5
+#Let There Be Light main target damage, share of attack, fully mastered.
+lightMainMax = 3.3
+#Let There Be Light nearby damage, share of attack, unmastered.
+lightNearMin = 0.6
+#Let There Be Light nearby damage, share of attack, fully mastered.
+lightNearMax = 1.32
+#Coreflame gained from Let There Be Light.
+lightCoreflame = 2
+#Reach of the cleaves in blocks.
+cleaveRange = 6.0
+#Radius around the main target hit by the cleaves.
+cleaveSplash = 3.5
+#Magicules for Beginning of the End.
+beginningCost = 4000.0
+#Beginning of the End cooldown in seconds.
+beginningCooldownSeconds = 60
+#Cooldown in seconds if Beginning of the End hits nothing.
+beginningMissCooldownSeconds = 5
+#Beginning of the End damage, share of attack.
+beginningDamage = 2.0
+#Beginning of the End strike radius.
+beginningRadius = 5.0
+#Dash speed of Beginning of the End.
+beginningDash = 1.8
+#Non-boss mobs at or below this EP die instantly to Beginning of the End. Players are never affected.
+beginningExecuteEP = 20000.0
+#Scourge added to the next transformation after Beginning of the End lands.
+beginningScourge = 2
+#Beats the Khaslana form lasts.
+formBeats = 8
+#Seconds per beat.
+beatSeconds = 5
+#Scourge gained on transforming.
+formScourge = 4
+#Most Scourge that can be held.
+scourgeMax = 8
+#Attack bonus in form, share of base attack, unmastered.
+formAttackMin = 0.4
+#Attack bonus in form, share of base attack, fully mastered.
+formAttackMax = 0.88
+#Max health bonus in form, share of base health, unmastered.
+formHealthMin = 1.35
+#Max health bonus in form, share of base health, fully mastered.
+formHealthMax = 2.97
+#Share of max health healed by using a form mode, at most once per beat.
+formHeal = 0.2
+#Share of max health restored by surviving a killing blow.
+surviveHeal = 0.25
+#Wind's Protection level given to allies when the form ends; 0 is level I.
+endSpeedLevel = 1
+#Seconds of that Wind's Protection.
+endSpeedSeconds = 5
+#Radius of Ruinous Irontomb.
+domeRadius = 24.0
+#Keep mobs inside the dome.
+domeHoldsMobs = true
+#Push allies out of the dome and keep them out.
+domeEjectsAllies = true
+#Magicules for Creation: Bloodthorn Ferry.
+ferryCost = 1000.0
+#Bloodthorn Ferry cooldown in seconds.
+ferryCooldownSeconds = 2
+#Bloodthorn Ferry main target damage, share of attack, unmastered.
+ferryMainMin = 1.25
+#Bloodthorn Ferry main target damage, share of attack, fully mastered.
+ferryMainMax = 2.75
+#Bloodthorn Ferry nearby damage, share of attack, unmastered.
+ferryNearMin = 0.375
+#Bloodthorn Ferry nearby damage, share of attack, fully mastered.
+ferryNearMax = 0.825
+#Scourge gained from Bloodthorn Ferry.
+ferryScourge = 2
+#Magicules for Calamity: Soulscorch Edict.
+edictCost = 2000.0
+#Soulscorch Edict cooldown in seconds.
+edictCooldownSeconds = 12
+#Seconds until the Soulscorch counter fires.
+edictSeconds = 5
+#Share of damage taken while in Soulscorch.
+edictDamageTaken = 0.25
+#Most Scourge gained from one Soulscorch Edict.
+edictMaxScourge = 4
+#Most Soulscorch stacks.
+edictMaxStacks = 20
+#Counter bonus per Soulscorch stack, share of its base damage.
+edictStackBonus = 0.2
+#Counter blast damage, share of attack, unmastered.
+edictBlastMin = 0.2
+#Counter blast damage, share of attack, fully mastered.
+edictBlastMax = 0.44
+#Counter follow-up hit damage, share of attack, unmastered.
+edictHitMin = 0.15
+#Counter follow-up hit damage, share of attack, fully mastered.
+edictHitMax = 0.33
+#Number of counter follow-up hits.
+edictHits = 4
+#Magicules for Foundation: Stardeath Verdict.
+verdictCost = 3000.0
+#Stardeath Verdict cooldown in seconds.
+verdictCooldownSeconds = 6
+#Most Scourge spent by one Stardeath Verdict.
+verdictMaxScourge = 4
+#Hits fired per Scourge spent.
+verdictHitsPerScourge = 4
+#Stardeath Verdict hit damage, share of attack, unmastered.
+verdictHitMin = 0.225
+#Stardeath Verdict hit damage, share of attack, fully mastered.
+verdictHitMax = 0.495
+#Total damage of the blast at full Scourge, split across enemies, share of attack, unmastered.
+verdictBlastMin = 2.25
+#Total damage of the blast at full Scourge, split across enemies, share of attack, fully mastered.
+verdictBlastMax = 4.95
+#Total damage of the final hit, split across enemies, share of attack, unmastered.
+finalMin = 4.8
+#Total damage of the final hit, split across enemies, share of attack, fully mastered.
+finalMax = 10.56
+#Final hit damage lost per beat remaining after a killing blow, as a share.
+finalPerBeatLost = 0.125

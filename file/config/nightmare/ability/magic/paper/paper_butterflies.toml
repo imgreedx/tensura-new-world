@@ -1,0 +1,18 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 6
+#Number of butterflies released.
+count = 8
+#Damage of each butterfly.
+damage = 20.25
+#Ticks of Blindness applied on hit. 0 disables it.
+blindnessTicks = 40
+#Range in blocks within which butterflies look for enemies.
+range = 20.0
+#Flight speed in blocks per tick.
+speed = 0.55
+#Ticks a butterfly lives before it unfolds and falls apart.
+lifetimeTicks = 100

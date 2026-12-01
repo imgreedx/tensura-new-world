@@ -1,0 +1,23 @@
+{
+  "name": "Wind Staff",
+  "icon": "goety:wind_staff",
+  "category": "goety:crafts/staff",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito racconti su un santuario, sul suo dominio dei venti e sui suoi esperimenti, e su come riuscissero a controllarli fino a un certo punto grazie ai loro bastoni. Dopo varie ricerche ed esperimenti hai trovato il modo di replicare quegli antichi bastoni."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wind_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Wind Staff, ovviamente, potenzia gli incantesimi del Vento, garantendoti un controllo maggiore sui venti stessi."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wind_staff": 1
+  }
+}

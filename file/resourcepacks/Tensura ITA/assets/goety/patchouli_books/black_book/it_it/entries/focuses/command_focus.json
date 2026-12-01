@@ -1,0 +1,23 @@
+{
+  "name": "Command Focus",
+  "icon": "goety:command_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Command Focus permette a chi lo usa di ordinare a un servo di spostarsi in un punto preciso. Se lo usi su una creatura, il servo la raggiungerà; se però quella creatura è una cavalcatura, la maggior parte dei servi potrà montarci sopra."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/command_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per usare il Command Focus devi prima inserirlo in una bacchetta o in un bastone. Poi fai clic sinistro su un servo con la bacchetta o il bastone per iniziare a dargli ordini. Fai shift + clic destro a vuoto per scollegare il servo dal focus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il servo può muoversi anche se è in modalità Standing By. Per far smontare un servo dalla sua cavalcatura, fai shift + clic destro sulla cavalcatura stessa."
+    }
+  ]
+}

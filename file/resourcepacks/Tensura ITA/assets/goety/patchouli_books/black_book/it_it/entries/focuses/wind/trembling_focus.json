@@ -1,0 +1,22 @@
+{
+  "name": "Trembling Focus",
+  "icon": "goety:trembling_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo sprigiona una folata circolare intorno a chi lo lancia, che respinge a una certa distanza le creature non alleate e le rallenta per un breve istante."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/trembling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() l'area d'effetto aumenta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:trembling_focus": 1
+  }
+}

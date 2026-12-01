@@ -1,0 +1,68 @@
+#The Cost for the Ultimate Skill: Balin.
+mpAcquirement = 2500000.0
+#Whether Balin can be obtained naturally
+enableUltimateEvolution = true
+#Souls required to evolve Coffin of Darkness into Balin.
+evolutionSouls = 25000
+#The Cooldown of Assault Mode's revival in seconds.
+assaultCooldown = 1200
+#The duration of Assault Mode in seconds.
+assaultDuration = 400
+#The flame and darkness damage bonus of Hellblaze Manipulation. 0.25 = 25%
+hellblazeBonus = 0.25
+#The Cost of Full Counter.
+fullCounterCost = 50000.0
+#The radius of Full Counter in blocks.
+fullCounterRadius = 3.0
+#The damage multiplier of Full Counter.
+reflectMultiplier = 4.0
+#The damage multiplier of Full Counter when mastered.
+reflectMultiplierMastered = 8.0
+#The Cooldown of Full Counter and Counter Vanish in seconds.
+fullCounterCooldown = 5
+#Ticks a reflected projectile homes for.
+reflectTrackingTicks = 200
+#The dark damage bonus of Dark Prominence. 0.2 = 20%
+prominenceBonus = 0.2
+#The dark damage bonus of Dark Prominence when mastered.
+prominenceBonusMastered = 0.4
+#The Cost of Divine Slayer.
+slayerCost = 10000.0
+#The Cooldown of Divine Slayer in seconds.
+slayerCooldown = 60
+#The range of Divine Slayer in blocks.
+slayerRange = 15.0
+#The bonus hits of Divine Slayer.
+slayerBonusHits = 5
+#The bonus hits of Divine Slayer when mastered.
+slayerBonusHitsMastered = 10
+#The Cost of Physical Clone.
+cloneCost = 25000.0
+#The Cooldown of Physical Clone in seconds.
+cloneCooldown = 30
+#Percent of the user's EP given to the Physical Clone.
+cloneEpRatio = 0.1
+#The Cost of Revenge Counter.
+revengeCost = 20000.0
+#The Cooldown of Revenge Counter in seconds.
+revengeCooldown = 10
+#The damage multiplier of Revenge Counter.
+revengeMultiplier = 1.0
+#The min burst radius of Revenge Counter in blocks.
+revengeMinRadius = 3.0
+#The max burst radius of Revenge Counter in blocks.
+revengeMaxRadius = 32.0
+#The Cost of Trillion Dark.
+trillionCost = 100000.0
+#The Cooldown of Trillion Dark in seconds.
+trillionCooldown = 45
+#The range of Trillion Dark in blocks.
+trillionRange = 30.0
+#The spheres of a fully charged Trillion Dark.
+trillionOrbs = 40
+#The spheres of a fully charged Trillion Dark when mastered.
+trillionOrbsMastered = 60
+#The damage of each sphere as a ratio of the user's weapon damage.
+trillionDamageRatio = 0.4
+#The radius in blocks of each sphere's burst.
+trillionSplashRadius = 2.0

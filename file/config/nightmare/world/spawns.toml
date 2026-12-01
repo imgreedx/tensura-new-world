@@ -1,0 +1,44 @@
+#Whether Ogres spawn naturally in mountain, forest and swamp biomes. Needs a server restart.
+ogreSpawns = true
+#Ogre spawn weight among hostile mobs (zombies are 100). Needs a server restart.
+ogreWeight = 6
+#Smallest Ogre group. Needs a server restart.
+ogreMinGroup = 1
+#Largest Ogre group. Needs a server restart.
+ogreMaxGroup = 3
+#Whether wild dragons spawn naturally. Dragon nests are not affected. Needs a server restart.
+wildDragonSpawns = true
+#Wild dragon spawn weight among creatures. Needs a server restart.
+wildDragonWeight = 1
+#Smallest wild dragon group. Needs a server restart.
+wildDragonMinGroup = 1
+#Largest wild dragon group. Needs a server restart.
+wildDragonMaxGroup = 1
+#Only 1 in this many natural wild dragon spawn attempts goes through.
+wildDragonRarity = 8
+#Whether Harpies spawn naturally in mountain and windswept biomes. Needs a server restart.
+harpySpawns = true
+#Harpy spawn weight among hostile mobs (zombies are 100). Needs a server restart.
+harpyWeight = 5
+#Whether Giants spawn naturally in mountain biomes. Needs a server restart.
+giantSpawns = true
+#Giant spawn weight among hostile mobs (zombies are 100). Needs a server restart.
+giantWeight = 2
+#Whether Lesser Mystic Foxes spawn naturally in forest, taiga and cherry grove biomes. Needs a server restart.
+mysticFoxSpawns = true
+#Lesser Mystic Fox spawn weight among hostile mobs (zombies are 100). Needs a server restart.
+mysticFoxWeight = 4
+#Whether the Angel line (Lesser Angel, Greater Angel, Arch Angel) spawns on high peaks during the day. Needs a server restart.
+angelSpawns = true
+#Whether the Fallen line spawns on high peaks at night. Needs a server restart.
+fallenSpawns = true
+#Whether the Phantom line (Phantom, Soldier, General) spawns on high peaks at dusk and dawn. Needs a server restart.
+phantomSpawns = true
+#Spawn weight of the first tier of each angel line among hostile mobs (zombies are 100). Needs a server restart.
+angelLesserWeight = 12
+#Spawn weight of the second tier of each angel line. Needs a server restart.
+angelGreaterWeight = 3
+#Spawn weight of the third tier of each angel line. Needs a server restart.
+angelArchWeight = 1
+#Lowest block height angels can spawn at.
+angelMinHeight = 90

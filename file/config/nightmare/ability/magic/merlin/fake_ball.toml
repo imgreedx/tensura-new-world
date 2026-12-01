@@ -1,0 +1,18 @@
+#Fake Ball: magicule cost.
+fakeMagiculeCost = 18000.0
+#Fake Ball: ball speed in blocks per tick.
+fakeSpeed = 1.8
+#Fake Ball: range in blocks before the ball fades.
+fakeRange = 56.0
+#Fake Ball: damage of the true element.
+fakeDamage = 250.0
+#Fake Ball: share of the damage dealt as the true element (the rest is pure magic).
+fakeElementShare = 0.7
+#Fake Ball: radius in blocks the ball engulfs on impact.
+fakeRadius = 2.5
+#Fake Ball: ticks the true element's status effect lasts.
+fakeEffectTicks = 80
+#Fake Ball: whether the caster sees a faint tint of the true element.
+fakeCasterSeesTruth = true
+#Fake Ball: cooldown in seconds.
+fakeCooldown = 8

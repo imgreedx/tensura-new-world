@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 5
+#The reach of each swipe in blocks.
+reach = 4.0
+#The width of each swipe in degrees.
+arcDegrees = 110.0
+#Ticks between the first and the second swipe.
+swipeGapTicks = 5
+#The damage of each swipe.
+damage = 50.63
+#The damage of each swipe when mastered.
+masteredDamage = 67.5
+#Seconds Scale Venom lasts.
+venomSeconds = 15
+#Scale Venom damage per second.
+venomDamagePerSecond = 6.75
+#The radius in blocks Scale Venom jumps to when its carrier dies.
+jumpRadius = 5.0
+#The push of each swipe.
+knockback = 0.3

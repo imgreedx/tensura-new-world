@@ -1,0 +1,18 @@
+{
+  "name": "Rituali sepolti",
+  "icon": "minecraft:suspicious_sand",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il deserto è pieno di segreti sepolti, ma questi luoghi sembrano essere stati un tempo teatro di un rituale. Ma di quale?"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/buried_ritual.png"
+      ],
+      "border": true
+    }
+  ]
+}

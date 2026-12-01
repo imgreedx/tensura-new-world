@@ -1,0 +1,28 @@
+{
+ "mortal_cultivation:alchemist_fire": {
+  "activation": "Hold",
+  "summary": "Tieni premuto per mantenere il cono nativo di Alchemist Fire, con i suoi danni alle radici spirituali e gli effetti di fusione. Se rilasci, finisci gli MP o raggiungi il limite di canalizzazione, il soffio si interrompe.",
+  "text": "Tieni premuto per mantenere il cono nativo di Alchemist Fire, con i suoi danni alle radici spirituali e gli effetti di fusione. Se rilasci, finisci gli MP o raggiungi il limite di canalizzazione, il soffio si interrompe.\n\nPer i giocatori, i canali condividono con quelli elementali ordinari un limite predefinito di tre secondi e dieci secondi di recupero. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non annullano questo budget. Le impostazioni del server di Core possono cambiare questi valori.",
+  "facts": [
+   [
+    "Riserva per la canalizzazione",
+    "3 secondi di base; 10 secondi di recupero condiviso"
+   ]
+  ],
+  "verified": "code",
+  "evidence": "Bytecode degli addon installati e mixin del rebalance attuali, 2026-10-24"
+ },
+ "mortal_cultivation:myriad_swords_return": {
+  "activation": "Hold",
+  "summary": "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio che miri. Danni, portata e ritardo di aggancio restano quelli nativi. Se rilasci, finisci gli MP o raggiungi il limite di canalizzazione, l'aiuto delle spade sparisce. Chiamate ripetute nello stesso tick del server non moltiplicano i colpi.",
+  "text": "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio che miri. Danni, portata e ritardo di aggancio restano quelli nativi. Se rilasci, finisci gli MP o raggiungi il limite di canalizzazione, l'aiuto delle spade sparisce. Chiamate ripetute nello stesso tick del server non moltiplicano i colpi.\n\nPer i giocatori, i canali condividono con quelli elementali ordinari un limite predefinito di tre secondi e dieci secondi di recupero. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non annullano questo budget. Le impostazioni del server di Core possono cambiare questi valori.",
+  "facts": [
+   [
+    "Riserva per la canalizzazione",
+    "3 secondi di base; 10 secondi di recupero condiviso"
+   ]
+  ],
+  "verified": "code",
+  "evidence": "Bytecode degli addon installati e mixin del rebalance attuali, 2026-10-24"
+ }
+}

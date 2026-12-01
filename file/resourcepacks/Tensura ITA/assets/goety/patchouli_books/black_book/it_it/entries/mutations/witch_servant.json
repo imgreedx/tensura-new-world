@@ -1,0 +1,24 @@
+{
+  "name": "Servo strega",
+  "icon": "goety:witch_hat",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Trasformare i Villici in Streghe è una scienza ben nota, ma ti sei chiesto come creare una Strega al tuo servizio. Per fortuna bastano un po' di Energia delle anime, parecchi Smeraldi e un Mystic Core per ottenere una Strega fedele."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_witch"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:witch_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche commerciare con il tuo Servo strega dandogli uno Smeraldo, senza bisogno di indossare l'abbigliamento adatto. Puoi commerciare anche con altri Servi strega, purché tu sia alleato del loro padrone (se ne hanno uno) e indossi l'abbigliamento adatto."
+    }
+  ]
+}

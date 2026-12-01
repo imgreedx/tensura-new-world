@@ -1,0 +1,12 @@
+#Magicules spent to turn Dragon Force on.
+activationCost = 30000.0
+#Magicules drained per second while Dragon Force is on.
+magiculePerSecond = 250.0
+#Damage multiplier on White Dragon Slayer spells while Dragon Force is on.
+damageMultiplier = 1.4
+#Slowness level Holy Marks apply while Dragon Force is on, starting at 0. Bosses get one level less.
+markSlownessAmplifier = 1
+#Share of a marked target's current magicules drained to the marker each second while Dragon Force is on.
+markDrainShare = 0.02
+#Seconds of use between two mastery points.
+masteryIntervalSeconds = 30

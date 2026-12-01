@@ -1,0 +1,20 @@
+{
+  "name": "Patrol Plan",
+  "icon": "goety:patrol_plan",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questa pergamena può memorizzare più posizioni che i tuoi servi pattuglieranno. Registra le posizioni e clicca col tasto destro sul servo con la pergamena perché inizi a pattugliare. Per fermarli, cambia la loro modalità di movimento o clicca col destro su di loro da accovacciato con il piano."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:patrol_plan"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:command_horn",
+      "text": "Usando un $(l:crafts/command_horn)Command Horn$() in modalità Nessuna con un Patrol Plan pieno nella mano secondaria, tutti i servi selezionati pattuglieranno le posizioni indicate. Suonandolo cliccando col tasto destro da accovacciato, i servi selezionati smetteranno di pattugliare."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Rampaging Axe",
+  "icon": "goety:rampaging_axe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un'ascia assetata tanto di sangue quanto di legna. Quando uccidi una creatura o abbatti del legno, diventi un po' più forte e le tue mani si muovono più rapide per 10 secondi. Uccisioni o tagli continui amplificano l'effetto. Se lo amplifichi per 5 volte, il risultato è stato descritto come 'esplosivo'."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:rampaging_axe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'ascia si ripara sull'incudine con un $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:rampaging_axe": 1
+  }
+}

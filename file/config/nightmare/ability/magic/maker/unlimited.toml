@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost to cast.
+magiculeCost = 120000.0
+#Cooldown in seconds.
+cooldown = 180
+#The damage of each conjured weapon.
+damage = 70.0
+#Ticks the barrage lasts.
+durationTicks = 100
+#Ticks between two conjured weapons.
+shotIntervalTicks = 4
+#The range in blocks within which the barrage picks its targets.
+range = 24.0
+#Every this many weapons, a heavy hammer falls instead.
+heavyEvery = 6
+#Damage multiplier of the heavy hammers.
+heavyMultiplier = 2.5

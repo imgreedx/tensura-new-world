@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "E": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "G": {
+      "item": "tensura:low_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:shadow_stone"
+  }
+}

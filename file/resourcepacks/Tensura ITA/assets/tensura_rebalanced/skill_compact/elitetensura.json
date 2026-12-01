@@ -1,0 +1,445 @@
+{
+ "elitetensura:brain": {
+  "overview": [
+   "Su un mob a cui l'ha data un operatore, funziona col tick delle abilità di 5 secondi: attiva ogni abilità e magia attivabile che il mob conosce, preme ognuna delle altre abilità quando il mob ha un bersaglio vivo o è sotto metà salute, e lancia la magia appresa dopo il preavviso di un cerchio magico.",
+   "Soglia di salute bassa: {cfg:elite_ability.Brain.lowHealthFraction}."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "elitetensura:ancient_soul": {
+  "overview": [
+   "Quando è attiva, concede a chi la possiede e agli alleati vicini Forza III, Rigenerazione III e Resistenza I, mentre Soul Sight evidenzia le creature intorno in base all'allineamento: rosso per i nemici, verde per gli alleati, ciano per i neutrali."
+  ],
+  "mastery": [
+   "Non cambia gli effetti; il controllo di padronanza blocca solo l'assegnazione di altri punti pratica."
+  ],
+  "modes": {}
+ },
+ "elitetensura:basiliskskin_ultimate": {
+  "overview": [
+   "Attivala per aggiungere armatura naturale e robustezza dell'armatura."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "elitetensura:beelzebuth": {
+  "overview": [
+   "Divora i nemici, conserva oggetti e trasforma ciò che assorbi in potere. Condividi le abilità idonee con i sottoposti tramite Food Chain."
+  ],
+  "mastery": [],
+  "modes": {
+   "predation": {
+    "text": [
+     "Tieni premuto per divorare bersagli e blocchi o fluidi selezionati davanti a te, infliggendo {cfg:elite_ability.BeelzebuthSkill.predationDamage} danni base della nebbia. Accovacciati e premi per cambiare cosa consuma la nebbia."
+    ],
+    "mastery": [
+     "La portata massima aumenta di {calc:compact.delta:elite_ability.BeelzebuthSkill.predationRange~elite_ability.BeelzebuthSkill.predationRangeMastered} blocchi, arrivando a {cfg:elite_ability.BeelzebuthSkill.predationRangeMastered}."
+    ]
+   },
+   "stomach": {
+    "text": [
+     "Apri l'inventario tascabile Stomach, con {cfg:elite_ability.BeelzebuthSkill.stomachSlots} slot per gli oggetti."
+    ],
+    "mastery": []
+   },
+   "isolate": {
+    "text": [
+     "Metti da parte la pila che hai in mano per convertirla, o usa la mano vuota per assorbire i tuoi effetti dannosi. Accovacciati e premi per trasformare il materiale in Magicule."
+    ],
+    "mastery": [
+     "La ricarica della conversione cala di {calc:compact.reduction:elite_ability.BeelzebuthSkill.isolateConvertCooldown~elite_ability.BeelzebuthSkill.isolateConvertCooldownMastered} secondi, fino a {cfg:elite_ability.BeelzebuthSkill.isolateConvertCooldownMastered}."
+    ]
+   },
+   "food chain provide": {
+    "text": [
+     "Mira a un tuo sottoposto per scegliere un'abilità idonea da concedergli."
+    ],
+    "mastery": [
+     "La ricarica di Provide scende di {calc:compact.reduction:elite_ability.BeelzebuthSkill.provideCooldown~elite_ability.BeelzebuthSkill.provideCooldownMastered} secondi, a {cfg:elite_ability.BeelzebuthSkill.provideCooldownMastered}."
+    ]
+   },
+   "food chain receive": {
+    "text": [
+     "Mira a un tuo sottoposto per scegliere un'abilità idonea da ricevere da lui."
+    ],
+    "mastery": []
+   },
+   "soul consume": {
+    "text": [
+     "Tieni premuto per attaccare ogni secondo fino a {cfg:elite_ability.BeelzebuthSkill.stealMaxTargets} anime idonee vicine. I bersagli devono essere abbastanza deboli, feriti o spaventati; equipaggiare questa modalità aggiunge anche Soul Drain livello {cfg:elite_ability.BeelzebuthSkill.drainLevel} ai tuoi colpi per {cfg:elite_ability.BeelzebuthSkill.drainDuration|sec}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:crocodile_skin": {
+  "overview": [
+   "Trasforma la tua pelle in scaglie di coccodrillo che diventano più dure man mano che guadagni EP (con un limite)."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "elitetensura:gaia": {
+  "overview": [
+   "Solleva e rimodella la terra, immobilizza i nemici e gestisci i Magicule del tuo territorio. I bonus territoriali rafforzano diversi effetti."
+  ],
+  "mastery": [
+   "Queste modalità non hanno una potenza separata con padronanza."
+  ],
+  "modes": {
+   "tectonic spikes": {
+    "text": [
+     "Fai spuntare davanti a te spuntoni di pietra temporanei che danneggiano e lanciano in aria i nemici. Ogni spuntone parte da {cfg:elite_ability.GaiaSkill.spikesDamage} danni base, prima dei bonus territoriali."
+    ],
+    "mastery": []
+   },
+   "stone grasp": {
+    "text": [
+     "Imprigiona il bersaglio nella pietra, rallentandolo e infliggendogli danni. La costrizione base dura {cfg:elite_ability.GaiaSkill.graspRootSeconds} secondi prima dei bonus territoriali."
+    ],
+    "mastery": []
+   },
+   "sculpt": {
+    "text": [
+     "Rimodella un piccolo tratto di terreno naturale nel territorio che controlli. Premi per sollevarlo; accovacciati e premi per rimuoverlo."
+    ],
+    "mastery": []
+   },
+   "vein bloom": {
+    "text": [
+     "Crea vene di minerale nella pietra adatta del chunk in cui ti trovi, nei limiti di risorse del chunk."
+    ],
+    "mastery": []
+   },
+   "geomancy": {
+    "text": [
+     "Premi per investire Magicule nel terreno e coltivare la terra che hai rivendicato. Accovacciati e premi per assorbire in te le Magicule del chunk."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:gravity_well": {
+  "overview": [
+   "Canta e rilascia un pozzo gravitazionale nel punto che miri entro {cfg:elite_magic.GravityWell.castRange} blocchi. Attira verso il centro le creature entro {cfg:elite_magic.GravityWell.radius} blocchi e infligge ogni secondo danni magici pari al {cfg:elite_magic.GravityWell.crushPercent|pct} degli HP massimi di ciascuna vittima. Se positivo, a ogni colpo si applica il limite di danni configurato di {cfg:elite_magic.GravityWell.crushDamageCap}. Dura {cfg:elite_magic.GravityWell.durationTicks|sec}; costa {cfg:elite_magic.GravityWell.magiculeCost} MP."
+  ],
+  "mastery": [
+   "La recitazione base diventa {cfg:elite_magic.GravityWell.castTimeMastered|sec} e la ricarica {cfg:elite_magic.GravityWell.cooldownMastered|duration}. Tenendo premuto per tutta la recitazione originale, più lunga, ottieni un pozzo caricato: raggio di {cfg:elite_magic.GravityWell.radiusCharged} blocchi, danni pari al {cfg:elite_magic.GravityWell.crushPercentCharged|pct} degli HP massimi al secondo con lo stesso limite, e durata di {cfg:elite_magic.GravityWell.durationTicksCharged|sec}. Costa {cfg:elite_magic.GravityWell.magiculeCostCharged} MP."
+  ],
+  "modes": {}
+ },
+ "elitetensura:hecate": {
+  "overview": [
+   "Attivala per annullamento del canto, accelerazione del pensiero, +1 ad apprendimento e padronanza e danni bonus con tutti gli incantesimi.",
+   "Bonus ai danni degli incantesimi: {cfg:elite_ability.Hecate.spellDamageBonus}."
+  ],
+  "mastery": [
+   "Il bonus ai danni degli incantesimi cambia di {calc:compact.delta:cfg:elite_ability.Hecate.spellDamageBonus~cfg:elite_ability.Hecate.spellDamageBonusMastered|plus}: {cfg:elite_ability.Hecate.spellDamageBonus} → {cfg:elite_ability.Hecate.spellDamageBonusMastered}."
+  ],
+  "modes": {}
+ },
+ "elitetensura:hephaestus": {
+  "overview": [
+   "Ripara e migliora l'equipaggiamento, scegli le incisioni, evoca armi temporanee e trasforma i tuoi progressi di forgiatura in potenza di combattimento."
+  ],
+  "mastery": [
+   "La padronanza dell'abilità non cambia queste modalità; i progressi di forgiatura migliorano la qualità dell'equipaggiamento e i danni di Hammer."
+  ],
+  "modes": {
+   "reforge": {
+    "text": [
+     "Ripara completamente l'oggetto che tieni in mano. L'equipaggiamento forgiato ottiene anche una nuova estrazione di qualità."
+    ],
+    "mastery": []
+   },
+   "engrave": {
+    "text": [
+     "Apri le incisioni disponibili per l'equipaggiamento che tieni in mano e applicane una idonea."
+    ],
+    "mastery": []
+   },
+   "conjure arms": {
+    "text": [
+     "Crea un'arma temporanea dalla ricetta di forgiatura configurata. Più avanzi nella forgiatura, migliore è la qualità."
+    ],
+    "mastery": []
+   },
+   "hammer of creation": {
+    "text": [
+     "Colpisci i nemici in un cono con un colpo di martello e respingili. I danni partono da {cfg:elite_ability.HephaestusSkill.hammerBaseDamage} prima dei bonus dei progressi di forgiatura."
+    ],
+    "mastery": []
+   },
+   "chains of hephaestus": {
+    "text": [
+     "Lega con catene il nemico che miri e bloccane il movimento orizzontale per {cfg:elite_ability.HephaestusSkill.chainsDurationTicks|sec}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:iron_resolve": {
+  "overview": [
+   "Scava più veloce, riduci i danni subiti e richiama un'esplosione di forza. Last Stand può proteggerti in automatico quando la salute scende troppo."
+  ],
+  "mastery": [],
+  "modes": {
+   "vein sense": {
+    "text": [
+     "Ottieni Rapidità per scavare più in fretta per 20 secondi."
+    ],
+    "mastery": [
+     "Vein Sense diventa un effetto attivabile/disattivabile invece di scadere dopo 20 secondi."
+    ]
+   },
+   "iron aegis": {
+    "text": [
+     "Riduce i danni non spirituali in base a quanto è pieno il tuo serbatoio di Magicule, fino al {cfg:elite_ability.Iron_Resolve.aegisMaxReduction}% di riduzione. Dura 20 secondi."
+    ],
+    "mastery": [
+     "Iron Aegis diventa un effetto attiva/disattiva invece di scadere dopo 20 secondi."
+    ]
+   },
+   "resolute surge": {
+    "text": [
+     "Rafforza temporaneamente i tuoi attacchi per {cfg:elite_ability.Iron_Resolve.surgeDurationTicks|sec}."
+    ],
+    "mastery": [
+     "Surge dura {calc:compact.delta:elite_ability.Iron_Resolve.surgeDurationTicks~elite_ability.Iron_Resolve.surgeDurationMasteredTicks|sec} in più, arrivando a {cfg:elite_ability.Iron_Resolve.surgeDurationMasteredTicks|sec}."
+    ]
+   },
+   "last stand": {
+    "text": [
+     "Attiva/disattiva una protezione che scatta quando un colpo ti porta sotto il {cfg:elite_ability.Iron_Resolve.lastStandThresholdPct}% di salute. Rimuove gli effetti dannosi e concede Resistenza, assorbimento e Resolute Surge."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:kaioken": {
+  "overview": [
+   "Aumenta temporaneamente la tua potenza in combattimento al livello di Kaioken scelto. I livelli più alti affaticano di più il corpo e richiedono abbastanza EP per sbloccarsi."
+  ],
+  "mastery": [
+   "La trasformazione dura {calc:compact.delta:elite_ability.Kaioken.transformationDuration~elite_ability.Kaioken.transformationDurationMastered|sec} in più, fino a {cfg:elite_ability.Kaioken.transformationDurationMastered|sec}."
+  ],
+  "modes": {
+   "kaioken": {
+    "text": [
+     "Attiva il livello Kaioken x2, o premi di nuovo per fermarlo. Quando Kaioken finisce resti indebolito da Fragilità."
+    ],
+    "mastery": []
+   },
+   "kaioken x3": {
+    "text": [
+     "Attiva il livello x3 di Kaioken, o premi di nuovo per fermarlo. Quando Kaioken termina, Fragility ti indebolisce."
+    ],
+    "mastery": []
+   },
+   "kaioken x10": {
+    "text": [
+     "Attiva il livello x10 di Kaioken, o premi di nuovo per fermarlo. Alla fine di Kaioken resti indebolito da Fragilità."
+    ],
+    "mastery": []
+   },
+   "kaioken x20": {
+    "text": [
+     "Attiva il livello Kaioken x20, o premi di nuovo per fermarlo. Quando il Kaioken finisce resti indebolito da Fragilità."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:kamehameha": {
+  "overview": [
+   "Recita e rilascia un raggio d'energia mirato da {cfg:elite_magic.Kamehameha.damage} danni base per colpo riuscito, con portata di {cfg:elite_magic.Kamehameha.range} blocchi e durata di {cfg:elite_magic.Kamehameha.beamDuration|sec}. Costa {cfg:elite_magic.Kamehameha.magiculeCost} MP. Le difese del bersaglio e l'immunità ai colpi influiscono sui colpi ripetuti del raggio."
+  ],
+  "mastery": [
+   "La formula base diventa {cfg:elite_magic.Kamehameha.castTimeMastered|sec} e la ricarica {cfg:elite_magic.Kamehameha.cooldownMastered|duration}. Tenendo premuto per tutta la formula originale, più lunga, ottieni un raggio caricato: {cfg:elite_magic.Kamehameha.damageCharged} danni per colpo, dimensione {cfg:elite_magic.Kamehameha.beamSizeCharged}, durata {cfg:elite_magic.Kamehameha.beamDurationCharged|sec} e raggio d'esplosione {cfg:elite_magic.Kamehameha.explosionRadiusCharged}. Il lancio caricato costa {cfg:elite_magic.Kamehameha.magiculeCostCharged} MP."
+  ],
+  "modes": {}
+ },
+ "elitetensura:meditation": {
+  "overview": [
+   "Quando è attiva, aiuta a rigenerare più in fretta Aura, magia e SHP.",
+   "Velocità di rigenerazione SHP: {cfg:elite_ability.MeditationSkill.shpRegenRate}.",
+   "Rigenerazione di Aura: {cfg:elite_ability.MeditationSkill.auraRegenRate}."
+  ],
+  "mastery": [
+   "Non cambia recupero, modalità di allenamento o ricarica; il controllo della padronanza blocca solo l'assegnazione di altri punti pratica."
+  ],
+  "modes": {}
+ },
+ "elitetensura:ouroboros": {
+  "overview": [
+   "Trasforma i danni in combattimento in recupero, ripeti i tuoi attacchi e riavvolgi gli errori. Cycle's End cambia il punto in cui torni dopo la morte."
+  ],
+  "mastery": [],
+  "modes": {
+   "timeless fangs": {
+    "text": [
+     "Carica il prossimo colpo dannoso perché colpisca di nuovo il bersaglio due volte dopo un attimo, con ogni eco più forte della precedente."
+    ],
+    "mastery": []
+   },
+   "molt": {
+    "text": [
+     "Liberati da effetti dannosi e danni da recisione, poi ottieni salute di assorbimento in base a quanto hai rimosso."
+    ],
+    "mastery": [
+     "La ricarica di Molt scende di {calc:compact.reduction:elite_ability.OuroborosSkill.moltCooldown~elite_ability.OuroborosSkill.moltCooldownMastered} secondi, fino a {cfg:elite_ability.OuroborosSkill.moltCooldownMastered}."
+    ]
+   },
+   "coil back": {
+    "text": [
+     "Torna alla tua posizione recente e recupera parte della salute persa da allora. Il recupero sprigiona anche un'onda d'urto dannosa attorno a te."
+    ],
+    "mastery": []
+   },
+   "cycle s end": {
+    "text": [
+     "Arma un effetto di rinascita per {cfg:elite_ability.OuroborosSkill.cycleArmedDurationTicks|sec}. Se muori mentre è armato, rinasci nel punto della morte con il {cfg:elite_ability.OuroborosSkill.rebirthHealthFraction|pct} della salute, al prezzo di Cycle Debt."
+    ],
+    "mastery": []
+   },
+   "serpent s maw": {
+    "text": [
+     "Mordi i nemici davanti a te con danni che crescono con la loro salute massima e curati a ogni colpo riuscito."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:raphealskill": {
+  "overview": [
+   "Analizza i nemici per supportare previsione, riduzione dei danni e copia delle abilità. L'officina offre magazzino, incantamento e strumenti di creazione."
+  ],
+  "mastery": [],
+  "modes": {
+   "analyze": {
+    "text": [
+     "Leggi salute, energia e abilità conosciute del bersaglio che miri, marchiandolo per {cfg:elite_ability.RaphealSkill.analysisDurationSeconds|duration} così che Prediction possa anticiparlo. Accovacciati e premi per passare tra valutazione di entità, di blocchi, entrambe e spenta."
+    ],
+    "mastery": [
+     "La valutazione arriva {calc:compact.delta:elite_ability.RaphealSkill.analysisRadius~elite_ability.RaphealSkill.analysisRadiusMastered} blocchi più lontano, fino a {cfg:elite_ability.RaphealSkill.analysisRadiusMastered}."
+    ]
+   },
+   "reverse engineer": {
+    "text": [
+     "Copia un proiettile magico compatibile in arrivo, o inizia a copiare un'abilità idonea da un bersaglio già analizzato. Premi di nuovo per annullare la canalizzazione."
+    ],
+    "mastery": []
+   },
+   "prediction": {
+    "text": [
+     "Attiva la previsione: quando è pronta annulla un colpo in arrivo da un nemico analizzato e rafforza il tuo prossimo colpo idoneo contro di lui."
+    ],
+    "mastery": []
+   },
+   "multilayer barrier": {
+    "text": [
+     "Attiva o disattiva una barriera che riduce i danni in arrivo del {cfg:elite_ability.RaphealSkill.barrierDamageReduction|pct}, o del {cfg:elite_ability.RaphealSkill.barrierDamageReductionAnalyzed|pct} contro i nemici analizzati. Consuma Magicule mentre è attiva."
+    ],
+    "mastery": []
+   },
+   "sage s workshop": {
+    "text": [
+     "Accovacciati e premi per scegliere magazzino, incantamento, raffinazione, creazione ripetuta, scomposizione o sintesi/separazione. Premi normalmente per aprire il laboratorio scelto."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "elitetensura:runesmiths_insight": {
+  "overview": [
+   "Allarga in modo passivo il punto ideale del martello e rallenta lo sbalzo di temperatura nei minigiochi di forgiatura."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "elitetensura:scavenger": {
+  "overview": [
+   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento."
+  ],
+  "mastery": [
+   "Porta l'amplificatore di Fortuna da {cfg:elite_ability.Scavenger.baseLuckAmplifier} a {cfg:elite_ability.Scavenger.masteredLuckAmplifier} e sblocca un'attivazione on/off. Senza padronanza la passiva resta attiva; con padronanza funziona mentre è attivata. Amplificatore 0 significa Fortuna I."
+  ],
+  "modes": {}
+ },
+ "elitetensura:static_chain": {
+  "overview": [
+   "Scaglia un arco di fulmine contro una creatura entro {cfg:elite_magic.StaticChain.initialRange} blocchi. Il primo colpo infligge {cfg:elite_magic.StaticChain.baseDamage} danni magici base di elemento fulmine; ogni salto mantiene il {cfg:elite_magic.StaticChain.damageDecay|pct} del colpo precedente, fino a {cfg:elite_magic.StaticChain.maxHops} bersagli. Ogni salto cerca entro {cfg:elite_magic.StaticChain.chainRange} blocchi. Costa {cfg:elite_magic.StaticChain.magiculeCost} MP."
+  ],
+  "mastery": [
+   "Il canto base diventa {cfg:elite_magic.StaticChain.castTimeMastered|sec} e la ricarica {cfg:elite_magic.StaticChain.cooldownMastered|duration}. Tenendo premuto per tutto il canto originale, più lungo, la catena si carica: {cfg:elite_magic.StaticChain.baseDamageCharged} danni al primo colpo, {cfg:elite_magic.StaticChain.chargedDamageDecay|pct} dei danni mantenuti a ogni salto, {cfg:elite_magic.StaticChain.chargedBonusHops} bersagli extra e {cfg:elite_magic.StaticChain.magiculeCostCharged} MP a lancio."
+  ],
+  "modes": {}
+ },
+ "elitetensura:voidedge": {
+  "overview": [
+   "Nasconditi ed evita gli attacchi con Void Cloak, oppure lancia un'onda tagliente di energia del vuoto."
+  ],
+  "mastery": [],
+  "modes": {
+   "void cloak": {
+    "text": [
+     "Attiva/disattiva occultamento, schivata migliorata e canto più rapido. Il mantello consuma Aura finché è attivo."
+    ],
+    "mastery": []
+   },
+   "void edge": {
+    "text": [
+     "Scaglia un proiettile tagliente da {cfg:elite_ability.VoidEdge.voidEdgeDamage} danni base."
+    ],
+    "mastery": [
+     "L'onda infligge {calc:compact.delta:elite_ability.VoidEdge.voidEdgeDamage~elite_ability.VoidEdge.voidEdgeDamageMastered} danni base in più, fino a {cfg:elite_ability.VoidEdge.voidEdgeDamageMastered}."
+    ]
+   }
+  }
+ },
+ "elitetensura:voidsovereign": {
+  "overview": [
+   "Schiva e nasconditi in un dominio del vuoto, trafiggi i nemici, scatta attraverso lo spazio e carica un attacco spirituale."
+  ],
+  "mastery": [],
+  "modes": {
+   "void domain": {
+    "text": [
+     "Attiva occultamento, schivata più forte, protezione da schivata più lunga e recitazione più rapida. Il dominio consuma Aura mentre è attivo."
+    ],
+    "mastery": []
+   },
+   "null slash": {
+    "text": [
+     "Lancia un'onda tagliente da {cfg:elite_ability.VoidSovereign.nullSlashDamage} danni base."
+    ],
+    "mastery": [
+     "L'onda infligge {calc:compact.delta:elite_ability.VoidSovereign.nullSlashDamage~elite_ability.VoidSovereign.nullSlashDamageMastered} danni base in più, arrivando a {cfg:elite_ability.VoidSovereign.nullSlashDamageMastered}."
+    ]
+   },
+   "event horizon": {
+    "text": [
+     "Scatta verso il punto mirato, colpendo i nemici lungo il percorso e applicando Severance Blade. Devi partire da terra solida."
+    ],
+    "mastery": []
+   },
+   "soul collapse": {
+    "text": [
+     "Tieni premuto per caricare, poi rilascia un'esplosione spirituale nel punto che miri. I danni base partono da {cfg:elite_ability.VoidSovereign.soulCollapseBaseDamage} e crescono con la carica."
+    ],
+    "mastery": [
+     "I danni iniziali aumentano di {calc:compact.delta:elite_ability.VoidSovereign.soulCollapseBaseDamage~elite_ability.VoidSovereign.soulCollapseBaseDamageMastered}, fino a {cfg:elite_ability.VoidSovereign.soulCollapseBaseDamageMastered} prima dei bonus di carica."
+    ]
+   }
+  }
+ }
+}

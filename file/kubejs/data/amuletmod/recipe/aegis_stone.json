@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "tensura:low_magisteel_ingot"
+    },
+    "E": {
+      "item": "minecraft:turtle_scute"
+    },
+    "G": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:aegis_stone"
+  }
+}

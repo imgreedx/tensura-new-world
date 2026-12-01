@@ -1,0 +1,18 @@
+#Charge time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 14
+#Blocks the ball travels each tick.
+speed = 1.8
+#The farthest the ball flies in blocks.
+range = 40.0
+#How close the ball must pass to an enemy to strike it.
+hitRadius = 1.2
+#Total damage to the enemy struck.
+damage = 300.0
+#The radius of the blast in blocks.
+blastRadius = 4.5
+#Total damage of the blast to every enemy inside it.
+blastDamage = 120.0

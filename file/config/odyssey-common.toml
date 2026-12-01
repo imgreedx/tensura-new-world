@@ -1,0 +1,55 @@
+#Ore generation settings (changes apply to newly generated chunks)
+[ores]
+	#Enable Tin Ore generation in the Overworld
+	enableTinOre = true
+	#Spawn rate multiplier for Tin Ore veins (1.0 = default, 0.0 = disabled)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	tinOreSpawnMultiplier = 1.0
+
+#Crafting recipe settings (requires /reload or restart to apply)
+[crafting]
+	#Enable crafting Bronze Ingots from Copper and Tin (2 Copper + 1 Tin -> 2 Bronze)
+	enableBronzeCrafting = true
+	#Enable crafting Ancient Bronze Ingots from Bronze and Diamonds (4 Bronze + 4 Diamonds -> 1 Ancient Bronze)
+	enableAncientBronzeCrafting = true
+
+#Combat, damage, and health balance settings
+[combat]
+	#Damage multiplier for Odyssey creatures (Harpy, Siren, Centaur, Cyclops)
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	creatureDamageMultiplier = 1.0
+	#Damage multiplier for Odyssey bosses (Minotaur, Hydra, Cerberus)
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	bossDamageMultiplier = 1.0
+	#Damage multiplier for Odyssey player weapons (Greek Sword, Greek Spear, Hunter Bow)
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	playerWeaponDamageMultiplier = 1.0
+	#Max health multiplier for newly spawned Odyssey creatures
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	creatureHealthMultiplier = 1.0
+	#Max health multiplier for newly spawned Odyssey bosses
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	bossHealthMultiplier = 1.0
+
+#Relics, Bestiary, and Hephaestus Forge settings
+[gameplay]
+	#Enable Athena's Amulet lethal-hit protection
+	enableAthenaAmulet = true
+	#Enable Poseidon's Relic tidal surge ability
+	enablePoseidonRelic = true
+	#If true, bestiary entries unlock after defeating the creature; if false, all entries are unlocked
+	bestiaryRequireKillToUnlock = true
+	#Durability multiplier applied by Ancient Bronze upgrades to armor in the Hephaestus Forge
+	# Default: 1.4
+	# Range: 1.0 ~ 5.0
+	hephaestusForgeArmorDurabilityMultiplier = 1.4
+	#Durability multiplier applied by Ancient Bronze upgrades to weapons, shields, and bows
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	hephaestusForgeWeaponDurabilityMultiplier = 1.5

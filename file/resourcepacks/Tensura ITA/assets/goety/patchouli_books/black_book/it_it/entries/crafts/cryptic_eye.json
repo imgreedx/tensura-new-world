@@ -1,0 +1,17 @@
+{
+  "name": "Cryptic Eye",
+  "icon": "goety:cryptic_eye",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/kill_a_wight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Queste essenze lasciate da quella $(l:world/bestiary/wight)creatura orribile$() sembrano risuonare verso qualcosa. Combinandole con un Eye of Ender hai scoperto che, invece di condurti alla Stronghold più vicina, ti portano $(l:world/crypts)da tutt'altra parte$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cryptic_eye",
+      "text": "Pare che usandolo venga lanciata una copia dell'occhio anziché l'occhio stesso. Ogni lancio, però, ne consuma la durabilità."
+    }
+  ]
+}

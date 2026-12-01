@@ -1,0 +1,18 @@
+{
+  "name": "Troop Focus",
+  "icon": "goety:troop_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un Call Focus modificato che, invece di memorizzare un singolo servo, ne registra la specie e il tipo, permettendoti di richiamare tutti i servi di quel tipo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/troop_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:troop_focus": 1
+  }
+}

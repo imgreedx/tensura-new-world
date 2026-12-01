@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds. It starts once every chunk is used up or the orbit expires.
+cooldown = 30
+#How long the chunks orbit, in ticks.
+durationTicks = 400
+#Number of rock chunks.
+chunkCount = 6
+#Orbit radius around the caster, in blocks.
+orbitRadius = 2.2
+#Whether chunks stop enemy arrows and other non-spell projectiles.
+blockProjectiles = true
+#Whether chunks stop enemy Tensura spell projectiles.
+blockSpells = true
+#Gravity damage of a launched chunk.
+launchDamage = 72.5
+#Knockback of a launched chunk. Entities tagged no_forced_move are never moved.
+launchKnockback = 1.2
+#Speed of a launched chunk in blocks per tick.
+launchSpeed = 1.6
+#Maximum flight distance of a launched chunk in blocks.
+launchRange = 32.0

@@ -1,0 +1,42 @@
+#Whether Raziel can be granted when its direct obtainment requirements are met.
+enableUltimateEvolution = false
+#Magicule acquirement cost.
+mpAcquirement = 1050000.0
+#Whether /trnightmare raziel locate is enabled.
+enableLocateCommand = true
+#Whether /trnightmare raziel rename is enabled.
+enableRenameCommand = true
+#How often Raziel scans for forbidden ultimate skills.
+deconstructScanIntervalTicks = 40
+#Secret markers required to awaken the Secretive Ego.
+secretMarkerAwakenCount = 4
+#Inked duration in ticks.
+inkDurationTicks = 600
+#Inked stack threshold to rename the target.
+renameThreshold = 5
+#Inked stack threshold to apply Anti Skill.
+antiSkillThreshold = 12
+#Maximum Inked stacks.
+inkCap = 30
+#Anti Skill duration in ticks when Inked reaches the threshold.
+antiSkillDurationTicks = 400
+#Targeting range for Confined Secrets.
+confinedSecretsRange = 64.0
+#Cooldown for Confined Secrets in Tensura seconds.
+confinedSecretsCooldownSeconds = 120
+#Chance to seal an Ultimate Skill with Confined Secrets.
+confinedUltimateSealChance = 0.5
+#Chance to seal an Ultimate Skill with Confined Secrets when mastered.
+confinedUltimateSealChanceMastered = 0.75
+#Targeting range for Erase.
+eraseRange = 64.0
+#Minimum Inked stacks required before Erase can be used.
+eraseThreshold = 30
+#Cooldown for Erase in Tensura seconds.
+eraseCooldownSeconds = 180
+#Chance for Erase to copy a Unique Skill.
+eraseUniqueCopyChance = 0.15
+#A target counts as strong if their EP is at least this fraction of the user's EP.
+strongEraseTargetEpRatio = 0.5
+#Absolute minimum EP for a target to count as strong for Secretive Ego progress.
+strongEraseTargetMinEp = 100000.0

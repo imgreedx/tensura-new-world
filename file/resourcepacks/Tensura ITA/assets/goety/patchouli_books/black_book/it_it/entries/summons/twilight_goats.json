@@ -1,0 +1,28 @@
+{
+  "name": "Capre del crepuscolo",
+  "icon": "minecraft:goat_horn",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Varianti scure e feroci delle capre comuni, questi presagi oscuri caricano i nemici del loro padrone o li infilzano con le corna, e se le perdono passano ai morsi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare le capre del crepuscolo con un $(l:focuses/wild/hunting_focus)Hunting Focus$() in montagna, lanciandolo con un $(l:crafts/staff/wind_staff)Wind Staff$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_twilight_goat_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:twilight_goat",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clicca con il tasto destro su una Capra del crepuscolo fedele con qualsiasi cibo commestibile per curarla."
+    }
+  ]
+}

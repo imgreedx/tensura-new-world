@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 45
+#How far back in time the caster snaps, in ticks.
+rewindTicks = 100
+#Ticks between recorded snapshots. Lower is more precise but costs more memory.
+sampleIntervalTicks = 2
+#Whether health is restored to what it was back then. Health is only ever raised, never lowered.
+restoreHealth = true
+#Whether harmful effects gained since then are removed.
+clearNewHarmfulEffects = true

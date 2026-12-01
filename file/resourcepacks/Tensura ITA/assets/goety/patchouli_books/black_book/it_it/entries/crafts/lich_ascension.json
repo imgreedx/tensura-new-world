@@ -1,0 +1,28 @@
+{
+  "name": "Ascesa alla non morte",
+  "icon": "goety:undeath_potion",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sei riuscito a ricostruire la pergamena e finalmente ne hai svelato il segreto. L'arte suprema della Necrurgia: liberarsi della mortalità e camminare come re dei morti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per diventare un Lich devi preparare una speciale pozione necrurgica, la Potion of Transformation. Con il sangue dell'Apostolo, diversi altri ingredienti e il sacrificio di un Villager, potrai celebrare un Rituale necrurgico per distillare questa pozione immonda. Il Rituale richiede un'enorme quantità di Energia delle anime, molto più di quanta ne possa contenere di solito un Totem of Souls."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:undeath_potion"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Non bere però l'Infuso appena preparato! Va bevuto durante una luna piena. Devi anche avere pronta un'$(l:crafts/artifice/arca)Arca$() a cui legare la tua anima. Una volta bevuto morirai, ma se tutto va secondo i piani risorgerai come creatura non morta. (In Hardcore, assicurati che il tuo Totem sia pieno, o tieni un Totem of Undying nella mano secondaria!)"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:undeath_potion": 2
+  }
+}

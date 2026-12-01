@@ -1,0 +1,59 @@
+#Player-only Light, Flame, Water/Wind breath, Ice, Mysticism Corrosion/Poison/Paralysis transformations and Cultivation Alchemist Fire/Myriad Swords channels. NPCs, Domination, passive toggles and alternate burst/utility actions keep their own rules.
+enabled = true
+#Maximum real server ticks per channel; resetting held ticks cannot extend it.
+# Default: 60
+# Range: 1 ~ 1200
+channelTicks = 60
+#Shared recovery after release, duration cap or insufficient MP. Applies only to the listed ordinary attack channels.
+# Default: 10
+# Range: 1 ~ 300
+recoverySeconds = 10
+#Fraction of usable maximum magicules consumed per second, paid every held server tick; respects spiritual-pool caps. This mandatory direct MP upkeep is not removed by cost-reduction/substitution skills.
+# Default: 0.08
+# Range: 0.001 ~ 1.0
+upkeepMaxMagiculeFractionPerSecond = 0.08
+# Default: 400.0
+# Range: 1.0 ~ 1000000.0
+minimumUpkeepMagiculesPerSecond = 400.0
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+activationMaxMagiculeFraction = 0.02
+# Default: 100.0
+# Range: 0.0 ~ 1000000.0
+minimumActivationMagicules = 100.0
+#Raw input per successful Light hit; native magic/element scaling still applies. Light hits each victim at most once per10 ticks.
+# Default: 4.0
+# Range: 0.1 ~ 200.0
+lightDamagePerHit = 4.0
+# Default: 6.0
+# Range: 0.1 ~ 200.0
+lightMasteredDamagePerHit = 6.0
+#Raw input cap for Flame/Water/Wind/Ice breath. Existing lower inputs stay lower; native breath hit intervals remain.
+# Default: 8.0
+# Range: 0.1 ~ 200.0
+breathDamageCap = 8.0
+# Default: 12.0
+# Range: 0.1 ~ 200.0
+breathMasteredDamageCap = 12.0
+#Player Light Manipulation beam range cap in blocks;18 is40% below the original30.
+# Default: 18.0
+# Range: 1.0 ~ 128.0
+lightRange = 18.0
+#Limit the flight granted by player Gravity Manipulation. Independent of the five attack-channel enabled switch; other flight sources retain their rules.
+gravityFlightEnabled = true
+#Maximum real server ticks of Gravity Manipulation flight per activation;600 ticks is30 seconds.
+# Default: 600
+# Range: 1 ~ 12000
+gravityFlightTicks = 600
+#Gravity Manipulation flight recovery after manual stop or duration cap, in seconds.
+# Default: 20
+# Range: 1 ~ 600
+gravityRecoverySeconds = 20
+#Fraction of maximum magicules paid each second while Gravity Manipulation flight is active. Direct MP upkeep cannot be removed by cost reducers.
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+gravityUpkeepMaxMagiculeFractionPerSecond = 0.02
+#Minimum magicules per second for Gravity Manipulation flight; charged every server tick.
+# Default: 100.0
+# Range: 0.0 ~ 1000000.0
+gravityMinimumUpkeepMagiculesPerSecond = 100.0

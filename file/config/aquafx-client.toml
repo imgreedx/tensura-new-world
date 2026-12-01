@@ -1,0 +1,178 @@
+#Shore foam along coastlines where water meets land.
+[shore_foam]
+	#Enables shore foam.
+	enabled = true
+	#Shore foam glows with neon-blue bioluminescence at night.
+	bioluminescence = true
+	#Shore foam opacity.
+	# Default: 0.85
+	# Range: 0.0 ~ 2.0
+	opacity = 0.85
+	#Shore foam render radius around player (in blocks).
+	# Default: 32
+	# Range: 4 ~ 40
+	radius = 32
+	#Shore foam band spread (0.50 - 1.00).
+	# Default: 0.6
+	# Range: 0.5 ~ 1.0
+	spread = 0.6
+	#Amount of drifting foam particles.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	drift = 1.0
+	#Shore foam color palette: 0 White, 1 Ice, 2 Milky, 3 Turquoise, 4 Pearl.
+	# Default: 0
+	# Range: 0 ~ 4
+	color = 0
+
+#Wake trails behind boats and swimming entities.
+[wakes]
+	#Enables wake trails.
+	enabled = true
+	#Wake trails behind boats.
+	boats = true
+	#Wake ripples behind swimming players and mobs.
+	swimming_entities = true
+	#Wake opacity.
+	# Default: 1.15
+	# Range: 0.0 ~ 2.0
+	opacity = 1.15
+	#Wake lifetime in ticks.
+	# Default: 25
+	# Range: 10 ~ 140
+	lifetime = 25
+	#V-shape wake spread.
+	# Default: 1.15
+	# Range: 0.2 ~ 2.5
+	spread = 1.15
+	# Default: 1.3
+	# Range: 0.0 ~ 3.0
+	foam_density = 1.3
+	# Default: 1.2
+	# Range: 0.0 ~ 3.0
+	bubble_density = 1.2
+	#Wake render radius around player (in blocks).
+	# Default: 24
+	# Range: 12 ~ 80
+	radius = 24
+
+#Pixel-art coastal and ocean waves rolling toward the shore.
+[waves]
+	#Enables ocean waves.
+	enabled = true
+	#Wave opacity.
+	# Default: 0.8
+	# Range: 0.0 ~ 2.0
+	opacity = 0.8
+	#Wave speed.
+	# Default: 0.8
+	# Range: 0.2 ~ 3.0
+	speed = 0.8
+	#Wave crest size.
+	# Default: 1.0
+	# Range: 0.4 ~ 2.5
+	size = 1.0
+	#Wave density.
+	# Default: 1.0
+	# Range: 0.2 ~ 2.5
+	density = 1.0
+	#Wave render radius around player (in blocks).
+	# Default: 24
+	# Range: 16 ~ 72
+	radius = 24
+	#Wave bioluminescence at night.
+	bioluminescence = true
+
+#General settings for AquaFX effects.
+[general]
+	#Master toggle for all water effects.
+	enabled = true
+	#Maximum render distance for effects (in blocks).
+	# Default: 32
+	# Range: 12 ~ 96
+	effect_distance = 32
+	#Bioluminescence: waves, foam and glints glow with magic neon hues at night.
+	bioluminescence = true
+
+#Sunlight sparkles and glints on water surface.
+[glints]
+	#Enables surface glints.
+	enabled = true
+	#Glints transform into glowing plankton at night.
+	bioluminescence = true
+	#Glint density on water.
+	# Default: 1.5
+	# Range: 0.0 ~ 2.5
+	density = 1.5
+	#Glint brightness.
+	# Default: 1.0
+	# Range: 0.1 ~ 3.0
+	brightness = 1.0
+	#Glint particle size.
+	# Default: 0.85
+	# Range: 0.2 ~ 3.0
+	size = 0.85
+	#Dim glints at night when bioluminescence is disabled.
+	night_dim = false
+	#Glint render radius around player (in blocks).
+	# Default: 48
+	# Range: 12 ~ 96
+	radius = 48
+	#Glint color preset: 0 White, 1 Warm Gold, 2 Aqua Blue.
+	# Default: 0
+	# Range: 0 ~ 2
+	color_preset = 0
+	#Red color component.
+	# Default: 255
+	# Range: 0 ~ 255
+	red = 255
+	#Green color component.
+	# Default: 255
+	# Range: 0 ~ 255
+	green = 255
+	#Blue color component.
+	# Default: 255
+	# Range: 0 ~ 255
+	blue = 255
+
+#Animated underwater sunlight caustics on seabeds.
+[caustics]
+	#Enables underwater caustics.
+	enabled = true
+	#Caustics intensity/brightness.
+	# Default: 0.55
+	# Range: 0.0 ~ 2.0
+	opacity = 0.55
+	#Caustics render radius around player (in blocks).
+	# Default: 32
+	# Range: 8 ~ 48
+	radius = 32
+	#Caustics grid scale.
+	# Default: 1.0
+	# Range: 0.4 ~ 2.5
+	scale = 1.0
+	#Caustics animation speed.
+	# Default: 1.0
+	# Range: 0.2 ~ 3.0
+	speed = 1.0
+
+#Celestial reflections of sun and moon across water surface.
+[reflections]
+	#Enables sun and moon reflections.
+	enabled = true
+	#Reflection brightness/intensity.
+	# Default: 1.7
+	# Range: 0.1 ~ 2.5
+	intensity = 1.7
+	#Reflection render radius around player (in blocks).
+	# Default: 36
+	# Range: 12 ~ 64
+	radius = 36
+	#Reflection light path spread width.
+	# Default: 1.0
+	# Range: 0.4 ~ 2.5
+	spread = 1.0
+	#Reflection pixel shimmer intensity.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	shimmer = 0.5

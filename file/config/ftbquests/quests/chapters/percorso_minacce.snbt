@@ -1,0 +1,82 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_minacce"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "threateningly_mobs:emperor_blade"
+	}
+	id: "5A6F140000000000"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7001010000000B"]
+			id: "5A6F140000000001"
+			rewards: [{
+				id: "5A6F140000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				entity: "threateningly_mobs:elite_zombie_warrior"
+				id: "5A6F140000000002"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F140000000001"]
+			id: "5A6F140000000004"
+			rewards: [{
+				id: "5A6F140000000006"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "threateningly_mobs:undead_paladin"
+				id: "5A6F140000000005"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F140000000004"]
+			id: "5A6F140000000007"
+			rewards: [{
+				id: "5A6F140000000009"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F140000000008"
+				item: { count: 1, id: "threateningly_mobs:guardian_core" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F140000000007"]
+			id: "5A6F14000000000A"
+			rewards: [{
+				id: "5A6F14000000000C"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "threateningly_mobs:executioner"
+				id: "5A6F14000000000B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+	]
+}

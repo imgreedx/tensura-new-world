@@ -1,0 +1,27 @@
+{
+  "name": "Servo guardiano",
+  "icon": "minecraft:prismarine_bricks",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi ciclopi biomeccanici vengono richiamati dai loro monumenti per servire ai tuoi ordini. Non hanno bisogno di respirare per sopravvivere, ma è meglio non lasciarli a dimenarsi sulla terraferma."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:guardian_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/abyss/guardian_focus)Guardian Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_guardian_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare i Guardiani cliccandoli con il tasto destro tenendo del pesce."
+    }
+  ]
+}

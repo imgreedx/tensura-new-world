@@ -1,0 +1,17 @@
+{
+  "name": "Negromanti dei tumuli",
+  "icon": "goety:crypt_stone",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_cairn_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antichi dignitari morti da secoli, risorti come non morti per custodire e sorvegliare la Cripta insieme ai loro servi. Sembrano un ramo degli antichi Negromanti del deserto, devoto al potere del gelo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cairn_necromancer",
+      "text": "Evoca più Randagi e scaglia spuntoni di ghiaccio."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Hoglin",
+  "icon": "minecraft:crimson_fungus",
+  "advancement": "minecraft:story/enter_the_nether",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Trasformare un Maiale in un Piglin resta un mistero, ma per farne un Hoglin bastano un po' di Nether Wart e un pizzico di ferocia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_pig_to_hoglin"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:hoglin",
+      "scale": 0.5
+    }
+  ]
+}

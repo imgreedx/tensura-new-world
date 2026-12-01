@@ -1,0 +1,33 @@
+{
+  "name": "Ominous Scythe",
+  "icon": "goety:dark_scythe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Ominous Scythe è un'arma potente in grado di colpire più esseri alla volta. Non solo picchia duro, ma chi la impugna ottiene Energia delle anime a ogni colpo. Se la barra di ricarica dell'attacco è piena, la falce colpisce in un raggio più ampio, ma la barra impiegherà parecchio a ricaricarsi; puoi ridurre l'attesa non tenendo nulla nella mano secondaria."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark_scythe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La falce si ripara sull'incudine con un $(l:intro/magical_components)Cursed Metal Ingot$() o un $(l:crafts/pale_steel_ingot)Pale Steel Ingot$(). Puoi usarla anche come attrezzo per falciare l'erba o mietere i raccolti su un'ampia area, o per raccogliere blocchi di Sculk senza Tocco di velluto."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/craft_necro_brazier",
+      "recipe": "goety:dark/dark_metal_scythe"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/craft_necro_brazier",
+      "text": "Una versione potenziata dell'Ominous Scythe, con le stesse qualità degli altri equipaggiamenti in $(l:crafts/dark_alloy_ingot)Dark Alloy$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_scythe": 1,
+    "goety:dark_metal_scythe": 3
+  }
+}

@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 10
+#The length of the breath cone in blocks.
+length = 10.0
+#The half-angle of the breath cone in degrees.
+coneAngle = 20.0
+#Ticks the breath lasts.
+durationTicks = 40
+#Ticks between two damage pulses.
+pulseTicks = 10
+#The damage of each pulse.
+pulseDamage = 55.0
+#The damage of each pulse when mastered.
+masteredPulseDamage = 82.5
+#Ticks of Blindness each pulse applies. Bosses get half.
+blindnessTicks = 60

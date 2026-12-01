@@ -1,0 +1,22 @@
+{
+  "name": "Temblor Clap Focus",
+  "icon": "goety:temblor_clap_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo incantesimo scatena un'onda d'urto che respinge i nemici e li stordisce per qualche secondo. Il raggio aumenta se chi lo lancia si trova a terra."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/temblor_clap_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() il raggio aumenta leggermente."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:temblor_clap_focus": 1
+  }
+}

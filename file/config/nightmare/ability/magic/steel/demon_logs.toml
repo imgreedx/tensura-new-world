@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 75000.0
+#Cooldown in seconds.
+cooldown = 60
+#The length of the eruption in blocks.
+length = 10.0
+#The full width of the eruption cone in degrees.
+coneDegrees = 40.0
+#Ticks the shards take to erupt along the whole length.
+eruptTicks = 20
+#Ticks between two damage pulses.
+pulseTicks = 4
+#Total damage one enemy can take from the whole cast.
+totalDamage = 700.0
+#Damage multiplier when the spell is mastered.
+masteredDamageMultiplier = 1.5
+#Upward push of each eruption pulse. Bosses take a third.
+knockUp = 0.25
+#Seconds the spike field stays after the eruption.
+fieldSeconds = 3
+#Ticks of Bleeding added to enemies struck by the shards or standing in the spike field.
+bleedTicks = 80
+#Bleeding level applied, starting at 0.
+bleedAmplifier = 0

@@ -1,0 +1,96 @@
+{
+  "_readme": "Final encounter HP composes with native phases and existing profile multipliers. Restart to load edits; increment revision for EP/skill migration. Existing resource and HP fractions are preserved. Zero EP/attack leaves the native/profile value unchanged. Requires Tensura Rebalance Core 1.1+.",
+  "mobs": {
+    "cataclysm:ancient_remnant": {
+      "revision": 1,
+      "health": 1200,
+      "ep": 275000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:the_harbinger": {
+      "revision": 1,
+      "health": 1200,
+      "ep": 350000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:scylla": {
+      "revision": 1,
+      "health": 1500,
+      "ep": 450000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:the_leviathan": {
+      "revision": 1,
+      "health": 1800,
+      "ep": 550000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:netherite_monstrosity": {
+      "revision": 1,
+      "health": 1600,
+      "ep": 450000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:ignis": {
+      "revision": 1,
+      "health": 1800,
+      "ep": 600000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:maledictus": {
+      "revision": 1,
+      "health": 1600,
+      "ep": 600000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:ender_guardian": {
+      "revision": 1,
+      "health": 1800,
+      "ep": 650000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:ender_golem": {
+      "revision": 1,
+      "health": 400,
+      "ep": 65000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:ignited_revenant": {
+      "revision": 1,
+      "health": 250,
+      "ep": 45000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:aptrgangr": {
+      "revision": 1,
+      "health": 400,
+      "ep": 65000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:clawdian": {
+      "revision": 1,
+      "health": 450,
+      "ep": 65000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "cataclysm:amethyst_crab": {
+      "revision": 1,
+      "health": 350,
+      "ep": 40000,
+      "attackFloor": 0,
+      "skills": []
+    }
+  }
+}

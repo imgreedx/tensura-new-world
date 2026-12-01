@@ -1,0 +1,22 @@
+{
+  "name": "Trident Storm Focus",
+  "icon": "goety:trident_storm_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I poteri degli abissi ti permettono di far piovere tridenti tutto intorno a te, che spazzano via i nemici con fulmini incanalati."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/trident_storm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() evocherai più tridenti intorno a te, disposti secondo schemi più elaborati."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:trident_storm_focus": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Fire Breath Focus",
+  "icon": "goety:fire_breath_focus",
+  "category": "goety:focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Come i leggendari Draghi Rossi di un tempo, sputi fiamme davanti a te, bruciando qualsiasi creatura sul loro cammino."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/fire_breath_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() non solo aumenterà il danno, ma darai fuoco anche al terreno."
+    }
+  ]
+}

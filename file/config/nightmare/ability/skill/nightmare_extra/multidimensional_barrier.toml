@@ -1,0 +1,16 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 2500.0
+#Magicule cost per activation.
+mpCost = 250.0
+#Barrier points multiplier based on the user's max health.
+pointMultiplier = 1.5
+#Barrier points multiplier for ally targets based on their max health.
+allyPointMultiplier = 0.75
+#Cooldown in seconds before the barrier can be reactivated.
+cooldown = 10
+#Legacy barrier strength threshold used for the multilayer barrier base value.
+barrierEPThreshold = 0.5
+#Legacy barrier strength multiplier while the skill is not mastered.
+barrierNormal = 1.0
+#Legacy barrier strength multiplier while the skill is mastered.
+barrierMastered = 1.5

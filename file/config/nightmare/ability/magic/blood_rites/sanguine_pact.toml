@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost.
+magiculeCost = 40000.0
+#Health the caster spills to cast.
+healthCost = 10.0
+#Cooldown in seconds.
+cooldown = 90
+#Range in blocks to the looked-at ally or nearest subordinate.
+range = 16.0
+#How long the pact lasts, in ticks.
+durationTicks = 600
+#Fraction (0..1) of incoming damage moved to the linked partner.
+damageShare = 0.5
+#Fraction (0..1) of healing one partner receives that also heals the other.
+healShare = 0.5
+#The pact breaks if the partners are farther apart than this many blocks.
+breakDistance = 32.0

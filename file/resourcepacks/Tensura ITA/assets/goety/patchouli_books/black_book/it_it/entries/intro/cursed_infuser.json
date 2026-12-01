@@ -1,0 +1,44 @@
+{
+  "name": "Infusione maledetta",
+  "icon": "goety:cursed_infuser",
+  "category": "goety:intro",
+  "sortnum": 4,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Creare oggetti con il tuo Totem funziona, certo, ma alcuni richiedono un sacco di risorse, e ti sei chiesto se esista un modo per ottenerli spendendo meno. Durante le tue ricerche hai scoperto che il Lapis Lazuli può servire a creare una specie di sifone, qualcosa che attira a sé l'energia magica."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dopo qualche esperimento ti è venuta l'idea di un dispositivo, il 'Cursed Infuser'. Risucchia l'energia magica da ciò che ha sotto e la infonde in qualunque oggetto ci appoggi sopra. Esistono parecchie cose che custodiscono un po' di energia magica, ma ce n'è una che sembra averne una scorta infinita: gli Spawner."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_infuser",
+      "text": "Se piazzi il Cursed Infuser sopra uno Spawner, inizierà a risucchiarne l'energia e a infonderla in certi oggetti. Non hai idea di cosa alimenti quelle macchine mostruose, ma forse l'infusore ti darà qualche indizio."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "C": "goety:cursed_infuser",
+          "S": "minecraft:spawner"
+        },
+        "symmetrical": true
+      },
+      "enable_visualize": false
+    }
+  ]
+}

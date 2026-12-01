@@ -1,0 +1,21 @@
+#Visual settings. Change them in game from the Codex (Ctrl+L) > Settings.
+[Visuals]
+	#Brightness of skill and event effects (0 = hidden, 1 = normal, 1.5 = extra bright).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.5
+	effectIntensity = 1.0
+	#Strength of screen shake (0 = off).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.5
+	screenShake = 1.0
+	#Show the sky colours and moon/sun effects of celestial events.
+	skyVisuals = true
+	#Show the big on-screen announcements for events and bosses.
+	banners = true
+
+#Codex state kept on this computer.
+[Codex]
+	#Bookmarked Codex entries.
+	bookmarks = []
+	#Unlocked entries you have already opened (anything else unlocked shows as new).
+	seen = ["marked", "magicule_famine", "fading_mastery", "glass_vessel", "open_wounds", "starving_soul", "fragile_existence", "modifiers", "lone_sovereign", "child_of_night", "wanted", "dread_presence", "sealed_arsenal", "talents", "subordinates", "echo_of_ruin"]

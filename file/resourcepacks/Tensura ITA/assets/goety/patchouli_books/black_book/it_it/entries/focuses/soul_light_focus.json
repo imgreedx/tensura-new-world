@@ -1,0 +1,25 @@
+{
+  "name": "Soul Light Focus",
+  "icon": "goety:soul_light_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Puoi creare una fonte di luce magica scagliando un dardo di Energia delle anime su un blocco. All'inizio la luce è più debole di una Torch, ma tiene comunque lontani i Piglin; con un po' di glowstone e netherrack, però, brillerà più intensa. Illumina anche le creature che colpisce."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/soul_light_focus",
+      "recipe2": "goety:focus/glow_light_focus"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:illuminate_focus",
+      "text": "Lanciare luci qua e là va benissimo, ma a volte vorresti illuminare intere caverne e stanze. Con questo focus puoi evocare delle luci brillanti tutto intorno a te mentre lanci l'incantesimo, sostituendo anche le luci delle anime già presenti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/illuminate_focus"
+    }
+  ]
+}

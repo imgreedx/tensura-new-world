@@ -1,0 +1,350 @@
+#Magicules needed to acquire Accelerator.
+magiculeAcquirement = 60000.0
+#Ticks you hold a radial mode's key before its radial menu opens (a shorter tap fires the armed action).
+radialHoldTicks = 5
+#Calculation Limit: seconds of Ability Mode on a full gauge.
+limitSeconds = 900.0
+#Accelerator, Level 5: multiplier on the Calculation Limit.
+ultLimitMultiplier = 2.0
+#Misaka Network: multiplier on the Calculation Limit.
+misakaNetworkMultiplier = 1.5
+#Calculation Limit: seconds out of combat (with Ability Mode off) before the gauge starts to recharge.
+combatGraceSeconds = 6.0
+#Calculation Limit: seconds to recharge an empty gauge to full.
+rechargeSeconds = 120.0
+#Electrode Choker: multiplier on recharge speed.
+chokerRechargeMultiplier = 2.0
+#Calculation Limit: share of the gauge needed before you leave the Unarmed state.
+unarmedRecoverShare = 0.25
+#Electrode Choker: share of the gauge needed before you leave the Unarmed state.
+chokerRecoverShare = 0.1
+#Unarmed: Slowness amplifier (0 = level I).
+unarmedSlownessAmplifier = 2
+#Unarmed: Weakness amplifier (0 = level I).
+unarmedWeaknessAmplifier = 1
+#Calculation Limit: health share you must be under when the gauge empties for it to count toward evolution.
+limitSurviveHealthShare = 0.1
+#Calculation Limit: seconds you must stay alive afterwards for it to count toward evolution.
+limitSurviveSeconds = 10.0
+#Acceleration: movement speed bonus while Ability Mode is on (0.35 = +35%).
+speedBonus = 0.35
+#Bloodflow Control: health restored every second while Ability Mode is on.
+bloodflowHealPerSecond = 1.0
+#Reflection: Magicules spent per reflected projectile.
+reflectMagiculeCost = 300.0
+#Reflection: Magicules spent per reflected hit (melee, heat, lightning, explosions, aimed attacks, dispersed magic).
+reflectHitMagiculeCost = 200.0
+#Accelerator, Level 5: multiplier on the cost of handling Ultimate-tier attacks.
+ultimateTierCostMultiplier = 10.0
+#Reflection: seconds of Calculation Limit spent per reflection.
+reflectLimitSeconds = 1.0
+#Reflection: share of melee damage stopped.
+meleeReduction = 0.6
+#Full Reflection: share of melee damage stopped.
+fullMeleeReduction = 0.85
+#Reflection: share of the stopped melee damage sent back to the attacker.
+meleeReturnShare = 0.5
+#Full Reflection: share of the stopped melee damage sent back to the attacker.
+fullMeleeReturnShare = 1.0
+#Reflection: share of other attacks aimed at you (skills, teleport-style hits) that is stopped.
+aimedReduction = 1.0
+#Reflection: share of a stopped aimed attack sent back to the attacker.
+aimedReturnShare = 1.0
+#Reflection: speed multiplier of a reflected projectile.
+reflectSpeedMultiplier = 1.3
+#Redirection: damage multiplier of a reflected projectile.
+redirectionDamageMultiplier = 1.5
+#Reflection: share of a Meltdowner beam that still gets through.
+ambiguousShare = 0.5
+#Magic Dispersal: share of direct magic damage broken apart (the rest gets through).
+magicDispersalShare = 0.5
+#Vector Analysis: hits from the same source before it is fully reflected.
+adaptHits = 3
+#Deep Analysis: hits from the same source before it is fully reflected.
+deepAnalysisAdaptHits = 2
+#Vector Analysis: radius in blocks of the sonar.
+sonarRadius = 24.0
+#Deep Analysis: multiplier on the sonar radius.
+deepAnalysisSonarMultiplier = 1.5
+#Vector Analysis: most sonar markers drawn at once.
+sonarMaxMarkers = 24
+#Sound Disruption: seconds Reflection and wind powers lapse after sound scrambles your calculation.
+scrambleSeconds = 1.0
+#Sound Disruption: smallest explosion radius that scrambles your calculation.
+scrambleExplosionRadius = 3.0
+#Sound Disruption: reach in blocks of a scrambling explosion.
+scrambleExplosionRange = 12.0
+#Vector Dash: launch speed in blocks per tick.
+dashSpeed = 2.2
+#Vector Dash: dashes in one chain.
+dashChain = 3
+#Vector Chain: dashes in one chain.
+dashChainUpgraded = 5
+#Vector Dash: seconds to chain the next dash before the chain resets.
+dashChainWindowSeconds = 2.0
+#Vector Dash: ticks a dash keeps its speed and can bounce off walls.
+dashTicks = 8
+#Vector Dash: damage to anything you ram.
+dashDamage = 25.0
+#Vector Dash: Magicules per dash.
+dashMagiculeCost = 400.0
+#Vector Dash: seconds of Calculation Limit per dash.
+dashLimitSeconds = 2.0
+#Vector Dash: cooldown in seconds once a chain ends.
+dashCooldownSeconds = 4
+#Pebble Flick: reach in blocks.
+pebbleRange = 64.0
+#Pebble Flick: damage.
+pebbleDamage = 90.0
+#Pebble Flick: creatures pierced.
+pebblePierce = 1
+#Rail Pebble: creatures pierced.
+railPebblePierce = 4
+#Pebble Flick: Magicules per flick.
+pebbleMagiculeCost = 300.0
+#Pebble Flick: seconds of Calculation Limit per flick.
+pebbleLimitSeconds = 0.5
+#Pebble Flick: cooldown in seconds.
+pebbleCooldownSeconds = 1
+#Vector Throw: reach in blocks to grab a block or creature.
+throwReach = 6.0
+#Vector Throw: launch speed in blocks per tick.
+throwSpeed = 2.4
+#Vector Throw: damage of a thrown block or creature on impact.
+throwDamage = 60.0
+#Heavy Throw: damage multiplier.
+heavyThrowMultiplier = 2.0
+#Vector Throw: radius in blocks hit when a throw lands.
+throwImpactRadius = 2.0
+#Vector Throw: hardest block (destroy time) you can tear out.
+throwMaxHardness = 5.0
+#Vector Throw: tear blocks out of the ground (still respects mobGriefing and claims).
+throwBlocks = true
+#Vector Throw: Magicules per throw.
+throwMagiculeCost = 800.0
+#Vector Throw: seconds of Calculation Limit per throw.
+throwLimitSeconds = 2.0
+#Vector Throw: cooldown in seconds.
+throwCooldownSeconds = 2
+#Earthquake: length in blocks of the stomp's shockwave.
+stompLength = 12.0
+#Earthquake: half-width in blocks of the shockwave.
+stompWidth = 1.8
+#Earthquake: damage of the shockwave.
+stompDamage = 70.0
+#Earthquake: upward launch speed of anything caught.
+stompLaunch = 0.9
+#Earthquake: speed of items lying in the shockwave as they shoot outward.
+stompItemSpeed = 0.8
+#Earthquake: Magicules per stomp.
+stompMagiculeCost = 2500.0
+#Earthquake: seconds of Calculation Limit per stomp.
+stompLimitSeconds = 3.0
+#Earthquake: cooldown in seconds.
+stompCooldownSeconds = 6
+#Spear Pillars: reach in blocks.
+pillarRange = 14.0
+#Spear Pillars: most targets.
+pillarTargets = 6
+#Spear Pillars: damage of the pillar under each target.
+pillarDamage = 110.0
+#Spear Pillars: upward launch speed.
+pillarLaunch = 1.4
+#Spear Pillars: Magicules per use.
+pillarMagiculeCost = 4000.0
+#Spear Pillars: cooldown in seconds.
+pillarCooldownSeconds = 8
+#Ravine: reach in blocks.
+ravineRange = 16.0
+#Ravine: depth in blocks of the pit under each target.
+ravineDepth = 5
+#Ravine: most targets.
+ravineTargets = 6
+#Ravine: most blocks dug per use.
+ravineMaxBlocks = 160
+#Ravine: hardest block (destroy time) it splits.
+ravineMaxHardness = 5.0
+#Ravine: damage to each target.
+ravineDamage = 40.0
+#Ravine: Magicules per use.
+ravineMagiculeCost = 6000.0
+#Ravine: cooldown in seconds.
+ravineCooldownSeconds = 15
+#Vector Strike: reach in blocks.
+strikeReach = 4.5
+#Vector Strike: armour-ignoring damage.
+strikeDamage = 120.0
+#Vector Strike: knockback speed in blocks per tick.
+strikeKnockback = 3.0
+#Blood Reverse: health share under which a non-boss target dies outright.
+bloodReverseThreshold = 0.2
+#Blood Reverse node: health share under which a non-boss target dies outright.
+bloodReverseUpgradedThreshold = 0.35
+#Vector Strike: Magicules per strike.
+strikeMagiculeCost = 1500.0
+#Vector Strike: seconds of Calculation Limit per strike.
+strikeLimitSeconds = 3.0
+#Vector Strike: cooldown in seconds.
+strikeCooldownSeconds = 3
+#Bioelectric: reach in blocks.
+shockReach = 4.5
+#Bioelectric: damage.
+shockDamage = 60.0
+#Bioelectric: seconds of Paralysis.
+shockParalysisSeconds = 2.0
+#Nerve Burnout: damage.
+nerveBurnoutDamage = 110.0
+#Nerve Burnout: seconds non-boss creatures stay collapsed.
+nerveBurnoutSeconds = 8.0
+#Bioelectric: Magicules per shock.
+shockMagiculeCost = 1200.0
+#Bioelectric: seconds of Calculation Limit per shock.
+shockLimitSeconds = 2.0
+#Bioelectric: cooldown in seconds.
+shockCooldownSeconds = 4
+#Plasma: seconds to grow the sphere to full size.
+plasmaChargeSeconds = 5.0
+#Plasma Compression: seconds to grow the sphere to full size.
+plasmaCompressedChargeSeconds = 3.0
+#Plasma: ticks you must hold before release throws anything.
+plasmaMinChargeTicks = 10
+#Plasma: diameter in blocks at the start of the charge.
+plasmaMinSize = 1.0
+#Plasma: diameter in blocks at full charge.
+plasmaMaxSize = 4.0
+#Plasma Compression: diameter in blocks at full charge.
+plasmaCompressedMaxSize = 6.0
+#Plasma: Fire damage at full charge (scales down with a smaller sphere).
+plasmaDamage = 600.0
+#Plasma Core: damage multiplier.
+plasmaCoreMultiplier = 1.5
+#Plasma: speed in blocks per tick.
+plasmaSpeed = 0.9
+#Plasma: longest flight in seconds.
+plasmaLifeSeconds = 4.0
+#Plasma: melt blocks where it lands (still respects mobGriefing and claims).
+plasmaMeltsBlocks = true
+#Plasma: hardest block (destroy time) it melts.
+plasmaMeltHardness = 25.0
+#Plasma: most blocks melted per impact.
+plasmaMaxMelted = 400
+#Plasma: seconds of fire on everything hit.
+plasmaFireSeconds = 8
+#Plasma: Magicules spent every second while charging.
+plasmaMagiculePerSecond = 6000.0
+#Plasma: cooldown in seconds.
+plasmaCooldownSeconds = 20
+#Aerokinesis: reach in blocks of the tornado's placement.
+tornadoRange = 32.0
+#Aerokinesis: tornado radius in blocks.
+tornadoRadius = 6.0
+#Storm Vectors: tornado radius in blocks.
+tornadoRadiusUpgraded = 9.0
+#Aerokinesis: tornado lifetime in seconds.
+tornadoSeconds = 8.0
+#Storm Vectors: tornado lifetime in seconds.
+tornadoSecondsUpgraded = 12.0
+#Aerokinesis: tornado pull or push strength per tick.
+tornadoStrength = 0.18
+#Aerokinesis: tornado Wind damage every half second to anything inside.
+tornadoDamage = 30.0
+#Aerokinesis: Magicules per tornado.
+tornadoMagiculeCost = 15000.0
+#Aerokinesis: tornado cooldown in seconds.
+tornadoCooldownSeconds = 25
+#Gale Blast: reach in blocks.
+galeRange = 12.0
+#Storm Vectors: multiplier on the Gale Blast reach.
+galeRangeMultiplier = 1.5
+#Gale Blast: half-angle in degrees of the cone.
+galeConeDegrees = 35.0
+#Gale Blast: Wind damage.
+galeDamage = 80.0
+#Gale Blast: knockback speed in blocks per tick.
+galeKnockback = 3.0
+#Gale Blast: Magicules per blast.
+galeMagiculeCost = 4000.0
+#Gale Blast: cooldown in seconds.
+galeCooldownSeconds = 5
+#Razor Vector: reach in blocks.
+razorRange = 32.0
+#Razor Vector: damage.
+razorDamage = 400.0
+#Razor Vector: half-thickness in blocks of the cutting line.
+razorWidth = 0.6
+#Razor Vector: Magicules per cut.
+razorMagiculeCost = 8000.0
+#Razor Vector: seconds of Calculation Limit per cut.
+razorLimitSeconds = 4.0
+#Razor Vector: cooldown in seconds.
+razorCooldownSeconds = 6
+#Black Hole: reach in blocks of the point.
+holeRange = 16.0
+#Black Hole: pull radius in blocks.
+holeRadius = 10.0
+#Black Hole: pull strength per tick.
+holePull = 0.35
+#Black Hole: Gravity damage every half second near the point.
+holeDamage = 60.0
+#Black Hole: damage multiplier of the final crush.
+holeCrushMultiplier = 3.0
+#Black Hole: seconds the point lasts before it collapses.
+holeSeconds = 6.0
+#Black Hole: Magicules per point.
+holeMagiculeCost = 40000.0
+#Black Hole: seconds of Calculation Limit per point.
+holeLimitSeconds = 20.0
+#Black Hole: cooldown in seconds.
+holeCooldownSeconds = 30
+#Black Wings: seconds the wings last.
+wingsSeconds = 30.0
+#Black Wings: Calculation Limit drain multiplier while out (White Wings drain normally).
+wingsDrainMultiplier = 3.0
+#Black Wings: radius in blocks of the wing sweep on each attack.
+wingSweepRadius = 5.0
+#Black Wings: damage of the wing sweep.
+wingSweepDamage = 80.0
+#White Wings: damage of the wing sweep.
+whiteWingSweepDamage = 140.0
+#Black Wings: ticks between wing sweeps.
+wingSweepIntervalTicks = 10
+#Black Wings: Magicules to unfold the wings.
+wingsMagiculeCost = 30000.0
+#Black Wings: cooldown in seconds after the wings fold.
+wingsCooldownSeconds = 60
+#Planetary Vector: reach in blocks.
+planetaryRange = 32.0
+#Planetary Vector: radius in blocks of the strike.
+planetaryRadius = 12.0
+#Planetary Vector: damage at the centre (falls off to 40% at the edge).
+planetaryDamage = 3000.0
+#Planetary Vector: carve a crater (still respects mobGriefing and claims).
+planetaryCrater = true
+#Planetary Vector: most blocks carved.
+planetaryMaxBlocks = 600
+#Planetary Vector: ticks the day clock is turned back.
+planetaryTimeTicks = 1000
+#Planetary Vector: Magicules per strike.
+planetaryMagiculeCost = 200000.0
+#Planetary Vector: seconds of Calculation Limit per strike.
+planetaryLimitSeconds = 120.0
+#Planetary Vector: cooldown in seconds.
+planetaryCooldownSeconds = 600
+#Mind Hacking: reach in blocks.
+mindReach = 4.0
+#Mind Hacking: seconds of the channel (Reflection is down the whole time).
+mindChannelSeconds = 3.0
+#Mind Hacking: seconds a creature stays non-hostile to you.
+mindPacifySeconds = 120.0
+#Mind Hacking: seconds of Confusion and Slowness on a player.
+mindPlayerSeconds = 6.0
+#Mind Hacking: shortest scrambled cooldown in seconds on a player's skills.
+mindScrambleMinSeconds = 5
+#Mind Hacking: longest scrambled cooldown in seconds on a player's skills.
+mindScrambleMaxSeconds = 15
+#Mind Hacking: Magicules per hack.
+mindMagiculeCost = 20000.0
+#Mind Hacking: cooldown in seconds.
+mindCooldownSeconds = 30
+#Tornado Flight: slowest fall while not sneaking (Slow Falling is applied).
+flightSlowDescent = true

@@ -1,0 +1,17 @@
+{
+  "name": "Tecnologia antica",
+  "icon": "minecraft:redstone",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ti sono giunti all'orecchio sussurri su macchine da guerra dei tempi antichi, dotate di un potere immenso. Si dice che queste bestie fossero fatte di roccia e redstone, e che venissero usate nelle strutture $(l)antiche$() per difendere e per attaccare."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_warred_scroll",
+      "text": "Si dice che queste macchine mostruose venissero impiegate nelle $(l)città antiche$() e nelle $(l)roccaforti$() sepolte."
+    }
+  ]
+}

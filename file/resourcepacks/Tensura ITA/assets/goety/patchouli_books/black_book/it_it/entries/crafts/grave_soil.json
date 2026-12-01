@@ -1,0 +1,16 @@
+{
+  "name": "Grave Soil",
+  "icon": "goety:grave_soil",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quando i morti vengono sepolti, il terreno può impregnarsi di energie necrotiche, che gli danno la possibilità di rianimare il cadavere per poi tornare a essere semplice terra scura, purché non ci siano blocchi piazzati sopra."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:grave_soil",
+      "recipe2": "goety:dark_dirt"
+    }
+  ]
+}

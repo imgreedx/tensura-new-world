@@ -1,0 +1,10 @@
+#Whether Explosion Magic breaks blocks. Still needs mobGriefing and the Tensura skill grief rule, and respects nation and FTB claims.
+enabled = false
+#Whether blocks broken by Explosion Magic drop as items.
+dropBlocks = true
+#Blocks with a higher blast resistance than this are never broken.
+maxBlastResistance = 9.0
+#The most blocks a single explosion can break.
+maxBlocks = 256
+#Siege force dealt per point of spell damage against enemy nation land during a war.
+siegeForcePerDamage = 0.5

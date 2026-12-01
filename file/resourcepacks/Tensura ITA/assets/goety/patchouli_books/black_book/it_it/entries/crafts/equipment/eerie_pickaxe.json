@@ -1,0 +1,22 @@
+{
+  "name": "Eerie Pickaxe",
+  "icon": "goety:eerie_pickaxe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Eerie Pickaxe è uno strumento potente che ti permette di raggiungere blocchi 3 caselle più lontano. Rompendo un blocco con questo piccone, il suo contenuto ti arriva subito addosso, insieme alle sfere di esperienza vicine. C'è però un motivo se questo piccone si chiama \"inquietante\"..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:eerie_pickaxe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il piccone si ripara sull'incudine con un $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:eerie_pickaxe": 1
+  }
+}

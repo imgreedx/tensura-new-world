@@ -1,0 +1,20 @@
+{
+  "name": "Arca Compass",
+  "icon": "goety:arca_compass",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_arca",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Combattere un nemico che possiede un'Arca può essere un vero tormento: trovarla richiede tempo e parecchi tentativi a vuoto. Per fortuna hai escogitato un modo per localizzare l'Arca del tuo avversario grazie a una bussola speciale."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:arca_compass"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se uccidi il tuo nemico tenendo la bussola in una delle due mani, questa si legherà a lui. Se il giocatore si sposta, piazza un'Arca o si lega a una, la bussola punterà automaticamente verso la sua posizione."
+    }
+  ]
+}

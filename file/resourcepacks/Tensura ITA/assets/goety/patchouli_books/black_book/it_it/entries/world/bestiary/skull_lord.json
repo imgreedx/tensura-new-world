@@ -1,0 +1,32 @@
+{
+  "name": "Signori dei teschi",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_skull_lord",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Profanare e cercare di aprire un vaso della grande tomba ha scatenato l'ira del signore che un tempo regnava su quel luogo. Pare che custodisca un frammento di magia oscura che non riuscì a completare in vita."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skull_lord"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per sfortuna di aspiranti cacciatori di tesori e maghi, l'oscuro signore della Cripta è riuscito a restare legato al mondo materiale per proteggere il suo tesoro. La sua testa è la fonte del suo potere e del suo intelletto, e resta protetta ogni volta che ricompone il suo corpo scheletrico e corazzato."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:frozen_blade",
+      "title": "Frozen Blade",
+      "text": "Durante lo scontro impugna una lama speciale, simile alla Fell Blade delle Armature infestate ma molto più gelida, tanto che basta un taglio per congelarti in un attimo. Si ripara con dei Cursed Metal Ingot su un'Incudine"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:cursed_paladin_helmet",
+      "title": "Cursed Paladin Armor",
+      "text": "Una versione molto più ornata e migliorata della Cursed Knight Armor, che offre più armatura e robustezza."
+    }
+  ]
+}

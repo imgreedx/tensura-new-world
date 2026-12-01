@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "experience": 20,
+      "offer_item": {
+        "count": 1,
+        "id": "tensura:high_potion"
+      },
+      "payment_item": {
+        "count": 14,
+        "id": "minecraft:emerald"
+      },
+      "max_trades": 4
+    },
+    {
+      "type": "goblintraders:basic",
+      "experience": 20,
+      "offer_item": {
+        "count": 1,
+        "id": "tensura:medium_quality_magic_crystal"
+      },
+      "payment_item": {
+        "count": 20,
+        "id": "minecraft:emerald"
+      },
+      "max_trades": 4
+    }
+  ]
+}

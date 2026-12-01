@@ -1,0 +1,46 @@
+#Magicule acquirement cost for Solomon, King of the Ars Goetia.
+mpAcquirement = 3500000.0
+#Whether Lemegeton can evolve into Solomon.
+enableUltimateEvolution = true
+#Mastered spells required to evolve Lemegeton into Solomon.
+masteredSpellsRequired = 40
+#Soul Essence required in the inventory to evolve.
+soulEssenceRequired = 125
+#Daemon Essence required in the inventory to evolve.
+daemonEssenceRequired = 125
+#Elder Essence required in the inventory to evolve.
+elderEssenceRequired = 27
+#Grimoire (Special A) required in the inventory to evolve.
+specialAGrimoiresRequired = 7
+#Minimum EP required to evolve.
+epRequired = 1.2E7
+#Magic Cancel: minimum cooldown (seconds) forced onto every mode of the ability that hit you.
+magicCancelDuration = 300
+#Magic Cancel: cooldown (seconds) before Magic Cancel can trigger again.
+magicCancelCooldown = 60
+#Magic Cancel: whether the hit that triggers Magic Cancel is also negated.
+magicCancelNegatesHit = true
+#Absolute Magic Control: multiplier on Spell damage taken while in slot.
+spellDamageTakenMultiplier = 0.5
+#Absolute Magic Control: multiplier on Magic, Holy and Spiritual damage dealt while in slot.
+magicDamageDealtMultiplier = 2.0
+#Goetic Seal: magicule cost.
+sealMagiculeCost = 100000.0
+#Goetic Seal: targeting range in blocks.
+sealRange = 30.0
+#Goetic Seal: fraction of the target's EP sealed away (and taken from the user).
+sealEpFraction = 0.4
+#Goetic Seal: cooldown (seconds) after placing a seal.
+sealCooldown = 0
+#Key of Demons: how far (blocks) to look for Daemon and Demon subordinates when the key is opened.
+keyScanRadius = 64.0
+#Key of Demons: how many subordinates can be stored at once.
+keyMaxStored = 72
+#Earl: cooldown (seconds) of the Magic Cancel bestowed on the Earl.
+earlMagicCancelCooldown = 600
+#Prince: multiplier on Magic damage taken by the Prince (0.4 = 60% reduction).
+princeMagicDamageTakenMultiplier = 0.4
+#Race ids treated as Demons for the Key of Demons, on top of the tensura:daemon race tag.
+demonRaces = ["trnightmare:lower_class_demon", "trnightmare:mid_class_demon", "trnightmare:high_class_demon", "trnightmare:hell_rizer", "trnightmare:ten_commandments", "trnightmare:royal_demon", "trnightmare:demon_prince", "trnightmare:demon_knight", "trnightmare:knight_black", "trnightmare:lesser_daemonic_dragon", "trnightmare:medium_daemonic_dragon", "trnightmare:arch_daemonic_dragon", "trnightmare:daemonic_dragon_lord", "trnightmare:devil_dragon_lord", "trnightmare:demonoid", "trnightmare:divine_demonoid"]
+#Entity ids treated as Demons for the Key of Demons, on top of the tensura:daemons entity tag.
+demonEntities = ["trnightmare:red_demon", "trnightmare:grey_demon"]

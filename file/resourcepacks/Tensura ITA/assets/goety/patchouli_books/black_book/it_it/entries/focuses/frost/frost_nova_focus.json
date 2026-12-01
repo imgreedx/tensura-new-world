@@ -1,0 +1,22 @@
+{
+  "name": "Frost Nova Focus",
+  "icon": "goety:frost_nova_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scateni un'esplosione di gelo nel punto in cui ti trovi, oppure, se sei accovacciato, nella posizione di un bersaglio, ferendo e congelando tutte le creature vicine. L'esplosione infligge danni da congelamento e non colpisce chi la lancia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/frost_nova_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() il raggio dell'esplosione aumenterà leggermente e i bersagli si congeleranno un po' più in fretta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frost_nova_focus": 1
+  }
+}

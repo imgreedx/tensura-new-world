@@ -1,0 +1,10 @@
+#Whether slayers hit harder on their home ground: fire near lava, in heat or in the Nether; ice in the cold; sky up high; and so on.
+enabled = true
+#Extra damage on home ground (0.2 = +20%).
+damageBonus = 0.2
+#Height at or above which Sky slayers are home, under open sky.
+skyHeight = 110
+#Height below which Iron Dragon, Gold Devil and Crystal Devil slayers are home, when they cannot see the sky.
+deepHeight = 40
+#Light level at or below which Dark God and Shadow Dragon slayers are home.
+darkLight = 5

@@ -1,0 +1,24 @@
+{
+  "name": "Rituale della necroturgia",
+  "icon": "goety:rotting_focus",
+  "category": "goety:rituals",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)16 lastre non di legno $(li)16 blocchi di Sculk o $(l:goety:crafts/grave_soil)Grave Soil$() $(li)8 Flower Pot non vuoti $(li)Va eseguito di notte"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/necroturgy_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Costruendo tombe con lo Sculk o con la Grave Soil hai trovato un modo per raccogliere più energia necroturgica da usare nei Rituali. Ma se lo Sculk racchiude un'enorme quantità di energia necrotica, la Grave Soil è più fragile e, al termine di un rituale, ha buone probabilità di trasformarsi in Dark Dirt."
+    }
+  ]
+}

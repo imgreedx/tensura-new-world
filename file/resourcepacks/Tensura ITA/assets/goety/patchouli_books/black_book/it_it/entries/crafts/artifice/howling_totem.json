@@ -1,0 +1,73 @@
+{
+  "name": "Howling Totem",
+  "icon": "goety:wolf_totem",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Howling Totem è un monumento dedicato ai segugi fedeli. Può richiamare lupi servi permanenti, porre i servi canini sotto la sua protezione ed elevare un Black Wolf meritevole a $(l:goety:summons/wargs)Warg$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wolf_totem"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Intagli decorativi$()$(br2)La metà superiore di un Howling Totem piazzato può assumere diverse forme. Clicca col tasto destro sul Totem con un piccone qualsiasi per scorrere tra i suoi intagli decorativi. Cambia solo l'aspetto: i servi e lo stato salvato restano invariati."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Offri al Totem un pezzo di carne cruda e un osso per richiamare due lupi permanenti più vigorosi. Le tramogge possono fornire entrambe le offerte. La razza evocata dipende da ciò che circonda il Totem: i blocchi della Cripta danno Skeleton Wolf, i biomi freddi Winter Wolf, le tempeste possono dare Stormhound e il Nether dà Hellhound."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lega una Waystone al Totem, poi usala su un servo compatibile per rendere il Totem il suo punto di ritorno. Una $(l:goety:intro/cursed_cage)Cursed Cage$() piena posta subito sotto fornisce l'Energia delle anime, e ogni salvataggio costa 100 di Energia delle anime. Un servo salvato resta ferito e non può essere salvato di nuovo finché non si riprende."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "canine_armor",
+      "text": "$(bold)Armature canine$()$(br2)Ogni armatura forgiata per lupi, Black Beast o Warg reagisce ai colpi come se chi la indossa avesse un livello di Spine. Le varianti in Dark Alloy forniscono 20 punti armatura e rigenerano lentamente la salute di chi le indossa. Per equipaggiarle basta usarle sul servo corrispondente."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:cursed_metal_wolf_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark_wolf_armor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le armature per lupi in Cursed Metal e Dark si adattano a lupi, Black Wolf e Skeleton Wolf adulti. Il Ring of the Forge può fornire ai Black Wolf evocati tramite rituale una Cursed Metal Wolf Armor, ma mai la versione in Dark Alloy."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_beast_cursed_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_beast_dark_armor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Black Beast e Warg richiedono armature fatte per la loro stazza maggiore. Le loro bardature non sono intercambiabili con le normali armature per lupi, e ognuna deve essere equipaggiata dal proprietario."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:warg_cursed_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:warg_dark_armor"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wolf_totem": 1,
+    "goety:cursed_metal_wolf_armor": 6,
+    "goety:dark_wolf_armor": 7,
+    "goety:black_beast_cursed_armor": 9,
+    "goety:black_beast_dark_armor": 10,
+    "goety:warg_cursed_armor": 12,
+    "goety:warg_dark_armor": 13
+  }
+}

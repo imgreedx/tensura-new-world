@@ -1,0 +1,10 @@
+#While Future Attack Prediction is in the skill bar, incoming projectiles, melee strikes and hostile skill casts are foreseen and marked.
+predictionMarkers = true
+#How far away projectiles and skill casts are read, in blocks.
+predictionRange = 32.0
+#How many ticks ahead projectile paths are simulated.
+projectileTicks = 40
+#How many ticks before a melee strike lands it gets marked.
+meleeWarnTicks = 12
+#Seconds between spoken warnings about the same caster. The visual warning shows on every cast.
+castNoticeCooldownSeconds = 4

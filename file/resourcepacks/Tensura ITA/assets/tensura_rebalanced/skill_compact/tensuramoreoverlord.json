@@ -1,0 +1,378 @@
+{
+ "tensuramoreoverlord:black_hole": {
+  "overview": [
+   "Crea un pozzo gravitazionale che attira i nemici vicini e ne ostacola i movimenti. Infligge fino a {ncfg:moreoverlord_soul.CONFIG.BlackHole.damage} danni base da gravità, che calano con la distanza."
+  ],
+  "mastery": [
+   "Il tempo di lancio base cala di {calc:compact.reduction:ncfg:moreoverlord_soul.CONFIG.BlackHole.castTicks~ncfg:moreoverlord_soul.CONFIG.BlackHole.masteredCastTicks|sec}, da {ncfg:moreoverlord_soul.CONFIG.BlackHole.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.BlackHole.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:catastrophe_dragon_lord": {
+  "overview": [
+   "Scatena gli attacchi ad area distruttivi di un Dragon Lord per spezzare difese e movimenti nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "catastrophe field": {
+    "text": [
+     "Colpisce i nemici vicini con 700 danni magici base, disintegrandoli e disturbandone magia e movimento."
+    ],
+    "mastery": [
+     "Infligge 500 danni magici base in più, per un totale di 1.200."
+    ]
+   },
+   "reality collapse": {
+    "text": [
+     "Fai collassare lo spazio attorno ai nemici per 1,250 danni magici base, bloccando il teletrasporto e infliggendo Disintegrazione."
+    ],
+    "mastery": [
+     "Infligge 950 danni magici base in più, per un totale di 2,200."
+    ]
+   }
+  }
+ },
+ "tensuramoreoverlord:cry_of_the_banshee": {
+  "overview": [
+   "Lancia un urlo che silenzia, spaventa e maledice i nemici intorno. Infligge fino a {calc:compact.sum:ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.damage~ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.secondaryDamage} danni oscuri base, che calano con la distanza; i bersagli con poca salute ricevono un colpo da esecuzione."
+  ],
+  "mastery": [
+   "Il tempo di lancio base cala di {calc:compact.reduction:ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.castTicks~ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.masteredCastTicks|sec}, da {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:death_cavalier_charge": {
+  "overview": [
+   "Quando è attiva e sei un Death Cavalier, aumenta la velocità di movimento, poi carica e travolgi i nemici."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "void gallop": {
+    "text": [
+     "Scatta in avanti, infliggendo 168 danni magici base ai nemici lungo il percorso e ostacolandone i movimenti."
+    ],
+    "mastery": []
+   },
+   "pale impact": {
+    "text": [
+     "Travolgi i nemici vicini infliggendo {calc:compact.overlord.impact} danni magici base con l'attacco e la velocità di movimento attuali, indebolendo le loro difese."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:doom_knight_authority": {
+  "overview": [
+   "Quando è attiva e sei un Doom Knight, mantieni protezione magica, rinforzo e resistenza ai danni."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "last wall": {
+    "text": [
+     "Ripristina 126 di salute, ottieni assorbimento e barriere temporanee e respingi i nemici vicini con 56 danni da paura base."
+    ],
+    "mastery": []
+   },
+   "black challenge": {
+    "text": [
+     "Sfida un nemico lontano e spaventa quelli attorno a lui, infliggendo 42 danni base da paura."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:doomed_vanguard": {
+  "overview": [
+   "Quando è attiva e sei un Doom Warrior, indebolisce i nemici vicini con un'aura dannosa."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "bone breaker": {
+    "text": [
+     "Colpisci il nemico che stai mirando con {calc:compact.overlord.bone} danni magici base, indebolendone difese e movimento."
+    ],
+    "mastery": []
+   },
+   "grave cleave": {
+    "text": [
+     "Squarcia i nemici davanti a te con {calc:compact.overlord.cleave} danni magici base ciascuno e infliggi Paura."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:dragon_body": {
+  "overview": [
+   "Usa il soffio e il tesoro di un Overlord Dragon per evolverti verso Dragon Lord."
+  ],
+  "mastery": [
+   "Dimezza la preparazione del soffio da 28 a 14 tick (da 1,4 a 0,7 secondi), aggiunge 2 blocchi al raggio del soffio ad ampio raggio e usa i danni del soffio con padronanza sia per l'attacco ad ampio raggio che per quello concentrato."
+  ],
+  "modes": {
+   "ancestral breath": {
+    "text": [
+     "Tieni premuto per un soffio ad ampio raggio; accovacciati per concentrarlo in un getto più stretto.",
+     "Gli impulsi del soffio ampio usano {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.22} danni magici base prima della padronanza, o {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.22} con padronanza. Accovacciandoti concentri ogni impulso a {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.48} / {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.48} rispettivamente. Sono il 22% / 48% del valore attuale del soffio del drago."
+    ],
+    "mastery": []
+   },
+   "hoard absorption": {
+    "text": [
+     "Consuma i materiali idonei del tesoro che tieni in mano per rafforzare il tuo potere draconico."
+    ],
+    "mastery": []
+   },
+   "dragon lord trial": {
+    "text": [
+     "Affronta la prova che fa avanzare un drago idoneo verso Dragon Lord."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:dragon_emperor_displacement": {
+  "overview": [
+   "Teletrasporta te e gli alleati vicini in un punto fino a {ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.radiusOrRange} blocchi più avanti. Esilia i nemici a destinazione e infliggi {ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.damage} danni magici base. Richiede Signore dei Draghi."
+  ],
+  "mastery": [
+   "Il tempo di lancio base scende di {calc:compact.reduction:ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.castTicks~ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.masteredCastTicks|sec}, da {ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.castTicks|sec} a {ncfg:moreoverlord_wild.CONFIG.DragonEmperorDisplacement.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:dragon_lord_authority": {
+  "overview": [
+   "Usa il potere di un Signore dei Draghi per difendere il tuo territorio e reprimere i nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "world isolating scale": {
+    "text": [
+     "Erigi barriere fisiche e magiche, nascondi la tua presenza e respingi i nemici vicini."
+    ],
+    "mastery": []
+   },
+   "player killer interdict": {
+    "text": [
+     "Toglie le barriere ai nemici vicini, li silenzia e blocca il teletrasporto, infliggendo 480 danni magici base."
+    ],
+    "mastery": [
+     "Infligge 420 danni magici base in più, per un totale di 900; il raggio aumenta di 12 blocchi, da 30 a 42."
+    ]
+   },
+   "remote armor puppet": {
+    "text": [
+     "Attira i nemici in un punto 34 blocchi più avanti per 650 danni magici base, disturbando magia e movimento."
+    ],
+    "mastery": [
+     "Infligge 550 danni magici base in più, per un totale di 1.200; arriva 18 blocchi più lontano, fino a 52."
+    ]
+   }
+  }
+ },
+ "tensuramoreoverlord:fallen_down": {
+  "overview": [
+   "Colpisci un'area scelta con fino a {ncfg:moreoverlord_soul.CONFIG.FallenDown.damage} danni base di luce, seguiti da {ncfg:moreoverlord_soul.CONFIG.FallenDown.secondaryDamage} danni base d'oscurità. Indebolisce le difese e silenzia i sopravvissuti."
+  ],
+  "mastery": [
+   "Il tempo di lancio base scende di {calc:compact.reduction:ncfg:moreoverlord_soul.CONFIG.FallenDown.castTicks~ncfg:moreoverlord_soul.CONFIG.FallenDown.masteredCastTicks|sec}, da {ncfg:moreoverlord_soul.CONFIG.FallenDown.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.FallenDown.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:ghoul_king_hunger": {
+  "overview": [
+   "Se attiva da Ghoul King, ti rigeneri e prosciughi i nemici vicini con un'aura velenosa."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "corpse gorge": {
+    "text": [
+     "Consuma la carne marcia che tieni in mano per ripristinare 112 punti salute e ottenere temporaneamente Strength, Speed e Rampage."
+    ],
+    "mastery": []
+   },
+   "hunger pounce": {
+    "text": [
+     "Balza sul nemico selezionato per 224 danni magici base e colpisci i nemici vicini per 98. Infliggi Paura e veleno mortale, e recuperi salute."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:grasp_heart": {
+  "overview": [
+   "Stringi il cuore di un nemico selezionato per {ncfg:moreoverlord_soul.CONFIG.GraspHeart.damage} danni oscuri base, paralizzandolo e maledicendolo. I nemici sotto il {ncfg:moreoverlord_soul.CONFIG.GraspHeart.lowHealthExecuteRatio|pct} di salute ricevono un colpo da esecuzione."
+  ],
+  "mastery": [
+   "Il tempo di lancio base cala di {calc:compact.reduction:ncfg:moreoverlord_soul.CONFIG.GraspHeart.castTicks~ncfg:moreoverlord_soul.CONFIG.GraspHeart.masteredCastTicks|sec}, da {ncfg:moreoverlord_soul.CONFIG.GraspHeart.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.GraspHeart.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:heavenly_dragon_lord": {
+  "overview": [
+   "Usa il potere protettivo di un Signore dei Draghi per proteggere gli alleati, ripristinare la salute e schiacciare i nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "living continent": {
+    "text": [
+     "Ottieni barriere fisiche e magiche, percezione della presenza e protezione dal vento per 26 secondi."
+    ],
+    "mastery": [
+     "La forza della barriera sale di 4 livelli fino a XIV; percezione della presenza e protezione dal vento salgono di 3 fino a IX."
+    ]
+   },
+   "stratosphere crush": {
+    "text": [
+     "Schiaccia i nemici a terra con 1,500 danni magici base, appesantendoli e ostacolandone i movimenti."
+    ],
+    "mastery": [
+     "Infligge 1.100 danni magici base in più, per un totale di 2.600."
+    ]
+   },
+   "ecosystem command": {
+    "text": [
+     "Ripristina fino a 120 di salute agli alleati vicini e concedi ispirazione, protezione dal vento e barriere magiche. Appesantisci i nemici vicini."
+    ],
+    "mastery": [
+     "Ripristina fino a 120 salute in più, portandola a 240; Inspiration sale di 2 livelli fino a VII."
+    ]
+   }
+  }
+ },
+ "tensuramoreoverlord:old_world_cooldowns": {
+  "overview": [
+   "Per {ncfg:moreoverlord_wild.CONFIG.OldWorldCooldowns.durationTicks|sec}, usa le anime accumulate per ignorare le ricariche delle abilità. L'uso ripetuto accumula sforzo. Richiede Dragon Lord."
+  ],
+  "mastery": [
+   "Il tempo di lancio base scende di {calc:compact.reduction:ncfg:moreoverlord_wild.CONFIG.OldWorldCooldowns.castTicks~ncfg:moreoverlord_wild.CONFIG.OldWorldCooldowns.masteredCastTicks|sec}, da {ncfg:moreoverlord_wild.CONFIG.OldWorldCooldowns.castTicks|sec} a {ncfg:moreoverlord_wild.CONFIG.OldWorldCooldowns.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:reality_slash": {
+  "overview": [
+   "Taglia i nemici in linea perforante con {calc:compact.overlord.slash} danni base spaziali, disturbando magia e teletrasporto. Accovacciati per un fendente più ampio."
+  ],
+  "mastery": [
+   "Il tempo di lancio base scende di {calc:compact.reduction:ncfg:moreoverlord_soul.CONFIG.RealitySlash.castTicks~ncfg:moreoverlord_soul.CONFIG.RealitySlash.masteredCastTicks|sec}, da {ncfg:moreoverlord_soul.CONFIG.RealitySlash.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.RealitySlash.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:soulbreaker": {
+  "overview": [
+   "Spezza le barriere di un nemico scelto, interrompi i suoi lanci e sopprimi le sue abilità per {ncfg:moreoverlord_wild.CONFIG.WorldLaw.soulbreakerLockTicks|sec}. Ruba le anime custodite e infliggi danni magici base pari al 18% della sua salute massima, con un minimo di 1. Richiede Dragon Lord."
+  ],
+  "mastery": [
+   "Il tempo di lancio base cala di {calc:compact.reduction:ncfg:moreoverlord_wild.CONFIG.Soulbreaker.castTicks~ncfg:moreoverlord_wild.CONFIG.Soulbreaker.masteredCastTicks|sec}, da {ncfg:moreoverlord_wild.CONFIG.Soulbreaker.castTicks|sec} a {ncfg:moreoverlord_wild.CONFIG.Soulbreaker.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreoverlord:twin_arcana": {
+  "overview": [
+   "Converti l'energia massima in anime immagazzinate, o attacca i nemici con echi oscuri."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "soul ledger": {
+    "text": [
+     "Scambia in modo permanente parte dei tuoi MP e AP massimi con anime conservate."
+    ],
+    "mastery": []
+   },
+   "darkness echo": {
+    "text": [
+     "Infligge 126 danni oscuri base al bersaglio selezionato e 42 danni oscuri base ai nemici vicini."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:undead_body": {
+  "overview": [
+   "Sostieni un corpo non morto da Overlord e consuma resti per sviluppare il suo potere razziale."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "remnant devour": {
+    "text": [
+     "Consuma un frammento d'anima, una reliquia d'osso o un'anima di morte condensata che tieni in mano per rafforzare la tua evoluzione da non morto. I frammenti d'anima ripristinano anche 14 di salute e curano veleno, fame e avvizzimento."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:vampiric_dragon_lord": {
+  "overview": [
+   "Usa il corpo non morto di un Signore dei Draghi per rigenerarti, comandare i non morti e consumare le anime nemiche."
+  ],
+  "mastery": [],
+  "modes": {
+   "coffin body": {
+    "text": [
+     "Ottieni rigenerazione, occultamento e barriere fisiche e magiche per 17 secondi."
+    ],
+    "mastery": [
+     "Rigenerazione e barriera magica salgono di 3 livelli fino a IX; la barriera fisica sale di 3 fino a VIII e l'occultamento di 2 fino a VI."
+    ]
+   },
+   "country of zombies": {
+    "text": [
+     "Potenzia per 25 secondi i non morti alleati vicini e spaventa i nemici."
+    ],
+    "mastery": [
+     "Ally Boost sale di 2 livelli, da VI a VIII."
+    ]
+   },
+   "soul hoard predation": {
+    "text": [
+     "Prosciuga le anime dei nemici vicini infliggendo 540 danni magici base, maledicendoli e bloccandone l'energia. Recuperi salute dalle anime raccolte."
+    ],
+    "mastery": [
+     "Infligge 380 danni magici base in più, per un totale di 920."
+    ]
+   }
+  }
+ },
+ "tensuramoreoverlord:wight_lord_dominion": {
+  "overview": [
+   "Quando è attiva e sei un Wight Lord, prosciuga i nemici attorno per curarti e ostacolarne il movimento."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "soul seizure": {
+    "text": [
+     "Colpisci un nemico selezionato con 322 danni magici base, paralizzandolo e maledicendolo. Recuperi 70 di salute."
+    ],
+    "mastery": []
+   },
+   "dead court": {
+    "text": [
+     "Investi i nemici vicini con 154 danni magici base, rallentandoli, maledicendoli e zittendoli. Ripristina fino a 210 punti salute in base ai nemici colpiti."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreoverlord:world_isolating_barrier": {
+  "overview": [
+   "Spendi anime accumulate per proteggere un territorio di {ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.radiusOrRange} blocchi per {ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.durationTicks|sec}. Blocca i proiettili ostili e sopprime magia, energia e teletrasporto nemici. Richiede Dragon Lord."
+  ],
+  "mastery": [
+   "Il tempo di lancio base scende di {calc:compact.reduction:ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.castTicks~ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.masteredCastTicks|sec}, da {ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.castTicks|sec} a {ncfg:moreoverlord_wild.CONFIG.WorldIsolatingBarrier.masteredCastTicks|sec}."
+  ],
+  "modes": {}
+ }
+}

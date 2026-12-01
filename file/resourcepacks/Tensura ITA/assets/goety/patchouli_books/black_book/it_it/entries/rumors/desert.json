@@ -1,0 +1,17 @@
+{
+  "name": "Rivelazioni tra le sabbie",
+  "icon": "minecraft:sand",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Eri intento ad affinare i tuoi poteri negromantici quando hai sentito qualcosa. Nel Deserto si nasconde qualcosa in grado di accrescere il tuo sapere... forse dentro quelle $(l)piramidi$()?"
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_front_scroll",
+      "text": "I sussurri parlano di un sapere rapito e sepolto sotto la sabbia."
+    }
+  ]
+}

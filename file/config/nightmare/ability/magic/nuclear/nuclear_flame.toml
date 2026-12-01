@@ -1,0 +1,42 @@
+#Cast time in seconds for non-daemons.
+castTime = 14
+#Cast time in seconds for non-daemons with mastery.
+castTimeMastered = 7
+#Cast time in seconds for non-daemons with chant annulment.
+castTimeAnnuled = 7
+#Cast time in seconds for non-daemons with both mastery and annulment.
+castTimeBoth = 4
+#Cast time in seconds for daemon lords.
+daemonCastTime = 10
+#Cast time in seconds for daemon lords with mastery.
+daemonCastTimeMastered = 5
+#Cast time in seconds for daemon lords with chant annulment.
+daemonCastTimeAnnuled = 5
+#Cast time in seconds for daemon lords with both mastery and annulment.
+daemonCastTimeBoth = 2
+#Magicule Cost to cast per level.
+magiculeCost = 15000.0
+#The explosion radius in blocks of the fireball.
+explosionRadius = 5.0
+#The nuclear damage of the strike per level.
+nuclearDamage = 125.0
+#Charge level increases per 2 seconds of holding after cast time.
+chargeTicksPerLevel = 40
+#Maximum charge levels.
+maxChargeLevels = 8
+#The EP required to cast Grand Flame Array.
+arrayEpRequirement = 2000000.0
+#The amount of Nuclear Flames from Grand Flame Array (10 at most).
+arrayFlames = 10
+#The Cost of Grand Flame Array.
+arrayMagiculeCost = 300000.0
+#The Nuclear Damage of each Nuclear Flame from Grand Flame Array.
+arrayDamage = 500.0
+#The explosion radius of each Nuclear Flame from Grand Flame Array (in blocks).
+arrayRadius = 12.0
+#The range of Grand Flame Array (in blocks).
+arrayRange = 64.0
+#The shortest Cast Time of Grand Flame Array (in seconds).
+arrayMinCastTime = 3
+#The Cooldown of Grand Flame Array (in seconds).
+arrayCooldown = 90

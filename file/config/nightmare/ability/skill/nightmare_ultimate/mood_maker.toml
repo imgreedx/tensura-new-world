@@ -1,0 +1,26 @@
+#Magicule cost to acquire Mood Maker (evolution from Tuner).
+mpAcquirement = 500000.0
+#Number of times Destiny Change must have been used to unlock evolution.
+destinyChangeUsesRequired = 100
+#Whether Mood Maker evolution is allowed.
+enableUltimateEvolution = true
+#Cooldown in seconds for Destiny Alteration (manual revive).
+destinyAlterationCooldown = 300
+#Cooldown in seconds for Mood Booster active.
+moodBoosterCooldown = 60
+#Duration in ticks for Mood Booster effect.
+moodBoosterDuration = 600
+#Max Mood Booster stacks.
+moodBoosterMaxStacks = 5
+#HP threshold ratio (0-1) for Unexpected Manipulation buffs.
+unexpectedManipulationHpThreshold = 0.3
+#Middle HP threshold ratio (0-1) for Unexpected Manipulation buffs.
+unexpectedManipulationHpThresholdMid = 0.49
+#High HP threshold ratio (0-1) for Unexpected Manipulation buffs.
+unexpectedManipulationHpThresholdHigh = 0.74
+#Damage buff amplifier from Unexpected Manipulation.
+unexpectedManipulationDamageAmplifier = 3
+#Speed buff amplifier from Unexpected Manipulation.
+unexpectedManipulationSpeedAmplifier = 2
+#Resistance buff amplifier from Unexpected Manipulation.
+unexpectedManipulationResistanceAmplifier = 1

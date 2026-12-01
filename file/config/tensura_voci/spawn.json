@@ -1,0 +1,220 @@
+{
+  "_nota": "Regolatore degli spawn naturali dei mostri nel mondo normale (Overworld). Le probabilità sono di NON far nascere la creatura. La probabilità finale combina: riduzione generale, riduzione per rango, correzione per mod. Tetto: oltre questo numero di mostri ostili vicino a un giocatore non ne nascono altri. Boss, spawner, eventi e altre dimensioni non vengono toccati.",
+  "attivo": true,
+  "riduzione_generale": 0.35,
+  "riduzione_per_rango": {
+    "F": 0.0,
+    "E": 0.0,
+    "D": 0.1,
+    "C": 0.3,
+    "B": 0.55,
+    "A": 0.8,
+    "S": 0.95
+  },
+  "correzione_per_mod": {
+    "tensura": -0.25,
+    "minecraft": 0.0,
+    "goety": 0.15,
+    "threateningly_mobs": 0.2,
+    "irons_spellbooks": 0.1,
+    "creeperoverhaul": 0.1,
+    "alexsmobs": 0.1
+  },
+  "tetto_ostili": 30,
+  "raggio_tetto": 48,
+  "fuori_dall_acqua": [
+    "goety",
+    "threateningly_mobs",
+    "irons_spellbooks",
+    "alexsmobs",
+    "mowziesmobs",
+    "ascension",
+    "mobclasses",
+    "trnightmare",
+    "odyssey"
+  ],
+  "acquatici_ammessi": [
+    "odyssey:triton",
+    "odyssey:siren",
+    "threateningly_mobs:cannon_crab",
+    "threateningly_mobs:beast_horsehoe_crab",
+    "threateningly_mobs:riptooth",
+    "threateningly_mobs:tide_specter",
+    "threateningly_mobs:abyss_fang",
+    "mobclasses:tidecaller",
+    "mobclasses:kelpguard"
+  ],
+  "progressione": {
+    "_nota": "Progressione per giorni di Minecraft. All'inizio solo una parte dei mostri (quota_iniziale) e solo i ranghi ammessi; la quota sale fino al normale in giorni_rampa giorni. Boss naturali ed eventi (invasioni, Notte della Calamità, esemplari unici, invasori ed élite di Apotheosis, pattuglie) dal giorno giorno_boss_ed_eventi, anche giocando da soli. Nei primi 10 giorni nessun mostro oltre il rango D, in nessun modo di nascita (naturale, strutture, spawner, eventi) e in ogni dimensione.",
+    "giorni_rampa": 20,
+    "quota_iniziale": 0.35,
+    "giorno_boss_ed_eventi": 25,
+    "giorno_per_rango": {
+      "F": 0,
+      "E": 0,
+      "D": 2,
+      "C": 10,
+      "B": 14,
+      "A": 19,
+      "S": 25
+    },
+    "mod_dirette": [
+      "veildragons"
+    ],
+    "guardiani_strutture": [
+      "mythika:minotaur",
+      "mythika:cyclops",
+      "tensura:shizu",
+      "tensura:orc_lord",
+      "tensura:orc_disaster",
+      "tensura:hinata_sakaguchi",
+      "tensura:charybdis"
+    ],
+    "_nota_atti": "Progressione PER ATTO della campagna (per_atto): quota di mostri, rango massimo ed eventi seguono l'atto della squadra del giocatore più vicino; un atto nuovo vale per il mondo solo dopo freno_giorni dall'inizio dell'atto precedente. Eventi: esemplari (esemplari unici), strutture (invasioni delle strutture di Nightmare), pattuglie (illager), apotheosis (invasori ed élite), calamity (invasioni Calamity di Nightmare), notti (Notti della Calamità). Senza per_atto si torna alla progressione per giorni (giorno_per_rango, giorni_rampa, quota_iniziale, giorno_boss_ed_eventi).",
+    "freno_giorni": 3,
+    "per_atto": {
+      "0": {
+        "quota": 0.35,
+        "rango": "E",
+        "eventi": []
+      },
+      "1": {
+        "quota": 0.5,
+        "rango": "D",
+        "eventi": [
+          "esemplari"
+        ]
+      },
+      "2": {
+        "quota": 0.65,
+        "rango": "D",
+        "eventi": [
+          "esemplari"
+        ]
+      },
+      "3": {
+        "quota": 0.8,
+        "rango": "C",
+        "eventi": [
+          "esemplari",
+          "strutture",
+          "pattuglie"
+        ]
+      },
+      "4": {
+        "quota": 0.9,
+        "rango": "B",
+        "eventi": [
+          "esemplari",
+          "strutture",
+          "pattuglie"
+        ]
+      },
+      "5": {
+        "quota": 1.0,
+        "rango": "A",
+        "eventi": [
+          "esemplari",
+          "strutture",
+          "pattuglie",
+          "apotheosis"
+        ]
+      },
+      "6": {
+        "quota": 1.0,
+        "rango": "S",
+        "eventi": [
+          "esemplari",
+          "strutture",
+          "pattuglie",
+          "apotheosis",
+          "calamity",
+          "notti"
+        ]
+      },
+      "7": {
+        "quota": 1.0,
+        "rango": "S",
+        "eventi": [
+          "esemplari",
+          "strutture",
+          "pattuglie",
+          "apotheosis",
+          "calamity",
+          "notti"
+        ]
+      }
+    },
+    "_nota_rango_spawn": "Rango usato per gli spawn quando la vita di base sottostima la creatura: viene dall'esistenza di Tensura (entity_existence, magicule + aura massime: D 2000, C 8000, B 30000, A 120000, S 500000). Vale solo per gli spawn, non per le evoluzioni. neutrali: le creature non ostili delle mod (draghi, Butterfly Leviathan, Sissie...) seguono l'atto da rango_minimo in su; innocui esclusi. strutture_rango_libero: nella generazione delle strutture i boss da questo rango in su restano sempre (se no l'arena resterebbe vuota per sempre).",
+    "rango_spawn": {
+      "alexsmobs:void_worm": "A",
+      "aquamirae:abyssal_scyphoid": "C",
+      "aquamirae:maw": "C",
+      "ars_nouveau:wilden_hunter": "C",
+      "ars_nouveau:wilden_stalker": "C",
+      "ascension:halo_spirit": "B",
+      "irons_spellbooks:necromancer": "B",
+      "mowziesmobs:elokosa_howler": "C",
+      "mowziesmobs:ferrous_wroughtnaut": "B",
+      "mowziesmobs:foliaath": "C",
+      "mowziesmobs:lantern": "D",
+      "mowziesmobs:umvuthana": "D",
+      "mowziesmobs:umvuthana_crane": "C",
+      "mowziesmobs:umvuthana_raptor": "C",
+      "occultism:possessed_ghast": "C",
+      "tensura:arch_daemon": "A",
+      "tensura:greater_daemon": "B",
+      "tensura:hell_caterpillar": "D",
+      "tensura:megalodon": "B",
+      "tensura:metal_slime": "A",
+      "tensura:shizu": "A",
+      "tensura_kumodesu:lesser_poison_taratect": "A",
+      "tensura_kumodesu:lesser_taratect": "C",
+      "tensura_kumodesu:small_taratect": "C",
+      "tensura_kumodesu:zoa_ele": "A",
+      "tensura_neb:veldora": "S",
+      "trnightmare:arch_angel": "A",
+      "trnightmare:arch_fallen": "A",
+      "trnightmare:arch_phantom": "A",
+      "trnightmare:enlightened_ogre": "A",
+      "trnightmare:greater_angel": "B",
+      "trnightmare:greater_fallen": "B",
+      "trnightmare:greater_phantom": "B",
+      "trnightmare:harpy_queen": "A",
+      "trnightmare:lesser_angel": "B",
+      "trnightmare:lesser_fallen": "B",
+      "trnightmare:lesser_phantom": "B",
+      "trnightmare:mystic_oni": "A",
+      "trnightmare:wicked_oni": "A",
+      "trnightmare:wild_dragon": "A",
+      "twilightforest:snow_guardian": "C",
+      "twilightforest:wraith": "C",
+      "twilightforest:yeti": "C"
+    },
+    "neutrali": {
+      "rango_minimo": "B",
+      "innocui": [
+        "alexsmobs:elephant",
+        "alexsmobs:cachalot_whale",
+        "alexsmobs:giant_squid"
+      ]
+    },
+    "strutture_rango_libero": "A"
+  },
+  "notte": {
+    "_nota": "Di notte queste creature nascono più spesso: la probabilità di nascere è moltiplicata per (1 + bonus).",
+    "bonus": 0.4,
+    "creature": [
+      "minecraft:zombie",
+      "minecraft:zombie_villager",
+      "minecraft:husk",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:bogged"
+    ]
+  },
+  "danni_creature": {
+    "_nota": "Danni di queste creature moltiplicati, sempre: selvatiche e sottoposte allo stesso modo (contro chiunque).",
+    "tensura:direwolf": 0.5
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Cavallo scheletro",
+  "icon": "minecraft:skeleton_horse_spawn_egg",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nonostante sia tutto ossa, questo destriero non si spezza sotto il peso di chi lo cavalca e può persino muoversi sott'acqua."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_skeleton_horse"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:skeleton_horse",
+      "scale": 0.75
+    }
+  ]
+}

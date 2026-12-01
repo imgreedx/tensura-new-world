@@ -1,0 +1,22 @@
+{
+  "name": "Ring of Want",
+  "icon": "goety:ring_of_want",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Ring of Want fa rilasciare più bottino alle creature uccise dai tuoi incantesimi o dalle creature che hai evocato. Perché funzioni devi incantarlo: accetta l'incantesimo Wanting, che funziona in modo simile a Saccheggio."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_want"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Indossando il Ring of Want con Wanting III o superiore, le tue Zanne avranno il 25%% di probabilità (100%% contro un giocatore) di far cadere la testa o il teschio della creatura."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_want": 1
+  }
+}

@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 20
+#The range to the aimed point in blocks.
+aimRange = 32.0
+#The radius of the cloud in blocks.
+radius = 6.0
+#Seconds the cloud lasts.
+durationSeconds = 10
+#Damage per second to enemies inside the cloud.
+damagePerSecond = 18.13
+#Weakness level applied to enemies inside the cloud, starting at 0. Below 0 disables it.
+weaknessAmplifier = 0

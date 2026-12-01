@@ -1,0 +1,48 @@
+#The Cost for the Ultimate Skill: Mammon.
+mpAcquirement = 1250000.0
+#Magicule cost of Control Heart.
+magiculeCostControlHeart = 5000.0
+#Magicule cost of Feed Desire.
+magiculeCostFeedDesire = 100.0
+#Magicule cost of Manifestation.
+magiculeCostManifestation = 2500.0
+#Magicule cost of Mammon Flare.
+magiculeCostFlare = 25000.0
+#Magicule cost of Death Wish.
+magiculeCostDeathWish = 100000.0
+#Magicule cost of Skill Steal.
+magiculeCostSkillSteal = 1850000.0
+#Cooldown of Mammon Flare in seconds.
+flareCooldown = 20
+#Cooldown of Mammon Flare in seconds when mastered.
+flareCooldownMastered = 10
+#Cooldown of Skill Steal (in ticks).
+skillStealCooldown = 1200
+#Amount of Barrier Points stolen per hit by Absorb Life.
+absorbLifeBarrierSteal = 1.0
+#Time (in ticks) required to analyze a stolen skill.
+skillStealAnalysisTime = 12000
+#Desire cost to steal a Common skill.
+desireCostCommon = 5
+#Desire cost to steal an Extra skill.
+desireCostExtra = 40
+#Desire cost to steal an Intrinsic skill.
+desireCostIntrinsic = 15
+#Desire cost to steal a Resistance skill.
+desireCostResistance = 30
+#Desire cost to steal a Unique skill.
+desireCostUnique = 5000
+#Desire cost to steal an Ultimate skill.
+desireCostUltimate = 10000
+#The Villager Trades to gather the Desire for Mammon.
+mammonVillagerTrades = 100
+#The amount of raids to win to collect Desire for Mammon
+mammonRaidVictories = 10
+#The Gold Blocks used as material for Greed's Desire to become Mammon.
+mammonGoldBlocks = 7
+#Skill IDs that Mammon cannot copy or steal.
+skillTheftBlacklist = ["trnightmare:nodens", "trnightmare:azathoth", "trnightmare:zehirete", "trnightmare:shub_niggurath", "trnightmare:cthulhu", "trnightmare:cthugha", "trnightmare:nyarlathotep", "trnightmare:true_hero", "trnightmare:astaroth", "trnightmare:surya", "trnightmare:hamiel", "trnightmare:abaddon", "trnightmare:belial", "trnightmare:samael", "trnightmare:deal_maker", "trnightmare:carnation", "trnightmare:designer", "trnightmare:tempter", "tensura:gourmet", "tensura:guardian", "tensura:seeker", "tensura:analyst", "trnightmare:stasis", "tensura:envy", "trnightmare:dominator", "trnightmare:cessation", "trnightmare:dark_blessing", "trnightmare:durability", "trnightmare:earth_blessing", "trnightmare:fire_blessing", "trnightmare:food_lover", "trnightmare:gathering_spirits_blessing", "trnightmare:critical_blessing", "trnightmare:holy_blessing", "trnightmare:judgement_blessing", "trnightmare:lakes_blessing", "trnightmare:light_blessing", "trnightmare:sandplay_blessing", "trnightmare:shedding_blood_blessing", "trnightmare:sky_enjoyer", "trnightmare:time_blessing", "trnightmare:unarmed_combat_blessing", "trnightmare:water_blessing", "trnightmare:wind_blessing", "trnightmare:fortitude_blessing", "trnightmare:wind_evasion", "trnightmare:wind_reading", "trnightmare:sword_saint", "trnightmare:phoenix", "trnightmare:insensitivity", "trnightmare:deal_maker", "trnightmare:devil_host"]
+#Magicules required to evolve Greed into Mammon.
+mammonMP = 1250000.0
+#Whether Mammon evolution is allowed.
+enableUltimateEvolution = true

@@ -1,0 +1,107 @@
+{
+  "type": "block_factorys_bosses:dragon_bones_boots",
+  "epGain": 0.02,
+  "minEP": 30000,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 500,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:flame_boost",
+          "amount": 0.05,
+          "slot": "feet"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1.5,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 1500,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:flame_boost",
+          "amount": 0.08,
+          "slot": "feet"
+        }
+      ]
+    },
+    {
+      "EP": 225000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 2,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 4000,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:flame_boost",
+          "amount": 0.12,
+          "slot": "feet"
+        }
+      ]
+    },
+    {
+      "EP": 750000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 3,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 3,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 10000,
+          "slot": "feet"
+        },
+        {
+          "type": "tensura:flame_boost",
+          "amount": 0.2,
+          "slot": "feet"
+        }
+      ]
+    }
+  ]
+}

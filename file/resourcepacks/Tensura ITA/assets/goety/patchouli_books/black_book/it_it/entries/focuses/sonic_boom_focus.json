@@ -1,0 +1,20 @@
+{
+  "name": "Sonic Boom Focus",
+  "icon": "goety:sonic_boom_focus",
+  "category": "goety:focuses",
+  "advancement": "goety:goety/get_ruby",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie al potere del Ruby sei riuscito a replicare il Boato sonico del Warden, e ora puoi rivolgere la sua stessa abilità contro gli altri!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/sonic_boom_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sonic_boom_focus": 1
+  }
+}

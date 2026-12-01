@@ -1,0 +1,18 @@
+#Servant Doll: base max health.
+servantHealth = 60.0
+#Servant Doll: base armor.
+servantArmor = 2.0
+#Servant Doll: Core Charge drain multiplier.
+servantDrainMultiplier = 0.5
+#Servant Doll: its pantry is the chest or barrel closest to its guard point within this many blocks.
+servantPantryRadius = 4.0
+#Servant Doll: picks up items and tends furnaces within this many blocks of its guard point.
+servantWorkRadius = 12.0
+#Servant Doll: items it can carry before walking back to the pantry.
+servantCarrySlots = 9
+#Servant Doll: seconds between furnace rounds.
+servantFurnaceSeconds = 10
+#Servant Doll: nation workers of its owner within this many blocks work faster.
+servantMoraleRadius = 10.0
+#Servant Doll: work speed bonus for those workers (0.1 = +10%).
+servantMoraleBonus = 0.1

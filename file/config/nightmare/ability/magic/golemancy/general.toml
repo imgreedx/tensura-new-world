@@ -1,0 +1,32 @@
+#Golem slots: how many golems and dolls one player may have at once before any skill bonus.
+baseGolemSlots = 2
+#Core EP of a tier 1 golem. Each tier above multiplies it by coreEpGrowth.
+coreBaseEp = 2000.0
+#EP multiplier per core tier.
+coreEpGrowth = 2.2
+#Health, damage and armor grow by this fraction per core tier above the first.
+statScalePerTier = 0.6
+#Core Charge capacity per core tier.
+chargePerTier = 3000.0
+#Core Charge drained per second while a golem stands still.
+drainIdlePerSecond = 0.25
+#Core Charge drained per second while a golem walks.
+drainActivePerSecond = 1.0
+#Core Charge drained per second while a golem fights.
+drainCombatPerSecond = 3.0
+#Core Charge restored by a Low Quality Magic Crystal.
+lowCrystalCharge = 300.0
+#Core Charge restored by a Medium Quality Magic Crystal.
+mediumCrystalCharge = 1200.0
+#Core Charge restored by a High Quality Magic Crystal.
+highCrystalCharge = 4800.0
+#Follow: golems walk back to you when farther than this many blocks.
+followDistance = 6.0
+#Follow: golems teleport to you when farther than this many blocks.
+teleportDistance = 32.0
+#Guard: golems engage hostile mobs within this many blocks of their guard point.
+guardRadius = 16.0
+#Awakening: health and damage multiplier for an awakened (named Hihiirokane) golem.
+awakenedStatMultiplier = 1.5
+#Awakening: Core Charge drain multiplier for an awakened golem.
+awakenedDrainMultiplier = 0.5

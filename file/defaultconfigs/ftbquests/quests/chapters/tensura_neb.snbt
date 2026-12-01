@@ -1,0 +1,166 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_neb"
+	group: "70568B17AEC610FE"
+	icon: {
+		id: "tensura:chilled_slime"
+	}
+	id: "2EF63200462648A0"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70060100000002"]
+			icon: {
+				id: "tensura:chilled_slime"
+			}
+			id: "6382F86782CFF70E"
+			optional: true
+			rewards: [
+				{
+					id: "76DCD20A12579294"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "64E54D51434841A9"
+					type: "xp"
+					xp: 9
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura_neb:monster_ruler"
+				criterion: ""
+				icon: {
+					id: "tensura:chilled_slime"
+				}
+				id: "2053D412464A4F5E"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6382F86782CFF70E"]
+			icon: {
+				id: "tensura_neb:white_tiger_azure_dragon_halberd"
+			}
+			id: "441913FE50CF3AFD"
+			optional: true
+			rewards: [
+				{
+					id: "77D2F3D8D72DA42A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0DD4402B1BF74AAB"
+					type: "xp"
+					xp: 9
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura_neb:lion_king"
+				criterion: ""
+				icon: {
+					id: "tensura_neb:white_tiger_azure_dragon_halberd"
+				}
+				id: "05326444EADFEF3A"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["441913FE50CF3AFD"]
+			icon: {
+				id: "tensura_neb:night_rose"
+			}
+			id: "483FEBC6360609BA"
+			optional: true
+			rewards: [
+				{
+					id: "5DF796002544587D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2BC6933F2CE5D8A1"
+					type: "xp"
+					xp: 9
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura_neb:queen_of_nightmares"
+				criterion: ""
+				icon: {
+					id: "tensura_neb:night_rose"
+				}
+				id: "6AB3A7AFB689722D"
+				type: "advancement"
+			}]
+			x: 4.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6382F86782CFF70E"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "41F28A6409FF8AE6"
+			rewards: [{
+				id: "420B0050CB62EA19"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "minecraft:spawner"
+				}
+				id: "29B0DA9947582752"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura_neb:rimuru_clone"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6382F86782CFF70E"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "0C79F02CD6507F3A"
+			rewards: [{
+				id: "4CDB6F4D7B2CEE97"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "minecraft:spawner"
+				}
+				id: "2CB7C0E8FD128E01"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura_neb:veldora"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+	]
+}

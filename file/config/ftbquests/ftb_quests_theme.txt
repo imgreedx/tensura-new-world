@@ -1,0 +1,52 @@
+[*]
+chapter_panel_background: #101A2A
+background: ftb:textures/quests/rpg_background.png; tint=#FFFFFFFF
+quest_view_background: ftb:textures/quests/rpg_background1.png; border=#D4AF37
+quest_view_border: #D4AF37
+text_color: #F8FAFC
+hover_text_color: #F59E0B
+tasks_text_color: #38BDF8
+rewards_text_color: #FCD34D
+widget_border: #334155
+widget_background: #CC0F172A
+
+# Group 1: The Origins & Evolutions (Chapters 1 & 2)
+[1000000000000001]
+background: ftb:textures/quests/bg_group1_origins.png; tint=#FFFFFFFF
+
+[1A00000000000001]
+background: ftb:textures/quests/bg_group1_origins.png; tint=#FFFFFFFF
+
+[2A00000000000001]
+background: ftb:textures/quests/bg_group1_origins.png; tint=#FFFFFFFF
+
+# Group 2: The Outer Realms (Chapters 3 & 4)
+[1000000000000002]
+background: ftb:textures/quests/bg_group2_outer_realms.png; tint=#FFFFFFFF
+
+[3A00000000000001]
+background: ftb:textures/quests/bg_group2_outer_realms.png; tint=#FFFFFFFF
+
+[4A00000000000001]
+background: ftb:textures/quests/bg_group2_outer_realms.png; tint=#FFFFFFFF
+
+# Group 3: Trials & Godhood (Chapters 5, 6, 7)
+[1000000000000003]
+background: ftb:textures/quests/bg_group3_godhood.png; tint=#FFFFFFFF
+
+[5A00000000000001]
+background: ftb:textures/quests/bg_group3_godhood.png; tint=#FFFFFFFF
+
+[6A00000000000001]
+background: ftb:textures/quests/bg_group3_godhood.png; tint=#FFFFFFFF
+
+[7A00000000000001]
+background: ftb:textures/quests/bg_group3_godhood.png; tint=#FFFFFFFF
+
+# Arcane studies
+[1000000000000004]
+background: ftb:textures/quests/bg_group3_godhood.png; tint=#FFFFFFFF
+
+# Crafts and exploration
+[1000000000000005]
+background: ftb:textures/quests/bg_group1_origins.png; tint=#FFFFFFFF

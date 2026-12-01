@@ -1,0 +1,25 @@
+{
+  "name": "Rituale del Nether da adepto",
+  "icon": "minecraft:blackstone",
+  "category": "goety:rituals",
+  "advancement": "minecraft:story/enter_the_nether",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Trovarsi nel Nether $(li)8 Basalt di qualsiasi tipo $(li)16 Blackstone di qualsiasi tipo $(li)4 Glowstone"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/adept_nether.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Nether è una dimensione traboccante di Energia delle anime, come dimostrano le distese infinite di Soul Sand che ricoprono il regno. Serve comunque una struttura per creare artefatti legati al Nether e concentrare tutta quell'abbondanza in un solo punto. Blackstone e Basalt possono essere di qualsiasi tipo."
+    }
+  ]
+}

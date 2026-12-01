@@ -1,0 +1,43 @@
+[GravityBreak]
+	#The Cost of Gravity Break.
+	castCost = 25000.0
+	#The Cost of Gravity Break per second.
+	upkeepPerSecond = 2500.0
+	#The half-width of Gravity Break's field (in blocks).
+	halfSize = 16
+	#The height of Gravity Break's field (in blocks).
+	height = 32
+	#The Gravity Damage of Gravity Break per block fallen.
+	damagePerBlock = 20.0
+	#The Gravity Damage per second of Gravity Break on grounded targets.
+	pinnedDamage = 125.0
+	#The downward pull of Gravity Break per tick.
+	pull = 1.4
+
+[TectonicQuake]
+	#The Cast Time of Tectonic Quake (in seconds).
+	castTime = 4
+	#The Cost of Tectonic Quake.
+	magiculeCost = 40000.0
+	#The Earth Damage of Tectonic Quake.
+	damage = 400.0
+	#The radius of Tectonic Quake (in blocks).
+	radius = 20.0
+	#The duration of Tectonic Quake's Burden (in ticks).
+	burdenTicks = 200
+	#The level of Tectonic Quake's Burden.
+	burdenAmplifier = 1
+
+[MeteorDrop]
+	#The Cast Time of Meteor Drop (in seconds).
+	castTime = 8
+	#The Cost of Meteor Drop.
+	magiculeCost = 120000.0
+	#The Earth Damage of Meteor Drop.
+	damage = 800.0
+	#The impact radius of Meteor Drop (in blocks).
+	impactRadius = 6.0
+	#The range of Meteor Drop (in blocks).
+	aimRange = 64.0
+	#Ticks Meteor Drop takes to fall.
+	travelTicks = 30

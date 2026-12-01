@@ -1,0 +1,22 @@
+{
+  "name": "Reaping Focus",
+  "icon": "goety:reaping_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Queste apparizioni affamate di anime non servono solo a falciare più nemici alla volta: raccolgono anche Energia delle anime per il loro padrone negromante."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/reaping_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più reaper alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:reaping_focus": 1
+  }
+}

@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 15000.0
+#Cooldown in seconds.
+cooldown = 12
+#The range to the looked-at target in blocks.
+range = 20.0
+#Ticks the leap takes to come down on the target.
+leapTicks = 14
+#Peak height of the leap in blocks.
+leapHeight = 4.0
+#The damage of the fist on the target.
+damage = 230.0
+#The damage of the fist on the target when mastered.
+masteredDamage = 345.0
+#The radius of the shockwave around the landing in blocks.
+splashRadius = 3.0
+#The damage of the shockwave to every other enemy in it.
+splashDamage = 80.0
+#The damage of the shockwave when mastered.
+masteredSplashDamage = 120.0
+#The push of the shockwave.
+knockback = 1.0

@@ -1,0 +1,15 @@
+{
+  "name": "Teschio infestato",
+  "icon": "goety:haunted_skull_spawn_egg",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Come i Vessatori, i Teschi infestati attraversano il terreno, ma sono più fragili e infliggono danni solo esplodendo addosso ai nemici. Le loro esplosioni non colpiscono né l'evocatore né le sue evocazioni."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:haunted_skull"
+    }
+  ]
+}

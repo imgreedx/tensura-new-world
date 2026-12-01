@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 30
+#Number of clones raised.
+count = 2
+#How long the clones last, in ticks.
+lifetimeTicks = 300
+#Health of each clone as a fraction of the caster's max health.
+healthShare = 0.3
+#Lowest health of a clone.
+minHealth = 10.0
+#Attack damage of each clone as a fraction of the caster's attack damage.
+damageShare = 0.4
+#Lowest attack damage of a clone.
+minDamage = 1.0

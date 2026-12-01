@@ -1,0 +1,62 @@
+#Max health.
+health = 18000.0
+#Max spiritual health.
+spiritualHealth = 30000.0
+#Health he regenerates every second (doubled when he has not been hurt for 5 seconds).
+regenPerSecond = 25.0
+#Whether he spawns naturally in Tensura's Hell.
+hellSpawn = true
+#Chance (0..1) a natural spawn attempt in Hell that picked him goes through. Lower is rarer.
+hellSpawnChance = 0.01
+#Natural spawns fail if another Gloxinia is within this many blocks. 0 turns the check off.
+spawnSpacing = 256
+#Whether he keeps the Domain of Repose open, exhausting anyone who will not stand still.
+domain = true
+#Multiplier on Spirit Spear Basquias' damage and healing when he wields it.
+basquiasPower = 2.5
+#Share of max health at which Yggdra Armor, the second stage, begins.
+armorStageHealth = 0.5
+#Yggdra Armor stage: multiplier on all his damage.
+armorDamageMultiplier = 1.2
+#Yggdra Armor stage: multiplier on damage he takes.
+armorDamageTaken = 0.85
+#Damage of the burst that ends the stage change.
+ascendDamage = 350.0
+#Radius of the burst that ends the stage change, in blocks.
+ascendRadius = 8.0
+#Ticks between Spirit Spear strikes.
+strikeCooldown = 70
+#Ticks between Spirit Spear beams.
+beamCooldown = 240
+#Range in blocks at which he fires the beam.
+beamRange = 22.0
+#Ticks between summoning the Guardian.
+guardianCooldown = 700
+#Ticks he lets the Guardian fight before calling Basquias back to another form.
+guardianHold = 220
+#Ticks between Death Thorn.
+thornCooldown = 320
+#Range in blocks at which he casts Death Thorn.
+thornRange = 18.0
+#Yggdra Armor stage: ticks between Moon Rose blooms.
+roseCooldown = 1000
+#Yggdra Armor stage: ticks he lets the Moon Rose bloom before armouring again.
+roseHold = 160
+#Yggdra Armor stage: Moon Rose only blooms below this share of max health.
+roseHealth = 0.4
+#Yggdra Armor stage: ticks between claw swipes.
+clawCooldown = 14
+#Yggdra Armor stage: ticks between leaps.
+leapCooldown = 120
+#Yggdra Armor stage: damage of the leap's landing.
+leapDamage = 300.0
+#Yggdra Armor stage: radius of the leap's landing, in blocks.
+leapRadius = 3.5
+#Ticks between uses of Perfect Repose.
+reposeCooldown = 1200
+#Perfect Repose is only used below this share of max health.
+reposeHealth = 0.7
+#Ticks Perfect Repose lasts if nobody comes close.
+reposeTicks = 120
+#Perfect Repose ends early when a foe comes within this many blocks.
+reposeBreakRange = 3.0

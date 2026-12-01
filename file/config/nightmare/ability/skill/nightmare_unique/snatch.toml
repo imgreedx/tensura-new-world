@@ -1,0 +1,136 @@
+#Magicule acquirement cost.
+mpAcquirement = 100000.0
+presenceLevel = 11
+#Fox Hunt cooldown in seconds while unmastered.
+foxCooldown = 40
+#Fox Hunt cooldown in seconds while mastered.
+foxCooldownMastered = 20
+#Fox Hunt range while unmastered.
+foxRange = 10.0
+maxAbsorbPercentage = 50.0
+multiPhysCooldown = 30
+singlePhysCooldown = 10
+#Physical Hunt range while unmastered.
+physicalRange = 20.0
+touchAbsorbPercentage = 1.0
+attackPercentage = 75.0
+#Fox Hunt range while mastered.
+foxRangeMastered = 20.0
+#Short Fox Hunt cooldown in seconds when nothing was rolled (no target, hand not empty, target holds nothing).
+foxFailCooldown = 3
+#Physical Hunt range while mastered.
+physicalRangeMastered = 20.0
+#Ticks between Physical Hunt drain pulses.
+physicalPulseTicks = 10
+#Percent EP drained per Physical Hunt pulse.
+physicalDrainPercent = 1.5
+#Chance to inflict direct damage on each Physical Hunt pulse.
+physicalDamageChance = 0.25
+#Direct damage dealt when Physical Hunt damage procs.
+physicalDamageAmount = 6.0
+#Debuff duration from Physical Hunt pulses.
+physicalDebuffDurationTicks = 40
+#Starting Slowness amplifier from Physical Hunt pulses.
+physicalSlownessAmplifier = 1
+#Weakness amplifier from Physical Hunt pulses.
+physicalWeaknessAmplifier = 1
+#Fragility amplifier from Physical Hunt pulses.
+physicalFragilityAmplifier = 0
+#Buff duration granted to the user from Physical Hunt pulses.
+physicalBuffDurationTicks = 60
+#Strengthen amplifier granted to the user from Physical Hunt pulses.
+physicalStrengthenAmplifier = 1
+#Resistance amplifier granted to the user from Physical Hunt pulses.
+physicalResistanceAmplifier = 0
+#Haste amplifier granted to the user from Physical Hunt pulses.
+physicalHasteAmplifier = 0
+#Flat health restored to the user per Physical Hunt pulse.
+physicalSelfHeal = 0.5
+#Heart steal base success chance (in percent).
+heartBaseChance = 1.0
+#Stomach steal base success chance (in percent).
+stomachBaseChance = 25.0
+#Lungs steal base success chance (in percent).
+lungsBaseChance = 20.0
+#Minimum EP scaling multiplier for organ steal chance.
+organEpScaleMin = 0.25
+#Maximum EP scaling multiplier for organ steal chance.
+organEpScaleMax = 2.0
+#Extra organ steal chance multiplier while mastered.
+masteredOrganChanceMultiplier = 1.1
+#Damage dealt instead of instant kill when Heart is blocked by infinite regen/spiritual.
+heartFallbackDamage = 1000.0
+#Duration for Stomachless effects (Hunger for players, Weakness + Slowness II for everyone).
+stomachlessDurationTicks = 600
+#Duration for Lungs suffocation effects; air stays empty for this long.
+suffocationDurationTicks = 600
+#Wither amplifier applied by Lungs suffocation.
+suffocationWitherAmplifier = 1
+#Chip damage used by non-heart organ steals.
+organChipDamage = 8.0
+#Item steal formula bonus: added percent per Luck level.
+itemLuckBonusPercentPerLevel = 2.0
+#Minimum clamp for item steal chance.
+itemChanceClampMin = 0.0
+#Maximum clamp for item steal chance.
+itemChanceClampMax = 100.0
+#Physical Burden triggers when target EP >= user EP * this multiplier.
+burdenTargetEpMultiplier = 2.0
+#Accumulated Physical Hunt use (in ticks, across holds and taps) that counts as overuse.
+burdenOveruseThresholdTicks = 80
+#Minimum ticks between Physical Burden applications.
+burdenTriggerIntervalTicks = 40
+#Maximum Physical Burden stack count.
+burdenMaxStacks = 5
+#Base Physical Burden debuff duration.
+burdenDurationTicks = 140
+#Extra burden duration per stack after the first.
+burdenDurationPerStackTicks = 30
+#Physical Burden slowness amplifier.
+burdenSlownessAmplifier = 1
+#Physical Burden weakness amplifier.
+burdenWeaknessAmplifier = 0
+#Physical Burden mining fatigue amplifier.
+burdenMiningFatigueAmplifier = 0
+#Self-damage dealt when a severe burden trigger happens.
+burdenSelfDamage = 4.0
+#Stack threshold that counts as severe burden even without high-EP targets.
+burdenSevereStackThreshold = 3
+#Chance to be incapacitated on severe Physical Burden.
+burdenIncapacitateChance = 0.35
+#Paralysis duration when Physical Burden incapacitates the user; their magicule is also emptied.
+burdenIncapacitateDurationTicks = 80
+#Ticks between automatic burden stack decay.
+burdenDecayIntervalTicks = 100
+#Mastered-only accumulated use (ticks) before mild aftereffects can appear.
+masteredAftereffectThresholdTicks = 160
+#Mastered-only interval checks for mild aftereffects.
+masteredAftereffectIntervalTicks = 80
+#Mastered-only chance to suffer mild aftereffects when overusing.
+masteredAftereffectChance = 0.2
+#Duration of mastered mild aftereffects.
+masteredAftereffectDurationTicks = 40
+#Ticks the Fox Hunt organ menu stays valid after opening.
+organChoiceTimeoutTicks = 300
+#Continuous hold ticks needed for Physical Hunt's Slowness to rise by one level.
+physicalSlownessRampTicks = 40
+#Highest Slowness amplifier Physical Hunt can ramp up to.
+physicalSlownessMaxAmplifier = 4
+#Liver steal base success chance (in percent).
+liverBaseChance = 30.0
+#Eyes steal base success chance (in percent).
+eyesBaseChance = 15.0
+#Weakness amplifier applied by a stolen Stomach.
+stomachWeaknessAmplifier = 1
+#Drowning damage dealt by a stolen Lungs each interval.
+suffocationDamage = 2.0
+#Ticks between drowning damage from a stolen Lungs.
+suffocationDamageIntervalTicks = 20
+#Duration for Liver effects (Poison + Nausea).
+liverDurationTicks = 400
+#Poison amplifier applied by a stolen Liver.
+liverPoisonAmplifier = 1
+#Duration for Eyes effects (Blindness + True Blindness).
+eyesDurationTicks = 200
+#Accumulated Physical Hunt use that fades away per second.
+burdenOveruseDecayPerSecond = 5.0

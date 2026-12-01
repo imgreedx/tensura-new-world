@@ -1,0 +1,46 @@
+{
+  "name": "Le fasi dell'Infuso",
+  "icon": "minecraft:nether_wart",
+  "category": "goety:brewing",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Per iniziare davvero a preparare un Infuso devi aggiungere una $(item)Nether Wart$() nel calderone in ebollizione! Poi, quando inizia a sprizzare scintille viola, si comincia sul serio, nyehahahaha!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:wicked_boline",
+      "anchor": "boline",
+      "text": "Come si ottiene un fiore di giusquiamo, chiedi? Si coltiva, ecco come! Ora fai la brava aspirante strega: fatti, o ruba, un boline e mettiti a raccogliere erba o felci per i semi, insieme ad altre piante meravigliose!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il procedimento è questo:$(br2)$()$(l)Capacità -> Catalizzatore -> Potenziamento -> Completamento!$()$(br2)Ricordati queste fasi, moccioso! Se le mescoli, il tuo Infuso andrà in malora! Ora magari chiederai: Nonna, che vogliono dire queste parole? Beh, chiudi il becco che te lo spiego!"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "goety:brewing/capacity",
+        "goety:brewing/catalysts",
+        "goety:brewing/augmentation"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una volta aggiunti Capacità, Catalizzatore e Potenziamento, se il tuo Infuso non sbuffa fumo nero, è pronto per il Completamento! Per avviarlo devi cliccare col tasto destro sul calderone con il Cauldron Ladle, quindi non metterlo ancora in bottiglia!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Prima di cominciare, assicurati che i tuoi Soul Candlestick possano trasferire l'energia necessaria, che puoi vedere guardando il calderone da accovacciato! Quando il procedimento sarà completo, il calderone emetterà le particelle dell'effetto: a quel punto potrai imbottigliare il tuo Infuso!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando imbottigli, assicurati di indossare il tuo bel completo da strega! Lo sanno tutti che cappello e veste da strega danno la possibilità di ottenere Infusi in più! E poi ecco un piccolo segreto della vecchia Nonna: le mele sanno essere piuttosto... ricettive agli Infusi. Ti ricordi Biancaneve? Hehehehahaha!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "E non dimenticare che il calderone deve essere pieno d'Infuso per usarci sopra il tuo $(bold)taglock kit$() o una $(bold)waystone$()! Se non sai cosa sono, peggio per te! La vecchia Nonna sta parlando di Infusi! Trovati un'altra nonnina che ti mostri le altre vie delle arti antiche! Hahahahaha!"
+    }
+  ]
+}

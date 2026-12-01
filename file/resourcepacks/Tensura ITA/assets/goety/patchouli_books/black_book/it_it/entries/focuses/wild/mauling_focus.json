@@ -1,0 +1,20 @@
+{
+  "name": "Mauling Focus",
+  "icon": "goety:mauling_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli orsi sono forti, ma selvaggi e aggressivi. Con i tuoi poteri oscuri puoi evocare orsi che ti resteranno fedeli fino alla fine. Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() evocherai due orsi alla volta; indossando una Wild Robe ne evocherai versioni più forti, i cui artigli infliggono persino Sapped alle vittime."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/mauling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "minecraft:story/enter_the_nether",
+      "text": "Se lanci questo focus nel Nether, invece di un orso richiamerai un fedele Hoglin."
+    }
+  ]
+}

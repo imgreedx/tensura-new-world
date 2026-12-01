@@ -1,0 +1,59 @@
+{
+  "name": "Servi Enderling",
+  "icon": "minecraft:ender_pearl",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sottospecie degli Enderman, queste strane creature si lasciano vincolare al loro evocatore molto più facilmente dei loro cugini, quasi impossibili da controllare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tutti gli Enderling sanno teletrasportarsi ma, a differenza degli Enderman, lo fanno meno spesso, e alcuni spariscono dal combattimento per un paio di secondi per confondere i nemici. Anche loro temono l'acqua."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_watchling_thrall"
+    },
+    {
+      "anchor": "watchling",
+      "type": "patchouli:entity",
+      "entity": "goety:watchling_servant",
+      "text": "Purtroppo, per qualche ragione arcana, il libro non riesce a mostrare bene i loro occhi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi Watchling sono semplici bruti che attaccano teletrasportandosi davanti al nemico e menando colpi con le braccia. Si evocano con un rituale oppure con un $(l:focuses/void/watching_focus)Watching Focus$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_blastling_thrall"
+    },
+    {
+      "anchor": "blastling",
+      "type": "patchouli:entity",
+      "entity": "goety:blastling_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi Blastling sono gli enderling più resistenti in quanto a salute, e attaccano sparando raffiche di melma rovente contro i nemici; se un avversario si avvicina troppo, però, scappano o si teletrasportano via per un po'. Si evocano con un rituale oppure con un $(l:focuses/void/blasting_focus)Blasting Focus$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_snareling_thrall"
+    },
+    {
+      "anchor": "snareling",
+      "type": "patchouli:entity",
+      "entity": "goety:snareling_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi Snareling sono strani ma subdoli. Prima provano a colpire il nemico con la loro Snareling Goop, che lo intrappola per un certo tempo, poi si teletrasportano o corrono verso di lui per attaccarlo con le braccia. Se un avversario non intrappolato si avvicina troppo, per un po' cercano di scappare o di teletrasportarsi via. Si evocano con un rituale oppure con uno $(l:focuses/void/snaring_focus)Snaring Focus$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curarli dando loro Chorus Fruit oppure indossando le $(l:crafts/garment/void_robe)Void Robe con Energia delle anime$()."
+    }
+  ]
+}

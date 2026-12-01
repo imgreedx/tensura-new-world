@@ -1,0 +1,17 @@
+{
+  "name": "Il segreto dei Devastatori",
+  "icon": "goety:savage_tooth",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ti sei interrogato a lungo sui Devastatori e su come gli Illager riescano a procurarseli. Si dice che siano il frutto di un'abominevole magia oscura. Forse le $(l)Magioni del bosco$() custodiscono la risposta."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_ravaging_scroll",
+      "text": "Fruga nelle $(l)Magioni del bosco$() in cerca di informazioni."
+    }
+  ]
+}

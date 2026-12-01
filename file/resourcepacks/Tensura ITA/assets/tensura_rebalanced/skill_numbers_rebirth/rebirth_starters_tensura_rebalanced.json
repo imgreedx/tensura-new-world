@@ -1,0 +1,1710 @@
+{
+ "tensura:abnormal_condition_nullification": {
+  "activation": "Passive",
+  "summary": "Blocca del tutto le alterazioni di stato.",
+  "text": "Maledizioni, veleni e malanni ti scivolano addosso. Gli attacchi che ignorano l'annullamento passano comunque.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, si può attivare e disattivare"
+   ],
+   [
+    "Effect",
+    "Le alterazioni di stato non possono colpirti; attivarla le rimuove"
+   ]
+  ],
+  "verified": "companion",
+  "evidence": "testo delle resistenze del compagno"
+ },
+ "tensura:absorb_and_dissolve": {
+  "activation": "Press",
+  "summary": "Dissolvi l'oggetto in mano in Magicule o salute.",
+  "text": "Ingoia un oggetto e scomponilo in energia. Da Slime, gli Slime Core ti rendono per sempre più grande e resistente.",
+  "facts": [
+   [
+    "Use",
+    "Premi mentre tieni un oggetto in mano"
+   ],
+   [
+    "Gain",
+    "Il valore di Magicule, salute o effetto dell'oggetto"
+   ],
+   [
+    "Slime Core",
+    "Giocatori Slime: +{cfg:intrinsic.AbsorbDissolve.bonusSize} di taglia e +{cfg:intrinsic.AbsorbDissolve.bonusHP|int} HP massimi per sempre, fino a +{cfg:intrinsic.AbsorbDissolve.maxSize|2} di taglia"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "I [AbsorbDissolve] bonusHP=5 bonusSize=0.1 maxSize=0.75"
+ },
+ "tensura:analytical_appraisal": {
+  "activation": "Toggle",
+  "summary": "Premi per attivare/disattivare l'analisi; accovacciati e premi per passare tra analisi di entità e di blocchi. Con l'abilità padroneggiata, l'analisi mostra anche le Resistenze e gli Annullamenti appresi dal bersaglio, se i suoi EP massimi sono al massimo il 120% dei tuoi. Prima di mostrare la lista il server controlla padronanza, analisi attiva, portata configurata e linea di vista.",
+  "text": "Leggi la forza di una creatura con un'occhiata.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Level",
+    "Livello di valutazione {cfg:extra.AnalyticalAppraisal.level|int}"
+   ],
+   [
+    "Learn",
+    "Chiunque può apprenderla a {cfg:extra.AnalyticalAppraisal.epAcquirement|int} EP"
+   ]
+  ],
+  "mastered": "La padronanza mantiene i bonus configurati; il mantenimento si paga al secondo.",
+  "verified": "config",
+  "evidence": "E [AnalyticalAppraisal] level=1/2 radius=0/5 epAcquirement=20000"
+ },
+ "tensura:beast_transformation": {
+  "activation": "Press",
+  "summary": "Cura completa + corpo bestiale per {cfg:intrinsic.BeastTransformation.transformationDuration|sec}.",
+  "text": "Libera la bestia. Ti curi del tutto e combatti in un corpo più forte finché l'effetto non svanisce.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "All'uso",
+    "Ti cura fino alla salute piena"
+   ],
+   [
+    "Duration",
+    "Beast Transformation per {cfg:intrinsic.BeastTransformation.transformationDuration|sec}"
+   ],
+   [
+    "Cooldown",
+    "{cfg:intrinsic.BeastTransformation.cooldown|int} s, contati dall'attivazione"
+   ]
+  ],
+  "mastered": "Con padronanza: la trasformazione dura {cfg:intrinsic.BeastTransformation.transformationDurationMastered|sec}.",
+  "verified": "code+config",
+  "evidence": "BeastTransformationSkill.java:69-86; I [BeastTransformation] 3600/7200 ticks, cooldown=1200 s"
+ },
+ "tensura:charm": {
+  "activation": "Press",
+  "summary": "Trasforma una creatura molto più debole nel tuo servitore.",
+  "text": "Ammalia una creatura più debole. Quelle molto più deboli diventano tue serve per un po'; quelle più deboli si calmano e basta.",
+  "facts": [
+   [
+    "Use",
+    "Premi, bersaglio entro {cfg:intrinsic.Charm.range} blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:intrinsic.Charm.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Cooldown",
+    "{cfg:intrinsic.Charm.cooldown|int} s"
+   ],
+   [
+    "Servant",
+    "Un bersaglio con EP pari o inferiori al [good]{cfg:intrinsic.Charm.fullMultiplier|pct}[/] dei tuoi ti obbedisce per {cfg:intrinsic.Charm.controlDuration|sec}"
+   ],
+   [
+    "Neutral",
+    "Un bersaglio con EP pari o inferiori al {cfg:intrinsic.Charm.neutralMultiplier|pct} dei tuoi smette di attaccarti"
+   ],
+   [
+    "Resisted",
+    "I bersagli che resistono al fascino richiedono un divario di EP più ampio"
+   ]
+  ],
+  "mastered": "Con padronanza: i servitori restano per {cfg:intrinsic.Charm.controlDurationMastered|sec}.",
+  "verified": "config",
+  "evidence": "I [Charm] magiculeCost=80 cooldown=5 range=5 fullMultiplier=0.25 neutralMultiplier=0.5 resistedMultiplier=0.2 controlDuration=6000"
+ },
+ "tensura:coercion": {
+  "activation": "Press",
+  "summary": "Ruggito di {cfg:common.Coercion.roarRange} blocchi: Paura su tutto ciò che ha meno della metà dei tuoi EP.",
+  "text": "Un ruggito che spezza la voglia di combattere delle creature più deboli. Più grande è il divario di potere, più profonda è la paura.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:common.Coercion.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Cooldown",
+    "Almeno 4 s per ogni lancio pagato, compresi quelli con padronanza e quelli mancati"
+   ],
+   [
+    "Area",
+    "{cfg:common.Coercion.roarRange} blocchi davanti a te, larghezza 4 blocchi"
+   ],
+   [
+    "Targets",
+    "Creature con meno della metà dei tuoi EP"
+   ],
+   [
+    "Effect",
+    "Paura e Debolezza per {cfg:common.Coercion.fearDuration|sec}; la Paura cresce con il divario di EP (livello massimo 20)"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "CoercionSkill.java:45-101; C [Coercion] magiculeCost=50 roarRange=14 epDifferenceMultiplier=0.25 fearDuration=200 cooldown=2"
+ },
+ "tensura:danger_sense": {
+  "activation": "Toggle",
+  "summary": "Ti avvisa quando qualcosa di ostile si avvicina.",
+  "text": "Un sesto senso: ricevi un avviso quando si avvicina una creatura che vuole farti del male.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [DangerSense] epAcquirement=0"
+ },
+ "tensura:darkness_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi oscuri.",
+  "text": [
+   "Ogni colpo oscuro che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi oscuri"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:darkness_attack_resistance|Diventa Darkness Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:dragon_ear": {
+  "activation": "Toggle",
+  "summary": "Individua le creature dal suono, +{cfg:intrinsic.DragonEar.bonusRadius|int} blocchi.",
+  "text": "Senti un battito cardiaco attraverso la pietra. Le creature rumorose ti vengono evidenziate.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Range",
+    "+{cfg:intrinsic.DragonEar.bonusRadius|int} blocchi di raggio di percezione per le creature che fanno rumore"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "I [DragonEar] magiculeCost=0 bonusRadius=30"
+ },
+ "tensura:dragon_eye": {
+  "activation": "Toggle",
+  "summary": "Zoom {cfg:intrinsic.DragonEye.maxZoom|mult}, percepisci entro {cfg:intrinsic.DragonEye.maxSenseRadius|int} blocchi, valuti i bersagli.",
+  "text": "La vista di un drago: lontana, acuta e capace di leggere quanto è forte qualcosa.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Zoom",
+    "Fino a {cfg:intrinsic.DragonEye.maxZoom|mult}"
+   ],
+   [
+    "Sense",
+    "Creature fino a {cfg:intrinsic.DragonEye.maxSenseRadius|int} blocchi di distanza"
+   ],
+   [
+    "Appraise",
+    "Shows a target's power (level {cfg:intrinsic.DragonEye.senseLevel|int})"
+   ]
+  ],
+  "mastered": "Con padronanza: livello di valutazione {cfg:intrinsic.DragonEye.senseLevelMastered|int}.",
+  "verified": "config",
+  "evidence": "I [DragonEye] maxZoom=50 maxSenseRadius=100 senseLevel=1/2"
+ },
+ "tensura:dragon_mode": {
+  "activation": "Press",
+  "summary": "Raddoppia HP, Aura e Magicule attuali per {cfg:intrinsic.DragonMode.transformationDuration|sec}.",
+  "text": "Libera il tuo potenziale mostruoso per una breve esplosione di potenza travolgente.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "All'uso",
+    "Raddoppia salute, Aura e Magicule attuali"
+   ],
+   [
+    "Duration",
+    "Dragon Mode per {cfg:intrinsic.DragonMode.transformationDuration|sec}"
+   ],
+   [
+    "Cooldown",
+    "[warn]{cfg:intrinsic.DragonMode.cooldown|int} s[/], contati dall'attivazione"
+   ]
+  ],
+  "warn": [
+   "Il vecchio testo diceva \"una volta al giorno\"; i vecchi dati dicevano 60 s. La config indica {cfg:intrinsic.DragonMode.cooldown|int} s."
+  ],
+  "mastered": "Con padronanza: Dragon Mode dura {cfg:intrinsic.DragonMode.transformationDurationMastered|sec}.",
+  "verified": "code+config",
+  "evidence": "DragonModeSkill.java onPressed setCoolDown(CONFIG.cooldown); I [DragonMode] cooldown=1200 duration=3600/7200 ticks"
+ },
+ "tensura:dragon_skin": {
+  "activation": "Toggle",
+  "summary": "L'armatura di un set completo di metallo, in base ai tuoi EP massimi.",
+  "text": "Indurisci la pelle in scaglie di drago.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Armour",
+    "Come un set completo di armatura; il set migliora con i tuoi EP massimi"
+   ]
+  ],
+  "warn": [
+   "Indossare un qualsiasi pezzo d'armatura la disattiva."
+  ],
+  "tier": {
+   "head": [
+    "EP MASSIMI",
+    "ARMOUR",
+    "TOUGH",
+    "COME UN SET DI"
+   ],
+   "rows": [
+    [
+     "< {cfg:intrinsic.DragonSkin.magisteelEP|int}",
+     "24",
+     "16",
+     "Magiacciaio superiore"
+    ],
+    [
+     "{cfg:intrinsic.DragonSkin.magisteelEP|int}",
+     "40",
+     "28",
+     "Magiacciaio puro"
+    ],
+    [
+     "{cfg:intrinsic.DragonSkin.adamantiteEP|int}",
+     "48",
+     "32",
+     "Adamantite"
+    ],
+    [
+     "{cfg:intrinsic.DragonSkin.hihiirokaneEP|int}",
+     "56",
+     "40",
+     "Hihi'irokane"
+    ]
+   ],
+   "ep": [
+    0,
+    "{cfg:intrinsic.DragonSkin.magisteelEP|int}",
+    "{cfg:intrinsic.DragonSkin.adamantiteEP|int}",
+    "{cfg:intrinsic.DragonSkin.hihiirokaneEP|int}"
+   ]
+  },
+  "verified": "code+config",
+  "evidence": "DragonSkinSkill.java:31-121; I [DragonSkin] 50000/400000/800000; TensuraArmorMaterials.java:63-136"
+ },
+ "tensura:drain": {
+  "activation": "Press",
+  "summary": "Ruba {cfg:intrinsic.Drain.drainAmount} HP; può copiare un'abilità nemica per {cfg:intrinsic.Drain.temporaryDuration|int} s.",
+  "text": "Morde la vitalità di un nemico. A volte l'abilità diventa per poco una delle sue, e questo può ribaltare uno scontro.",
+  "facts": [
+   [
+    "Use",
+    "Premi, bersaglio entro {cfg:intrinsic.Drain.range} blocchi"
+   ],
+   [
+    "Drain",
+    "Sottrae {cfg:intrinsic.Drain.drainAmount} HP al bersaglio e ti cura di {cfg:intrinsic.Drain.drainAmount}"
+   ],
+   [
+    "Copy",
+    "Può prendere in prestito una delle abilità del bersaglio per {cfg:intrinsic.Drain.temporaryDuration|int} s"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "I [Drain] range=3 drainAmount=6 temporaryDuration=80"
+ },
+ "tensura:drainage": {
+  "activation": "Hold",
+  "summary": "Tieni premuto per estrarre l'acqua da tutto ciò che hai intorno.",
+  "text": "Prosciuga acqua, piante acquatiche e blocchi allagati intorno a te finché tieni premuto.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto: lancio di {cfg:aspectual.Drainage.castTime|sec}, poi prosciuga ogni 5 tick finché tieni premuto"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Drainage.magiculeCost|int} Magicule[/] per blocco prosciugato"
+   ],
+   [
+    "Radius",
+    "{cfg:aspectual.Drainage.radius|int} blocks ({cfg:aspectual.Drainage.radiusMastered|int} mastered)"
+   ],
+   [
+    "Water",
+    "Se hai Water Capacity, le sorgenti d'acqua prosciugate riempiono la tua riserva d'acqua"
+   ]
+  ],
+  "warn": [
+   "Modifica i blocchi: serve la gamerule skillGriefing."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/water/DrainageMagic.java:73-178 (sfera del raggio, drena ogni 5 tick tenuti, EnergyHelper.isOutOfEnergy per ogni blocco drenato, punti acqua WATER_CAPACITY); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Drainage] castTime=40 magiculeCost=20 radius=5 radiusMastered=8 (predefiniti)"
+ },
+ "tensura:earth_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi di terra.",
+  "text": [
+   "Ogni colpo di terra che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi di terra"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:earth_attack_resistance|Diventa Earth Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:earth_lock": {
+  "activation": "Hold",
+  "summary": "Rassoda terra smossa e sabbie mobili fino a renderle di nuovo terreno solido.",
+  "text": "Blocca la terra che miri: terra smossa, ghiaia, fango mobile e sabbie mobili tornano solidi.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.EarthLock.castTime|sec}, rilascia su un blocco entro {cfg:aspectual.EarthLock.range|int} blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.EarthLock.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Area",
+    "Raggio {cfg:aspectual.EarthLock.radius|int} intorno al blocco mirato: Loose Dirt, Loose Gravel, Quickmud e Quicksand diventano Terra, Ghiaia, Fango e Sabbia"
+   ],
+   [
+    "Self-Lock",
+    "Modalità con padronanza: Earth Lock su te stesso per {cfg:aspectual.EarthLock.knockbackResistanceDuration|sec} (+{cfg:aspectual.EarthLock.knockbackResistance|pct} di resistenza al contraccolpo)"
+   ]
+  ],
+  "warn": [
+   "Modifica i blocchi: serve la gamerule skillGriefing."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/earth/EarthLockMagic.java:52-234 (modalità earth / self, mappa getSolidBlock); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [EarthLock] castTime=40 magiculeCost=100 range=10 radius=2 knockbackResistance=0.2 knockbackResistanceDuration=240 (predefiniti)"
+ },
+ "tensura:earth_manipulation": {
+  "activation": "Toggle",
+  "summary": "{cfg:extra.EarthManipulation.manipulationBoost|mult} danni da terra; innalza muri e scava fosse.",
+  "text": "Modella pietra e terra a piacere.",
+  "facts": [
+   [
+    "Use",
+    "Attiva/disattiva, oppure premi per lanciare"
+   ],
+   [
+    "Boost",
+    "Danni da terra [good]{cfg:extra.EarthManipulation.manipulationBoost|mult}[/]"
+   ],
+   [
+    "Wall",
+    "[mp]{cfg:extra.EarthManipulation.magiculeCostWall|int} Magicule[/], {cfg:extra.EarthManipulation.wallHeight|int} high, lasts {cfg:extra.EarthManipulation.wallDuration|sec}"
+   ],
+   [
+    "Break",
+    "[mp]{cfg:extra.EarthManipulation.magiculeCostBreak|int} Magicule[/]"
+   ],
+   [
+    "Pit",
+    "[mp]{cfg:extra.EarthManipulation.magiculeCostPit|int} Magicule[/]"
+   ],
+   [
+    "Upgrade",
+    "Padroneggiata con {cfg:extra.EarthManipulation.dominationEpAcquirement|int} EP: Earth Domination, {cfg:extra.EarthManipulation.dominationBoost|mult}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [EarthManipulation] manipulationBoost=1.5 magiculeCostWall=5 Break=10 Pit=20 wallHeight=4 wallDuration=1200"
+ },
+ "tensura:escape": {
+  "activation": "Hold",
+  "summary": "Segna un cerchio di teletrasporto, poi lancia di nuovo per tornarci.",
+  "text": "Lasci dietro di te un cerchio magico; il lancio successivo ti riporta lì.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.Escape.castTime|sec} per piazzare il cerchio; lancia di nuovo per tornarci (carica {cfg:aspectual.Escape.warpChargeTick|sec}, istantanea con padronanza). Lanciala da accovacciato per rimuovere il cerchio"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Escape.magiculeCost|int} Magicule[/] per il cerchio; il teletrasporto è gratis"
+   ],
+   [
+    "Range",
+    "Entro {cfg:aspectual.Escape.maxRange|int} blocchi dal cerchio ({cfg:aspectual.Escape.maxRangeMastered|int} con padronanza), nella stessa dimensione"
+   ],
+   [
+    "Cooldown",
+    "{cfg:aspectual.Escape.cooldown|int} s after a warp ({cfg:aspectual.Escape.cooldownMastered|int} s mastered)"
+   ],
+   [
+    "Auto",
+    "Padroneggiata e attiva: ti riporta indietro da sola quando la salute scende al {cfg:aspectual.Escape.autoEscapeHP|pct} o i Magicule sotto il {cfg:aspectual.Escape.autoEscapeMP|pct}"
+   ]
+  ],
+  "warn": [
+   "La blocca un blocco spaziale o un Anti-Magic."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/space/EscapeMagic.java:69-276 (tag del cerchio, carica del teletrasporto salvo padronanza o accovacciamento, controllo della portata, ricarica, fuga automatica in onTick); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Escape] castTime=100 magiculeCost=800 warpChargeTick=100 maxRange=500 maxRangeMastered=1000 autoEscapeHP=0.1 autoEscapeMP=0.01 cooldown=10 cooldownMastered=5 (predefiniti)"
+ },
+ "tensura:farsight": {
+  "activation": "Hold",
+  "summary": "Zoom fino a {cfg:common.FarSight.maxZoom|mult}; vedi le creature fino a {cfg:common.FarSight.maxSenseRadius|int} blocchi di distanza.",
+  "text": "Metti a fuoco lo sguardo come un cannocchiale.",
+  "facts": [
+   [
+    "Use",
+    "Hold"
+   ],
+   [
+    "Zoom",
+    "Fino a {cfg:common.FarSight.maxZoom|mult}"
+   ],
+   [
+    "Sense",
+    "Creature fino a {cfg:common.FarSight.maxSenseRadius|int} blocchi di distanza"
+   ],
+   [
+    "Learn",
+    "Apprendibile a {cfg:common.FarSight.epAcquirement|int} EP"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "C [FarSight] maxZoom=50 maxSenseRadius=60"
+ },
+ "tensura:fire_aspectual": {
+  "activation": "Hold",
+  "summary": "Spara un dardo di fuoco; tre alla volta con la padronanza.",
+  "text": "Un dardo di fiamma che brucia ciò che colpisce.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.Fire.castTime|sec} ({cfg:aspectual.Fire.castTimeMastered|sec} con padronanza), rilascia per sparare"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Fire.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Damage",
+    "{cfg:aspectual.Fire.fireDamage|int} da fuoco + {cfg:aspectual.Fire.magicDamage|int} magici, e il bersaglio brucia per 5 s"
+   ],
+   [
+    "Mastered",
+    "3 dardi a ventaglio"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/fire/FireMagic.java:62-94 (danni di FireBoltProjectile = fireDamage, secondari = magicDamage, burnTicks 100, colpo multiplo 3 con padronanza); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Fire] castTime=40 castTimeMastered=20 magiculeCost=150 magicDamage=20 fireDamage=10 (predefiniti)"
+ },
+ "tensura:flame_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi di fuoco.",
+  "text": [
+   "Ogni colpo di fuoco che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi di fuoco"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:flame_attack_resistance|Diventa Flame Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:flame_manipulation": {
+  "activation": "Attiva/disattiva o canalizza tenendo premuto",
+  "summary": "{cfg:extra.FlameManipulation.manipulationBoost|mult} danni da fuoco; soffio di fuoco.",
+  "text": "Comanda il fuoco: ogni fiamma che crei brucia più forte. Budget predefinito del giocatore: 3 s al massimo / 10 s di recupero condiviso; avvio max(100 MP, 2% MP massimi), mantenimento max(400 MP/s, 8% MP massimi/s).",
+  "facts": [
+   [
+    "Use",
+    "Attiva/disattiva, oppure premi per lanciare"
+   ],
+   [
+    "Boost",
+    "Danni da fuoco [good]{cfg:extra.FlameManipulation.manipulationBoost|mult}[/]"
+   ],
+   [
+    "Burn",
+    "Dà fuoco ai bersagli per {cfg:extra.FlameManipulation.manipulationBurnTick|sec}"
+   ],
+   [
+    "Breath",
+    "Danni base del giocatore 8 / 12 con padronanza; valore nativo limitato a 8 / 12. Budget predefinito del giocatore: 3 s al massimo / 10 s di recupero condiviso; avvio max(100 MP, 2% MP massimi), mantenimento max(400 MP/s, 8% MP massimi/s)."
+   ],
+   [
+    "Upgrade",
+    "Padroneggiata con {cfg:extra.FlameManipulation.dominationEpAcquirement|int} EP: Flame Domination, {cfg:extra.FlameManipulation.dominationBoost|mult}, brucia per {cfg:extra.FlameManipulation.dominationBurnTick|sec}"
+   ],
+   [
+    "Costi della canalizzazione",
+    "Attivazione max(100 MP, 2% dei magicule massimi); mantenimento max(400 MP/s, 8% dei magicule massimi/s), addebitato a ogni tick e non influenzato dalle riduzioni."
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [FlameManipulation] manipulationBoost=1.5 manipulationBurnTick=100 breathDamage=8/20 dominationEpAcquirement=400000; budget e limite di input di Core ManipulationChannels solo per i giocatori; PNG e Domination invariati"
+ },
+ "tensura:freeze": {
+  "activation": "Hold",
+  "summary": "Congela l'acqua o la lava che miri; con la padronanza, cammini sull'acqua ghiacciata.",
+  "text": "Trasforma l'acqua in ghiaccio e la lava in pietra dove miri.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.Freeze.castTime|sec}, rilascia su un blocco entro {cfg:aspectual.Freeze.range|int} blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Freeze.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Effect",
+    "L'acqua diventa ghiaccio, la lava ossidiana, la lava che scorre basalto; il ghiaccio diventa ghiaccio compatto, poi ghiaccio blu"
+   ],
+   [
+    "Frost Walk",
+    "Modalità con padronanza: finché tieni premuto, l'acqua intorno a te gela (raggio {cfg:aspectual.Freeze.frostWalkMode|int}) e la lava diventa ossidiana; costa di nuovo ogni 10 tick"
+   ]
+  ],
+  "warn": [
+   "Modifica i blocchi: serve la gamerule skillGriefing."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/ice/FreezeMagic.java:89-361 (al rilascio: conversione del blocco mirato; modalità 1 applyFrostWalk ogni 10 tick tenuti); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Freeze] castTime=10 magiculeCost=100 range=6 frostWalkMode=5 (predefiniti)"
+ },
+ "tensura:giantification": {
+  "activation": "Press",
+  "summary": "Cresci fino a +1.5 di taglia: +{cfg:intrinsic.Giantification.damage|int} di attacco, portata {cfg:intrinsic.Giantification.rangeMultiplier|mult}.",
+  "text": "Gonfiati fino alla stazza di un gigante per avere più forza e portata.",
+  "facts": [
+   [
+    "Use",
+    "Premi per ingrandirti, di nuovo per rimpicciolirti"
+   ],
+   [
+    "Size",
+    "Fino a +1.5 ({cfg:intrinsic.Giantification.maxSize|int} passi)"
+   ],
+   [
+    "Bonus",
+    "+{cfg:intrinsic.Giantification.damage|int} danni d'attacco, portata {cfg:intrinsic.Giantification.rangeMultiplier|mult}"
+   ]
+  ],
+  "mastered": "Con padronanza: tieni premuto per scegliere la taglia.",
+  "verified": "config",
+  "evidence": "I [Giantification] damage=6 maxSize=3 rangeMultiplier=1.5"
+ },
+ "tensura:gravity_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi gravitazionali.",
+  "text": [
+   "Ogni colpo gravitazionale che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi gravitazionali"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:gravity_attack_resistance|Diventa Gravity Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:gravity_flight": {
+  "activation": "Hold",
+  "summary": "Tieni premuto per salire mantenendo lo slancio laterale e azzerando la distanza di caduta. Costa di base il 2% dei magicule massimi al secondo, almeno 100 MP/s, addebitato a ogni tick del server. I riduttori di costo non tolgono questo mantenimento. Se rilasci o finisci gli MP la spinta si ferma; Magic Interference la blocca. Le impostazioni del server di Core possono cambiare questi valori.",
+  "text": "Tieni premuto per salire mantenendo lo slancio laterale.",
+  "facts": [
+   [
+    "Use",
+    "Hold"
+   ],
+   [
+    "Upkeep",
+    "2% delle Magicule massime al secondo; minimo 100 MP/s di base"
+   ],
+   [
+    "Payment",
+    "MP diretti a ogni tick del server; si ferma quando non puoi pagare"
+   ],
+   [
+    "Mastery",
+    "Con il ribilanciamento del volo gravitazionale attivo: il 40% della soglia configurata, arrotondato per eccesso (40 punti di base); i punti già guadagnati restano"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "2026-10-24 MixinGravityFlightUpkeep: addebito degli MP in percentuale; MixinGravityFlightMastery: 40% della soglia nativa, arrotondato per eccesso, con la stessa esclusione per la gravità.",
+  "mastered": "Il ribilanciamento del volo gravitazionale riduce del 60% il requisito di padronanza, arrotondando per eccesso ai punti interi. I punti guadagnati restano; disattivando il ribilanciamento torna il requisito normale. Il mantenimento non cambia."
+ },
+ "tensura:heavenly_eye": {
+  "activation": "Toggle",
+  "summary": "Vedi le creature attraverso i muri; vanifichi le loro schivate.",
+  "text": "Uno sguardo che vede tutto e inchioda anche i nemici sfuggenti.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Sense",
+    "+{cfg:extra.HeavenlyEye.presenceSense} al raggio di percezione della presenza"
+   ],
+   [
+    "Combat",
+    "+50% di probabilità di annullare la schivata di un nemico"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [HeavenlyEye] presenceSense=4"
+ },
+ "tensura:holy_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi sacri.",
+  "text": [
+   "Ogni colpo sacro che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi sacri"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "Non ha una forma di Annullamento; non si converte mai"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:hydraulic_propulsion": {
+  "activation": "Press",
+  "summary": "Uno scatto Riptide III in acqua per {cfg:common.HydraulicPropulsion.magiculeCost|int} Magicule.",
+  "text": "Sfreccia nell'acqua come un siluro.",
+  "facts": [
+   [
+    "Use",
+    "Premi in acqua"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:common.HydraulicPropulsion.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Effect",
+    "Scatto Riptide III per {cfg:common.HydraulicPropulsion.riptideDuration|sec}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "C [HydraulicPropulsion] magiculeCost=2 riptideLevel=3 riptideDuration=10"
+ },
+ "tensura:light_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi di luce.",
+  "text": [
+   "Ogni colpo di luce che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi di luce"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:light_attack_resistance|Diventa Light Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:light_transform": {
+  "activation": "Hold",
+  "summary": "Impulso di luce: {cfg:intrinsic.ElementalTransform.damage} danni + Nausea entro {cfg:intrinsic.ElementalTransform.radius|int} blocchi.",
+  "text": "Trasforma il tuo corpo in luce. Ferisce e stordisce tutto ciò che hai intorno, ma i danni sono bassi: serve a controllare la folla, non a finire i nemici.",
+  "facts": [
+   [
+    "Use",
+    "Hold"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:intrinsic.ElementalTransform.magiculeCost|int} Magicule a second[/]"
+   ],
+   [
+    "Area",
+    "Tutto ciò che si trova entro {cfg:intrinsic.ElementalTransform.radius|int} blocchi"
+   ],
+   [
+    "A ogni colpo",
+    "{cfg:intrinsic.ElementalTransform.damage} danni da luce e Nausea per {cfg:intrinsic.ElementalTransform.effectDuration|sec}; circa 2 colpi al secondo"
+   ],
+   [
+    "Mentre la tieni premuta",
+    "Ti muovi a {cfg:intrinsic.ElementalTransform.speedMultiplier|pct} di velocità"
+   ],
+   [
+    "Also",
+    "Concede la magia spirituale della luce fino a Medium"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify light_transform_hold: -30 MP ogni 20 tick tenuti, 2.0 danni da luce grezzi tentati a ogni tick, 10 a segno ogni 100 tick sull'husk a 3 blocchi, Nausea 160 tick, husk a 7 blocchi non toccato, modificatore movement_speed -0.5 (x0.5) solo mentre tieni premuto. ElementalTransformSkill.java; intrinsic_config.toml [ElementalTransform]"
+ },
+ "tensura:liquidize": {
+  "activation": "Hold",
+  "summary": "Trasforma il terreno che miri in terra smossa e sabbie mobili.",
+  "text": "Smuovi la terra dove miri finché non cede sotto i piedi.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.Liquidize.castTime|sec} ({cfg:aspectual.Liquidize.castTimeMastered|sec} con padronanza), rilascia su un blocco entro {cfg:aspectual.Liquidize.range|int} blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Liquidize.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Area",
+    "Raggio {cfg:aspectual.Liquidize.radius|int}: terra, erba e ghiaia diventano smosse, il fango diventa Quickmud, la sabbia Quicksand"
+   ],
+   [
+    "Pillars",
+    "Mirando a un Earth Pillar: i pilastri intorno crollano"
+   ]
+  ],
+  "warn": [
+   "Modifica i blocchi: serve la gamerule skillGriefing."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/earth/LiquidizeMagic.java:88-238 (mappa getLiquidizedBlocks, rimozione di EARTH_PILLAR); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Liquidize] castTime=80 castTimeMastered=60 magiculeCost=250 range=10 radius=2 (predefiniti)"
+ },
+ "tensura:magic_jamming": {
+  "activation": "Toggle",
+  "summary": "Subisci il {cfg:extra.MagicJamming.inputDamageMitigation|pct} di danni magici in meno; con la padronanza disturbi gli incantatori.",
+  "text": "Disturba le Magicule intorno a te. Gli incantesimi perdono forza e, più avanti, gli incantatori perdono i loro incantesimi.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:extra.MagicJamming.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Defence",
+    "I danni magici che subisci calano del [good]{cfg:extra.MagicJamming.inputDamageMitigation|pct}[/]"
+   ]
+  ],
+  "mastered": "Con padronanza: riduce del {cfg:extra.MagicJamming.inputDamageMitigationMastered|pct} e blocca magia, volo e trasformazione delle creature fino a {cfg:extra.MagicJamming.epMultiplier}x i tuoi EP entro {cfg:extra.MagicJamming.jammingRadiusMastered|int} blocchi per {cfg:extra.MagicJamming.jammingDuration|sec}.",
+  "verified": "config",
+  "evidence": "E [MagicJamming] magiculeCost=100 inputDamageMitigation=0.5/0.67 epMultiplier=3.5 jammingDuration=600 jammingRadius=10/15"
+ },
+ "tensura:magic_light_transform": {
+  "activation": "Press",
+  "summary": "Danni da luce {cfg:extra.MagicElementalTransform.transformBoost|mult} per {cfg:extra.MagicElementalTransform.transformationDuration|sec}; dopo arriva un forte crollo.",
+  "text": "La versione da incantatore di Light Transform: diventi luce pura per qualche minuto.",
+  "facts": [
+   [
+    "Use",
+    "Premi; premi di nuovo per terminarla prima"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:extra.MagicElementalTransform.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Lasts",
+    "{cfg:extra.MagicElementalTransform.transformationDuration|sec}"
+   ],
+   [
+    "Boost",
+    "Danni di luce {cfg:extra.MagicElementalTransform.transformBoost|mult}; i tuoi colpi danno Nausea per 10 s"
+   ],
+   [
+    "Cooldown",
+    "{cfg:extra.MagicElementalTransform.transformationDuration|sec} + {cfg:extra.MagicElementalTransform.cooldown|int} s dall'attivazione; {cfg:extra.MagicElementalTransform.cooldown|int} s se la interrompi prima"
+   ],
+   [
+    "Also",
+    "Concede la magia spirituale della luce fino a Greater"
+   ]
+  ],
+  "warn": [
+   "Quando finisce subisci Debolezza II, Fragilità II e Paralisi per 10 minuti."
+  ],
+  "mastered": "Mastered: lasts {cfg:extra.MagicElementalTransform.transformationDurationMastered|sec}.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify magic_light_transform_learned/_mastered: pressione -10.000 MP, tensura:magic_elemental_transformation 3600 tick (7200 con padronanza), ricarica 780 (960 con padronanza); una seconda pressione l'ha terminata, ricarica 600, poi Debolezza 1, Fragilità 1, Paralisi 0 per 12.000 tick. MagicElementalTransformSkill.java, MagicElementalEffect.java; extra_config.toml [MagicElementalTransform]"
+ },
+ "tensura:magic_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi magici.",
+  "text": [
+   "Ogni colpo magico che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi magici"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "Non ha una forma di Annullamento; non si converte mai"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:magic_sense": {
+  "activation": "Toggle",
+  "summary": "Percepisci le creature intorno a te attraverso i muri.",
+  "text": "Percepisci le Magicule degli esseri viventi intorno a te, anche attraverso i muri.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:extra.MagicSense.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Range",
+    "+{cfg:extra.MagicSense.presenceSensePress} al raggio di percezione della presenza (+{cfg:extra.MagicSense.presenceSenseMastered} con padronanza)"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [MagicSense] magiculeCost=5 presenceSensePress=0.5 presenceSenseMastered=1.0"
+ },
+ "tensura:pain_nullification": {
+  "activation": "Passive",
+  "summary": "Estetica: niente suono del danno, lampo rosso o scossa.",
+  "text": "Non senti più il dolore. Nonostante il nome, non ti protegge.",
+  "facts": [
+   [
+    "Use",
+    "Passive"
+   ],
+   [
+    "Effect",
+    "Rimuove il suono del danno, il lampo rosso e la scossa della visuale"
+   ],
+   [
+    "Damage",
+    "[warn]Non blocca alcun danno[/]"
+   ]
+  ],
+  "verified": "companion",
+  "evidence": "testo delle resistenze del compagno"
+ },
+ "tensura:pain_resistance": {
+  "activation": "Passive",
+  "summary": "Estetica: niente scossa della visuale quando vieni colpito.",
+  "text": "Il dolore non ti sbatte più la visuale di qua e di là. Non ti protegge.",
+  "facts": [
+   [
+    "Use",
+    "Passive"
+   ],
+   [
+    "Effect",
+    "Rimuove la scossa della visuale quando vieni ferito"
+   ],
+   [
+    "Damage",
+    "[warn]Non riduce alcun danno[/]"
+   ]
+  ],
+  "verified": "companion",
+  "evidence": "testo delle resistenze del compagno"
+ },
+ "tensura:paralysis": {
+  "activation": "Passive",
+  "summary": "I tuoi colpi in mischia paralizzano per {cfg:common.Paralysis.paralysisDuration|sec}.",
+  "text": "Il tuo tocco intorpidisce il corpo.",
+  "facts": [
+   [
+    "Use",
+    "Passiva sui colpi in mischia"
+   ],
+   [
+    "Effect",
+    "Paralysis I for {cfg:common.Paralysis.paralysisDuration|sec}"
+   ]
+  ],
+  "mastered": "Con padronanza: Paralisi II, e si può attivare e disattivare.",
+  "verified": "config",
+  "evidence": "C [Paralysis] paralysisDuration=200 level=1/2"
+ },
+ "tensura:paralysis_nullification": {
+  "activation": "Passive",
+  "summary": "Non puoi mai essere paralizzato.",
+  "text": "Niente può bloccarti il corpo sul posto. Gli attacchi che ignorano l'annullamento passano comunque.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, si può attivare e disattivare"
+   ],
+   [
+    "Effect",
+    "Blocca del tutto la Paralisi; attivarla la rimuove"
+   ]
+  ],
+  "verified": "companion",
+  "evidence": "testo delle resistenze del compagno"
+ },
+ "tensura:physical_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi fisici.",
+  "text": [
+   "Ogni colpo fisico che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi fisici"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:physical_attack_resistance|Diventa Physical Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:poison": {
+  "activation": "Passive",
+  "summary": "I tuoi colpi in mischia avvelenano per {cfg:common.Poison.poisonDuration|sec}.",
+  "text": "Veleno in ogni colpo.",
+  "facts": [
+   [
+    "Use",
+    "Passiva sui colpi in mischia"
+   ],
+   [
+    "Effect",
+    "Poison I for {cfg:common.Poison.poisonDuration|sec}"
+   ]
+  ],
+  "mastered": "Con padronanza: si può attivare e disattivare.",
+  "verified": "config",
+  "evidence": "C [Poison] poisonDuration=200 poisonLevel=1"
+ },
+ "tensura:poison_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi velenosi.",
+  "text": [
+   "Ogni colpo velenoso che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi velenosi"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:poison_resistance|Diventa Poison Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:possession": {
+  "activation": "Press",
+  "summary": "Prendi il controllo di un corpo indebolito entro {cfg:intrinsic.Possession.range} blocchi.",
+  "text": "Lascia il tuo corpo come spirito ed entra in uno indebolito. Combatti con statistiche e abilità del nuovo corpo. Premi di nuovo per uscirne.",
+  "facts": [
+   [
+    "Use",
+    "Premi, bersaglio entro {cfg:intrinsic.Possession.range} blocchi"
+   ],
+   [
+    "Target",
+    "Sotto il {cfg:intrinsic.Possession.hpMultiplier|pct} di salute, o sotto il {cfg:intrinsic.Possession.shpMultiplier|pct} di HP spirituali, o sotto il {cfg:intrinsic.Possession.epMultiplier|pct} dei tuoi EP massimi"
+   ],
+   [
+    "Resisted",
+    "Soglie dimezzate contro la Resistenza spirituale"
+   ],
+   [
+    "Players",
+    "Servono 2 condizioni su 3"
+   ],
+   [
+    "Limite del corpo",
+    "Il corpo rubato mantiene al massimo {cfg:intrinsic.Possession.maxHealth|int} HP e {cfg:intrinsic.Possession.maxAttack|int} di attacco"
+   ]
+  ],
+  "warn": [
+   "Fallisce contro Spiritual Nullification, gli spiriti e le creature che non si possono possedere.",
+   "Oggetti in mano e armatura restano sul vecchio corpo."
+  ],
+  "verified": "code+config",
+  "evidence": "PossessionSkill.java:102-170; I [Possession] range=5 hp/shpMultiplier=0.1 epMultiplier=0.25 resistanceMultiplier=0.5 maxHealth=1000 maxAttack=100"
+ },
+ "tensura:sage": {
+  "activation": "Passive",
+  "summary": "Impara e padroneggia ogni abilità più in fretta.",
+  "text": "Una mente pensante dentro la tua. Ogni abilità, incantesimo e arte che alleni cresce più in fretta.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, sempre attiva"
+   ],
+   [
+    "Learning",
+    "+{cfg:extra.Sage.learningPoint|int} punti apprendimento a ogni guadagno"
+   ],
+   [
+    "Mastery",
+    "+{cfg:extra.Sage.masteryPoint|int} punti padronanza a ogni guadagno"
+   ],
+   [
+    "Evolves",
+    "Dopo che hai padroneggiato {cfg:extra.Sage.abilityMastered|int} abilità"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [Sage] abilityMastered=20 learningPoint=1 masteryPoint=1"
+ },
+ "tensura:scale_armor": {
+  "activation": "Passive",
+  "summary": "+{cfg:intrinsic.ScaleArmor.armorPoint|int} armatura e velocità di nuoto {cfg:intrinsic.ScaleArmor.swimMultiplier|mult}.",
+  "text": "Scaglie dure che respingono i colpi e fendono l'acqua.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, sempre attiva"
+   ],
+   [
+    "Armour",
+    "+{cfg:intrinsic.ScaleArmor.armorPoint|int}"
+   ],
+   [
+    "Water",
+    "Velocità di nuoto {cfg:intrinsic.ScaleArmor.swimMultiplier|mult}; nessun rallentamento in acqua o nel fango"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "I [ScaleArmor] armorPoint=6 swimMultiplier=2"
+ },
+ "tensura:self_regeneration": {
+  "activation": "Toggle",
+  "summary": "Cura {cfg:common.SelfRegeneration.regenHP|int} HP al secondo mentre sei ferito.",
+  "text": "Accelera la guarigione del corpo. Funziona, e costa Magicule, solo quando sei sotto la salute piena.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Heals",
+    "{cfg:common.SelfRegeneration.regenHP|int} HP a second (Self-Regeneration I)"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:common.SelfRegeneration.magiculeCost|int} Magicule[/] ogni 5 s mentre sei ferito"
+   ],
+   [
+    "A salute piena",
+    "[good]non costa nulla[/]"
+   ],
+   [
+    "Si esaurisce",
+    "Si disattiva da sola quando ti mancano le Magicule"
+   ]
+  ],
+  "mastered": "Con padronanza: Self-Regeneration II, cura doppia e ripristina anche i HP spirituali.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify2 self_regeneration_*_v2: +2 HP ogni 20 tick (+4 con padronanza), -100 MP quando la attivi da ferito e ogni 100 tick mentre sei ferito (4 controlli in 420 tick), a salute piena: nessun MP in 240 tick. SelfRegenerationSkill.java, SelfRegenerationEffect.java; common_config.toml [SelfRegeneration]"
+ },
+ "tensura:sense_soundwave": {
+  "activation": "Toggle",
+  "summary": "Percepisci le creature dal rumore che fanno.",
+  "text": "Vedi con le orecchie. Le forme sculk cieche dipendono da questa abilità.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Effect",
+    "Attiva la Presence Sense basata sul suono"
+   ],
+   [
+    "Also",
+    "Funziona in qualsiasi forma di razza"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify sense_soundwave: l'attivazione ha aggiunto il modificatore tensura:presence_sense_radius tensura:sound_sense +0.1, rimosso alla disattivazione, nessun MP in 110 tick. SenseSoundwaveSkill.java (getMagiculeCost 0, canActivateInRaceLimit true)"
+ },
+ "tensura:shadow_motion": {
+  "activation": "3 modes",
+  "summary": "Nasconditi nelle ombre; spunta alle spalle dei bersagli.",
+  "text": "Fonditi con le ombre, sgattaiola dietro un bersaglio o porta un sottoposto dentro la tua ombra.",
+  "modes": [
+   {
+    "n": "Default",
+    "trig": "Hold",
+    "cost": "[mp]{cfg:extra.ShadowMotion.magiculeCost|int} MP/s[/]",
+    "d": "Invisibile mentre la tieni premuta. Solo a livello di luce 10 o più buio, finché non la padroneggi."
+   },
+   {
+    "n": "Shadow Step",
+    "trig": "Press",
+    "cost": "[mp]{cfg:extra.ShadowMotion.magiculeCostStep|int} MP[/]",
+    "lock": 1,
+    "d": "Teletrasportati alle spalle della creatura bersaglio, fino a {cfg:extra.ShadowMotion.stepRange|int} blocchi di distanza."
+   },
+   {
+    "n": "Shadow Storage",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "lock": 1,
+    "d": "Riponi un mostro sottoposto entro 5 blocchi come oggetto Shadow Storage."
+   }
+  ],
+  "mastered": "Con padronanza: tutte e 3 le modalità; Default funziona con qualsiasi luce.",
+  "verified": "code+config",
+  "evidence": "ShadowMotionSkill.java:49-189; E [ShadowMotion] magiculeCost=10 magiculeCostStep=200 stepRange=20"
+ },
+ "tensura:spiritual_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi spirituali.",
+  "text": [
+   "Ogni colpo spirituale che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi spirituali"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:spiritual_attack_resistance|Diventa Spiritual Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:steel_strength": {
+  "activation": "Press",
+  "summary": "Forza II per {cfg:extra.SteelStrength.strengthenDuration|sec}.",
+  "text": "Muscoli come acciaio forgiato.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:extra.SteelStrength.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Effect",
+    "Forza II per {cfg:extra.SteelStrength.strengthenDuration|sec}"
+   ],
+   [
+    "Cooldown",
+    "{cfg:extra.SteelStrength.cooldown|int} s"
+   ]
+  ],
+  "mastered": "Con padronanza: Forza III per {cfg:extra.SteelStrength.strengthenDurationMastered|sec}, e si può attivare e disattivare.",
+  "verified": "config",
+  "evidence": "E [SteelStrength] magiculeCost=30 strengthenDuration=600/1800 level=2/3 cooldown=3"
+ },
+ "tensura:sticky_steel_thread": {
+  "activation": "4 modes",
+  "summary": "Ragnatele, filo tagliente, lancio del filo e filo arcano.",
+  "text": "L'arte del ragno del Labirinto: un filo per ogni lavoro.",
+  "facts": [
+   [
+    "Cooldown",
+    "{cfg:extra.StickySteelThread.threadCooldown|int} s ({cfg:extra.StickySteelThread.threadCooldownMastered|int} s mastered)"
+   ]
+  ],
+  "modes": [
+   {
+    "n": "Sticky Thread",
+    "trig": "Press",
+    "cost": "[mp]{cfg:extra.StickySteelThread.magiculeCostSticky|int} MP[/]",
+    "d": "Spara una ragnatela che blocca ciò che colpisce."
+   },
+   {
+    "n": "Steel Thread",
+    "trig": "Press",
+    "cost": "[mp]{cfg:extra.StickySteelThread.magiculeCostSteel|int} MP[/]",
+    "d": "Un filo tagliente."
+   },
+   {
+    "n": "Slinger",
+    "trig": "Press",
+    "cost": "[mp]{cfg:extra.StickySteelThread.magiculeCostSlinger|int} MP[/]",
+    "d": "Dondola appeso al tuo filo."
+   },
+   {
+    "n": "Arcane Thread",
+    "trig": "Press",
+    "cost": "[mp]{cfg:extra.StickySteelThread.magiculeCostArcane|int} MP[/]",
+    "d": "Un filo magico, portata {cfg:extra.StickySteelThread.arcaneRange|int} blocchi ({cfg:extra.StickySteelThread.arcaneRangeMastered|int} con padronanza)."
+   }
+  ],
+  "verified": "config",
+  "evidence": "E [StickySteelThread] magiculeCostSticky=50 Steel=100 Slinger=200 Arcane=200 threadCooldown=3/1 arcaneRange=10/20"
+ },
+ "tensura:strength": {
+  "activation": "Press",
+  "summary": "Strength I for {cfg:common.Strength.strengthenDuration|sec}.",
+  "text": "Pompa Magicule nei muscoli.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:common.Strength.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Effect",
+    "Strength I for {cfg:common.Strength.strengthenDuration|sec}"
+   ],
+   [
+    "Cooldown",
+    "{cfg:common.Strength.cooldown|int} s"
+   ],
+   [
+    "Learn",
+    "Apprendibile a {cfg:common.Strength.epAcquirement|int} EP"
+   ]
+  ],
+  "mastered": "Con padronanza: Forza II per {cfg:common.Strength.strengthenDurationMastered|sec}.",
+  "verified": "config",
+  "evidence": "C [Strength] magiculeCost=30 strengthenDuration=1200/2400 level=1/2 cooldown=3"
+ },
+ "tensura:strengthen_body": {
+  "activation": "Passive",
+  "summary": "Subisci il 10% di danni in meno; +{cfg:extra.StrengthenBody.bonusArmor|int} armatura.",
+  "text": "Un corpo indurito che smorza ogni colpo.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, sempre attiva"
+   ],
+   [
+    "Damage",
+    "Subisci [good]il 10% di danni in meno[/]"
+   ],
+   [
+    "Armour",
+    "+{cfg:extra.StrengthenBody.bonusArmor|int}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [StrengthenBody] bonusArmor=3 inputMultiplier=0.9"
+ },
+ "tensura:thought_acceleration": {
+  "activation": "Passive",
+  "summary": "Canto più veloce del {cfg:extra.ThoughtAcceleration.chantSpeed|pct}, corpo un po' più rapido.",
+  "text": "I tuoi pensieri corrono più veloci del mondo.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, sempre attiva"
+   ],
+   [
+    "Chanting",
+    "[good]{cfg:extra.ThoughtAcceleration.chantSpeed|pct} faster[/]"
+   ],
+   [
+    "Speed",
+    "+{cfg:extra.ThoughtAcceleration.movementSpeed} movimento, +{cfg:extra.ThoughtAcceleration.attackSpeed} velocità d'attacco"
+   ],
+   [
+    "Dodge",
+    "Una breve finestra di invulnerabilità quando schivi"
+   ]
+  ],
+  "mastered": "Con padronanza: +{cfg:extra.ThoughtAcceleration.movementSpeedMastered} al movimento e +{cfg:extra.ThoughtAcceleration.attackSpeedMastered} alla velocità d'attacco.",
+  "verified": "config",
+  "evidence": "E [ThoughtAcceleration] chantSpeed=0.5 movementSpeed=0.01/0.02 attackSpeed=0.1/0.2"
+ },
+ "tensura:thought_communication": {
+  "activation": "Toggle",
+  "summary": "Comanda i tuoi sottoposti entro {cfg:common.ThoughtCommunication.telepathyRadius|int} blocchi.",
+  "text": "Un legame silenzioso con chiunque ti serva.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Range",
+    "{cfg:common.ThoughtCommunication.telepathyRadius|int} blocks"
+   ]
+  ],
+  "modes": [
+   {
+    "n": "Telepathy",
+    "trig": "Toggle",
+    "cost": "free",
+    "d": "Parla con i sottoposti e comandali entro {cfg:common.ThoughtCommunication.telepathyRadius|int} blocchi."
+   },
+   {
+    "n": "Targeting",
+    "trig": "Press",
+    "cost": "free",
+    "lock": 1,
+    "d": "Ordina ai tuoi sottoposti di attaccare ciò che guardi."
+   }
+  ],
+  "verified": "code+config",
+  "evidence": "ThoughtCommunicationSkill.java:37-48; C [ThoughtCommunication] telepathyRadius=30"
+ },
+ "tensura:water_aspectual": {
+  "activation": "Hold",
+  "summary": "Crea acqua dove miri; con la padronanza riempi quadrati più grandi.",
+  "text": "Richiama l'acqua dall'aria: un blocco sorgente, un calderone pieno o un blocco allagato.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.Water.castTime|sec}, rilascia su un blocco entro {cfg:aspectual.Water.range|int} blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.Water.magiculeCost|int} Magicule[/] per blocco d'acqua"
+   ],
+   [
+    "Mastered",
+    "3x3, 5x5 and 10x10 modes"
+   ]
+  ],
+  "warn": [
+   "Modifica i blocchi: serve la gamerule skillGriefing.",
+   "L'acqua evapora dove evaporerebbe quella vanilla (il Nether)."
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/water/WaterMagic.java:80-268 (modalità water.1x1 / 3x3 / 5x5 / 10x10 con padronanza, isWaterEvaporated, waterlog / calderone / sorgente); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [Water] castTime=20 magiculeCost=100 range=6 (predefiniti)"
+ },
+ "tensura:water_breathing": {
+  "activation": "Passive",
+  "summary": "Non anneghi mai.",
+  "text": "Respira sott'acqua come sulla terraferma.",
+  "facts": [
+   [
+    "Use",
+    "Passiva, sempre attiva"
+   ],
+   [
+    "Effect",
+    "Respirazione acquatica III: sott'acqua non ti serve aria"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "I [WaterBreathing] waterBreathLevel=3"
+ },
+ "tensura:water_current_control": {
+  "activation": "Toggle",
+  "summary": "Nuoti {cfg:common.WaterCurrentControl.swimBoost} volte più veloce.",
+  "text": "Spingi l'acqua intorno a te per sfrecciarci attraverso in qualsiasi direzione.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Effect",
+    "Velocità di nuoto {cfg:common.WaterCurrentControl.swimBoost|mult}"
+   ],
+   [
+    "Learn",
+    "Apprendibile a {cfg:common.WaterCurrentControl.epAcquirement|int} EP"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "C [WaterCurrentControl] swimBoost=4 epAcquirement=6000"
+ },
+ "tensura:wind_attack_resistance": {
+  "activation": "Passive",
+  "summary": "{cfg:resistance.resistanceDamageMultiplier|mult} danni dagli attacchi di vento.",
+  "text": [
+   "Ogni colpo di vento che subisci scende a {cfg:resistance.resistanceDamageMultiplier|pct} del suo danno.",
+   "I colpi minuscoli, molto al di sotto della tua salute attuale, vengono ignorati del tutto.",
+   "Gli attacchi che ignorano le resistenze passano comunque."
+  ],
+  "facts": [
+   [
+    "Use",
+    "Passiva, parte disattivata: accendila tu"
+   ],
+   [
+    "Damage",
+    "Subisci [good]{cfg:resistance.resistanceDamageMultiplier|mult}[/] danni dagli attacchi di vento"
+   ],
+   [
+    "Stacking",
+    "{if:rule:defence.strongestOnlyResistances|Conta solo la tua Resistenza adatta più forte|Ogni Resistenza adatta riduce il colpo}"
+   ],
+   [
+    "Awakening",
+    "{if:converts:tensura:wind_attack_resistance|Diventa Wind Attack Nullification: immune ai mob, [good]{cfg:resistance.nullificationDamageMultiplier|mult}[/] danni dai giocatori|Resta una Resistenza: qui il risveglio non la converte}"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "RS resistanceDamageMultiplier 0.5 / annullamento 0.1; DEF"
+ },
+ "tensura:wind_gust": {
+  "activation": "Hold",
+  "summary": "Spara una carica di vento; con la padronanza, tieni premuto per un getto di vento.",
+  "text": "Una folata d'aria che respinge ciò che colpisce.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto {cfg:aspectual.WindGust.castTime|sec}, rilascia per sparare una carica di vento"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:aspectual.WindGust.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Gust",
+    "Modalità con padronanza: un getto di vento (soffio di vento) finché tieni premuto"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): tensura-neoforge-2.0.1.3/io/github/manasmods/tensura/ability/magic/aspectual/wind/WindGustMagic.java:84-146 (modalità 0: colpo WindCharge vanilla a 1.5; modalità 1: BreathEntity WIND_BREATH mentre tieni premuto); tensura-neoforge-2.0.1.3 config/ability/magic/AspectualMagicConfig.java [WindGust] castTime=20 magiculeCost=100 (predefiniti)"
+ },
+ "tensura:wind_manipulation": {
+  "activation": "Attiva/disattiva o canalizza tenendo premuto",
+  "summary": "{cfg:extra.WindManipulation.manipulationBoost|mult} danni da vento; soffio di vento e sfera di vento.",
+  "text": "Comanda il vento: ogni tuo attacco di vento colpisce più forte. Budget predefinito del giocatore: 3 s al massimo / 10 s di recupero condiviso; avvio max(100 MP, 2% MP massimi), mantenimento max(400 MP/s, 8% MP massimi/s).",
+  "facts": [
+   [
+    "Use",
+    "Attiva/disattiva, oppure premi per lanciare"
+   ],
+   [
+    "Boost",
+    "Danni da vento [good]{cfg:extra.WindManipulation.manipulationBoost|mult}[/]"
+   ],
+   [
+    "Breath",
+    "Danni base del giocatore 4 / 8 con padronanza; valore nativo limitato a 8 / 12. Budget predefinito del giocatore: 3 s al massimo / 10 s di recupero condiviso; avvio max(100 MP, 2% MP massimi), mantenimento max(400 MP/s, 8% MP massimi/s)."
+   ],
+   [
+    "Sfera di vento",
+    "{cfg:extra.WindManipulation.ballDamage|int} danni; costo per il giocatore almeno 400 MP o l'1% delle Magicule massime."
+   ],
+   [
+    "Upgrade",
+    "Padroneggiata con {cfg:extra.WindManipulation.dominationEpAcquirement|int} EP: Wind Domination, {cfg:extra.WindManipulation.dominationBoost|mult}"
+   ],
+   [
+    "Costi della canalizzazione",
+    "Attivazione max(100 MP, 2% dei magicule massimi); mantenimento max(400 MP/s, 8% dei magicule massimi/s), addebitato a ogni tick e non influenzato dalle riduzioni."
+   ]
+  ],
+  "verified": "config",
+  "evidence": "E [WindManipulation] manipulationBoost=1.5 magiculeCostBreath=20 magiculeCostBall=200 dominationEpAcquirement=400000; budget e limite di input di Core ManipulationChannels solo per i giocatori; PNG e Domination invariati"
+ },
+ "tensura:wind_transform": {
+  "activation": "Hold",
+  "summary": "Impulso di vento: {cfg:intrinsic.ElementalTransform.damage} danni + Paralisi entro {cfg:intrinsic.ElementalTransform.radius|int} blocchi.",
+  "text": "Diventa una tempesta. Tiene ferme le folle più di quanto le ferisca.",
+  "facts": [
+   [
+    "Use",
+    "Hold"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:intrinsic.ElementalTransform.magiculeCost|int} Magicule a second[/]"
+   ],
+   [
+    "Area",
+    "Tutto ciò che si trova entro {cfg:intrinsic.ElementalTransform.radius|int} blocchi"
+   ],
+   [
+    "A ogni colpo",
+    "{cfg:intrinsic.ElementalTransform.damage} danni da vento e Paralisi per {cfg:intrinsic.ElementalTransform.effectDuration|sec}; circa 2 colpi al secondo"
+   ],
+   [
+    "Mentre la tieni premuta",
+    "Ti muovi a {cfg:intrinsic.ElementalTransform.speedMultiplier|pct} di velocità"
+   ],
+   [
+    "Also",
+    "Concede la magia spirituale del vento fino a Medium"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify wind_transform_hold: -30 MP ogni 20 tick tenuti, 2.0 danni da vento grezzi tentati a ogni tick, ~2 a segno al secondo sull'husk a 3 blocchi, tensura:paralysis 160 tick, husk a 7 blocchi non toccato, velocità di movimento x0.5 solo mentre tieni premuto. ElementalTransformSkill.java; intrinsic_config.toml [ElementalTransform]"
+ }
+}

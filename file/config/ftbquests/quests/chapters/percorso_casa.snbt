@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_casa"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "cookingforblockheads:cooking_table"
+	}
+	id: "5A6F150000000000"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70000100000005"]
+			id: "5A6F150000000001"
+			rewards: [{
+				id: "5A6F150000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F150000000002"
+				item: { count: 1, id: "handcrafted:hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F150000000001"]
+			id: "5A6F150000000004"
+			rewards: [{
+				id: "5A6F150000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F150000000005"
+				item: { count: 1, id: "handcrafted:oak_chair" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F150000000004"]
+			id: "5A6F150000000007"
+			rewards: [{
+				id: "5A6F150000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F150000000008"
+				item: { count: 1, id: "handcrafted:oak_table" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F150000000007"]
+			id: "5A6F15000000000A"
+			rewards: [{
+				id: "5A6F15000000000C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F15000000000B"
+				item: { count: 1, id: "handcrafted:oak_fancy_bed" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F15000000000A"]
+			id: "5A6F15000000000D"
+			rewards: [{
+				id: "5A6F15000000000F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F15000000000E"
+				item: { count: 1, id: "mcwroofs:roofing_hammer" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F15000000000D"]
+			id: "5A6F150000000010"
+			rewards: [{
+				id: "5A6F150000000012"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F150000000011"
+				item: { count: 1, id: "mcwroofs:oak_roof" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F150000000010"]
+			id: "5A6F150000000013"
+			rewards: [{
+				id: "5A6F150000000015"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F150000000014"
+				item: { count: 1, id: "cookingforblockheads:cooking_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F150000000013"]
+			id: "5A6F150000000016"
+			rewards: [{
+				id: "5A6F150000000018"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F150000000017"
+				item: { count: 1, id: "cookingforblockheads:sink" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F150000000016"]
+			id: "5A6F150000000019"
+			rewards: [{
+				id: "5A6F15000000001B"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F15000000001A"
+				item: { components: { "ftbquests:missing_item": "cookingforblockheads:fridge" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F150000000019"]
+			id: "5A6F15000000001C"
+			rewards: [{
+				id: "5A6F15000000001E"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F15000000001D"
+				item: { components: { "ftbquests:missing_item": "cookingforblockheads:oven" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F15000000001C"]
+			id: "5A6F15000000001F"
+			rewards: [{
+				id: "5A6F150000000021"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F150000000020"
+				item: { count: 1, id: "cookingforblockheads:connector" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+	]
+}

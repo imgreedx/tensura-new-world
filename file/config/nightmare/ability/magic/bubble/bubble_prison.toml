@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 20
+#How far away the target can be, in blocks.
+range = 20.0
+#How long the prison holds, in ticks.
+durationTicks = 80
+#How long the prison holds a boss, in ticks.
+bossDurationTicks = 20
+#How high the prisoner is lifted, in blocks. Entities tagged no_forced_move are never lifted.
+liftHeight = 2.0
+#Movement speed taken from entities tagged no_forced_move while imprisoned. 1.0 roots them.
+immovableSlow = 0.6
+#Total drowning-pressure damage per second to the prisoner.
+damagePerSecond = 8.7
+#Bubble health as a fraction of the prisoner's max health.
+shellHealthFraction = 0.15
+#Lowest bubble health.
+minShellHealth = 20.0
+#Total damage of the pop when the bubble bursts.
+popDamage = 58.0
+#Whether the bubble also pops for full damage when it simply runs out instead of being broken.
+popOnExpire = true

@@ -1,0 +1,28 @@
+{
+  "name": "Ghastly Focus",
+  "icon": "goety:ghastly_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus ti permette di evocare dei Ghast in miniatura che, pur essendo meno distruttivi, restano temibili sputafuoco."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ghastly_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() evocherai più Ghast alla volta."
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Se lanci questo incantesimo indossando le Nether Robes, evocherai dei Ghast Servant anziché dei Mini-Ghast, anche se in numero minore, persino usando il Nether Staff."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ghastly_focus": 1
+  }
+}

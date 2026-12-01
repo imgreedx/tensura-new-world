@@ -1,0 +1,150 @@
+{
+ "train": {
+  "tensura:physical_attack_resistance": {
+   "what": "colpi fisici",
+   "counts": "mischia di mob e giocatori, frecce, tridenti, oggetti lanciati, cadute, cactus, cespugli di bacche dolci, soffocamento in un blocco, incudini in caduta",
+   "not": "magic, elements, fire, explosions, lightning, freezing, drowning"
+  },
+  "tensura:pierce_resistance": {
+   "what": "colpi perforanti",
+   "counts": "proiettili di frecce, lance, kunai, tridenti e corna, e colpi di chi impugna una lancia o un tridente nella mano principale",
+   "note": "Di solito questi colpi allenano anche la Resistenza agli attacchi fisici."
+  },
+  "tensura:spiritual_attack_resistance": {
+   "what": "danni all'anima e alla mente",
+   "counts": "Paura, Follia, Sonnolenza, Mind Crush, attacchi all'anima, fame",
+   "note": "Anche un colpo ai HP spirituali oltre la soglia del colpo dà un punto, ma quelli piccoli non si sommano."
+  },
+  "tensura:magic_resistance": {
+   "what": "danni magici",
+   "counts": "Magia di Tensura diversa dalla magia spirituale, incantesimi di Iron's Spellbooks, danni magici dei tick dell'effetto Veleno",
+   "not": "una pozione di Danno bevuta o lanciata"
+  },
+  "tensura:abnormal_condition_resistance": {
+   "what": "danni da alterazioni di stato",
+   "counts": "Paura forte (livello V e oltre), Follia, Pietrificazione, attacchi che spaventano"
+  },
+  "tensura:corrosion_resistance": {
+   "what": "danni da corrosione",
+   "counts": "Avvizzimento (l'effetto e i teschi del Wither), attacchi corrosivi"
+  },
+  "tensura:poison_resistance": {
+   "what": "attacchi velenosi",
+   "counts": "Fatal Poison, soffio velenoso, qualsiasi cosa che si chiami veleno, tossina o tossico",
+   "not": "Magicule Poison e il semplice effetto Veleno (allena la Resistenza alla magia)"
+  },
+  "tensura:paralysis_resistance": {
+   "what": "qualsiasi colpo mentre sei paralizzato, di qualunque tipo"
+  },
+  "tensura:pain_resistance": {
+   "what": "qualsiasi colpo, di qualunque tipo di danno"
+  },
+  "tensura:cold_resistance": {
+   "what": "attacchi di gelo",
+   "counts": "congelamento nella neve farinosa, soffio di ghiaccio, attacchi di ghiaccio, brina, neve e freddo",
+   "irons": [
+    "ice"
+   ]
+  },
+  "tensura:heat_resistance": {
+   "what": "heat",
+   "counts": "fuoco, lava, blocchi di magma, esplosioni, ondate di calore, Megiddo e qualsiasi altra cosa rovente",
+   "irons": [
+    "fire"
+   ]
+  },
+  "tensura:flame_attack_resistance": {
+   "what": "fire",
+   "counts": "stare nel fuoco o nella lava, bruciare, blocchi di magma, palle di fuoco, soffio di fiamme, magia spirituale del fuoco",
+   "not": "La magia elementale di Tensura (conta come Magia)",
+   "irons": [
+    "fire"
+   ]
+  },
+  "tensura:darkness_attack_resistance": {
+   "what": "attacchi oscuri",
+   "counts": "magia spirituale dell'oscurità e qualsiasi cosa oscura, infernale, abissale o del vuoto"
+  },
+  "tensura:earth_attack_resistance": {
+   "what": "attacchi di terra",
+   "counts": "magia spirituale della terra, attacchi di pietra, roccia, terra e magma, soffocamento dentro un blocco"
+  },
+  "tensura:electricity_resistance": {
+   "what": "attacchi elettrici",
+   "counts": "fulmini, tuoni, attacchi elettrici",
+   "irons": [
+    "lightning"
+   ]
+  },
+  "tensura:gravity_attack_resistance": {
+   "what": "attacchi gravitazionali",
+   "counts": "pressione gravitazionale, buchi neri, Oppressor, fame"
+  },
+  "tensura:holy_attack_resistance": {
+   "what": "attacchi sacri e divini"
+  },
+  "tensura:light_attack_resistance": {
+   "what": "attacchi di luce",
+   "counts": "magia spirituale della luce, attacchi di sole, cielo, fuoco fatuo e paradiso",
+   "not": "lightning"
+  },
+  "tensura:spatial_attack_resistance": {
+   "what": "attacchi spaziali",
+   "counts": "magia spirituale dello spazio, Severance, attacchi dimensionali",
+   "irons": [
+    "ender"
+   ]
+  },
+  "tensura:water_attack_resistance": {
+   "what": "attacchi d'acqua",
+   "counts": "magia spirituale dell'acqua, lame e soffi d'acqua, attacchi di ghiaccio e ghiaccioli",
+   "irons": [
+    "ice"
+   ]
+  },
+  "tensura:wind_attack_resistance": {
+   "what": "attacchi di vento",
+   "counts": "magia spirituale del vento, raffiche, tornado"
+  },
+  "tensura:thermal_fluctuation_resistance": {
+   "what": "qualsiasi colpo di freddo o calore",
+   "irons": [
+    "fire",
+    "ice"
+   ]
+  },
+  "ascension:blood_resistance": {
+   "what": "danni da sangue",
+   "counts": "Blood Drain, Blood Ray, l'effetto Sanguinamento, Blood Blade, Deus Sanguis, Blood Mist, morsi di vampiri e Giant Bat"
+  }
+ },
+ "routes": [
+  {
+   "id": "tensura, freddo e calore",
+   "grants": [
+    "tensura:thermal_fluctuation_resistance"
+   ],
+   "kind": "line",
+   "text": "Completa Cold Resistance e Heat Resistance (valgono anche i loro Nullification) allenandoti o con un'assegnazione normale: arriva insieme alla seconda, disattivata, al costo di {calc:obtain.cost_resistance|int} magicule massimi.",
+   "needs": [],
+   "flags": [
+    "lead"
+   ]
+  },
+  {
+   "id": "tensura, modalità Rimuru",
+   "grants": [
+    "tensura:thermal_fluctuation_resistance",
+    "tensura:electricity_resistance",
+    "tensura:pierce_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_nullification"
+   ],
+   "kind": "given",
+   "text": "l'inizio da Rimuru (questo server ha attiva la game rule rimuruMode)",
+   "needs": [
+    "gamerule:rimuruMode"
+   ]
+  }
+ ]
+}

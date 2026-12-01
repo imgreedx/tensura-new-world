@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 15
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 25
+#How far the target can be, in blocks.
+range = 32.0
+#How long the mark lasts before it bursts, in ticks.
+durationTicks = 200
+#Hits that make the mark burst at once.
+maxHits = 8
+#Burst damage per hit built up.
+damagePerHit = 60.0
+#Radius of the burst, in blocks.
+burstRadius = 4.0

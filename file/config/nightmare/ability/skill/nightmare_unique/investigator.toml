@@ -1,0 +1,28 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 75000.0
+#Level of Analytical Appraisal.
+appraisalLevel = 5
+#Level of Analytical Appraisal when Mastered.
+appraisalLevelMastered = 15
+#Critical Attack chance.
+critChance = 30.0
+#Dodge ignoring chance.
+dodgeChanceIgnore = 40.0
+#Dodge chance.
+dodgeChance = 50.0
+#Projectile dodge chance.
+dodgeChanceProjectile = 25.0
+#List of blocks highlighted by Pursuit of Surprise.
+surpriseBlocks = ["minecraft:tnt", "minecraft:tnt_minecart", "minecraft:end_crystal", "minecraft:trapped_chest", "minecraft:powdered_snow", "minecraft:sculk_sensor"]
+#List of blocks highlighted by Pursuit of Treasure.
+treasureBlocks = ["tensura:charybdis_core", "minecraft:chest", "minecraft:barrel", "minecraft:dragon_egg", "minecraft:ancient_debris", "tensura:magic_ore"]
+#Cooldown for Pursuit of Tutelage.
+tutelageCooldown = 60
+#The level of Presence Sense when activated.
+presenceSense = 3.0
+#The bonus Presence Sense Radius when activated.
+presenceRadius = 20.0
+#Learning point boost for skills
+learningPoint = 10
+#Mastery point gain for Skills
+masteryPoint = 10

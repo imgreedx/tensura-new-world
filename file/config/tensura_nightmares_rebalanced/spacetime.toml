@@ -1,0 +1,15 @@
+#Player Spacetime Manipulation progression and mandatory portal summon payments. NPCs and other spatial abilities retain their rules.
+enabled = true
+#Minimum native base EP for acquisition and use; temporary attribute multipliers do not qualify. Saved skills remain dormant below the requirement.
+# Default: 400000.0
+# Range: 0.0 ~ 1.0E12
+minimumBaseEp = 400000.0
+#Require upstream's configured qualifying-skill predicate or an audited native granting Ultimate for use. Natural acquisition retains its original predicate. Spatial Domination is consumed on learning and is not required afterward.
+requireQualifiedUltimate = true
+#Mandatory magicules per block of three-dimensional portal destination distance, paid once by the summoning owner. Cost reduction/substitution does not waive this payment.
+# Default: 5.0
+# Range: 0.0 ~ 1000000.0
+portalMpPerBlock = 5.0
+# Default: 100.0
+# Range: 1.0 ~ 1.0E9
+minimumPortalMagicules = 100.0

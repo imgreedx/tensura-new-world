@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 12
+#Magicule cost to cast.
+magiculeCost = 14000.0
+#Cooldown in seconds.
+cooldown = 10
+#The length of the cone in blocks.
+length = 13.0
+#The full width of the cone in degrees.
+coneDegrees = 42.0
+#Number of damage pulses.
+pulses = 4
+#Ticks between two pulses.
+pulseTicks = 5
+#Total damage of each pulse.
+pulseDamage = 58.0
+#How hard each pulse drags enemies toward the caster.
+pull = 0.3
+#Seconds of True Blindness from each pulse.
+blindSeconds = 2.0

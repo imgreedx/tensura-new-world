@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 70000.0
+#Cooldown in seconds.
+cooldown = 120
+#How far away the noon can be aimed, in blocks.
+aimRange = 40.0
+#Radius of the noon in blocks.
+radius = 16.0
+#How long the noon lasts, in ticks.
+durationTicks = 300
+#Light damage per second to enemies inside.
+damagePerSecond = 16.0
+#Damage multiplier against undead, daemons and majin.
+darkMultiplier = 2.5
+#Seconds undead, daemons and majin are set burning each pulse.
+burnSeconds = 3
+#Regeneration amplifier for allies inside. 1 is Regeneration II.
+regenerationAmplifier = 1

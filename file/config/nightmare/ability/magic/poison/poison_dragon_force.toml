@@ -1,0 +1,12 @@
+#Magicules spent to awaken Dragon Force.
+activationCost = 30000.0
+#Magicules drained per second while Dragon Force is awake.
+magiculePerSecond = 250.0
+#Damage multiplier for Poison Dragon Slayer spells while Dragon Force is awake.
+damageMultiplier = 1.4
+#Whether every Poison Dragon Slayer hit also applies Scale Venom while Dragon Force is awake.
+scaleVenomOnHit = true
+#Whether the caster is immune to Poison while Dragon Force is awake.
+poisonImmunity = true
+#Seconds awake between two mastery points.
+masteryIntervalSeconds = 30

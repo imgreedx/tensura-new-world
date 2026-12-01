@@ -1,0 +1,20 @@
+#Learning / obtainment cost.
+epAcquirement = 30.0
+#Minimum EP to meet requirement.
+meetEpThreshold = 20000.0
+#Magicule cost per tick / toggle use.
+magiculeCost = 30.0
+#Strengthen duration (ticks) while toggled drain path.
+strengthenTickDuration = 240
+#Strengthen amplifier while toggled.
+strengthenTickAmplifier = 2
+#Strengthen duration (ticks) on press when not mastered.
+pressDurationNormal = 1200
+#Strengthen duration (ticks) on press when mastered.
+pressDurationMastered = 2400
+#Strengthen amplifier on press when not mastered.
+pressAmplifierNormal = 2
+#Strengthen amplifier on press when mastered.
+pressAmplifierMastered = 4
+#Strip strengthen on toggle off if amplifier at most this.
+toggleOffStripMaxAmplifier = 2

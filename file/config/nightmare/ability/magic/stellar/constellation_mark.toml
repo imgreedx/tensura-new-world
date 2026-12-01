@@ -1,0 +1,14 @@
+#Cast time in ticks to plant a mark.
+castTicks = 10
+#Magicule cost of each mark.
+magiculeCost = 800.0
+#Cooldown in seconds after planting a mark.
+cooldown = 1
+#How far away an enemy can be marked, in blocks.
+range = 24.0
+#The most marks a caster can hold on a single enemy.
+maxMarks = 5
+#Seconds each mark lasts.
+markSeconds = 30
+#Space damage dealt per mark when the marks are detonated.
+damagePerMark = 67.5

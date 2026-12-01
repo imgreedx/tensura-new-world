@@ -1,0 +1,23 @@
+{
+  "name": "Hungry Dagger",
+  "icon": "goety:hungry_dagger",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/craft_necro_brazier",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una versione del Fanged Dagger che, pur non essendo più velenosa, cura chi la impugna del 5%% dei danni inflitti. La percentuale di rubavita aumenta con ogni livello dell'incantesimo Soul Eater."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:hungry_dagger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il pugnale si ripara sull'incudine con un $(l:crafts/dark_alloy_ingot)Dark Alloy Ingot$(), ma si ripara anche da solo se chi lo impugna ha Energia delle anime."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hungry_dagger": 1
+  }
+}

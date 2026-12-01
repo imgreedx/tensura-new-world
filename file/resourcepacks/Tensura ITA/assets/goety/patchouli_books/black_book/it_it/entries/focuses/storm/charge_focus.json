@@ -1,0 +1,19 @@
+{
+  "name": "Charge Focus",
+  "icon": "goety:charge_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un incantesimo che richiede di fare clic destro direttamente su un bersaglio vivente. Così facendo, il bersaglio diventa Charged e guadagna una carica ogni volta che lo lanci di nuovo. Con Charged di livello 1 il bersaglio si muove e infligge danni del 10%% in più. Con Charged di livello 2 il bersaglio si muove il 25%% più veloce, ma infligge il 25%% di danni in meno. Aggiungendo un altro livello, il bersaglio subisce danni e perde tutte le cariche."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/charge_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aggiunto su suggerimento di pvzfan"
+    }
+  ]
+}

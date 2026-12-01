@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 77000.0
+#Cooldown in seconds.
+cooldown = 90
+#How far away the eruption can be centred, in blocks.
+aimRange = 32.0
+#Ticks the ground rumbles and glows before it erupts.
+warningTicks = 12
+#Radius of the magma pillar, in blocks.
+radius = 6.0
+#Height of the magma pillar, in blocks. Enemies up to this high are hit.
+pillarHeight = 14.0
+#Total damage of the eruption.
+damage = 400.0
+#Upward launch of the eruption. Entities tagged no_forced_move are never moved.
+knockUp = 1.2
+#Seconds every enemy hit burns.
+burnSeconds = 6.0
+#Radius of the lava pool left behind, in blocks. 0 leaves no pool.
+poolRadius = 8.0
+#How long the lava pool left behind lasts, in ticks.
+poolDurationTicks = 160

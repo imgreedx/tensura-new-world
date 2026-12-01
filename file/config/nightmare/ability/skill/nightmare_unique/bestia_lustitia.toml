@@ -1,0 +1,45 @@
+#Magicule obtainment cost.
+mpAcquirement = 100000.0
+#Max mastery.
+maxMastery = 1000
+#The crit chance of Blazing Eye.
+blazingEyeCritChance = 100.0
+#The learning and mastery bonus of Encyclopedic Expertise.
+learningBonus = 3.0
+masteryBonus = 3.0
+#The fire and heat damage bonus of Scarlet Seal.
+scarletSealBonus = 10.0
+#The analysis level and distance of Analytical Appraisal (normal / mastered).
+appraisalLevel = 2
+appraisalDistance = 20
+appraisalDistanceMastered = 30
+#EP threshold for Analytical Appraisal to show full stats (normal / mastered).
+appraisalEpRatio = 5.0
+appraisalEpRatioMastered = 10.0
+#The damage of each fireball of Seal of Approval.
+sealDamage1 = 25.0
+sealDamage2 = 75.0
+sealDamage3 = 100.0
+#The Cost of each shot of Seal of Approval.
+sealCost = 1000.0
+#The Cooldown of Seal of Approval in seconds (normal / mastered).
+sealCooldown = 10
+sealCooldownMastered = 3
+#Learning points required for Signed Edict.
+edictLearnPoints = 100.0
+#The radius of Signed Edict's heat storm.
+edictRadius = 7.5
+#The damage of Signed Edict's heat storm (normal / mastered).
+edictDamage = 50.0
+edictDamageMastered = 100.0
+#The Cost of Signed Edict per second.
+edictCostPerSecond = 5000.0
+#Learning points required for Done Deal.
+dealLearnPoints = 100.0
+#The marking duration of Done Deal in seconds.
+dealWindowSeconds = 10
+#The black lightning damage of Done Deal.
+dealDamage = 200.0
+#The Cost and Cooldown of Done Deal (in seconds).
+dealCost = 10000.0
+dealCooldown = 30

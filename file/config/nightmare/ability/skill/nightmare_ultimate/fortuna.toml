@@ -1,0 +1,40 @@
+#The Cost for the Ultimate Skill: Fortuna, Lord of Fate.
+mpAcquirement = 400000.0
+#Whether Fortuna, Lord of Fate can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve into Fortuna, Lord of Fate.
+minEp = 2000000.0
+#Attacks dodged with Tensura's dodge chance needed to evolve.
+dodgesRequired = 1000
+#Fortuna's Fates: learning speed bonus.
+fatesLearning = 8.0
+#Fortuna's Fates: mastery speed bonus.
+fatesMastery = 8.0
+#Fortuna's Fates: dodge chance bonus, in percent.
+fatesDodge = 50.0
+#Fortuna's Fates: chance to ignore a target's dodge, in percent.
+fatesDodgeNegate = 75.0
+#Calculation Domain: radius in blocks.
+domainRadius = 12.0
+#Calculation Domain: dodge chance while held, in percent.
+domainDodge = 75.0
+#Calculation Domain: percent of maximum MP spent per second.
+domainDrainPercent = 1.0
+#Calculation Domain: ticks between its automatic attacks.
+domainAttackTicks = 10
+#Virtual World: seconds Calculation Domain must have been held to unlock it.
+worldDomainSeconds = 240
+#Virtual World: seconds it lasts.
+worldSeconds = 60
+#Virtual World: percent of maximum MP spent to open it.
+worldOpenPercent = 10.0
+#Virtual World: percent of maximum MP spent per second.
+worldDrainPercent = 1.0
+#Virtual World: cooldown in seconds.
+worldCooldown = 300
+#Virtual World: radius in blocks.
+worldRadius = 24.0
+#Virtual World: height in blocks.
+worldHeight = 18.0
+#Virtual World: how many times the Susanoo user's EP the user needs to bypass True Chaotic Fate.
+worldFateEpRatio = 1.25

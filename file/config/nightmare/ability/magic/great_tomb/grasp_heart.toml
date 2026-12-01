@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 90000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far the target can be, in blocks.
+range = 25.0
+#Spiritual Blood Drain damage to a target who survives.
+damage = 500.0
+#A target under this share of the caster's EP dies. 0.4 is 40%.
+killEpRatio = 0.4
+#Whether the kill can take players.
+killsPlayers = true
+#Whether the kill can take bosses.
+killsBosses = false
+#Ticks a surviving target stays stunned.
+stunTicks = 60
+#Ticks between the cast and the heart being crushed.
+crushDelay = 20

@@ -1,0 +1,99 @@
+{
+  "name": "Eseguire i rituali",
+  "icon": "goety:dark_altar",
+  "category": "goety:rituals",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Dark Altar è il fulcro della maggior parte dei Rituali. Prima di tutto, l'Altare va piazzato sopra una $(l:intro/cursed_cage)Cursed Cage$(), e la gabbia deve contenere Energia delle anime perché l'Altare funzioni."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar",
+      "recipe2": "goety:pedestal"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_stone",
+      "recipe2": "goety:pedestal_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_deepslate",
+      "recipe2": "goety:pedestal_deepslate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_ominous_stone",
+      "recipe2": "goety:pedestal_ominous_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_nether_brick",
+      "recipe2": "goety:pedestal_nether_brick"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_blackstone",
+      "recipe2": "goety:pedestal_blackstone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_end_stone",
+      "recipe2": "goety:pedestal_end_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_highrock",
+      "recipe2": "goety:pedestal_highrock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_marble",
+      "recipe2": "goety:pedestal_marble"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_altar_prismarine",
+      "recipe2": "goety:pedestal_prismarine"
+    },
+    {
+      "type": "patchouli:crafting",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "recipe": "goety:dark_altar_crypt_stone",
+      "recipe2": "goety:pedestal_crypt_stone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con un Dark Altar puoi creare certi oggetti o evocare creature, a seconda dei blocchi e degli oggetti che lo circondano. A differenza di altre scuole di magia, questi blocchi $(l)non$() devono essere disposti in un ordine preciso perché il rituale funzioni. Conta solo che una certa quantità di determinati blocchi si trovi $(l)entro$() il $(l)raggio dell'Altare, di 8 blocchi di base.$() Clicca con il tasto destro da accovacciato sul Dark Altar a mano vuota per mostrare il raggio d'azione; rifallo per nasconderlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per iniziare il rituale devi prima riempire i piedistalli con gli oggetti richiesti, $(l)prima$() di posare l'oggetto sull'Altare. Durante il rituale l'Altare risucchia Energia delle anime dalla gabbia, quindi assicurati che ne abbia abbastanza prima di dare il via a un Rituale! I piedistalli possono servire anche come decorazione."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "C": "goety:dark_altar",
+          "S": "goety:cursed_cage"
+        },
+        "symmetrical": true
+      },
+      "enable_visualize": false
+    }
+  ]
+}

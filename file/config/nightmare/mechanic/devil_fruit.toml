@@ -1,0 +1,12 @@
+#Whether Devil Fruits can drop at all.
+enabled = true
+#Chance (0..1) that harvesting fully grown Hipokute grass yields a Devil Fruit, when one is free.
+dropChance = 0.002
+#Whether Devil Fruit users are weakened by water: they sink, slow down and cannot use their fruit's power while in it.
+waterWeakness = true
+#How fast a Devil Fruit user sinks in water, in blocks per tick.
+sinkSpeed = 0.12
+#Share of movement speed a Devil Fruit user loses in water (0.5 = half speed).
+waterSlow = 0.5
+#Whether a player who eats a second Devil Fruit dies, freeing both fruits to appear again.
+secondFruitKills = true

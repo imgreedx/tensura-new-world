@@ -1,0 +1,20 @@
+{
+  "name": "Soul Bolt Focus",
+  "icon": "goety:soul_bolt_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con questo focus puoi scagliare in rapida successione dardi di Energia delle anime contro i tuoi nemici, infliggendo danni magici e contraccolpo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/soul_bolt_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_forbidden_scroll",
+      "text": "Lanciando questo incantesimo con un $(l:crafts/staff/nameless_staff)Nameless Staff$() scaglierai invece dei Necro Bolt, molto più dannosi e capaci di colpire più bersagli."
+    }
+  ]
+}

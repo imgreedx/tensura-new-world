@@ -1,0 +1,38 @@
+{
+  "name": "Bestia nera",
+  "icon": "minecraft:chain",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Se uno Spettro possiede come si deve un Lupo nero, ne nasce una creatura potente e contro natura, capace di fare a brandelli i tuoi nemici con artigli avvizzenti e maledizioni o, se il bersaglio è fuori portata, di evocare spettrali apparizioni delle proprie teste che lo azzannano."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_black_wolf_to_black_beast"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:black_beast",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare la bestia nutrendola con la carne, proprio come un lupo addomesticato, e si rigenera da sola se il suo padrone indossa una Wild Robe. Se la clicchi con il tasto destro tenendo un Taglock Kit con una creatura marchiata, la bestia darà la caccia a quella creatura e tornerà dal padrone solo dopo averla uccisa."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:howling_soul",
+      "text": "Alla morte la bestia si riduce a un'anima: cliccala con il tasto destro su un Lupo nero, fedele o meno, e la bestia lo possiederà, mutandolo di nuovo nella sua forma originale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Creatura ispirata al 'Nightmare Stalker' della mod 'Born In Chaos' di 'mongoose_artist'."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:howling_soul": 5
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Varianti di scheletro",
+  "icon": "minecraft:bone",
+  "category": "goety:world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A quanto pare i mucchi d'ossa hanno più modi per sfogare la loro ira."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:rattled"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi non morti barcollanti scoccano frecce che fanno cadere la vittima in preda agli Spasmi. Sembrano comparire solo durante i temporali a cielo aperto, oppure quando uno Scheletro (non wither) viene colpito da un fulmine. Subiscono la metà dei danni dagli attacchi elettrici e dai fulmini."
+    }
+  ]
+}

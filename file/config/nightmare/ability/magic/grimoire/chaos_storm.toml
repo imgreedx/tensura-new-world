@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 35
+#Magicule cost to cast.
+magiculeCost = 35000.0
+#Cooldown in seconds.
+cooldown = 35
+#Radius of the storm around the caster, in blocks.
+radius = 10.0
+#Number of pillars.
+pillars = 12
+#Ticks between pillars.
+pillarInterval = 4
+#Warning ticks before a pillar erupts.
+warnTicks = 12
+#Radius of each pillar, in blocks.
+pillarRadius = 2.0
+#Damage of each pillar.
+damage = 260.0
+#How long targets burn afterwards, in ticks.
+burnTicks = 80

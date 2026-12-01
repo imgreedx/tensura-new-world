@@ -1,0 +1,20 @@
+{
+  "name": "Sculk Devourer",
+  "icon": "goety:sculk_devourer",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Sculk Catalyst è una cosa affascinante. Converte l'Esperienza in Sculk che si espande per il mondo, ma con qualche ritocco sei riuscito a trasformarlo in un collettore che converte l'Esperienza direttamente in Energia delle anime."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:sculk_devourer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La quantità di Energia delle anime fornita è pari all'esperienza rilasciata. Il Devourer può essere incantato con Soul Eater e Radius. Radius moltiplica l'area da cui viene assorbita l'Esperienza: Radius I la raddoppia, Radius II la triplica. Soul Eater moltiplica l'Energia delle anime ricavata dall'Esperienza."
+    }
+  ]
+}

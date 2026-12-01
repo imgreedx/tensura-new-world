@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost.
+magiculeCost = 42000.0
+#Cooldown in seconds.
+cooldown = 50
+#How far away the target can be, in blocks.
+range = 24.0
+#How long the target ages, in ticks.
+durationTicks = 160
+#Damage per second as a fraction of the target's max health. 0.04 means 4%.
+maxHealthFractionPerSecond = 0.04
+#Highest damage per second against non-bosses.
+maxDamagePerSecond = 80.0
+#Flat damage per second against bosses.
+bossDamagePerSecond = 40.0
+#Durability each worn armour piece loses per second.
+armorDurabilityPerSecond = 6
+#Whether beneficial effects are stripped from the target every second.
+stripBeneficialEffects = true
+#Weakness amplifier applied while aging. 1 means Weakness II.
+weaknessAmplifier = 1

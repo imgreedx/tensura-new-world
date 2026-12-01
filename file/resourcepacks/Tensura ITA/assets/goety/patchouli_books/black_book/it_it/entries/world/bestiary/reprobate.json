@@ -1,0 +1,21 @@
+{
+  "name": "Reprobi",
+  "icon": "minecraft:crimson_planks",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_reprobate",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A differenza delle Streghe, questi miscredenti scagliano un'intera botte di pozioni che si mescolano in una pozza acida. Si dice anche che consegnino queste pozioni a forze oscure."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reprobate",
+      "text": "Come le loro cugine Streghe, resistono alla magia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se un Venditore ambulante viene colpito da un fulmine, si trasforma in un Reprobo."
+    }
+  ]
+}

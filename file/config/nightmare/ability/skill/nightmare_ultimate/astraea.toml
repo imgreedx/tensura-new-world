@@ -1,0 +1,22 @@
+#Magicule cost required to acquire Astraea.
+mpAcquirement = 750000.0
+#Cooldown for Blessing Creation (mode 0).
+blessingCreationCooldown = 10
+#Cooldown for Blessing Bestowal (mode 1).
+blessingBestowalCooldown = 100
+#Cooldown for Sword Saint Holy Weapon engraving (mode 3).
+swordSaintEngraveCooldown = 10
+#Maximum Holy Weapon level Astraea can engrave (Sword Saint).
+swordSaintMaxHolyWeapon = 3
+#Enable evolution from Gift to Astraea.
+enableUltimateEvolution = true
+#Mobs slain for Astraea
+astraMobs = 500
+#Skills mastered slain for Astraea
+astraSkills = 50
+#Raid Victories for Astraea
+astraHeroCount = 50
+#Subordinate Count for Astraea
+astraSubs = 50
+#Permitted Divine Protection skills for Astraea menus and sub-skill creation.
+allowedBlessings = ["trnightmare:dark_blessing", "trnightmare:earth_blessing", "trnightmare:fire_blessing", "trnightmare:gathering_spirits_blessing", "trnightmare:judgement_blessing", "trnightmare:lakes_blessing", "trnightmare:light_blessing", "trnightmare:sandplay_blessing", "trnightmare:shedding_blood_blessing", "trnightmare:time_blessing", "trnightmare:water_blessing", "trnightmare:wind_blessing", "trnightmare:unarmed_combat_blessing", "trnightmare:critical_blessing", "trnightmare:fortitude_blessing", "trnightmare:faith_blessing", "trnightmare:wind_reading", "trnightmare:wind_evasion", "trnightmare:sky_enjoyer", "trnightmare:insensitivity", "trnightmare:durability", "trnightmare:food_lover"]

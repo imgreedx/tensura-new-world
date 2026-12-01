@@ -1,0 +1,22 @@
+#Crystal Golem: base max health.
+crystalHealth = 90.0
+#Crystal Golem: base attack damage.
+crystalDamage = 8.0
+#Crystal Golem: base armor.
+crystalArmor = 6.0
+#Crystal Golem: Core Charge drain multiplier (feeding is paid separately).
+crystalDrainMultiplier = 1.0
+#Crystal Golem: allies within this many blocks are fed Magicules.
+crystalFeedRadius = 8.0
+#Crystal Golem: Magicules given to each ally per pulse (every 2 seconds), times the core tier.
+crystalFeedMagicule = 40.0
+#Crystal Golem: Core Charge spent per Magicule given.
+crystalFeedChargeCost = 0.5
+#Crystal Golem: Ward Pylons of the owner's nation within this many blocks are fed.
+crystalPylonRadius = 16.0
+#Crystal Golem: pylon charge given to each pylon every 10 seconds.
+crystalPylonCharge = 0.25
+#Crystal Golem: Core Charge spent per pylon feed.
+crystalPylonChargeCost = 150.0
+#Crystal Golem: magic crystals dropped when it shatters, plus one per core tier.
+crystalShatterCrystals = 2

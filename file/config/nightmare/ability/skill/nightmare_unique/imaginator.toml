@@ -1,0 +1,72 @@
+#Magicule cost to acquire Imaginator.
+mpAcquirement = 99000.0
+#Curiosity: knowledge points per completed advancement (unmastered / mastered).
+kpPerAdvancement = 1
+kpPerAdvancementMastered = 2
+#Analyze: whether analyzing a new entity type grants knowledge points.
+analyzeGrantsKp = true
+#Analyze: the Nth new entity type grants N knowledge points; every Nth-interval type is a dip instead.
+analyzeKpDipInterval = 5
+#Analyze: multiplier applied on dip types (0.5 = the 5th, 10th, 15th... type gives half).
+analyzeKpDipMultiplier = 0.5
+#Vast Imagination: potency gained per knowledge point (0.01 = +1%).
+potencyPerKp = 0.01
+#Vast Imagination: maximum potency multiplier.
+maxPotency = 3.0
+#Steel Body: armor per knowledge point, and the cap.
+steelArmorPerKp = 0.5
+steelMaxArmor = 40.0
+#Steel Body: physical damage reduction percent per knowledge point, and the cap.
+steelReductionPerKp = 0.5
+steelMaxReduction = 60.0
+#Steel Body (mastered): health fraction at which hardening breaks into regeneration.
+steelBreakHealthFraction = 0.3
+#Steel Body (mastered): fraction of max MP consumed when hardening breaks.
+steelBreakMpFraction = 0.2
+#Steel Body (mastered): knowledge points for Ultraspeed / Infinite Regeneration.
+steelUltraspeedKp = 25
+steelInfiniteKp = 50
+#Steel Body (mastered): seconds the regeneration skill lasts.
+steelRegenSeconds = 60
+#Steel Body (mastered): cooldown in seconds before hardening can break into regeneration again.
+steelBreakCooldown = 300
+#Clone Creation: base clone cap, +1 per this many knowledge points, and caps (unmastered / mastered).
+cloneBase = 5
+cloneKpPerExtra = 10
+cloneCap = 10
+cloneCapMastered = 15
+#Clone Creation: fraction of max MP consumed per clone (Body Double uses a tenth).
+cloneMpFraction = 0.1
+#Clone Creation: fraction of a clone's max health healed to the user when it dies.
+cloneDeathHealFraction = 0.1
+#Clone Creation / Control cooldowns (seconds).
+cloneCooldown = 5
+cloneControlCooldown = 1
+#Analyze: knowledge points required per skill category.
+analyzeIntrinsicKp = 5
+analyzeCommonKp = 10
+analyzeExtraKp = 20
+analyzeUniqueKp = 50
+#Analyze: magicule cost, cooldown (seconds) and range.
+analyzeMpCost = 1000.0
+analyzeCooldown = 20
+analyzeRange = 20.0
+#Analyze: minimum success chance against much stronger targets.
+analyzeMinChance = 0.1
+#Ability Copy: magicule cost per copy, seconds a temporary copy lasts, and cooldown (seconds).
+copyMpCost = 2500.0
+copyDurationSeconds = 600
+copyCooldown = 3
+#Environmental Control: knowledge points for each stage (water 3x3, water 5x5, airless, spatial lock).
+envWaterSmallKp = 5
+envWaterLargeKp = 10
+envAirlessKp = 15
+envSpatialLockKp = 20
+#Environmental Control: magicule cost per second held, range, and cooldown (seconds) after release.
+envMpPerSecond = 500.0
+envRange = 20.0
+envCooldown = 15
+#Environmental Control: suffocation damage per second in the airless stage (scaled by potency).
+envAirlessDamage = 6.0
+#Environmental Control: ticks conjured water lingers after it is placed.
+envWaterLifetimeTicks = 100

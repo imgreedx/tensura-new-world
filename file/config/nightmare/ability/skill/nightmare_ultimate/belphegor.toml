@@ -1,0 +1,70 @@
+#whether Belphegor can be obtained naturally
+enableUltimateEvolution = true
+#The Cost for the Ultimate Skill: Belphegor.
+mpAcquirement = 1000000.0
+#Sleep count required for evolution (10 min cooldown between counts).
+evolutionSleepCount = 50
+#Stored MP on Sloth skill tag required for evolution.
+evolutionSlothStoredMp = 25000.0
+#Minutes spent standing still on a bed required for evolution.
+evolutionBedStillMinutes = 10
+#Mob kills required for evolution.
+evolutionMobKills = 1000
+#Percent of target's spiritual HP dealt by Phantasmal Style (unmastered).
+phantasmalPercent = 0.025
+#Percent of target's spiritual HP dealt by Phantasmal Style (mastered).
+phantasmalPercentMastered = 0.05
+#Chance to apply one level of Drowsiness on hit (unmastered). 0.15 = 15%
+phantasmalDrowsinessChance = 0.15
+#Chance to apply one level of Drowsiness on hit (mastered). 0.30 = 30%
+phantasmalDrowsinessChanceMastered = 0.3
+#Duration (ticks) of Drowsiness applied by Phantasmal Style.
+phantasmalDrowsinessDuration = 200
+#Range to target for Fallen Catastrophe.
+fallenCatastropheRange = 12.0
+#Magicule cost for Fallen Catastrophe.
+magiculeCostFallenCatastrophe = 50000.0
+#Cooldown (skill seconds, 1 per second) for Fallen Catastrophe.
+fallenCatastropheCooldown = 10
+#Drowsiness duration (ticks) applied by Fallen Catastrophe when conditions partially met.
+fallenCatastropheDrowsinessDuration = 200
+#Range to target for Fallen Thanatos.
+fallenThanatosRange = 20.0
+#Magicule cost per tick while holding Fallen Thanatos.
+magiculeCostThanatosPerTick = 125.0
+#Drowsiness duration (ticks) applied per application by Fallen Thanatos.
+fallenThanatosDrowsinessDuration = 200
+#Percent of target's spiritual HP dealt by Fallen Strike (unmastered).
+fallenStrikePercent = 0.05
+#Percent of target's spiritual HP dealt by Fallen Strike (mastered).
+fallenStrikePercentMastered = 0.07
+#Magicule cost for Fallen Strike activation (in-slot).
+magiculeCostFallenStrike = 10000.0
+#Magicule cost per tick while holding True Sleep.
+magiculeCostTrueSleepPerTick = 10.0
+#HP healed per second while True Sleep is held (unmastered).
+trueSleepHealHP = 100.0
+#Spiritual HP healed per second while True Sleep is held (unmastered).
+trueSleepHealSHP = 20.0
+#Additional HP percent healed per second when mastered (fraction of target's max HP).
+trueSleepHealHPMasteryPercent = 0.1
+#Additional SHP percent healed per second when mastered (fraction of max SHP).
+trueSleepHealSHPMasteryPercent = 0.1
+#Temporary MP gained per second while True Sleep is held.
+trueSleepMPPerSecond = 200.0
+#Radius to affect allies when consuming stored MP.
+trueSleepAllyRadius = 15.0
+#Cost (temp MP) per ally when restoring allies.
+trueSleepAllyCostPerAlly = 1000.0
+#HP restored to each ally when consuming stored MP.
+trueSleepAllyHealHP = 2000.0
+#Spiritual HP restored to each ally when consuming stored MP.
+trueSleepAllyHealSHP = 20.0
+#AP restored to each ally when consuming stored MP.
+trueSleepAllyGainAP = 2000.0
+#MP restored to each ally when consuming stored MP.
+trueSleepAllyGainMP = 2000.0
+#Cooldown (skill seconds, 1 per second) applied to True Sleep on release.
+trueSleepCooldown = 5
+#Whether Belphegor evolution is allowed.
+enableBelphegorEvolution = true

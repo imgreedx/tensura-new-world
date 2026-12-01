@@ -1,0 +1,38 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 295000.0
+#Dragon Essence requirement.
+essenceRequirementDragon = 10
+#Multiplier for Magicule Regeneration via Abundance.
+abundanceMultiplier = 2.0
+#Multiplier for Magicule Regeneration via Snack For Later (doubled on mastery).
+snackmultiplier = 5.0
+#Cooldown for activating Recovery.
+recoveryCooldown = 10
+#Cooldown for activating Family Bonds!.
+bondsCooldown = 120
+#Magicule cost of Recovery per HP healed while unmastered.
+recoveryCost = 90.0
+#Magicule cost of Recovery per HP healed while mastered.
+recoveryCostMastered = 45.0
+#Magicule cost of Recovery per SHP healed.
+recoveryCostSHP = 70.0
+#The max range in block of the Predation Mode.
+predationRange = 10.0
+#The max range in block of the Predation Mode when mastered.
+predationRangeMastered = 15.0
+#The attack damage of the Predation Mode.
+predationDamage = 100.0
+#Activation Speed Multiplier when activating the Corrosion Mode.
+corrosionSpeedMultiplier = 0.5
+#The amount of EP that the user drains from target using the Predation Mode.
+predationEPDrain = 1000.0
+#The chance to obtain skills from targets without killing them with the Predation Mode.
+predationSkillChance = 30.0
+#The number of skills to gain from targets at a time without killing them with the Predation Mode.
+predationSkillNumber = 3
+#The duration in tick of the Corrosion effect applied by the Predation Mode.
+predationCorrosionDuration = 100
+#The level of the Corrosion effect applied by the Predation Mode.
+predationCorrosionLevel = 2
+#The multiplier of the target's EP to be turned into the user's EP when killed with the Predation Mode.
+predationEPSteal = 0.5

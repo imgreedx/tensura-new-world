@@ -1,0 +1,27 @@
+{
+  "name": "Quick Growing Seeds",
+  "icon": "goety:quick_growing_seed",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con il bambù per rendere più robusti rampicanti e alghe, e un po' di Bone Meal, hai creato dei semi che crescono rapidamente in un $(l:summons/quick_growing_vines)robusto rampicante senziente$(), o in un'alga se piantati sott'acqua, capace di sbarrare la strada a una creatura."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:quick_growing_seed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se li pianti da accovacciato, il rampicante resterà inerte e crescerà solo quando un nemico o un bersaglio valido gli si avvicina."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:poison_quill_seed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mescolando i semi con le tossine di un ragno delle caverne e i fiori cadaverici, spunteranno rampicanti dagli aculei velenosi che scaglieranno spine avvelenate contro i tuoi nemici. Come per i Quick Growing Seeds, piantandoli da accovacciato resteranno inerti e cresceranno quando un nemico è vicino."
+    }
+  ]
+}

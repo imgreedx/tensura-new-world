@@ -1,0 +1,28 @@
+#Whether Nodens can be obtained naturally
+enableUltimateEvolution = true
+#Whether Lucifer must have analyzed Raphael Alteration for standard evolution.
+requireLuciferAlteration = true
+#Base MP cost for standard Lucifer → Nodens evolution.
+baseMpAcquirement = 3400000.0
+#Minimum max EP for standard path.
+minEpStandard = 4.0E7
+#Minimum max EP for alternate path.
+minEpAlternate = 3.0E7
+#Mastered skills required (standard path).
+masteredSkillsRequired = 150
+#Lucifer analyzed ultimate submodes required (standard path).
+analyzedUltimateSubmodesRequired = 8
+#Alternate path MP cost (Soul Gluttony + Skill Storage analyzed).
+alternateMpAcquirement = 1.23E7
+#Max nihility from Nodens nihility bar.
+maxNihility = 100000.0
+#Learning points required for Catastrophic Eclipse mode.
+catastrophicEclipseLearnPoints = 500.0
+#Cook-style max MP/aura siphon per hit (multiplied by tier fraction and damage).
+eclipseAttributeSiphonMultiplier = 1.0
+#Whether Nodens may toggle copied subskills on or off.
+enableCopiedSkillToggles = true
+#Maximum copied subskills Nodens may have toggled on at once. 0 or less means unlimited.
+maxCopiedSkillToggles = 0
+#Copied skill IDs Nodens may not toggle on. Format: modid:skill_name
+copiedSkillToggleBlacklist = []

@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 14000.0
+#Cooldown in seconds.
+cooldown = 20
+#How far away the target can be, in blocks.
+range = 24.0
+#How long the target is locked in time, in ticks.
+lockTicks = 50
+#How long a boss is locked in time, in ticks.
+bossLockTicks = 20
+#Damage taken while locked is stored and dealt all at once when the lock ends, multiplied by this.
+storedDamageMultiplier = 1.25

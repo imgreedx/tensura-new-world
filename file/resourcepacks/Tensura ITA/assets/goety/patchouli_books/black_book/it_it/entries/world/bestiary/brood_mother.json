@@ -1,0 +1,21 @@
+{
+  "name": "Madri della covata",
+  "icon": "goety:spider_mother_den",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_brood_mother",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ragni giganteschi che attaccano chiunque osi disturbare le loro tane, con zanne il cui veleno colpisce persino i non morti."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:brood_mother",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Queste creature cercano di attaccare direttamente il bersaglio, ma se i loro piccoli si uniscono alla lotta preferiscono girargli attorno, lasciando ai figli il loro pasto."
+    }
+  ]
+}

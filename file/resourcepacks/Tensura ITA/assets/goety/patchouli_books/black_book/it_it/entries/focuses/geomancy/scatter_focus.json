@@ -1,0 +1,19 @@
+{
+  "name": "Scatter Focus",
+  "icon": "goety:scatter_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus fa comparire delle mine intorno a chi lo lancia: si innescano dopo un secondo ed esplodono, senza distruggere il terreno, quando un bersaglio non alleato ci passa vicino."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/scatter_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() cambia il modo in cui si usa l'incantesimo. Invece di evocare all'istante tre mine come di consueto, dovrai continuare a lanciarlo finché intorno a te non ne saranno comparse fino a quattordici."
+    }
+  ]
+}

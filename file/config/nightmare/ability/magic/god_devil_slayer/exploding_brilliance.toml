@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 78000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the pillar can rise at in blocks.
+range = 32.0
+#The radius of the pillar in blocks.
+radius = 4.0
+#The height of the pillar in blocks.
+height = 18.0
+#Ticks between the ground igniting and the pillar erupting.
+delayTicks = 20
+#Ticks the pillar burns.
+durationTicks = 30
+#Total damage to every enemy caught, spread over the pillar's pulses.
+damage = 750.0
+#Number of damage pulses while the pillar burns.
+pulses = 3
+#Seconds of black burn.
+burnSeconds = 8.0

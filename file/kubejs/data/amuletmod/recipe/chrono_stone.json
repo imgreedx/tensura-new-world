@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "tensura:space_elemental_shard"
+    },
+    "E": {
+      "item": "minecraft:clock"
+    },
+    "G": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:chrono_stone"
+  }
+}

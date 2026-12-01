@@ -1,0 +1,140 @@
+#EP / magicule obtainment cost to acquire Projection Sorcery.
+epAcquirement = 100000.0
+#Learning / mastery cost.
+learningCost = 1000.0
+#Max mastery.
+maxMastery = 1000
+#Magicule cost each upkeep check while toggled on.
+framesUpkeepMagiculeCost = 6.0
+#Ticks between energy upkeep checks while toggled.
+framesUpkeepIntervalTicks = 20
+#Cooldown in seconds for 360 Barrage (mode 0).
+barrageCooldownSeconds = 10
+#Cooldown in seconds for Speed Blitz (mode 1).
+speedBlitzCooldownSeconds = 15
+#Cooldown in seconds for Breaker (mode 2).
+breakerCooldownSeconds = 2
+#Cooldown in seconds when an aimed mode fails (no valid target).
+failCooldownSeconds = 1
+#Sprint ticks to fully charge projection speed multiplier.
+sprintBuildupTicks = 200
+#Bonus to speed multiplier at full sprint charge (max mult = 1 + this).
+speedRampMaxBonus = 4.0
+#Step height from sprint (ADD_VALUE) at full charge = progress * this.
+stepHeightFromSprintMax = 5.0
+#Attack speed bonus while toggled
+toggledAttackSpeedMultBonus = 1.5
+#Speed mult at/above which step surge apply
+highSpeedThreshold = 2.0
+#Minimum extra step height at the high-speed threshold.
+stepSurgeMin = 0.35
+#Extra step height added from threshold to max projection speed.
+stepSurgeExtra = 1.65
+#360 Barrage: strike count.
+barrageStrikes = 60
+#360 Barrage: total session duration in ticks (timing spread across strikes).
+barrageDurationTicks = 100
+#360 Barrage: full orbit loops around target over all strikes.
+barrageOrbitLoops = 8
+#360 Barrage: orbit radius in blocks.
+barrageOrbitRadius = 1.6
+#360 Barrage / Speed Blitz: raycast targeting range.
+combatModeTargetRange = 24.0
+#360 Barrage: total damage multiplier vs base punch when not mastered.
+barrageDamageMultNormal = 2.5
+#360 Barrage: total damage multiplier vs base punch when mastered.
+barrageDamageMultMastered = 5.0
+#Speed Blitz: total damage multiplier vs base punch when not mastered.
+speedBlitzDamageMultNormal = 4.0
+#Speed Blitz: total damage multiplier vs base punch when mastered.
+speedBlitzDamageMultMastered = 8.0
+#Speed Blitz: strike count.
+speedBlitzStrikes = 18
+#Speed Blitz: total session duration in ticks.
+speedBlitzDurationTicks = 80
+#Speed Blitz: number of approach directions (theta slots).
+speedBlitzPasses = 6
+#Hits per pass before advancing theta.
+speedBlitzHitsPerPass = 3
+#Speed Blitz: approach distance from target along pass axis (blocks).
+speedBlitzApproachBlocks = 11.0
+#Speed Blitz: horizontal knock on finisher.
+speedBlitzFinisherKnockXZ = 1.6
+#Speed Blitz: vertical knock on finisher.
+speedBlitzFinisherKnockY = 0.45
+#Breaker: targeting range (blocks).
+breakerTargetRange = 12.0
+#Breaker: first hit uses min(baseMelee * this, cap).
+breakerSlapFraction = 0.25
+#Breaker: cap on first slap damage.
+breakerSlapDamageCap = 6.0
+#Breaker: second hit flat damage.
+breakerSecondHitDamage = 30.0
+#Breaker: knockback XZ scale on target.
+breakerKnockXZ = 1.35
+#Breaker: knockback Y on target.
+breakerKnockY = 0.4
+#Breaker: explosion size = clamp(this * (speedMult - 1), min, max).
+breakerExplosionSpeedScale = 2.0
+#Breaker: minimum explosion radius.
+breakerExplosionMin = 0.5
+#Breaker: maximum explosion radius.
+breakerExplosionMax = 8.0
+#Projection Glass duration from Breaker / on-hit (ticks), not mastered.
+projectionGlassDurationTicks = 20
+#Projection Glass duration when mastered (ticks).
+projectionGlassDurationTicksMastered = 60
+#Projection Glass duration when you take damage while toggled (ticks).
+projectionGlassOnReceiveDurationTicks = 60
+#Ram hits: minimum sprint buildup ticks before ram damage can proc.
+ramMinSprintTicks = 50
+#Ram: AABB inflation for finding targets (blocks).
+ramSearchInflate = 1.0
+#Ram: damage multiplier vs base melee.
+ramDamageMultiplier = 0.875
+#On-attack Projection Glass proc: roll 1 in this (higher = rarer).
+onAttackGlassProcRoll = 20
+#Per-entity cooldown for ram hits, on-hit glass proc, etc. (ticks).
+perTargetCollisionCooldownTicks = 4
+#Chance (0-100) to apply Projection Glass when damaged while toggled (base).
+glassOnReceiveChanceBase = 30
+#Chance when target has Pain Resistance.
+glassOnReceiveChancePainRes = 15
+#Chance when target has Pain Nullification.
+glassOnReceiveChancePainNull = 5
+#Trail: ticks of visual catch-up after sprint stops.
+trailCatchupTicks = 96
+#Trail: frame phase added per tick while trail runs.
+framePhasePerTick = 24
+#Trail chime interval clamps: minimum speed mult.
+trailChimeSpeedClampMin = 1.05
+#Solar burst particles: minimum speed mult.
+solarBurstParticleMinSpeed = 2.1
+#Solar burst: roll 1 in this each ambient tick when above min speed.
+solarBurstParticleRoll = 30
+#Water skim: minimum horizontal speed squared to engage.
+waterTreadMinHorizontalSpeedSq = 0.06
+#Water skim: max feet above fluid surface (blocks).
+waterTreadSurfaceBandTop = 0.15
+#Water skim: max feet below fluid surface (blocks).
+waterTreadSurfaceBandBottom = 0.65
+#Water skim: nudge toward surface (blocks per tick factor).
+waterTreadNudgeFactor = 0.4
+#Water skim: treat as on-ground when feet within this of surface (blocks).
+waterTreadOnGroundEpsilon = 0.22
+#Fallback melee target search radius when raycast misses (blocks).
+meleePocketRange = 2.5
+#Magicule cost: 360 Barrage (mode 0).
+magiculeCostBarrage = 75.0
+#Magicule cost: Speed Blitz (mode 1).
+magiculeCostSpeedBlitz = 125.0
+#Magicule cost: Breaker (mode 2).
+magiculeCostBreaker = 40.0
+#Trail: minimum speed mult before any afterimage slots appear.
+trailVisibleMinSpeedMult = 1.25
+#Trail: upper speed mult for scaling slot count (pairs with speedRamp max).
+trailVisibleMaxSpeedMult = 3.0
+#Trail: history stride step per 0.5 speed above trailVisibleMinSpeedMult.
+trailHistoryStrideStep = 0.5
+#Trail: max extra history indices to skip (0-4).
+trailHistoryStrideMaxExtra = 4

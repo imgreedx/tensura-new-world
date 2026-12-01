@@ -1,0 +1,21 @@
+{
+  "name": "Minerali di giada",
+  "icon": "goety:jade_ore",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La giada è uno dei minerali più sfuggenti al mondo. Racchiude in sé il potere dei venti, e si trova solo ad alta quota, come sulle Montagne, e più precisamente sulle loro vette."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/jade_ore.png"
+      ],
+      "border": true
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:jade_ore": 1
+  }
+}

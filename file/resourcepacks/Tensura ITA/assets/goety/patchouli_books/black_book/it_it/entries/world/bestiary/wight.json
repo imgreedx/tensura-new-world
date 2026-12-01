@@ -1,0 +1,29 @@
+{
+  "name": "Wight",
+  "icon": "goety:shadow_essence",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_wight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una strana entità che compare vicino agli esseri che custodiscono molta Energia delle anime."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wight"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:shadow_essence",
+      "title": "Essence of Shadow",
+      "text": "Quando viene uccisa lascia cadere delle strane 'essenze' che sembrano inghiottire la luce. Forse si possono usare per creare certi oggetti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alcuni di quelli che ne hanno incontrata una, e sono sopravvissuti per raccontarlo, credono che sia una creatura nata in un $(l:world/crypts)luogo oscuro e gelido$()..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shadow_essence": 2
+  }
+}

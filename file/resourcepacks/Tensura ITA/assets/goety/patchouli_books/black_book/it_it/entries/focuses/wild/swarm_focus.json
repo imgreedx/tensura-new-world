@@ -1,0 +1,19 @@
+{
+  "name": "Swarm Focus",
+  "icon": "goety:swarm_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evochi e scagli sui tuoi bersagli un nugolo di insetti che li ferisce; quando un bersaglio muore, dal suo cadavere si leva uno sciame fedele che attacca altri bersagli in autonomia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/swarm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() i bersagli verranno avvelenati."
+    }
+  ]
+}

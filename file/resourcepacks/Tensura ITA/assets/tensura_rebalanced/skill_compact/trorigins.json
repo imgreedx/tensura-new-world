@@ -1,0 +1,94 @@
+{
+ "trorigins:administrative_authority": {
+  "overview": [
+   "Il potere innato donato dal Dio Creatore per piegare le leggi del mondo a tuo piacimento."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_factor_abyss": {
+  "overview": [
+   "Mentre è attiva, i danni d'oscurità sono moltiplicati per {cfg:origins_dragon_factors.DragonFactor.elementalMultiplier}.",
+   "Danni: {cfg:origins_dragon_factors.DragonFactor.damage}.",
+   "Danni a True Dragon: {cfg:origins_dragon_factors.DragonFactor.damageTrueDragon}."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore della velocità di movimento attiva da {cfg:origins_dragon_factors.DragonFactor.speedMultiplier}x a {cfg:origins_dragon_factors.DragonFactor.speedMultiplierMastered}x."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_factor_earth": {
+  "overview": [
+   "Quando è attiva, i danni di terra sono moltiplicati per {cfg:origins_dragon_factors.DragonFactor.elementalMultiplier}.",
+   "Danni: {cfg:origins_dragon_factors.DragonFactor.damage}.",
+   "Danni a True Dragon: {cfg:origins_dragon_factors.DragonFactor.damageTrueDragon}."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore della velocità di movimento attiva da {cfg:origins_dragon_factors.DragonFactor.speedMultiplier}x a {cfg:origins_dragon_factors.DragonFactor.speedMultiplierMastered}x."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_factor_frost": {
+  "overview": [
+   "Mentre è attiva, i danni da acqua vengono moltiplicati per {cfg:origins_dragon_factors.DragonFactor.elementalMultiplier}.",
+   "Danni: {cfg:origins_dragon_factors.DragonFactor.damage}.",
+   "Danni a True Dragon: {cfg:origins_dragon_factors.DragonFactor.damageTrueDragon}."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore della velocità di movimento attiva da {cfg:origins_dragon_factors.DragonFactor.speedMultiplier}x a {cfg:origins_dragon_factors.DragonFactor.speedMultiplierMastered}x."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_factor_scorch": {
+  "overview": [
+   "Se attiva, i danni da fiamma vengono moltiplicati per {cfg:origins_dragon_factors.DragonFactor.elementalMultiplier}.",
+   "Danni: {cfg:origins_dragon_factors.DragonFactor.damage}.",
+   "Danni a True Dragon: {cfg:origins_dragon_factors.DragonFactor.damageTrueDragon}."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore della velocità di movimento attiva da {cfg:origins_dragon_factors.DragonFactor.speedMultiplier}x a {cfg:origins_dragon_factors.DragonFactor.speedMultiplierMastered}x."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_factor_storm": {
+  "overview": [
+   "Quando è attiva, i danni da vento sono moltiplicati per {cfg:origins_dragon_factors.DragonFactor.elementalMultiplier}.",
+   "Danni: {cfg:origins_dragon_factors.DragonFactor.damage}.",
+   "Danni a True Dragon: {cfg:origins_dragon_factors.DragonFactor.damageTrueDragon}."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore della velocità di movimento attiva da {cfg:origins_dragon_factors.DragonFactor.speedMultiplier}x a {cfg:origins_dragon_factors.DragonFactor.speedMultiplierMastered}x."
+  ],
+  "modes": {}
+ },
+ "trorigins:dragon_spirit_haki": {
+  "overview": [
+   "Scatena una pressione spirituale draconica e riveste o trasforma il tuo corpo."
+  ],
+  "mastery": [
+   "Porta il moltiplicatore di velocità attivo da {cfg:origins_haki.DragonSpiritHaki.speedMultiplier}x a {cfg:origins_haki.DragonSpiritHaki.speedMultiplierMastered}x, usa una ricarica di {cfg:origins_haki.DragonSpiritHaki.cooldownMastered} s invece di {cfg:origins_haki.DragonSpiritHaki.cooldown} s e permette di scorrere per scegliere la frazione di EP usata dal campo."
+  ],
+  "modes": {
+   "magicule release": {
+    "text": [
+     "Tieni premuto per sprigionare un campo di haki draconico contro i bersagli vicini."
+    ],
+    "mastery": []
+   },
+   "magicule coat": {
+    "text": [
+     "Attiva o disattiva l'effetto Dragon Spirit Coat."
+    ],
+    "mastery": []
+   },
+   "dragon transformation": {
+    "text": [
+     "Attiva o disattiva l'effetto di Dragon Transformation."
+    ],
+    "mastery": []
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Corruption Focus",
+  "icon": "goety:corruption_focus",
+  "category": "goety:focuses",
+  "advancement": "goety:goety/gain_night_beacon",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Night Beacon racchiude un potere immenso, e sei convinto che alimentandolo con Energia delle anime riuscirai a trasformare il suo raggio portatore di notte in qualcosa di ben più devastante!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/corruption_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:corruption_focus": 1
+  }
+}

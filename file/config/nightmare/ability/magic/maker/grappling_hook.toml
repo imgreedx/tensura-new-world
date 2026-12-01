@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 0
+#Magicule cost to cast.
+magiculeCost = 2000.0
+#Cooldown in seconds.
+cooldown = 5
+#The damage when the hook catches an enemy.
+damage = 20.0
+#The range of the hook in blocks.
+range = 28.0
+#The pull speed in blocks per tick.
+pullSpeed = 1.4
+#The longest a pull may last, in ticks.
+maxPullTicks = 40
+#The pull stops this close to the hook, in blocks.
+stopDistance = 1.8

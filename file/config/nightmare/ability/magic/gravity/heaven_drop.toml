@@ -1,0 +1,32 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 49000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the drop can be centred, in blocks.
+aimRange = 32.0
+#Radius of the area in blocks.
+radius = 10.0
+#How high enemies are lifted, in blocks.
+liftHeight = 15.0
+#How high bosses are lifted, in blocks.
+bossLiftHeight = 5.0
+#Ticks the lift takes.
+liftTicks = 20
+#Ticks enemies are held at the top.
+holdTicks = 10
+#Downward slam speed in blocks per tick.
+slamSpeed = 3.0
+#Gravity damage per block fallen. This replaces vanilla fall damage for the dropped enemy.
+damagePerBlock = 16.0
+#Highest impact damage a single enemy can take.
+maxDamage = 400.0
+#Gravity damage dealt to entities tagged no_forced_move inside the area, since they cannot be lifted.
+immovableDamage = 80.0
+#Radius of the shockwave each impact sends out, in blocks.
+shockwaveRadius = 3.0
+#Gravity damage of each impact shockwave to other enemies.
+shockwaveDamage = 30.0
+#Knockback of each impact shockwave.
+shockwaveKnockback = 0.6

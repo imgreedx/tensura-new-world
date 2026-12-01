@@ -1,0 +1,39 @@
+{
+  "name": "Ravager Armor",
+  "icon": "goety:iron_ravager_armor",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mentre leggevi la pergamena sui segreti dei $(l:mutations/ravaged)Ravager$(), ti è venuta l'idea di creare un'armatura specifica che potenzi le loro già $(l:crafts/ominous_saddle)selle corazzate$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Creare un'armatura per quella bestia enorme richiede parecchio ferro e metallo, ma fornirà una protezione notevole al $(l:mutations/ravaged)Ravager$() appena trasformato. Il $(l:mutations/ravaged)Ravager$(), però, deve avere la $(l:crafts/ominous_saddle)sella$() prima di indossare l'armatura. Hai sentito voci secondo cui non saresti il primo ad aver pensato di corazzare i Ravager..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:iron_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:gold_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:diamond_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:netherite_ravager_armor"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iron_ravager_armor": 2,
+    "goety:gold_ravager_armor": 3,
+    "goety:diamond_ravager_armor": 4,
+    "goety:netherite_ravager_armor": 5
+  }
+}

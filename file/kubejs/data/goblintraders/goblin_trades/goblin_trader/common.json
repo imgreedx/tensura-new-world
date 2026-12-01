@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "experience": 4,
+      "offer_item": {
+        "count": 3,
+        "id": "tensura:hipokute_grass"
+      },
+      "payment_item": {
+        "count": 4,
+        "id": "minecraft:emerald"
+      },
+      "max_trades": 16
+    },
+    {
+      "type": "goblintraders:basic",
+      "experience": 4,
+      "offer_item": {
+        "count": 1,
+        "id": "tensura:low_potion"
+      },
+      "payment_item": {
+        "count": 3,
+        "id": "minecraft:emerald"
+      },
+      "max_trades": 12
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Costrutto di fiamma",
+  "icon": "minecraft:magma_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli antichi testi descrivono un metodo per creare una strana creatura simile a un golem, fatta di fiamme e deepslate. Si rivela letale con il suo soffio infuocato e i suoi balzi esplosivi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:flame_construct",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:flame_construct",
+      "text": "Clicca con il tasto destro il Magma Block al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Brazier può essere sostituito da altri tipi di bracieri decorativi, e il Deepslate da altri blocchi pieni che abbiano Deepslate nel nome. Puoi ripararlo cliccandolo con il tasto destro con dei Magma Block o del combustibile da fornace. Quando è accucciato, cliccalo con il tasto destro per farlo girare verso di te; da accovacciato, cliccalo con il tasto destro per farlo spostare al centro del blocco su cui si trova."
+    }
+  ]
+}

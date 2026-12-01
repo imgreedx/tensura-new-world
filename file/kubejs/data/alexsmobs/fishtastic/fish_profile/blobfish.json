@@ -1,0 +1,23 @@
+{
+  "base_weight": 4,
+  "size": {
+    "mean": 25.0,
+    "std_dev": 5.0
+  },
+  "zones": [
+    "deep_ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_deep_ocean",
+      "multiplier": 1.6
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:docile"
+}

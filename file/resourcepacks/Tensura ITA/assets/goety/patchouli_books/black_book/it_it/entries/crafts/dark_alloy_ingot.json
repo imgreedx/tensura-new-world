@@ -1,0 +1,38 @@
+{
+  "name": "Dark Alloy Ingot",
+  "icon": "goety:dark_ingot",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_necro_brazier",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ce l'hai fatta: sei riuscito a incanalare le energie del Deep Dark in un metallo che si ripara da solo usando l'Energia delle anime. Forgiare un solo lingotto richiede una quantità enorme di Energia delle anime, ma ci sei riuscito comunque. Il metallo sembra estremamente malleabile e pratico, incantabile quasi quanto l'oro, e pare rallentare e indebolire qualsiasi creatura colpisca."
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:dark/dark_ingot"
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:dark/dark_ingot_2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_sword",
+      "recipe2": "goety:dark/dark_pickaxe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_axe",
+      "recipe2": "goety:dark/dark_shovel"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_hoe"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_ingot": 1
+  }
+}

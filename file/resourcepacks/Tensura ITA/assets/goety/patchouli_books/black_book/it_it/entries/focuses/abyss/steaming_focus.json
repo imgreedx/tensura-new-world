@@ -1,0 +1,19 @@
+{
+  "name": "Steaming Focus",
+  "icon": "goety:steaming_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo scaglia una raffica di proiettili di vapore bollente nella direzione in cui guardi, ferendo e respingendo le creature colpite."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/steaming_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() potrai scagliare più raffiche di proiettili."
+    }
+  ]
+}

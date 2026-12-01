@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 14
+#Magicule cost to cast.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 12
+#Blocks the spear travels each tick.
+speed = 4.0
+#The farthest the spear flies in blocks.
+range = 56.0
+#How close the spear must pass to an enemy to pierce it.
+hitRadius = 0.8
+#Total damage to every enemy pierced.
+damage = 240.0
+#Seconds of Flashed Blindness on every enemy pierced.
+blindSeconds = 2.0

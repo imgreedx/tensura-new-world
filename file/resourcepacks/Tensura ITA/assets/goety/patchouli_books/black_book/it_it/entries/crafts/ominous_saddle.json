@@ -1,0 +1,17 @@
+{
+  "name": "Ominous Saddle",
+  "icon": "goety:ominous_saddle",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il $(l:mutations/ravaged)Ravager$() è una bestia possente, eppure quello che hai tu è privo della sua armatura d'argento e della sella. Con un po' di $(l:intro/magical_components)Cursed Metal$() puoi ricreare la sella corazzata. Cliccando col tasto destro su quel povero $(l:mutations/ravaged)Ravager$() nudo gliela farai indossare, rendendolo cavalcabile e più forte."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous_saddle"
+    }
+  ]
+}

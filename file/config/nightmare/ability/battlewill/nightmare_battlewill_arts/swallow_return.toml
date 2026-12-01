@@ -1,0 +1,18 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura cost per throw.
+auraCost = 6000.0
+#How far the blade flies out in blocks.
+range = 14.0
+#How far the blade's arc bows sideways in blocks.
+arcWidth = 4.0
+#Ticks for the full out-and-back flight.
+flightTicks = 32
+#Hit radius of the blade in blocks.
+hitRadius = 1.2
+#Base damage per pass.
+baseDamage = 45.0
+#Attack Damage multiplier added per pass.
+attackMultiplier = 1.0
+#Cooldown in seconds.
+cooldownSeconds = 7

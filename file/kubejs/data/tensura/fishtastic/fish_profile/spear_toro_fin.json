@@ -1,0 +1,35 @@
+{
+  "base_weight": 2,
+  "size": {
+    "mean": 40.0,
+    "std_dev": 10.0
+  },
+  "zones": [
+    "ocean",
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:ocean",
+        "minecraft:deep_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean"
+      ],
+      "multiplier": 1.5
+    },
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "day",
+      "multiplier": 1.3
+    }
+  ],
+  "temperament": "fishtastic:sprinter"
+}

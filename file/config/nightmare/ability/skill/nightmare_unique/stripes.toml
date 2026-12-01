@@ -1,0 +1,16 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 40000.0
+#Magicule Cost to activate or deactivate Force.
+magiculeCostForce = 2000.0
+#Magicule Cost to activate or deactivate Object.
+magiculeCostObject = 2000.0
+#List of effects stopped by Force.
+effectImmunities = ["tensura:disintegration", "tensura:chill", "tensura:frost", "tensura:burden", "tensura:webbed", "minecraft:slowness", "miencraft:mining_fatigue", "minecraft:slow_falling"]
+#Cooldown for activating and deactivating Force in seconds.
+forceCooldown = 10
+#Cooldown for activating and deactivating Object in seconds.
+objectCooldown = 10
+#Percentage of damage stopped by Object.
+objectBlockPercentage = 50.0
+#Damage multiplier for a physical attack to force.
+forceDamage = 30.0

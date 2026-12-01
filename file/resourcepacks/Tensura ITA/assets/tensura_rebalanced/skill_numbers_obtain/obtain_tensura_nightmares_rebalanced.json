@@ -1,0 +1,324 @@
+{
+ "train": {
+  "trnightmare:void_resistance": {
+   "what": "danni Void di trnightmare"
+  },
+  "trnightmare:nuclear_resistance": {
+   "what": "danni Nuclear di trnightmare"
+  }
+ },
+ "routes": [
+  {
+   "id": "elemento Flame di trnightmare",
+   "grants": [
+    "tensura:flame_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Flame al primo accesso (30 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Earth di trnightmare",
+   "grants": [
+    "tensura:earth_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Earth al primo accesso (30 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Wind di trnightmare",
+   "grants": [
+    "tensura:wind_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Wind al primo accesso (30 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Water di trnightmare",
+   "grants": [
+    "tensura:water_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Water al primo accesso (30 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Space/Fantasy di trnightmare",
+   "grants": [
+    "tensura:spiritual_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Space (15 su 166) o Fantasy (4 su 166) al primo accesso",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Darkness di trnightmare",
+   "grants": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Darkness al primo accesso (10 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Light di trnightmare",
+   "grants": [
+    "tensura:light_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Light al primo accesso (10 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Battle di trnightmare",
+   "grants": [
+    "tensura:physical_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un elemento Battle al primo accesso (4 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Evil di trnightmare",
+   "grants": [
+    "tensura:magic_nullification"
+   ],
+   "kind": "given",
+   "text": "un elemento Evil al primo accesso (1 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Holy di trnightmare",
+   "grants": [
+    "tensura:holy_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "un elemento Holy al primo accesso (1 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "elemento Time di trnightmare",
+   "grants": [
+    "tensura:spiritual_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "un elemento Time al primo accesso (1 su 166)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "pesi elementali di 166 (NightmareElemental.java:134-160); Space concede SPIRITUAL Attack Resistance per come è scritto il codice (:222-238)"
+  },
+  {
+   "id": "anima Darkness di trnightmare",
+   "grants": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Darkness a 30,000 EP (10 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 10 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Light di trnightmare",
+   "grants": [
+    "tensura:light_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Light a 30,000 EP (10 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 10 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Space di trnightmare",
+   "grants": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Space a 30,000 EP (10 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 10 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Earth di trnightmare",
+   "grants": [
+    "tensura:earth_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Earth a 30,000 EP (15 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 15 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Flame di trnightmare",
+   "grants": [
+    "tensura:flame_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Flame a 30,000 EP (15 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 15 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Water di trnightmare",
+   "grants": [
+    "tensura:water_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Water a 30,000 EP (15 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 15 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Wind di trnightmare",
+   "grants": [
+    "tensura:wind_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Wind a 30,000 EP (15 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 15 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Battle di trnightmare",
+   "grants": [
+    "tensura:physical_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Battle a 30,000 EP (4 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 4 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "anima Fantasy di trnightmare",
+   "grants": [
+    "tensura:spiritual_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "un'anima Fantasy a 30,000 EP (4 su 98, non per le razze spirituali)",
+   "needs": [
+    "mod:trnightmare"
+   ],
+   "hardcoded": "peso dell'anima 4 su 98 (SoulType.java:1-20), 30.000 EP (SoulCapabilityProvider.java:118-120), nessuna anima elementale per le razze spirituali o con Possession (ElementalSoulGuard.java:99-124)"
+  },
+  {
+   "id": "trnightmare belphegor",
+   "grants": [
+    "tensura:spiritual_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:trnightmare:belphegor}",
+   "needs": [
+    "skill:trnightmare:belphegor"
+   ]
+  },
+  {
+   "id": "trnightmare azathoth",
+   "grants": [
+    "trnightmare:void_resistance"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:trnightmare:azathoth} (un solo possessore per mondo)",
+   "needs": [
+    "skill:trnightmare:azathoth",
+    "skill:trnightmare:raphael_wisdom",
+    "skill:trnightmare:beelzebuth"
+   ],
+   "flags": [
+    "arrivesOff"
+   ],
+   "hardcoded": "un'istanza predefinita, disattivata; l'attributo void_resistance vale solo dopo averla attivata (VoidResistanceSkill.java:24-40, verificatore)"
+  },
+  {
+   "id": "trnightmare, mondo interiore di Veldora",
+   "grants": [
+    "tensura:electricity_resistance"
+   ],
+   "kind": "given",
+   "text": "Veldora che raggiunge 250 di reputazione nel tuo {name:trnightmare:inner_world} mentre è attivo",
+   "needs": [
+    "skill:trnightmare:inner_world"
+   ],
+   "hardcoded": "250 di reputazione (InnerWorldDragonBonuses.java:42); solo mentre Inner World è attivo (:12-27)"
+  },
+  {
+   "id": "trnightmare belial",
+   "grants": [
+    "trnightmare:nuclear_resistance"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:trnightmare:belial} te la dà a un punto dal completamento: un solo colpo Nuclear sopra {calc:obtain.learn_hit|int} danni, o {calc:obtain.learn_small|int} danni sommati da colpi più piccoli, la completa al costo di {calc:obtain.cost_resistance|int} magicule massimi.",
+   "needs": [
+    "skill:trnightmare:belial"
+   ],
+   "flags": [
+    "lead"
+   ],
+   "hardcoded": "Belial la concede a padronanza -1; le Resistenze degli addon non sono in nessuna lista di livelli, quindi vale il ripiego di ResistSkill (100 punti, colpi sopra 5)"
+  }
+ ],
+ "raceEdges": [
+  {
+   "from": "trnightmare:axolotl",
+   "to": "trnightmare:salamander",
+   "kind": "event"
+  },
+  {
+   "from": "trnightmare:axolotl_knight",
+   "to": "trnightmare:salamander_assassin",
+   "kind": "event"
+  },
+  {
+   "from": "trnightmare:axolotl_wizard",
+   "to": "trnightmare:salamander_warlock",
+   "kind": "event"
+  }
+ ]
+}

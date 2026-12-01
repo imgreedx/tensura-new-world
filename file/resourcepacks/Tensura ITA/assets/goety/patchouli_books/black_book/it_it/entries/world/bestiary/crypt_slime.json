@@ -1,0 +1,17 @@
+{
+  "name": "Slime delle cripte",
+  "icon": "goety:crypt_stone",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_crypt_slime",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Cripte custodiscono energie necrotiche così potenti da generare, di tanto in tanto, slime fatti di ossa ed ectoplasma."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crypt_slime",
+      "text": "I loro attacchi infliggono l'effetto Prosciugato."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+#Charge time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 14
+#Blocks the lance travels each tick.
+speed = 3.2
+#The farthest the lance flies in blocks.
+range = 48.0
+#How close the lance must pass to an enemy to pierce it.
+hitRadius = 0.9
+#Total damage to every enemy pierced.
+damage = 280.0
+#Seconds of Holy Damage on every enemy pierced.
+holySeconds = 6.0

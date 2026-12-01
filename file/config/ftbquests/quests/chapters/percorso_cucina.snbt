@@ -1,0 +1,244 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_cucina"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "5A6F060000000000"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7001010000000A"]
+			id: "5A6F060000000001"
+			rewards: [{
+				id: "5A6F060000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F060000000002"
+				item: { count: 1, id: "farmersdelight:tomato" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F060000000001"]
+			id: "5A6F060000000004"
+			rewards: [{
+				id: "5A6F060000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_cutting_board"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cutting_board"
+				}
+				id: "5A6F060000000005"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F060000000004"]
+			id: "5A6F060000000007"
+			rewards: [{
+				id: "5A6F060000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_stove"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:stove"
+				}
+				id: "5A6F060000000008"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F060000000007"]
+			id: "5A6F06000000000A"
+			rewards: [{
+				id: "5A6F06000000000C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_cooking_pot"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cooking_pot"
+				}
+				id: "5A6F06000000000B"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F06000000000A"]
+			id: "5A6F06000000000D"
+			rewards: [{
+				id: "5A6F06000000000F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F06000000000E"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F06000000000D"]
+			id: "5A6F060000000010"
+			rewards: [{
+				id: "5A6F060000000012"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_rich_soil"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:rich_soil"
+				}
+				id: "5A6F060000000011"
+				type: "advancement"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F060000000010"]
+			id: "5A6F060000000013"
+			rewards: [{
+				id: "5A6F060000000015"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_flavored_oven"
+				criterion: ""
+				icon: {
+					id: "flavored:oven"
+				}
+				id: "5A6F060000000014"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F060000000013"]
+			id: "5A6F060000000016"
+			rewards: [{
+				id: "5A6F060000000018"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/eat_flavored_pizza_slice"
+				criterion: ""
+				icon: {
+					id: "flavored:pizza_slice"
+				}
+				id: "5A6F060000000017"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F060000000016"]
+			id: "5A6F060000000019"
+			rewards: [{
+				id: "5A6F06000000001B"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/eat_flavored_carbonara_pasta"
+				criterion: ""
+				icon: {
+					id: "flavored:carbonara_pasta"
+				}
+				id: "5A6F06000000001A"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F060000000019"]
+			id: "5A6F06000000001C"
+			rewards: [{
+				id: "5A6F06000000001E"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_flavored_keg"
+				criterion: ""
+				icon: {
+					id: "flavored:keg"
+				}
+				id: "5A6F06000000001D"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F06000000001C"]
+			id: "5A6F06000000001F"
+			rewards: [{
+				id: "5A6F060000000021"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F060000000020"
+				item: { count: 1, id: "flavored:aged_cheese" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F06000000001F"]
+			id: "5A6F060000000022"
+			rewards: [{
+				id: "5A6F060000000024"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/eat_endersdelight_endermite_stew"
+				criterion: ""
+				icon: {
+					id: "endersdelight:endermite_stew"
+				}
+				id: "5A6F060000000023"
+				type: "advancement"
+			}]
+			x: 8.75d
+			y: 1.75d
+		}
+	]
+}

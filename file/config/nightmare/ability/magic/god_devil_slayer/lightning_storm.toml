@@ -1,0 +1,20 @@
+#Whether Lightning God and Lightning Dragon Slayer magic grows stronger in a thunderstorm.
+enabled = true
+#Whether ordinary rain also counts as a storm.
+rainCounts = false
+#Whether the caster must stand under open sky to draw on the storm.
+needsOpenSky = true
+#Damage multiplier for every Lightning God and Lightning Dragon Slayer spell in a storm.
+damageMultiplier = 1.3
+#Multiplier for the radius, reach and chain range of those spells in a storm.
+areaMultiplier = 1.5
+#Extra enemies a chain of lightning jumps to in a storm.
+extraChainTargets = 2
+#Extra bolts Lightning God's Wrath calls down on nearby enemies in a storm.
+wrathExtraBolts = 4
+#How far from the marked enemy Wrath's extra bolts look for targets, in blocks.
+wrathBoltRange = 12.0
+#Share of Wrath's damage each extra bolt deals (0.6 = 60%).
+wrathBoltShare = 0.6
+#Share of Wrath's damage dealt to enemies around the marked one in a storm, instead of half.
+wrathSplashShare = 1.0

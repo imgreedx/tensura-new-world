@@ -1,0 +1,20 @@
+#Caster Doll: base max health.
+casterHealth = 70.0
+#Caster Doll: base melee damage.
+casterDamage = 4.0
+#Caster Doll: base armor.
+casterArmor = 4.0
+#Caster Doll: Core Charge drain multiplier.
+casterDrainMultiplier = 1.0
+#Caster Doll: ticks between spell bolts.
+casterCooldownTicks = 40
+#Caster Doll: range in blocks of its spell bolts.
+casterRange = 18.0
+#Caster Doll: bolt damage per core tier while it holds a tome.
+casterBoltDamage = 6.0
+#Caster Doll: bolt damage multiplier without a tome.
+casterNoTomeMultiplier = 0.5
+#Caster Doll: burst radius of a bolt in blocks.
+casterBoltRadius = 1.5
+#Caster Doll: Core Charge spent per bolt.
+casterBoltChargeCost = 8.0

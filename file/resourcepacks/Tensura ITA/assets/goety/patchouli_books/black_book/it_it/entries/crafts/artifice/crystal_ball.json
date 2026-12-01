@@ -1,0 +1,28 @@
+{
+  "name": "Crystal Ball",
+  "icon": "goety:pale_crystal_ball",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le sfere di cristallo sono note per divinare o predire il futuro."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:pale_crystal_ball"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usandoci sopra una $(l:crafts/waystone)Waystone$() piena osserverai quel luogo dall'alto, purché sia caricato. Usandoci sopra un $(l:crafts/taglock_kit)Taglock Kit$() pieno vedrai attraverso gli occhi della vittima, purché sia una creatura della tua stessa specie, oppure si trovi entro 80 blocchi da te o da uno dei tuoi simili."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:crystal_ball",
+      "text": "Entrambi i metodi richiedono che il luogo o la vittima si trovino nella stessa dimensione ed entro 1024 blocchi dalla sfera, anche se girano $(l:world/blighted_shacks)voci$() su una sfera di cristallo priva di questa limitazione..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:pale_crystal_ball": 1,
+    "goety:crystal_ball": 3
+  }
+}

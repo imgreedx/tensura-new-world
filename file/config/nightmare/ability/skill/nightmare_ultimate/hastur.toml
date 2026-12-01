@@ -1,0 +1,85 @@
+#Magicule cost to acquire Hastur, Lord of Star Wind.
+mpAcquirement = 550000.0
+#Chant speed bonus while Thought Acceleration mode is toggled (Tensura Thought Accel uses +2 for x3).
+chantSpeedBonus = 2.0
+#Movement speed bonus while Thought Acceleration is toggled.
+movementSpeed = 0.02
+#Movement speed bonus when Thought Acceleration is toggled and mastered.
+movementSpeedMastered = 0.04
+#Attack speed bonus while Thought Acceleration is toggled.
+attackSpeed = 0.4
+#Attack speed bonus when Thought Acceleration is toggled and mastered.
+attackSpeedMastered = 0.6
+#Wind and sound damage multiplier while Sound & Wind mode is in slot (domination-style boost level).
+sonicWindDominationBoost = 3.5
+#EP requirement for wind resist degradation while Sound & Wind is in slot.
+windResistDegradationEp = 100000.0
+#Resistance degradation while Sound & Wind is in slot.
+resistanceDegradation = 1.0
+#Sprint stacks required before black wind activates.
+turbulenceStacksForBlackWind = 3
+#Extra max sprint stacks while Apocalypse Howling is held.
+apocalypseExtraTurbulenceStacks = 5
+#Sprint stacks to trigger Death Storm while Apocalypse Howling is held.
+apocalypseDeathStormStacks = 5
+#Player ticks of sprinting required per turbulence stack (20 = one second).
+sprintTicksPerStack = 20
+#Max movement speed ramp from turbulence stacks (ADD_MULTIPLIED_TOTAL).
+turbulenceSpeedRampMax = 1.15
+#Extra speed ramp while Apocalypse Howling is held (added to turbulence ramp).
+apocalypseExtraSpeedRamp = 0.45
+#Hard cap on total speed multiplier while Apocalypse Howling is held (1.0 + this).
+apocalypseMaxSpeedRamp = 1.65
+#Ticks between apocalypse lightning collision strikes per target.
+apocalypseStrikeCooldownTicks = 12
+#Presence concealment amplifier while Apocalypse Howling has black-wind stacks (level = value, effect amp = value - 1).
+apocalypsePresenceConcealmentLevel = 3
+#Self multilayer barrier points multiplier (max HP).
+barrierSelfMultiplier = 3.5
+#Ally multilayer barrier points multiplier (max HP).
+barrierAllyMultiplier = 0.75
+#Multilayer barrier cooldown in seconds.
+barrierCooldown = 10
+#Magicule drained per 1 HP absorbed by multilayer barrier.
+barrierMpPerDamage = 5.0
+#Black wind aura radius.
+blackWindRadius = 4.0
+#Ticks between black wind aura hits per target.
+blackWindHitIntervalTicks = 5
+#Scale on black wind aura damage (attack + BPS formula).
+blackWindAuraDamageScale = 1.0
+#Apocalypse aura radius while held.
+apocalypseAuraRadius = 6.0
+#Ticks between apocalypse aura hits.
+apocalypseHitIntervalTicks = 4
+#Scale on apocalypse aura damage.
+apocalypseAuraDamageScale = 1.25
+#Black lightning damage on Apocalypse release.
+apocalypseReleaseDamage = 150.0
+#Radius for Apocalypse release black lightning.
+apocalypseReleaseRadius = 12.0
+#Sprint stacks before collision ram damage applies.
+ramMinSprintTicks = 3
+#Entity search inflate for collision ram.
+ramSearchInflate = 0.65
+#Per-target collision cooldown (ticks).
+perTargetCollisionCooldownTicks = 8
+#Max step height bonus at full sprint stacks.
+stepHeightFromSprintMax = 2.5
+#Extra step surge when speed multiplier exceeds highSpeedThreshold.
+stepSurgeMin = 0.5
+#Additional step surge at max speed ramp.
+stepSurgeExtra = 1.5
+#Speed multiplier threshold for step surge.
+highSpeedThreshold = 1.35
+#Scale on black-wind collision damage (turbulence).
+blackWindCollisionDamageScale = 1.0
+#Scale on apocalypse collision black lightning damage.
+apocalypseCollisionDamageScale = 1.0
+speedModifierId = "trnightmare:hastur_turbulence_speed"
+#Named subordinates required for Hastur.
+hasturSubs = 30
+#Mastered Skills required for Hastur.
+hasturSkills = 35
+#Whether Hastur can be obtained naturally
+enableUltimateEvolution = true

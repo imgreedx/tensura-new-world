@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 12
+#Magicule cost to cast.
+magiculeCost = 22000.0
+#Cooldown in seconds.
+cooldown = 20
+#Blocks the tornado travels each tick.
+speed = 0.22
+#Ticks the tornado lasts.
+durationTicks = 140
+#Radius of the funnel in blocks; it stands three times as tall.
+radius = 3.0
+#Ticks between damage pulses on everything caught.
+pulseTicks = 10
+#Damage from each pulse.
+damage = 45.0
+#How hard it drags enemies toward its center each tick.
+pull = 0.12
+#How hard it lifts enemies each tick.
+lift = 0.12
+#Seconds of this school's affliction from each pulse.
+effectSeconds = 1.0

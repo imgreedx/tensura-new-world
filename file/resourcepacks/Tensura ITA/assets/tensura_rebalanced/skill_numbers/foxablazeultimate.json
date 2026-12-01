@@ -1,0 +1,371 @@
+{
+ "foxablazeultimate:ciel": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ha registrato in silenzio tutto del suo padrone fino al momento in cui ha ricevuto un nome, e solo allora si è concesso di uscire dall'ombra.",
+  "text": [
+   "Ha registrato in silenzio tutto del suo padrone fino al momento in cui ha ricevuto un nome, e solo allora si è concesso di uscire dall'ombra.",
+   "Analytical Appraisal: apre l'interfaccia di analisi.",
+   "Analysis: analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza.",
+   "Refine: apri la fabbricazione ripetuta, oppure accovacciati e premi per raffinare oggetti dal menu di raffinazione.",
+   "Crafting: apri il menu di scomposizione per recuperare gli ingredienti. Accovacciati e premi per aprire invece sintesi e separazione.",
+   "Synthesise: apri l'interfaccia di sintesi delle abilità. Pagamento base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, o {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza.",
+   "Separate: apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, o {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza.",
+   "Authority Management: alterna tra Normal Assistance ed Emergency Takeover.",
+   "Con padronanza: usa i costi in MP con padronanza per Analysis, Synthesise e Separate. La probabilità di copia dall'analisi passa da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Con padronanza: il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "Con padronanza: la ricarica dopo un'azione riuscita passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella dopo un'azione fallita da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Il successo separato usa la propria ricarica con padronanza."
+  ],
+  "block": [
+   "Ha registrato in silenzio tutto del suo padrone fino al momento in cui ha ricevuto un nome, e solo allora si è concesso di uscire dall'ombra.",
+   "Analytical Appraisal: apre l'interfaccia di analisi.",
+   "Analysis: analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza.",
+   "Refine: apri la fabbricazione ripetuta, oppure accovacciati e premi per raffinare oggetti dal menu di raffinazione.",
+   "Crafting: apri il menu di scomposizione per recuperare gli ingredienti. Accovacciati e premi per aprire invece sintesi e separazione.",
+   "Synthesise: apri l'interfaccia di sintesi delle abilità. Pagamento base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, o {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza.",
+   "Separate: apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, o {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza.",
+   "Authority Management: alterna tra Normal Assistance ed Emergency Takeover.",
+   "Con padronanza: usa i costi in MP con padronanza per Analysis, Synthesise e Separate. La probabilità di copia dall'analisi passa da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Con padronanza: il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "Con padronanza: la ricarica dopo un'azione riuscita passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella dopo un'azione fallita da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Il successo separato usa la propria ricarica con padronanza."
+  ],
+  "custom_cost": true
+ },
+ "foxablazeultimate:fortuna": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Velocità di movimento del pensiero: {cfg:fox_fortuna.Fortuna.thoughtMovementSpeed}",
+  "text": [
+   "Ricava ogni catena di causa ed effetto tramite il calcolo matematico.",
+   "Modalità: Spacetime Operation; Multidimensional Barrier; Sacred Haki; Haki Coat.",
+   "Sacred Haki: costo base {cfg:extra.SacredHaki.magiculeCost} MP.",
+   "Haki Coat: costo base {cfg:extra.SacredHaki.magiculeCostCoat} MP.",
+   "Attiva/disattiva il rivestimento di haki sacro: applica Haki Coat al destinatario, amplificatore 0, durata {cfg:extra.SacredHaki.coatDuration} tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Proiettile di haki sacro evocato: {cfg:extra.SacredHaki.healHP} danni base.",
+   "Modificatore di Warp Shot riconciliato: bonus fisso a Warp Shot {cfg:fox_fortuna.Fortuna.warpShotStrength}.",
+   "L'energia si carica ogni secondo mentre tieni premuta l'abilità, con la manutenzione del server a ogni tick e attivando il rivestimento di Sacred Haki. I valori di MP/AP qui sotto sono costi base; sconti sui costi e modalità scelta possono cambiare quanto paghi.",
+   "Ricarica dopo il lancio, al rilascio: {cfg:extra.Haki.cooldown} normalmente; {cfg:extra.Haki.cooldownMastered} con padronanza (s).",
+   "Probabilità di schivare colpi in mischia e proiettili data da Future Prediction: {cfg:fox_fortuna.Fortuna.futurePredictionDodgeChance}.",
+   "Velocità di movimento aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtMovementSpeed}.",
+   "Velocità d'attacco aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtAttackSpeed}.",
+   "Velocità di canto aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtChantSpeed}.",
+   "Invulnerabilità alla schivata aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtDodgeInvulnerability}.",
+   "Livello di Presence Sense fornito da Universal Perception: {cfg:fox_fortuna.Fortuna.universalPresenceSense}.",
+   "Raggio di percezione di presenza e suono fornito da Universal Perception: {cfg:fox_fortuna.Fortuna.universalPresenceRadius}.",
+   "Raggio di percezione del calore dato da Universal Perception: {cfg:fox_fortuna.Fortuna.universalHeatRadius}.",
+   "Magicule consumate ogni secondo con la passiva Universal Perception di Fortuna attiva: {cfg:fox_fortuna.Fortuna.universalPerceptionMagiculeCostPerSecond}.",
+   "Portata massima in blocchi di Spacetime Operation: {cfg:fox_fortuna.Fortuna.teleportRange}.",
+   "Distanza dietro l'entità bersaglio usata da Spacetime Operation: {cfg:fox_fortuna.Fortuna.teleportBehindDistance}.",
+   "Secondi di ricarica del teletrasporto: {cfg:fox_fortuna.Fortuna.teleportCooldownSeconds} s (unità di ricarica delle abilità).",
+   "Magicule consumate ogni secondo mentre Multidimensional Barrier è attiva: {cfg:fox_fortuna.Fortuna.barrierMagiculeCostPerSecond}.",
+   "Ricarica della barriera in secondi: {cfg:fox_fortuna.Fortuna.barrierCooldownSeconds} s (unità di ricarica dell'abilità).",
+   "Riduzione iniziale contro il primo colpo di ogni tipo di danno: {cfg:fox_fortuna.Fortuna.barrierInitialReduction}.",
+   "Riduzione extra appresa a ogni passo di adattamento: {cfg:fox_fortuna.Fortuna.barrierReductionPerStep}.",
+   "Colpi dello stesso tipo di danno richiesti per ogni passo di adattamento dopo il primo: {cfg:fox_fortuna.Fortuna.barrierHitsPerStep}.",
+   "Riduzione massima appresa per un tipo di danno: {cfg:fox_fortuna.Fortuna.barrierMaximumReduction}.",
+   "Tick tra un aumento passivo di padronanza e l'altro mentre Fortuna è attiva: {cfg:fox_fortuna.Fortuna.passiveMasteryIntervalTicks|sec}.",
+   "Moltiplicatore applicato ai danni spaziali con Fortuna attiva: {cfg:fox_fortuna.Fortuna.spatialDamageMultiplier}.",
+   "Magicule consumate da ogni proiettile Fortuna Warp Shot equipaggiato: {cfg:fox_fortuna.Fortuna.warpShotMagiculeCost}.",
+   "Forza dell'attributo di Warp Shot con Fortuna equipaggiata: {cfg:fox_fortuna.Fortuna.warpShotStrength}.",
+   "Moltiplicatore di velocità quando attiva: {cfg:extra.Haki.speedMultiplier}.",
+   "Costo in Magicule per attivare Magicule Release: {cfg:extra.SacredHaki.magiculeCost}.",
+   "Costo in Magicule per attivare Haki Coat: {cfg:extra.SacredHaki.magiculeCostCoat}.",
+   "Moltiplicatore di velocità di attivazione con padronanza: {cfg:extra.Haki.speedMultiplierMastered}.",
+   "Ricarica con padronanza: {cfg:extra.Haki.cooldownMastered} s (unità di ricarica dell'abilità).",
+   "Ricarica: {cfg:extra.Haki.cooldown} s (unità di ricarica delle abilità).",
+   "Durata in tick dell'Haki Coat quando è attivo: {cfg:extra.SacredHaki.coatDuration|sec}.",
+   "Raggio d'attacco dell'haki in blocchi: {cfg:extra.Haki.hakiRadius}.",
+   "Moltiplicatore della differenza di EP per ogni livello di paura: {cfg:extra.SacredHaki.epDifferenceMultiplier}.",
+   "Durata in tick dell'effetto Paura quando viene applicato: {cfg:extra.Haki.fearDuration|sec}.",
+   "HP curati agli alleati ogni 5 secondi: {cfg:extra.SacredHaki.healHP} s.",
+   "Padronanza: confronta i valori con padronanza indicati sopra con quelli normali: moltiplicatore di velocità con padronanza, ricarica con padronanza.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Sacred Haki: costo base {cfg:extra.SacredHaki.magiculeCost} MP.",
+   "Haki Coat: costo base {cfg:extra.SacredHaki.magiculeCostCoat} MP.",
+   "Attiva/disattiva il rivestimento di haki sacro: applica Haki Coat al destinatario, amplificatore 0, durata {cfg:extra.SacredHaki.coatDuration} tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Proiettile di haki sacro evocato: {cfg:extra.SacredHaki.healHP} danni base.",
+   "Modificatore di Warp Shot riconciliato: bonus fisso a Warp Shot {cfg:fox_fortuna.Fortuna.warpShotStrength}.",
+   "Probabilità di schivare colpi in mischia e proiettili data da Future Prediction: {cfg:fox_fortuna.Fortuna.futurePredictionDodgeChance}.",
+   "Velocità di movimento aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtMovementSpeed}.",
+   "Velocità d'attacco aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtAttackSpeed}.",
+   "Velocità di canto aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtChantSpeed}.",
+   "Invulnerabilità alla schivata aggiunta da Thought Acceleration di Fortuna: {cfg:fox_fortuna.Fortuna.thoughtDodgeInvulnerability}."
+  ]
+ },
+ "foxablazeultimate:hell_sniper": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Tieni premuto per caricare, poi rilascia per schierare un cerchio di mira. Sniping scaglia un ago contro il nemico selezionato; la padronanza sblocca una formazione fissa che spara raffiche ripetute in automatico. Entrambe le modalità colpiscono nemici viventi non giocatori ed escludono gli alleati.",
+  "text": [
+   "Tieni premuto per caricare, poi rilascia per schierare un cerchio di mira. Sniping scaglia un ago contro il nemico selezionato; la padronanza sblocca una formazione fissa che spara raffiche ripetute in automatico. Entrambe le modalità colpiscono nemici viventi non giocatori ed escludono gli alleati.",
+   "Sniping: tieni premuto per {cfg:fox_hell_sniper.HellSniper.snipingChargeSeconds} s, poi rilascia mirando a un nemico idoneo non giocatore entro {cfg:fox_hell_sniper.HellSniper.targetingRange} blocchi. Con una carica breve o un bersaglio non valido il lancio non parte.",
+   "Sniping: un lancio valido paga {cfg:fox_hell_sniper.HellSniper.magiculeCost} MP base e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.cooldownSeconds} secondi. Dopo essere apparso, aver mirato e essersi caricato, il cerchio spara un ago da {cfg:fox_hell_sniper.HellSniper.damage} danni diretti base, o {cfg:fox_hell_sniper.HellSniper.damageMastered} con padronanza, prima delle difese.",
+   "Infinite Sniping: richiede padronanza. Tieni premuto per {cfg:fox_hell_sniper.HellSniper.infiniteChargeSeconds} s, poi rilascia. Paga {cfg:fox_hell_sniper.HellSniper.infiniteMagiculeCost} MP base una volta e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.infiniteCooldownSeconds} secondi. Non puoi avviare un'altra formazione mentre questa è attiva.",
+   "Infinite Sniping: evoca {cfg:fox_hell_sniper.HellSniper.infiniteCircleCount} cerchi, da 3 a 32, in un anello fisso attorno al punto di rilascio. Dopo la comparsa della formazione, la mira e il riscaldamento, attacca per {cfg:fox_hell_sniper.HellSniper.infiniteDurationSeconds} s, cercando bersagli entro {cfg:fox_hell_sniper.HellSniper.infiniteTargetingRange} blocchi da quel centro fisso.",
+   "Infinite Sniping: ogni raffica parte ogni {cfg:fox_hell_sniper.HellSniper.infiniteShotIntervalTicks|sec}. Ogni cerchio può sparare a un bersaglio idoneo dentro il suo cono di mira; ogni ago infligge {cfg:fox_hell_sniper.HellSniper.damageMastered} danni base diretti prima delle difese. Le raffiche non richiedono MP aggiuntivi.",
+   "Con padronanza: alza i danni base diretti di ogni ago da {cfg:fox_hell_sniper.HellSniper.damage} a {cfg:fox_hell_sniper.HellSniper.damageMastered} e sblocca Infinite Sniping. Sniping mantiene il suo tempo di carica e costo di attivazione normali."
+  ],
+  "block": [
+   "Tieni premuto per caricare, poi rilascia per schierare un cerchio di mira. Sniping scaglia un ago contro il nemico selezionato; la padronanza sblocca una formazione fissa che spara raffiche ripetute in automatico. Entrambe le modalità colpiscono nemici viventi non giocatori ed escludono gli alleati.",
+   "Sniping: tieni premuto per {cfg:fox_hell_sniper.HellSniper.snipingChargeSeconds} s, poi rilascia mirando a un nemico idoneo non giocatore entro {cfg:fox_hell_sniper.HellSniper.targetingRange} blocchi. Con una carica breve o un bersaglio non valido il lancio non parte.",
+   "Sniping: un lancio valido paga {cfg:fox_hell_sniper.HellSniper.magiculeCost} MP base e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.cooldownSeconds} secondi. Dopo essere apparso, aver mirato e essersi caricato, il cerchio spara un ago da {cfg:fox_hell_sniper.HellSniper.damage} danni diretti base, o {cfg:fox_hell_sniper.HellSniper.damageMastered} con padronanza, prima delle difese.",
+   "Infinite Sniping: richiede padronanza. Tieni premuto per {cfg:fox_hell_sniper.HellSniper.infiniteChargeSeconds} s, poi rilascia. Paga {cfg:fox_hell_sniper.HellSniper.infiniteMagiculeCost} MP base una volta e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.infiniteCooldownSeconds} secondi. Non puoi avviare un'altra formazione mentre questa è attiva.",
+   "Infinite Sniping: evoca {cfg:fox_hell_sniper.HellSniper.infiniteCircleCount} cerchi, da 3 a 32, in un anello fisso attorno al punto di rilascio. Dopo la comparsa della formazione, la mira e il riscaldamento, attacca per {cfg:fox_hell_sniper.HellSniper.infiniteDurationSeconds} s, cercando bersagli entro {cfg:fox_hell_sniper.HellSniper.infiniteTargetingRange} blocchi da quel centro fisso.",
+   "Infinite Sniping: ogni raffica parte ogni {cfg:fox_hell_sniper.HellSniper.infiniteShotIntervalTicks|sec}. Ogni cerchio può sparare a un bersaglio idoneo dentro il suo cono di mira; ogni ago infligge {cfg:fox_hell_sniper.HellSniper.damageMastered} danni base diretti prima delle difese. Le raffiche non richiedono MP aggiuntivi.",
+   "Con padronanza: alza i danni base diretti di ogni ago da {cfg:fox_hell_sniper.HellSniper.damage} a {cfg:fox_hell_sniper.HellSniper.damageMastered} e sblocca Infinite Sniping. Sniping mantiene il suo tempo di carica e costo di attivazione normali."
+  ],
+  "custom_cost": true
+ },
+ "foxablazeultimate:mammon": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Velocità di recitazione: {cfg:extra.ThoughtAcceleration.chantSpeed}",
+  "text": [
+   "Tutto ciò che desidero finirà per diventare ricchezza che appartiene solo a me.",
+   "Modalità: Heart Control; Greed Flare; Death Wish; Multilayer Barrier; Life Steal; Skill Steal.",
+   "Applica l'accelerazione del pensiero: bonus fisso alla velocità di canto {cfg:extra.ThoughtAcceleration.chantSpeed}.",
+   "Applica l'accelerazione del pensiero: bonus fisso all'invulnerabilità della schivata {cfg:extra.ThoughtAcceleration.dodgeInvulnerability}.",
+   "L'energia si paga con il furto di vita e il furto di abilità. Gli importi MP/AP qui sotto sono costi base; sconti e modalità selezionata possono cambiare quanto paghi.",
+   "Moltiplicatore della velocità di salmodia quando è attiva: {cfg:extra.ThoughtAcceleration.chantSpeed}.",
+   "Invulnerabilità bonus alla schivata quando attiva: {cfg:extra.ThoughtAcceleration.dodgeInvulnerability}.",
+   "Ricarica: {cfg:extra.MultilayerBarrier.cooldown} s (unità di ricarica dell'abilità).",
+   "Moltiplicatore dei punti barriera rispetto alla salute massima del bersaglio quando la usi su un alleato: {cfg:extra.MultilayerBarrier.allyPointMultiplier}.",
+   "Moltiplicatore dei punti barriera rispetto alla salute massima: {cfg:extra.MultilayerBarrier.pointMultiplier}.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Applica l'accelerazione del pensiero: bonus fisso alla velocità di canto {cfg:extra.ThoughtAcceleration.chantSpeed}.",
+   "Applica l'accelerazione del pensiero: bonus fisso all'invulnerabilità della schivata {cfg:extra.ThoughtAcceleration.dodgeInvulnerability}.",
+   "Moltiplicatore della velocità di salmodia quando è attiva: {cfg:extra.ThoughtAcceleration.chantSpeed}.",
+   "Invulnerabilità bonus alla schivata quando attiva: {cfg:extra.ThoughtAcceleration.dodgeInvulnerability}.",
+   "Ricarica: {cfg:extra.MultilayerBarrier.cooldown} s (unità di ricarica dell'abilità).",
+   "Moltiplicatore dei punti barriera rispetto alla salute massima del bersaglio quando la usi su un alleato: {cfg:extra.MultilayerBarrier.allyPointMultiplier}.",
+   "Moltiplicatore dei punti barriera rispetto alla salute massima: {cfg:extra.MultilayerBarrier.pointMultiplier}."
+  ]
+ },
+ "foxablazeultimate:raphael": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ascolta i principi di tutte le cose; in silenzio, deduci cause ed effetti; riduci i mille poteri a un'unica risposta vera.",
+  "text": [
+   "Ascolta i principi di tutte le cose; in silenzio, deduci cause ed effetti; riduci i mille poteri a un'unica risposta vera.",
+   "Analytical Appraisal: mostra informazioni sui bersagli vicini.",
+   "Analysis: analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza.",
+   "Refine: apre le funzioni di raffinazione di Raphael.",
+   "Crafting: apre le funzioni di creazione di Raphael.",
+   "Synthesise: apri l'interfaccia di sintesi delle abilità. Pagamento base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, o {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza.",
+   "Separate: apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, o {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza.",
+   "Con padronanza: usa i costi in MP con padronanza per Analysis, Synthesise e Separate. La probabilità di copia dall'analisi passa da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Con padronanza: il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "Con padronanza: la ricarica dopo un'azione riuscita passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella dopo un'azione fallita da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Il successo separato usa la propria ricarica con padronanza."
+  ],
+  "block": [
+   "Ascolta i principi di tutte le cose; in silenzio, deduci cause ed effetti; riduci i mille poteri a un'unica risposta vera.",
+   "Analytical Appraisal: mostra informazioni sui bersagli vicini.",
+   "Analysis: analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza.",
+   "Refine: apre le funzioni di raffinazione di Raphael.",
+   "Crafting: apre le funzioni di creazione di Raphael.",
+   "Synthesise: apri l'interfaccia di sintesi delle abilità. Pagamento base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, o {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza.",
+   "Separate: apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, o {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza.",
+   "Con padronanza: usa i costi in MP con padronanza per Analysis, Synthesise e Separate. La probabilità di copia dall'analisi passa da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Con padronanza: il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "Con padronanza: la ricarica dopo un'azione riuscita passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella dopo un'azione fallita da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Il successo separato usa la propria ricarica con padronanza."
+  ],
+  "custom_cost": true
+ },
+ "foxablazeultimate:satanael": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo di apprendimento dagli MP massimi: 0.0.",
+  "text": [
+   "Trasforma il dolore infinito per la perdita di una persona amata nell'ira di un Signore dei Demoni, capace di bruciare il mondo.",
+   "Modalità: Wrath Domination; Stampede Release.",
+   "L'energia si paga ogni 1 s mentre tieni premuta l'abilità. Gli importi MP/AP qui sotto sono costi base; sconti e modalità selezionata possono cambiare quanto paghi.",
+   "Costo di apprendimento dagli MP massimi: 0.0.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "L'energia si paga ogni 1 s mentre tieni premuta l'abilità. Gli importi MP/AP qui sotto sono costi base; sconti e modalità selezionata possono cambiare quanto paghi.",
+   "Costo di apprendimento dagli MP massimi: 0.0."
+  ]
+ },
+ "foxablazeultimate:shub_niggurath": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "La copia su te stesso è limitata alle abilità innate, comuni ed extra: 2% di EP base permanenti, con 300 secondi di ricarica.",
+  "text": [
+   "La copia su te stesso è limitata alle abilità innate, comuni ed extra: 2% di EP base permanenti, con 300 secondi di ricarica.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "La copia su te stesso è limitata alle abilità innate, comuni ed extra: 2% di EP base permanenti, con 300 secondi di ricarica.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "foxablazeultimate:uriel": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo in MP della prigionia: {cfg:fox_uriel.Uriel.magiculeCostImprison}",
+  "text": [
+   "Lega la fede di tutti in un ordine silenzioso e infrangibile, intessuto di voti invisibili.",
+   "Modalità: Imprison; Imaginary Space; Anomaly Cleanse; Law Takeover; Multilayer Barrier; Dimension Ray; Dimension Storm.",
+   "Imprison: costo base {cfg:fox_uriel.Uriel.magiculeCostImprison} MP.",
+   "Multilayer Barrier: costo base {cfg:fox_uriel.Uriel.barrierMagiculeCost} MP.",
+   "Dimension Ray: costo base {cfg:fox_uriel.Uriel.rayMagiculeCost} MP.",
+   "Dimension Storm: {cfg:fox_uriel.Uriel.stormMagiculeCost} MP di costo base.",
+   "L'energia si carica subendo danni, tenendo premuta l'abilità ogni 1 s, imprigionando, con la barriera e con la tempesta. Gli importi di MP/AP qui sotto sono costi base; sconti e modalità scelta possono cambiare quanto paghi.",
+   "Moltiplicatore applicato a tutte le ricariche di Uriel con padronanza (padronanza >= 100): {cfg:fox_uriel.Uriel.masteredCooldownMultiplier}.",
+   "Moltiplicatore applicato a danni / durata / punti barriera / portata con padronanza: {cfg:fox_uriel.Uriel.masteredPowerMultiplier}.",
+   "Costo in Magicule di Imprison: {cfg:fox_uriel.Uriel.magiculeCostImprison}.",
+   "Raggio di Imprison in blocchi: {cfg:fox_uriel.Uriel.imprisonRange}.",
+   "Durata di Imprison in tick (20 = 1 s): {cfg:fox_uriel.Uriel.imprisonDuration|sec}.",
+   "Ricarica di Imprison: {cfg:fox_uriel.Uriel.imprisonCooldown} s (unità di ricarica dell'abilità).",
+   "Ricarica in caso di prigionia fallita: {cfg:fox_uriel.Uriel.imprisonFailCooldown} s (unità di ricarica dell'abilità).",
+   "Costo in Magicule per punto di danno assorbito dalla guardia passiva di Uriel: {cfg:fox_uriel.Uriel.guardMagiculeCost}.",
+   "La guardia fallisce se gli EP massimi dell'attaccante superano gli EP massimi del proprietario × questo valore: {cfg:fox_uriel.Uriel.guardEPGate}.",
+   "Portata per bersagliare un'entità con Anomaly Cleanse (shift+pressione): {cfg:fox_uriel.Uriel.cleanseRange}.",
+   "Ricarica di Cleanse: {cfg:fox_uriel.Uriel.cleanseCooldown} s (unità di ricarica dell'abilità).",
+   "Raggio per mirare un proiettile nemico con Law Takeover: {cfg:fox_uriel.Uriel.takeoverRange}.",
+   "Ricarica di Takeover: {cfg:fox_uriel.Uriel.takeoverCooldown} s (unità di ricarica dell'abilità).",
+   "Ricarica applicata alla magia sottratta al suo proprietario originale (tick): {cfg:fox_uriel.Uriel.takeoverBrokenMagicCooldown|sec}.",
+   "La presa di controllo fallisce se gli EP massimi del bersaglio superano gli EP massimi di chi la lancia × questo valore: {cfg:fox_uriel.Uriel.takeoverEPGate}.",
+   "Punti barriera su di te = HP massimi di chi lancia × questo valore: {cfg:fox_uriel.Uriel.barrierSelfMultiplier}.",
+   "Punti barriera dell'alleato = HP massimi dell'alleato × questo valore: {cfg:fox_uriel.Uriel.barrierAllyMultiplier}.",
+   "Ricarica della barriera: {cfg:fox_uriel.Uriel.barrierCooldown} s (unità di ricarica dell'abilità).",
+   "Costo in Magicule per applicare una barriera: {cfg:fox_uriel.Uriel.barrierMagiculeCost}.",
+   "Danni del raggio dimensionale per tick: {cfg:fox_uriel.Uriel.rayDamage}.",
+   "Portata (in blocchi) del raggio dimensionale: {cfg:fox_uriel.Uriel.rayRange}.",
+   "Durata massima di pressione in tick: {cfg:fox_uriel.Uriel.rayDuration|sec}.",
+   "Ricarica del raggio: {cfg:fox_uriel.Uriel.rayCooldown} s (unità di ricarica dell'abilità).",
+   "Costo in Magicule per tick del raggio: {cfg:fox_uriel.Uriel.rayMagiculeCost}.",
+   "Numero di raggi in una Dimension Storm: {cfg:fox_uriel.Uriel.stormRayCount}.",
+   "Danni per raggio nella tempesta: {cfg:fox_uriel.Uriel.stormDamage}.",
+   "Raggio (blocchi) della mira della tempesta: {cfg:fox_uriel.Uriel.stormRange}.",
+   "Ricarica della tempesta: {cfg:fox_uriel.Uriel.stormCooldown} s (unità di ricarica dell'abilità).",
+   "Costo in Magicule per ogni tempesta lanciata: {cfg:fox_uriel.Uriel.stormMagiculeCost}.",
+   "Bonus di capacità d'acqua all'apprendimento: {cfg:fox_uriel.Uriel.waterCapacity}.",
+   "Bonus capacità di lava all'apprendimento: {cfg:fox_uriel.Uriel.lavaCapacity}.",
+   "Dimensione del magazzino spaziale (slot): {cfg:fox_uriel.Uriel.spatialStorageSize}.",
+   "Dimensione massima dei cumuli nel magazzino spaziale: {cfg:fox_uriel.Uriel.spatialStorageMaxStackSize}.",
+   "Padronanza: confronta i valori indicati come «con padronanza» con quelli normali: moltiplicatore di ricarica e moltiplicatore di potenza con padronanza.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Imprison: costo base {cfg:fox_uriel.Uriel.magiculeCostImprison} MP.",
+   "Multilayer Barrier: costo base {cfg:fox_uriel.Uriel.barrierMagiculeCost} MP.",
+   "Dimension Ray: costo base {cfg:fox_uriel.Uriel.rayMagiculeCost} MP.",
+   "Dimension Storm: {cfg:fox_uriel.Uriel.stormMagiculeCost} MP di costo base.",
+   "L'energia si carica subendo danni, tenendo premuta l'abilità ogni 1 s, imprigionando, con la barriera e con la tempesta. Gli importi di MP/AP qui sotto sono costi base; sconti e modalità scelta possono cambiare quanto paghi.",
+   "Moltiplicatore applicato a tutte le ricariche di Uriel con padronanza (padronanza >= 100): {cfg:fox_uriel.Uriel.masteredCooldownMultiplier}.",
+   "Moltiplicatore applicato a danni / durata / punti barriera / portata con padronanza: {cfg:fox_uriel.Uriel.masteredPowerMultiplier}.",
+   "Costo in Magicule di Imprison: {cfg:fox_uriel.Uriel.magiculeCostImprison}.",
+   "Raggio di Imprison in blocchi: {cfg:fox_uriel.Uriel.imprisonRange}.",
+   "Durata di Imprison in tick (20 = 1 s): {cfg:fox_uriel.Uriel.imprisonDuration|sec}."
+  ]
+ },
+ "foxablazeultimate:veldora": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Soffia fulmini, colpisci con le tempeste e crea un dominio di tempesta che infligge danni. Con una spada puoi canalizzare un fendente prolungato di fulmine nero.",
+  "text": [
+   "Soffia fulmini, colpisci con le tempeste e crea un dominio di tempesta che infligge danni. Con una spada puoi canalizzare un fendente prolungato di fulmine nero.",
+   "Storm Breath: tieni premuto per rilasciare di continuo Storm Breath, che infligge danni da soffio fulminante ai nemici davanti a te e li respinge.",
+   "Storm Lightning: evoca un fulmine nero sul nemico bersagliato.",
+   "Storm Domain: scatena un dominio di tempesta intorno a te.",
+   "Black Lightning: con una spada in mano, tieni premuto per sollevarla e calarla, poi mantieni davanti a te una nebbia di fulmini neri. Danni base principali: {cfg:fox_veldora.Veldora.slashDamage} per colpo.",
+   "Black Lightning: puoi muoverti e girarti durante carica e incanalamento; la nebbia segue la tua mira attuale.",
+   "Black Lightning padroneggiata: i danni principali aumentano di {calc:compact.delta:fox_veldora.Veldora.slashDamage~fox_veldora.Veldora.slashDamageMastered}, arrivando a {cfg:fox_veldora.Veldora.slashDamageMastered} prima dello scaling."
+  ],
+  "block": [
+   "Soffia fulmini, colpisci con le tempeste e crea un dominio di tempesta che infligge danni. Con una spada puoi canalizzare un fendente prolungato di fulmine nero.",
+   "Storm Breath: tieni premuto per rilasciare di continuo Storm Breath, che infligge danni da soffio fulminante ai nemici davanti a te e li respinge.",
+   "Storm Lightning: evoca un fulmine nero sul nemico bersagliato.",
+   "Storm Domain: scatena un dominio di tempesta intorno a te.",
+   "Black Lightning: con una spada in mano, tieni premuto per sollevarla e calarla, poi mantieni davanti a te una nebbia di fulmini neri. Danni base principali: {cfg:fox_veldora.Veldora.slashDamage} per colpo.",
+   "Black Lightning: puoi muoverti e girarti durante carica e incanalamento; la nebbia segue la tua mira attuale.",
+   "Black Lightning padroneggiata: i danni principali aumentano di {calc:compact.delta:fox_veldora.Veldora.slashDamage~fox_veldora.Veldora.slashDamageMastered}, arrivando a {cfg:fox_veldora.Veldora.slashDamageMastered} prima dello scaling."
+  ],
+  "custom_cost": true
+ },
+ "foxablazeultimate:beelzebuth": {
+  "wiki": "replace",
+  "scales": "none",
+  "custom_cost": false,
+  "text": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Predation: questa modalità dismessa è disattivata in questo pack.",
+   "Imaginary Space: questa modalità ritirata è disattivata in questo pack.",
+   "Isolation: questa modalità ritirata è disattivata in questo pack.",
+   "Corrosion: questa modalità ritirata è disattivata nel pack.",
+   "Receive: questa modalità ritirata è disattivata in questo pack.",
+   "Soul Steal: questa modalità ritirata è disattivata nel pack.",
+   "Soul Consume: questa modalità ritirata è disattivata nel pack.",
+   "Con padronanza: dimezza i costi MP base di Isolation, Corrosion, Soul Steal e Soul Consume. Applica il moltiplicatore di padronanza extra configurato a raggio e danni di predazione/nebbia e a raggio e danni della corrosione; le ricariche ereditate vengono divise per quel moltiplicatore. Anche il raggio massimo selezionabile di Predation usa il raggio padroneggiato di Gluttony."
+  ],
+  "block": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Predation: questa modalità dismessa è disattivata in questo pack.",
+   "Imaginary Space: questa modalità ritirata è disattivata in questo pack.",
+   "Isolation: questa modalità ritirata è disattivata in questo pack.",
+   "Corrosion: questa modalità ritirata è disattivata nel pack.",
+   "Receive: questa modalità ritirata è disattivata in questo pack.",
+   "Soul Steal: questa modalità ritirata è disattivata nel pack.",
+   "Soul Consume: questa modalità ritirata è disattivata nel pack.",
+   "Con padronanza: dimezza i costi MP base di Isolation, Corrosion, Soul Steal e Soul Consume. Applica il moltiplicatore di padronanza extra configurato a raggio e danni di predazione/nebbia e a raggio e danni della corrosione; le ricariche ereditate vengono divise per quel moltiplicatore. Anche il raggio massimo selezionabile di Predation usa il raggio padroneggiato di Gluttony."
+  ],
+  "summary": "Ritirata in questo pack: ottenimento e uso normali disattivati."
+ },
+ "foxablazeultimate:velgrynd": {
+  "wiki": "replace",
+  "scales": "none",
+  "custom_cost": false,
+  "text": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Scorching Dragon Liberation: questa modalità ritirata è disattivata in questo pack.",
+   "Scorching Excitation: questa modalità ritirata è disattivata in questo pack.",
+   "Dimension Jump: questa modalità ritirata è disattivata in questo pack.",
+   "Scorching Dragon Hegemony: Accelerated Excitation: questa modalità ritirata è disattivata in questo pack.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Scorching Dragon Liberation: questa modalità ritirata è disattivata in questo pack.",
+   "Scorching Excitation: questa modalità ritirata è disattivata in questo pack.",
+   "Dimension Jump: questa modalità ritirata è disattivata in questo pack.",
+   "Scorching Dragon Hegemony: Accelerated Excitation: questa modalità ritirata è disattivata in questo pack.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "summary": "Ritirata in questo pack: ottenimento e uso normali disattivati."
+ },
+ "foxablazeultimate:azathoth": {
+  "wiki": "replace",
+  "scales": "none",
+  "custom_cost": false,
+  "text": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Soul Gluttony: questa modalità ritirata è disattivata in questo pack.",
+   "Void Collapse: questa modalità ritirata è disattivata in questo pack.",
+   "Imaginary Space: questa modalità ritirata è disattivata in questo pack.",
+   "Spacetime Domination: questa modalità ritirata è disattivata in questo pack.",
+   "Dragon Liberation: questa modalità ritirata è disattivata in questo pack.",
+   "Dragon Nucleation: questa modalità ritirata è disattivata in questo pack.",
+   "Con padronanza: espande Spatial Storage dal numero di pagine normale configurato a quello con padronanza, con 27 slot per pagina. Se la capacità configurata viene ridotta, gli slot già occupati restano salvati."
+  ],
+  "block": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati.",
+   "Soul Gluttony: questa modalità ritirata è disattivata in questo pack.",
+   "Void Collapse: questa modalità ritirata è disattivata in questo pack.",
+   "Imaginary Space: questa modalità ritirata è disattivata in questo pack.",
+   "Spacetime Domination: questa modalità ritirata è disattivata in questo pack.",
+   "Dragon Liberation: questa modalità ritirata è disattivata in questo pack.",
+   "Dragon Nucleation: questa modalità ritirata è disattivata in questo pack.",
+   "Con padronanza: espande Spatial Storage dal numero di pagine normale configurato a quello con padronanza, con 27 slot per pagina. Se la capacità configurata viene ridotta, gli slot già occupati restano salvati."
+  ],
+  "summary": "Ritirata in questo pack: ottenimento e uso normali disattivati."
+ }
+}

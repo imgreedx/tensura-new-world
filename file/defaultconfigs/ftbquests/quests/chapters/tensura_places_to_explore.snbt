@@ -1,0 +1,1018 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_places_to_explore"
+	group: "33322506917678CD"
+	icon: {
+		id: "tensura:short_sword_schematic"
+	}
+	id: "57E132962F734BBE"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5F2DB30933D80144"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 5.13d
+			y: 9.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "62F00AD9B63FC171"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 5.13d
+			y: 10.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4A2A5EDB377A5FEA"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 5.13d
+			y: 12.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5398C18D3715C086"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 5.13d
+			y: 13.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "479AAA6AEE00CB8C"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 13.88d
+			y: 6.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "6CB6438B176CF818"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 13.88d
+			y: 4.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "0DE547817CECE90A"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: 15.0d
+			y: 2.5d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7001010000000C"]
+			id: "09578ED9FA5B7FF9"
+			rewards: [
+				{
+					id: "18B66BCEFC67D2FA"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "08071BB5E7FEAEAA"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				dimension: "tensura:boss_area"
+				id: "20DE67D31D7F323E"
+				type: "dimension"
+			}]
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:hipokute_flower"
+			}
+			id: "3E598F502196B3E2"
+			rewards: [{
+				id: "07F04C4B9D8C65CF"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:barren_land"
+				icon: {
+					id: "tensura:hipokute_flower"
+				}
+				id: "3BD399768D2AE535"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:hipokute_flower"
+			}
+			id: "0150B740DD6EE28D"
+			rewards: [{
+				id: "62F1F006B67A2453"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:miasmic_plains"
+				icon: {
+					id: "tensura:hipokute_flower"
+				}
+				id: "7E5A5C09ADF890B7"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3E598F502196B3E2"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "4C0ED71BA859FB75"
+			rewards: [{
+				id: "0F9707C825523B46"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "1C65741E2A4DC2A5"
+				structure: "tensura:charybdis_cave/desert"
+				type: "structure"
+			}]
+			x: 0.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:grimoire_a"
+			}
+			id: "43BE8C62B0692465"
+			rewards: [{
+				id: "2E77BC741E296CB3"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:grimoire_a"
+				}
+				id: "678B3CD99BA08A14"
+				structure: "tensura:ruin/wizard_tower/burnt"
+				type: "structure"
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:grimoire_a"
+			}
+			id: "649273763CCE11EA"
+			rewards: [{
+				id: "1539F89735D6E0B9"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:grimoire_a"
+				}
+				id: "5E97DEDE622439B9"
+				structure: "tensura:ruin/wizard_tower/frozen"
+				type: "structure"
+			}]
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0150B740DD6EE28D"]
+			icon: {
+				id: "tensura:grimoire_a"
+			}
+			id: "027E3E0DB599F777"
+			rewards: [{
+				id: "43EB150D4E461289"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:grimoire_a"
+				}
+				id: "441BFE40CEE8FA95"
+				structure: "tensura:ruin/wizard_tower/rotted"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "1875447EA2D37C2A"
+			rewards: [{
+				id: "72E90081DCAFB614"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "31138C1A6C17451A"
+				structure: "tensura:villages/dwarf_village"
+				type: "structure"
+			}]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:short_sword_schematic"
+			}
+			id: "6BF55013CF9B76C9"
+			rewards: [{
+				id: "47606D486319B8F7"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:short_sword_schematic"
+				}
+				id: "538B5B65FC3D95D2"
+				structure: "tensura:villages/goblin_village/acacia"
+				type: "structure"
+			}]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:short_sword_schematic"
+			}
+			id: "7F2D0686C1CD3638"
+			rewards: [{
+				id: "263E6E9F9B5D45E2"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:short_sword_schematic"
+				}
+				id: "21B2883E1C0E71E0"
+				structure: "tensura:villages/goblin_village/birch"
+				type: "structure"
+			}]
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:short_sword_schematic"
+			}
+			id: "5C556D5CBCA3C42F"
+			rewards: [{
+				id: "04B9FAC2216F46C3"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:short_sword_schematic"
+				}
+				id: "5DE81AB9D69E369D"
+				structure: "tensura:villages/goblin_village/jungle"
+				type: "structure"
+			}]
+			x: 9.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:short_sword_schematic"
+			}
+			id: "0138E232157F549E"
+			rewards: [{
+				id: "6A0E2C51396EFAF6"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:short_sword_schematic"
+				}
+				id: "31F3B40B8581161A"
+				structure: "tensura:villages/goblin_village/oak"
+				type: "structure"
+			}]
+			x: 16.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:palm_planks"
+			}
+			id: "5AE7E6E485AA98A2"
+			rewards: [{
+				id: "5CA27BCCED522ACC"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:palm_planks"
+				}
+				id: "73908C7F9B0B249F"
+				structure: "tensura:villages/goblin_village/palm"
+				type: "structure"
+			}]
+			x: 16.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:short_sword_schematic"
+			}
+			id: "74C4FC9A776ACCAB"
+			rewards: [{
+				id: "62D8F7F60A495277"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:short_sword_schematic"
+				}
+				id: "6C5DD32339FF18C4"
+				structure: "tensura:villages/goblin_village/spruce"
+				type: "structure"
+			}]
+			x: 16.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0E23258DA2FBBDE2"
+			rewards: [{
+				id: "4419BCCE5EB4A58D"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "3B1E5BC9DD660C53"
+				structure: "tensura:villages/lizardmen_village/tower_short"
+				type: "structure"
+			}]
+			x: 18.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0150B740DD6EE28D"]
+			icon: {
+				id: "tensura:barghest_spawn_egg"
+			}
+			id: "61CE103269753B66"
+			rewards: [{
+				id: "5492936CC4E83E3A"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:barghest_spawn_egg"
+				}
+				id: "4A0D4DFD6A3D1D77"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:barghest"
+				type: "observation"
+			}]
+			x: 2.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0150B740DD6EE28D"]
+			icon: {
+				id: "tensura:evil_centipede_spawn_egg"
+			}
+			id: "614C46691892D795"
+			rewards: [{
+				id: "05069FFB49CDCBCE"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:evil_centipede"
+				icon: {
+					id: "tensura:evil_centipede_spawn_egg"
+				}
+				id: "6A901AD3F0DF562C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0150B740DD6EE28D"]
+			icon: {
+				id: "tensura:hound_dog_spawn_egg"
+			}
+			id: "715B24CE62B31F4C"
+			rewards: [{
+				id: "4B816FE8D7B41DA2"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:hound_dog"
+				icon: {
+					id: "tensura:hound_dog_spawn_egg"
+				}
+				id: "3D040FC80A73781A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5C556D5CBCA3C42F"]
+			id: "4B69CD5E2F5ED570"
+			rewards: [{
+				id: "4247668284A1FA46"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "31D6555AB9C68335"
+				item: { count: 1, id: "tensura:short_sword_schematic" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["61CE103269753B66"]
+			id: "4AA3828E23292207"
+			rewards: [{
+				id: "7E8C66AFD7CA0F5A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "595601B47E89661E"
+				item: { count: 1, id: "tensura:monster_leather_c" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			id: "7CC53DD4D3A53BD6"
+			rewards: [{
+				id: "591D0C530693ED5F"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "778EBA895099B7D5"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "302189035859B4B7"
+			rewards: [{
+				id: "6D6A022DA09D5464"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5D556B311C945134"
+				item: { count: 1, id: "tensura:monster_leather_gear_schematic" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "77F2C93DD0C8AD25"
+			rewards: [{
+				id: "7D220A0F7E90F377"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "08DA088BD9F680A7"
+				item: { count: 1, id: "tensura:low_magisteel_gear_schematic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "4602FA0E0F93D0F1"
+			rewards: [{
+				id: "36B9310C1752A065"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "2D96916476E3C19F"
+				item: { count: 1, id: "tensura:high_magisteel_gear_schematic" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "7293C0946752703B"
+			rewards: [{
+				id: "4C4F2E9C837AF857"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "744E804E25F39814"
+				item: { count: 1, id: "tensura:pure_magisteel_gear_schematic" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "2C5DAF3CDFA21975"
+			rewards: [{
+				id: "4652950F009AE2AC"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "2CF0AD4ABACEC615"
+				item: { count: 1, id: "tensura:gold_gear_schematic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			id: "2A1E8F020C033799"
+			rewards: [
+				{
+					id: "2460ED39BB39CBBA"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 4
+					id: "396EE4B7A9501B3B"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6099975822BFC9EA"
+				item: { count: 1, id: "tensura:mithril_gear_schematic" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "56831ED55EE93992"
+			rewards: [{
+				id: "3B55F86271B7D5E8"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "35B4D6CD066A4205"
+				item: { count: 1, id: "tensura:orichalcum_gear_schematic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			id: "26520ACDBD4DDEF9"
+			rewards: [{
+				id: "38576903A3015461"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "72F5115D13A9119D"
+				item: { count: 1, id: "tensura:adamantite_gear_schematic" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "03057DACA18EBC79"
+			rewards: [{
+				id: "6520C4176188787A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "1C108D58E663918B"
+				item: { count: 1, id: "tensura:diamond_gear_schematic" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			id: "422094B16FE4D32F"
+			rewards: [{
+				id: "55AC640141254EB2"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "4F2F3D5F5F30DF88"
+				item: { count: 1, id: "tensura:hihiirokane_gear_schematic" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "2155F4CC1B4090C0"
+			rewards: [{
+				id: "3CED6496A838B043"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "6511DA519E03D0FD"
+				item: { count: 1, id: "tensura:iron_gear_schematic" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "5DDC4642D5362D84"
+			rewards: [
+				{
+					id: "3E0E73AA882292A8"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 4
+					id: "3DF469B53EEDA502"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4363DDD0A5EE1262"
+				item: { count: 1, id: "tensura:basic_bows_schematic" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			id: "4141F56EEAA19A17"
+			rewards: [{
+				id: "6E524109260CF081"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5DA5094889604997"
+				item: { count: 1, id: "tensura:charybdis_scalemail_gear_schematic" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "50DE47F265CC713F"
+			rewards: [
+				{
+					id: "5A45D89B3189B8A1"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "05A3C6C83F861A69"
+					item: {
+						count: 1
+						id: "minecraft:tripwire_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D2D6EDB139124B3"
+				item: { count: 1, id: "tensura:ant_carapace_gear_schematic" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "2CD041007721FE4B"
+			rewards: [{
+				id: "5B4F71A632E26E40"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "0E7DC74185C10373"
+				item: { count: 1, id: "tensura:armorsaurus_scalemail_gear_schematic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			hide_dependency_lines: true
+			id: "3B3EFD7C63B59694"
+			rewards: [{
+				id: "0E1F2A44EDBD5ED7"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "3F3C810D52409AB1"
+				item: { count: 1, id: "tensura:magic_bottle_of_water" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1225CA29BB7975FF"]
+			id: "50091D928C9EEF36"
+			rewards: [
+				{
+					id: "439C203DF425A29D"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "0FA6B217416AF063"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A67C82B5F12A312"
+				item: { count: 1, id: "tensura:web_gun_schematic" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:monster_leather_gear_schematic"
+			}
+			id: "1225CA29BB7975FF"
+			rewards: [{
+				id: "1912218728E1747C"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4C46EF8ED68B479A"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			id: "5E6D158913F62D25"
+			rewards: [
+				{
+					id: "61CA65AECA0A1049"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "166F17F05835C820"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1155154AA9F28B30"
+				item: { count: 1, id: "tensura:smithing_bench" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"13E0E0A530D9DBA2"
+				"5E6D158913F62D25"
+			]
+			id: "0027D53F5FF1F74F"
+			rewards: [{
+				id: "7490DA5CF902BD22"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "47C362C96788DFF3"
+				item: { count: 1, id: "tensura:medium_quality_magic_crystal" }
+				type: "item"
+			}]
+			x: 13.75d
+			y: 10.75d
+		}
+		{
+			dependencies: ["5E6D158913F62D25"]
+			id: "5B2543FA66854DEC"
+			rewards: [
+				{
+					id: "6AFDB166F183AE41"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "1BD7517388822D16"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "365DFD19AB5A1F8A"
+				item: { count: 1, id: "tensura:low_quality_magic_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.75d
+		}
+		{
+			dependencies: ["5E6D158913F62D25"]
+			icon: {
+				id: "tensura:smithing_bench"
+			}
+			id: "784AA366CBA192A9"
+			rewards: [{
+				id: "5205E373C09CA3B4"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "6000BE8CEF908AF7"
+				type: "checkmark"
+			}]
+			x: 10.25d
+			y: 10.75d
+		}
+	]
+}

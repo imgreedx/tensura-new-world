@@ -1,0 +1,28 @@
+{
+  "base_weight": 2,
+  "size": {
+    "mean": 30.0,
+    "std_dev": 8.0
+  },
+  "zones": [
+    "river",
+    "ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "dawn",
+      "multiplier": 1.4
+    },
+    {
+      "time": "dusk",
+      "multiplier": 1.4
+    }
+  ],
+  "temperament": "fishtastic:wily"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ominous Staff",
+  "icon": "goety:ominous_staff",
+  "category": "goety:crafts/staff",
+  "advancement": "goety:goety/kill_a_minister",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dopo aver ucciso quegli $(l:world/bestiary/minister)Illager$() di alto rango, sei riuscito a procurarti la loro potente sfera e a usarla per replicare il loro bastone."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Ominous Staff potenzia alcuni incantesimi magici, per la precisione Vexing, Biting, Feasting, Shredding e Teeth. Lanciando Rotting e Osseous evocherai invece Illager non morti."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_staff": 1
+  }
+}

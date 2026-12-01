@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 9000.0
+#Cooldown of each mode in seconds.
+cooldown = 10
+#Seconds each enchantment lasts.
+durationSeconds = 30
+#Movement speed bonus of Vernier. 0.3 is +30%.
+vernierSpeed = 0.3
+#Damage dealt bonus of Arms. 0.3 is +30%.
+armsDamage = 0.3
+#Damage taken reduction of Armor. 0.3 is -30%.
+armorReduction = 0.3
+#The highest damage taken reduction Armor can reach after every bonus. 0.9 is -90%.
+armorCap = 0.75

@@ -1,0 +1,57 @@
+{
+ "tennogamenolife:barrier": {
+  "activation": "Press",
+  "summary": "Blocca sul posto la creatura mirata per 10 s.",
+  "text": "Umweg: una deviazione che nessuna creatura può aggirare. Il bersaglio non può muoversi per un po'.",
+  "facts": [
+   [
+    "Use",
+    "Premi mirando a una creatura entro 15 blocchi"
+   ],
+   [
+    "Cost",
+    "[mp]100 Magicule[/] a pressione, anche se manchi"
+   ],
+   [
+    "Effect",
+    "Lentezza 256 e Affaticamento 256 per 10 s"
+   ],
+   [
+    "Cooldown",
+    "[good]none[/]"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify barrier_hit/_out_of_range: il bersaglio a 8 blocchi ha ricevuto Lentezza 255 + Affaticamento 255 per 200 tick, -100 MP, la seconda pressione immediata ha funzionato (nessuna ricarica); bersaglio a 17 blocchi: niente, ma comunque -100 MP. BarrierSkill.java (costo e portata sono costanti nel codice)"
+ },
+ "tennogamenolife:eternal_fourth_protection": {
+  "activation": "Press",
+  "summary": "Sfera di barriera, raggio di 5 blocchi, per 120 s; costa il 25% delle Magicule massime.",
+  "text": "La formula guardiana degli Elfi, incisa nella memoria dei Flügel come trofeo di guerra.",
+  "facts": [
+   [
+    "Use",
+    "Premi: intorno a te, o intorno alla creatura che miri entro 16 blocchi"
+   ],
+   [
+    "Barrier",
+    "Una sfera che nulla può attraversare in nessuna direzione: 5 blocchi intorno a te, o la taglia del bersaglio + 3 blocchi"
+   ],
+   [
+    "Lasts",
+    "120 s"
+   ],
+   [
+    "Cost",
+    "[mp]25% delle tue Magicule massime[/] a ogni uso"
+   ],
+   [
+    "Cooldown",
+    "30 s; accovacciati e premi per abbassare la barriera in qualsiasi momento"
+   ]
+  ],
+  "mastered": "Con padronanza: raggio di 8 blocchi intorno a te.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify fourth_protection_*: -10.000 MP su 40.000 massimi, ricarica 30, barriera radiusSquared 25 (64 con padronanza; husk mirato 16.5), expiresAt = pressione + 2400 tick, accovacciati+premi ha svuotato FourthProtectionManager.ACTIVE_BARRIERS e rimosso il cerchio. EternalFourthProtectionSkill.java, FourthProtectionManager.java (costanti nel codice)"
+ }
+}

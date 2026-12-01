@@ -1,0 +1,23 @@
+{
+  "name": "Santuari del vento",
+  "icon": "goety:slate_patterned_marble",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito parlare di nomadi giunti dal santuario più alto, che sulle vette più elevate hanno eretto santuari dedicati ai venti stessi. Chissà quali tesori vi sono custoditi?"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/wind_shrine.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/wind_shrine"
+    }
+  ]
+}

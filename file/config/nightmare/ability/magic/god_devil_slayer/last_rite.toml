@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the cross can fall on in blocks.
+range = 32.0
+#The radius of the impact in blocks.
+radius = 9.0
+#Ticks the cross takes to fall.
+delayTicks = 18
+#Total damage to every enemy inside the impact.
+damage = 800.0
+#Ticks every enemy caught cannot heal (needs freezeBlocksHealing in the slayer config).
+sealTicks = 100
+#Seconds of Holy Damage on every enemy caught.
+holySeconds = 8.0

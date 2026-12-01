@@ -1,0 +1,20 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 12
+#How long the rush lasts in ticks.
+durationTicks = 100
+#Movement speed bonus while rushing, multiplied onto total speed. 2.5 means +250%.
+speedBonus = 2.5
+#Extra step height while rushing, so the caster runs up blocks without slowing.
+stepHeight = 0.6
+#Space damage dealt to each enemy the caster passes through. Each enemy is hit at most once per rush.
+damage = 54.38
+#Extra reach around the caster's body that still counts as passing through, in blocks.
+hitRadius = 0.6
+#Knockback given to enemies the caster passes through. Entities tagged no_forced_move are never moved.
+knockback = 0.6
+#Ticks of fall damage immunity kept after the rush ends.
+fallImmunityTicks = 40

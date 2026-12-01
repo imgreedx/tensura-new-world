@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " O ",
+    "ODO",
+    " O "
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "D": {
+      "item": "tensura:low_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:meteor_stone"
+  }
+}

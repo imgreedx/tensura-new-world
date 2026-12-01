@@ -1,0 +1,130 @@
+#The Cost for the Ultimate Skill: Pelios, Lord of the Spectrum.
+mpAcquirement = 600000.0
+#Whether Pelios, Lord of the Spectrum can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Chromas into Pelios, Lord of the Spectrum.
+minEp = 400000.0
+#Uses of each of the seven colours (with Chromas) to evolve.
+colourUses = 100
+#Kills during Polychromatism to evolve.
+polychromatismKills = 25
+#Ticks the Void Rift radial must be held before it opens.
+radialHoldTicks = 5
+#Power multiplier of every Chromatic Hands attack used through Pelios.
+handsPowerMultiplier = 1.5
+#Shattered Across Time and Space: chance for an attack to phase through you before mastery.
+phaseBaseChance = 0.08
+#Shattered Across Time and Space: extra phase chance gained at full mastery.
+phaseMasteryChance = 0.17
+#Shattered Across Time and Space: highest phase chance.
+phaseMaxChance = 0.3
+#Shattered Across Time and Space: chance every second for each hostile mob hunting you to lose track of you.
+untrackChance = 0.2
+#Shattered Across Time and Space: ticks between presence refreshes sent to nearby players.
+presenceRefreshTicks = 20
+#Void Blaster: reach in blocks used to pick a target.
+voidBlasterRange = 40.0
+#Void Blaster: blasters opened around the target.
+voidBlasterCount = 3
+#Void Ring: blasters in the full ring.
+voidRingCount = 8
+#Void Blaster: Gravity damage of each beam.
+voidBlasterDamage = 60.0
+#Void Blaster: size of each skull.
+voidBlasterScale = 1.2
+#Void Blaster: distance in blocks of the rifts from the target.
+voidBlasterRadius = 6.0
+#Void Blaster: height in blocks of the rifts above the target.
+voidBlasterHeight = 3.0
+#Void Blaster: ticks between a rift opening and its blaster firing.
+voidBlasterChargeTicks = 16
+#Void Blaster: ticks the beams stay visible.
+voidBlasterBeamTicks = 14
+#Void Blaster: ticks between each blaster firing in turn.
+voidBlasterStagger = 2
+#Void Blaster: cooldown in seconds.
+voidBlasterCooldownSeconds = 6
+#Void Ring: cooldown in seconds.
+voidRingCooldownSeconds = 10
+#Red Annihilation: extra damage multiplier on Red.
+redAnnihilationMultiplier = 2.0
+#Orange Chain Detonation: share of a dot's damage dealt by each chained dot.
+orangeChainShare = 0.5
+#Orange Chain Detonation: dots spawned on every enemy caught in a blast.
+orangeChainDots = 3
+#Orange Chain Detonation: ticks before the chained dots explode.
+orangeChainFuseTicks = 12
+#Yellow Fusillade: bullet count multiplier.
+yellowFusilladeMultiplier = 2
+#Yellow Fusillade: most enemies the bullets spread across.
+yellowFusilladeTargets = 5
+#Green Sanctuary: radius in blocks around the shielded body in which allies are also shielded.
+greenSanctuaryRadius = 6.0
+#Green Sanctuary: health restored to the shielded body every second.
+greenSanctuaryHeal = 2.0
+#Cyan Puppet: closest distance in blocks the bound target is held in front of you.
+cyanPuppetMinDistance = 3.0
+#Cyan Puppet: farthest distance in blocks the bound target is held in front of you.
+cyanPuppetMaxDistance = 10.0
+#Cyan Puppet: pull strength toward the point you look at.
+cyanPuppetPull = 0.5
+#Blue Ricochet: bounces of each disc after it hits.
+blueRicochetBounces = 3
+#Blue Ricochet: reach in blocks of each bounce.
+blueRicochetRange = 8.0
+#Blue Ricochet: share of the damage kept on each bounce.
+blueRicochetShare = 0.75
+#Purple Abyss: damage multiplier of copied attacks and spikes.
+purpleAbyssMultiplier = 1.5
+#Purple Abyss: seconds the target is rooted.
+purpleAbyssRootSeconds = 3.0
+#Prismatic Ray: width multiplier of the Rainbow beam.
+prismaticWidthMultiplier = 3.0
+#Prismatic Ray: damage multiplier of the Rainbow beam.
+prismaticDamageMultiplier = 2.0
+#Prismatic Ray: radius in blocks around the beam that also takes its hits.
+prismaticRadius = 1.5
+#Void Step: reach in blocks.
+voidStepRange = 24.0
+#Void Step: cooldown in seconds.
+voidStepCooldownSeconds = 4
+#Banish: reach in blocks used to pick a target.
+banishRange = 24.0
+#Banish: seconds the target spends in the Void.
+banishSeconds = 5.0
+#Banish: Darkness damage when the target returns.
+banishDamage = 80.0
+#Banish: spiritual (SHP) damage when the target returns.
+banishSpiritual = 80.0
+#Banish: cooldown in seconds.
+banishCooldownSeconds = 30
+#Rift Ambush: reach in blocks used to pick a target.
+ambushRange = 32.0
+#Rift Ambush: damage of each hand.
+ambushDamage = 25.0
+#Rift Ambush: distance in blocks of the rifts from the target.
+ambushRadius = 2.5
+#Rift Ambush: cooldown in seconds.
+ambushCooldownSeconds = 12
+#Followers: Gaster Followers summoned.
+followerCount = 3
+#Follower Chorus: Gaster Followers summoned.
+followerChorusCount = 5
+#Followers: seconds the followers stay.
+followerSeconds = 60
+#Followers: share of a Chromatic Hands attack's base damage each follower echoes.
+followerShare = 0.3
+#Followers: cooldown in seconds after they leave.
+followerCooldownSeconds = 30
+#Dark, Darker, Yet Darker: duration in seconds.
+darkerSeconds = 30
+#Dark, Darker, Yet Darker: radius in blocks of the domain.
+darkerRadius = 20.0
+#Dark, Darker, Yet Darker: seconds the darkness takes to spread to its full radius.
+darkerGrowSeconds = 3.0
+#Dark, Darker, Yet Darker: power multiplier of Chromatic Hands attacks inside the domain.
+darkerHandsMultiplier = 1.5
+#Dark, Darker, Yet Darker: chance for a cursed enemy's skill to misfire.
+curseMisfireChance = 0.35
+#Dark, Darker, Yet Darker: cooldown in seconds, counted from when it ends.
+darkerCooldownSeconds = 240

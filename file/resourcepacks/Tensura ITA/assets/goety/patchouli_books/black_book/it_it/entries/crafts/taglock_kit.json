@@ -1,0 +1,23 @@
+{
+  "name": "Taglock Kit",
+  "icon": "goety:taglock_kit",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Taglock Kit serve a raccogliere taglock da creature o rivali. I taglock creano un legame tra il bersaglio e la stregoneria."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:taglock_kit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per raccogliere un taglock basta cliccare col tasto sinistro sul bersaglio con il kit. Puoi ottenerne uno anche cliccando col destro su un letto usato da un essere come te. Per qualche motivo, non puoi ottenere così i taglock dei Villager."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Attenzione! Marchiare una creatura è semplice, ma marchiare un essere come te richiede un approccio più furtivo, perché potrebbe accorgersi del tuo tentativo fallito!"
+    }
+  ]
+}

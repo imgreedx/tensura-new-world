@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 1200.0
+#Cooldown in seconds.
+cooldown = 6
+#Eagles in one flock.
+eagles = 6
+#The damage of each eagle.
+damage = 30.38
+#Ticks an eagle flies before it shatters on its own.
+lifetimeTicks = 100
+#The top flight speed of an eagle in blocks per tick.
+speed = 0.9
+#How hard an eagle turns toward its prey each tick, from 0 to 1.
+turnRate = 0.22
+#The range in blocks within which eagles pick and re-pick their prey.
+seekRange = 24.0

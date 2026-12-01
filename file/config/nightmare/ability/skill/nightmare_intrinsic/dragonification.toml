@@ -1,0 +1,26 @@
+#The attack damage buff the user gains when activated.
+damage = 60.0
+#The armor buff the user gains when activated.
+armor = 20.0
+#The maximum size change in block when activated.
+maxSize = 6
+#The minimum size change in block when activated with Mastery.
+minSize = 0
+#The interaction range multiplier to apply with size when activated.
+rangeMultiplier = 1.75
+#The duration in second that Dragonification lasts once activated.
+duration = 120
+#The cooldown in second once the effect runs out or deactivated.
+cooldown = 300
+#Whether the user can fly while transformed.
+flight = true
+#Whether the user regenerates while transformed.
+regeneration = true
+#Ticks between regeneration pulses while transformed.
+regenerationInterval = 20
+#Share of max health restored each regeneration pulse while transformed (0.04 = 4%).
+regenerationPercent = 0.04
+#Flat health restored each regeneration pulse while transformed, on top of the percentage.
+regenerationFlat = 4.0
+#Regeneration multiplier while the user is in water or rain.
+waterRegenerationMultiplier = 2.0

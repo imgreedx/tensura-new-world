@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 75000.0
+#Cooldown in seconds.
+cooldown = 60
+#The range to the looked-at target in blocks.
+range = 24.0
+#Shadow clones that rise around the target.
+clones = 4
+#The distance the clones rise from the target in blocks.
+ringRadius = 2.6
+#Ticks before the first clone strikes.
+firstStrikeTicks = 12
+#Ticks between two clone strikes.
+strikeIntervalTicks = 8
+#The damage of each clone strike.
+cloneDamage = 100.0
+#The damage of each clone strike when mastered.
+masteredCloneDamage = 150.0
+#The damage of the final strike once the clones merge back.
+finalDamage = 320.0
+#The damage of the final strike when mastered.
+masteredFinalDamage = 480.0
+#The push of the final strike. Bosses are never moved.
+finalKnockback = 1.5

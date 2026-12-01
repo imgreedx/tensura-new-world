@@ -1,0 +1,36 @@
+{
+  "name": "Rituale del Sabba",
+  "icon": "minecraft:crying_obsidian",
+  "category": "goety:rituals",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)8 Crying Obsidian $(li)16 Obsidian $(li)4 Soul Fire"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/sabbath_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito voci su un essere potente che si annida nel Nether. Si dice che una cerchia di Cultisti del Nether abbia incontrato quello che chiamavano un 'Apostolo', all'interno di un cerchio di ossidiana: lui apparve davanti a loro e svelò i suoi segreti."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:summon_apostle2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:summon_apostle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Forse, con un po' d'astuzia, un po' di magia e un'esca adatta, potresti evocarne uno per i tuoi scopi. Meglio però non farlo nel Nether, dove è al massimo della sua potenza. (Equipaggiamento consigliato: armatura incantata, armi con Anatema e piccone con Efficienza)"
+    }
+  ]
+}

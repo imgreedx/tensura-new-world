@@ -1,0 +1,19 @@
+{
+  "name": "Prisma Beam Focus",
+  "icon": "goety:prisma_beam_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo replica il potere dei Guardiani del Monumento Oceanico: proietta un raggio verso qualsiasi creatura non alleata che stai fissando, ferendola dopo qualche istante. Purtroppo, proprio come accade con i Guardiani, il raggio si interrompe non appena perdi il contatto visivo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/prisma_beam_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() il danno base dell'incantesimo aumenta di un cuore."
+    }
+  ]
+}

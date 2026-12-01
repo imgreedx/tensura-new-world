@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 16
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 14
+#The reach of the mark in blocks.
+range = 32.0
+#Ticks between the mark and the column of light.
+delayTicks = 20
+#Total damage to the marked enemy; others in the radius take half.
+damage = 300.0
+#The radius around the marked enemy that the column also hits.
+radius = 2.5

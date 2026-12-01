@@ -1,0 +1,1578 @@
+{
+ "tensuramoreskills:abhoth_lord_of_pestilence": {
+  "overview": [
+   "Diffondi una piaga fungina e trasforma le sue mutazioni in attacchi e creature evocate."
+  ],
+  "mastery": [
+   "Non aggiunge un bonus numerico di padronanza separato. L'helper controlla Fungus Infection padroneggiata come un'altra abilità, senza migliorare Abhoth in sé."
+  ],
+  "modes": {
+   "epidemic sequencing sweep": {
+    "text": [
+     "Funziona come Analyze, ma scansiona un'area per copiare effetti e ottenere più punti di potenziamento."
+    ],
+    "mastery": []
+   },
+   "mutation vault": {
+    "text": [
+     "Apre il Mutation Vault, un Workshop potenziato con più slot per gli effetti."
+    ],
+    "mastery": []
+   },
+   "fungal catalyst": {
+    "text": [
+     "Costo base in MP: accovacciato ? {ncfg:tensuramoreskills.GRAND.abhothLordOfPestilence.fungalCatalystAscendedCost} : {ncfg:tensuramoreskills.GRAND.abhothLordOfPestilence.fungalCatalystCost}."
+    ],
+    "mastery": []
+   },
+   "fleshy miscreations": {
+    "text": [
+     "Sacrifica parte della salute e delle Magicule di chi la usa per strappare biomassa e generare doppioni di carne.",
+     "Salute minima di Fleshy Miscreations: {ncfg:tensuramoreskills.GRAND.abhothLordOfPestilence.fleshyMiscreationsMinimumHealth}.",
+     "Rapporto di salute sacrificata di Fleshy Miscreations: {ncfg:tensuramoreskills.GRAND.abhothLordOfPestilence.fleshyMiscreationsHealthSacrificeRatio}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:adaptability": {
+  "overview": [
+   "Attivala per sviluppare resistenza agli attacchi ripetuti e imparare le resistenze più in fretta. Premi per creare una lama adattiva che usa gli adattamenti ottenuti.",
+   "La Extermination Blade evocata può aggiungere {ncfg:tensuramoreskills.GRAND.adaptability.bladeBonusBase} danni più il {ncfg:tensuramoreskills.GRAND.adaptability.bladeBonusAttackDamagePercent|pct} dei tuoi danni d'attacco, e gli EP accumulati nella lama divisi per {ncfg:tensuramoreskills.GRAND.adaptability.bladeBonusEpDivisor} fino a {ncfg:tensuramoreskills.GRAND.adaptability.bladeBonusEpCap}. Chi si è adattato moltiplica il bonus per {ncfg:tensuramoreskills.GRAND.adaptability.bladeAdaptedBonusMultiplier}; il colpo extra finale è limitato a {ncfg:tensuramoreskills.GRAND.adaptability.bladeBonusCap} e consuma gli EP della lama."
+  ],
+  "mastery": [
+   "I cumuli massimi passano da {ncfg:tensuramoreskills.GRAND.adaptability.maxStacksNormal} a {ncfg:tensuramoreskills.GRAND.adaptability.maxStacksMastered}.",
+   "Il moltiplicatore di apprendimento delle resistenze passa da {ncfg:tensuramoreskills.GRAND.adaptability.resistanceLearningMultiplier} a {ncfg:tensuramoreskills.GRAND.adaptability.resistanceLearningMultiplierMastered}.",
+   "Il bonus di padronanza globale passa da {ncfg:tensuramoreskills.GRAND.adaptability.globalMasteryBonus} a {ncfg:tensuramoreskills.GRAND.adaptability.globalMasteryBonusMastered}."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:albis_vina": {
+  "overview": [
+   "Lancia una serie di incantesimi di ghiaccio che attaccano e controllano i nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "ars weiss": {
+    "text": [
+     "Costo base: con padronanza {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCostMastered}, altrimenti {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCost} MP."
+    ],
+    "mastery": []
+   },
+   "riville calantibium": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.albisVina.rivilleCostMastered} : {ncfg:tensuramoreskills.GRAND.albisVina.rivilleCost} MP di costo base.",
+     "Danni di Riville: {ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamage}."
+    ],
+    "mastery": [
+     "I danni di Riville cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamage~ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamage} → {ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamageMastered}."
+    ]
+   },
+   "stellas natea": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.albisVina.stellasCostMastered} : {ncfg:tensuramoreskills.GRAND.albisVina.stellasCost} MP di costo base.",
+     "Danni della lancia Stellas: {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamage}."
+    ],
+    "mastery": [
+     "I danni di Stellas Spear cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamage~ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamage} → {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamageMastered}."
+    ]
+   }
+  }
+ },
+ "tensuramoreskills:anti_symbiote": {
+  "overview": [
+   "Conserva le capacità di combattimento di un corpo simbionte reciso."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:asmoday": {
+  "overview": [
+   "Modella lo spazio in armi, prigioni e costrutti distruttivi."
+  ],
+  "mastery": [
+   "Spatial Absorption estende la ricerca da 13 a 22 blocchi, alza il limite di catture simultanee da 14 a 32 minacce e riduce il costo di ogni cattura da 55 a 22 MP. Migliora anche i limiti di respinta e la frequenza degli impulsi dell'ancora spaziale."
+  ],
+  "modes": {
+   "space embodiment": {
+    "text": [
+     "Passa al tuo stato di incarnazione spaziale."
+    ],
+    "mastery": []
+   },
+   "spatial cube barrage": {
+    "text": [
+     "Comprime lo spazio in proiettili cubici e li scaglia in avanti.",
+     "Ogni cubo parte da {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamage} danni spaziali, o {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamageMastered} con padronanza. Aggiungi {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeNormalStreamDamage} per flusso e {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamage} per cubo in un flusso ({ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamageMastered} con padronanza), più il {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeNormalMobMaxHealthDamage|pct} degli HP massimi di un mob bersaglio, o il {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeNormalPlayerMaxHealthDamage|pct} contro un giocatore.",
+     "Da accovacciato aggiunge {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeShiftDamageBonus} danni, usa {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeShiftedStreamDamage} per flusso e frazioni degli HP del bersaglio di {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeShiftedMobMaxHealthDamage|pct} per i mob / {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeShiftedPlayerMaxHealthDamage|pct} per i giocatori. Il risultato combinato è moltiplicato per {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeMasteredDamageMultiplier} con padronanza, per {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeShiftedDamageMultiplier} da accovacciato e per {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubePlayerDamageMultiplier} contro i giocatori."
+    ],
+    "mastery": [
+     "I danni di Spatial Cube cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamage~ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamage} → {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamageMastered}.",
+     "Spatial Cube Cube Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamage~ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamage} → {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamageMastered}."
+    ]
+   },
+   "cube judgement": {
+    "text": [
+     "Invoca un giudizio spaziale dall'alto: cubi spaziali cadono e colpiscono i nemici in un'area.",
+     "Il singolo cubo che cade parte da {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSingleDamage} danni ({ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSingleDamageMastered} con padronanza), più la sua dimensione per {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSingleSizeDamageMultiplier} e il {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSingleMobMaxHealthDamage|pct} degli HP massimi per i mob, o il {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSinglePlayerMaxHealthDamage|pct} per i giocatori.",
+     "La pioggia da accovacciato usa {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainDamage} danni base ({ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainDamageMastered} con padronanza), moltiplicatore di dimensione {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainSizeDamageMultiplier} e frazioni di HP {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainMobMaxHealthDamage|pct} per i mob / {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainPlayerMaxHealthDamage|pct} per i giocatori. Contro i giocatori, moltiplica il totale per {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementSinglePlayerDamageMultiplier} per il cubo singolo o per {ncfg:tensuramoreskills.GRAND.asmoday.cubeJudgementRainPlayerDamageMultiplier} per la pioggia."
+    ],
+    "mastery": [
+     "I danni di Spatial Cube cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamage~ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamage} → {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeDamageMastered}.",
+     "Spatial Cube Cube Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamage~ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamage} → {ncfg:tensuramoreskills.GRAND.asmoday.spatialCubeCubeDamageMastered}."
+    ]
+   },
+   "prison realm": {
+    "text": [
+     "Crea una prigione spaziale che isola o cattura un bersaglio."
+    ],
+    "mastery": []
+   },
+   "end of all creation": {
+    "text": [
+     "Genera un enorme buco nero che risucchia entità, proiettili, oggetti e blocchi in caduta, danneggia di continuo i bersagli vivi e si chiude con un collasso devastante.",
+     "Ogni 0.25 s il buco nero tenta 45,000 danni più fino a 30,000 verso il centro esterno e fino a 120,000 nel nucleo. Entro il 12% del suo raggio quel totale è moltiplicato per 2.25. Lo schiacciamento finale tenta da 260,000 a 650,000 danni, crescenti verso il centro.",
+     "Se un bersaglio vivo sopravvive al colpo normale senza perdere HP misurabili, una riserva gli toglie direttamente il valore più alto tra 5.000 HP e il 35% del colpo tentato. I controlli di protezione del bersaglio restano validi."
+    ],
+    "mastery": []
+   },
+   "destiny beam": {
+    "text": [
+     "Tieni premuto per caricare un raggio del destino.",
+     "Gli impulsi normali del raggio partono da {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamTickDamage} e quelli finali da {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamFinalDamage}. La carica li moltiplica per {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamDamageMultiplierBase} più fino a {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamDamageMultiplierBonus} man mano che si riempie. Stare verso il centro del raggio aggiunge fino a un altro 95% dei danni degli impulsi normali, o il 125% di quelli finali, più fino all'85% / 135% di {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamCoreDamage} dentro il nucleo.",
+     "Ogni colpo tenta anche danni diretti agli HP spirituali basati su {ncfg:tensuramoreskills.GRAND.asmoday.avatarBeamSpiritualDamage}: 65% al bordo, fino al 200% al centro; i danni agli HP spirituali del colpo finale raddoppiano. Alcuni impulsi finali usano in più 1.75 volte i danni del colpo finale caricato."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:authority_of_greed": {
+  "overview": [
+   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento."
+  ],
+  "mastery": [
+   "Il raggio di Heart passa da {ncfg:tensuramoreskills.GRAND.authorityOfGreed.heartRange} a {ncfg:tensuramoreskills.GRAND.authorityOfGreed.heartRangeMastered}.",
+   "Il degrado delle resistenze passa da {ncfg:tensuramoreskills.GRAND.authorityOfGreed.resistanceDegradation} a {ncfg:tensuramoreskills.GRAND.authorityOfGreed.resistanceDegradationMastered}."
+  ],
+  "modes": {
+   "lionheart": {
+    "text": [
+     "Dopo la carica, salva il tuo stato attuale e ti blocca in quello stato finché tieni premuto.",
+     "Penalità percentuale alla salute massima di Lionheart: {ncfg:tensuramoreskills.GRAND.authorityOfGreed.lionheartMaxHealthPenaltyPercent}."
+    ],
+    "mastery": []
+   },
+   "little king": {
+    "text": [
+     "Mentre un cuore fittizio è posto su un'entità vicina, i tuoi HP, salute spirituale, Magicule, Aura, EP ed effetti restano bloccati allo stato in cui erano."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:axiom_lord_of_reflected_judgment": {
+  "overview": [
+   "Rifletti la forza ostile e rilasciala con i contrattacchi."
+  ],
+  "mastery": [],
+  "modes": {
+   "glass prophecy": {
+    "text": [
+     "Marchia un nemico con Foretold."
+    ],
+    "mastery": []
+   },
+   "mirrorfield": {
+    "text": [
+     "Crea un dominio specchiato attorno a te che ferisce di continuo i bersagli al suo interno e accumula Riflesso dai danni inflitti.",
+     "Danni di Mirrorfield: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldDamage}.",
+     "Danni da memoria di Mirrorfield: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldMemoryDamage}."
+    ],
+    "mastery": [
+     "I danni alla memoria di Mirrorfield cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldMemoryDamage~ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldMemoryDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldMemoryDamage} → {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldMemoryDamageMastered}."
+    ]
+   },
+   "moment of truth": {
+    "text": [
+     "Consuma tutta la Reflection raccolta, infligge in un colpo solo danni di giudizio riflessi ai bersagli collegati e svuota la raccolta.",
+     "Danni minimi di Truth: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMinDamage}.",
+     "Danni massimi di Truth: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamage}."
+    ],
+    "mastery": [
+     "I danni massimi di Truth cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamage~ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamage} → {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamageMastered}."
+    ]
+   },
+   "planetfall": {
+    "text": [
+     "Erigi una barriera magica per {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBuffTicks|sec} ed entra nello stato di combattimento di Planetfall."
+    ],
+    "mastery": [
+     "I danni massimi di Planetfall cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallMaxDamage~ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallMaxDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallMaxDamage} → {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallMaxDamageMastered}.",
+     "I danni base di Planetfall cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamage~ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamage} → {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamageMastered}."
+    ]
+   }
+  }
+ },
+ "tensuramoreskills:black_communion": {
+  "overview": [
+   "Spendi il sangue accumulato per risvegliare e comandare un dominio di Black Blood che si espande. Solo il Crimson Progenitor può usarla."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "black communion": {
+    "text": [
+     "Avvia Black Communion, o falla collassare se è già attiva."
+    ],
+    "mastery": []
+   },
+   "conquest mark": {
+    "text": [
+     "Segna il blocco che stai guardando come bersaglio di conquista."
+    ],
+    "mastery": []
+   },
+   "world root": {
+    "text": [
+     "Comanda alle radici infette di scavare verso il bersaglio scelto."
+    ],
+    "mastery": []
+   },
+   "blood tide": {
+    "text": [
+     "Invia una marea di sangue attraverso la rete d'infezione circostante."
+    ],
+    "mastery": []
+   },
+   "siege bloom": {
+    "text": [
+     "Ordina un'eruzione di fioriture sul bersaglio scelto."
+    ],
+    "mastery": []
+   },
+   "world heart pulse": {
+    "text": [
+     "Ordina al World Heart della rete di pulsare."
+    ],
+    "mastery": []
+   },
+   "harvest network": {
+    "text": [
+     "Raccogli l'intera rete di fioriture collegate."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:blood_arts": {
+  "overview": [
+   "Spendi il sangue rubato per il combattimento e la protezione del Bloodfiend."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "drain blood": {
+    "text": [
+     "Tieni premuto per prosciugare il sangue di un bersaglio valido."
+    ],
+    "mastery": []
+   },
+   "crimson guard": {
+    "text": [
+     "Spendi sangue per alzare una guardia cremisi protettiva."
+    ],
+    "mastery": []
+   },
+   "blood brand": {
+    "text": [
+     "Marchia un bersaglio con un Blood Brand."
+    ],
+    "mastery": []
+   },
+   "kindred rite": {
+    "text": [
+     "Esegui un rito di sangue su una creatura indebolita idonea."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:boogie_woogie": {
+  "overview": [
+   "Scambia posizione con creature e proiettili marchiati."
+  ],
+  "mastery": [
+   "Aggiunge Speed mentre i potenziamenti dell'abilità sono attivi, con amplificatore {ncfg:tensuramoreskills.GRAND.boogieWoogie.masteredSpeedAmplifier}. Amplificatore 0 significa Speed I."
+  ],
+  "modes": {
+   "self exchange": {
+    "text": [
+     "Scambia la tua posizione con un bersaglio scelto. Accovacciati per scambiare invece altri bersagli."
+    ],
+    "mastery": []
+   },
+   "target mark": {
+    "text": [
+     "Marchia la creatura o il proiettile che stai mirando. Accovacciati per azzerare le selezioni."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:caedros_god_of_conquest": {
+  "overview": [
+   "Brandisci un'alabarda cinerea e diffondi un regno di conquista rosso sangue."
+  ],
+  "mastery": [
+   "Il divisore di colpa di Reconstruct passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.reconstructGuiltDivisor} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.reconstructGuiltDivisorMastered}.",
+   "La portata base di Construct passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructBaseRange} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructMasterRange}.",
+   "I fendenti di Plague passano da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueSlashes} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueSlashesMastered}.",
+   "La portata della piaga passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueReach} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueReachMastered}.",
+   "L'ampiezza di Plague passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueWidth} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueWidthMastered}.",
+   "I danni base di Plague passano da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueBaseDamage} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueMasteredDamage}.",
+   "Le penalità scelte da Plague passano da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffPicks} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffPicksMastered}.",
+   "I danni da paura per cumulo passano da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.fearDamagePerStack} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.fearDamagePerStackMastered}.",
+   "L'amplificatore delle penalità di Plague passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffAmplifier} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffAmplifierMastered}.",
+   "La durata in tick della penalità di Plague passa da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffDurationTicks} a {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueDebuffDurationMasteredTicks}."
+  ],
+  "modes": {
+   "conquest": {
+    "text": [
+     "({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestCost}) MP di costo base.",
+     "Danni di Conquest Sweep: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestSweepDamage}.",
+     "Danni caricati di Conquest: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestChargedDamage}."
+    ],
+    "mastery": []
+   },
+   "plague and pestilence": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueCost}) MP.",
+     "Danni base della piaga: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueBaseDamage}."
+    ],
+    "mastery": []
+   },
+   "bang": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangCost}) MP.",
+     "Danni di Bang: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangDamage}.",
+     "Danni di Total War Bang: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.totalWarBangDamage}."
+    ],
+    "mastery": []
+   },
+   "cloud the skies": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.cloudCost}) MP.",
+     "Moltiplicatore di salute del proprietario della nube: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.cloudOwnerHealthMultiplier}."
+    ],
+    "mastery": []
+   },
+   "fang and serpent guilt": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.fangCost}) MP.",
+     "Colpa sui danni finali per livello: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.finalDamageGuiltPerTier}."
+    ],
+    "mastery": []
+   },
+   "construct": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructCost}) MP.",
+     "Danni del costrutto: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructDamage}.",
+     "Danni base di Construct Spirit: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructSpiritBaseDamage}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:divine_general_mahoraga": {
+  "overview": [
+   "Adattati agli attacchi ed evoca la lama usata dal Generale Divino.",
+   "I danni in uscita adattati usano i moltiplicatori di stadio {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.stage2DamageMultiplier} / {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.stage3DamageMultiplier} / {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.stage4DamageMultiplier} agli stadi II/III/IV. Allo stadio V usano {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.stage5TensuraDamageMultiplier} contro i tipi di danno Tensura, o {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.stage5DamageMultiplier} per gli altri. La padronanza aggiunge {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.masteredOutgoingDamageBonus} al moltiplicatore scelto; evocare la spada in sé non colpisce nessun bersaglio."
+  ],
+  "mastery": [
+   "La riduzione massima dei danni in percentuale passa da {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.maxDamageReductionUnmasteredPercent} senza padronanza a {ncfg:tensuramoreskills.GRAND.divineGeneralMahoraga.maxDamageReductionMasteredPercent} con padronanza."
+  ],
+  "modes": {
+   "summon sword": {
+    "text": [
+     "Evoca la spada del Generale Divino, se non la possiedi già."
+    ],
+    "mastery": []
+   },
+   "adapted": {
+    "text": [
+     "Apri l'interfaccia di adattamento per controllare le difese apprese."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:domain_of_negation": {
+  "overview": [
+   "Innalza un dominio che sopprime le abilità ostili."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "domain negation field": {
+    "text": [
+     "Apre un campo di blocchi neri vicino a chi la usa.",
+     "Danni dell'esplosione nel dominio: {ncfg:tensuramoreskills.GRAND.domainOfNegation.burstDamageInsideDomain}.",
+     "Danni dell'esplosione fuori dal dominio: {ncfg:tensuramoreskills.GRAND.domainOfNegation.burstDamageOutsideDomain}."
+    ],
+    "mastery": []
+   },
+   "burst divine cancellation": {
+    "text": [
+     "Rilascia un'esplosione di annullamento; un dominio di negazione attivo la potenzia."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:elfaria_the_hallowed_icemaiden": {
+  "overview": [
+   "Controlla il ghiaccio con diversi incantesimi offensivi su larga scala."
+  ],
+  "mastery": [],
+  "modes": {
+   "ars weiss grand choir": {
+    "text": [
+     "Costo base mastered ? {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.arsWeissCostMastered} : {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.arsWeissCost} MP."
+    ],
+    "mastery": []
+   },
+   "el ten myrdas fridoliete": {
+    "text": [
+     "Costo base: con padronanza {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.rivilleCostMastered}, altrimenti {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.rivilleCost} MP.",
+     "Danni dell'aura gelida di Myrdas: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasFreezeAuraDamage}.",
+     "Moltiplicatore dei danni d'acqua e ghiaccio di Myrdas: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasWaterIceDamageMultiplier}."
+    ],
+    "mastery": [
+     "Il moltiplicatore danni da ghiaccio dell'acqua di Myrdas cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasWaterIceDamageMultiplier~ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasWaterIceDamageMultiplierMastered|plus}: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasWaterIceDamageMultiplier} → {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasWaterIceDamageMultiplierMastered}.",
+     "Il moltiplicatore di tutti i danni magici di Myrdas cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasAllMagicDamageMultiplier~ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasAllMagicDamageMultiplierMastered|plus}: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasAllMagicDamageMultiplier} → {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasAllMagicDamageMultiplierMastered}."
+    ]
+   },
+   "el two stellas natea": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasCostMastered} : {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasCost} MP di costo base.",
+     "Danni di Stellas Spear: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamage}."
+    ],
+    "mastery": [
+     "I danni della lancia di Stellas cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamage~ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamage} → {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamageMastered}."
+    ]
+   },
+   "el seven fruzel cardeneia": {
+    "text": [
+     "Costo base mastered ? {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaCostMastered} : {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaCost} MP.",
+     "Danni delle punte di Fruzel Cardeneia: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamage}."
+    ],
+    "mastery": [
+     "Fruzel Cardeneia Spike Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamage~ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamage} → {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamageMastered}."
+    ]
+   },
+   "glacia last albis": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisCostMastered} : {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisCost} MP di costo base.",
+     "Danni di Glacia Last Albis: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamage}."
+    ],
+    "mastery": [
+     "Glacia Last Albis Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamage~ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamage} → {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamageMastered}."
+    ]
+   }
+  }
+ },
+ "tensuramoreskills:exploiter": {
+  "overview": [
+   "Attiva/disattiva rilevamento speciale e assistenza in combattimento."
+  ],
+  "mastery": [],
+  "modes": {
+   "xray hack": {
+    "text": [
+     "Evidenzia i minerali, così trovi più facilmente le risorse sotterranee."
+    ],
+    "mastery": []
+   },
+   "kill aura": {
+    "text": [
+     "Attiva o disattiva gli attacchi automatici ravvicinati mentre l'abilità è abilitata. Secondo le impostazioni del server può richiedere la padronanza.",
+     "Ogni attacco di Kill Aura tenta di infliggere il valore maggiore tra 6 danni e 1.25 volte i tuoi danni d'attacco attuali. Usa il normale calcolo dei danni d'attacco del giocatore."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:fungus_infection": {
+  "overview": [
+   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento."
+  ],
+  "mastery": [
+   "Il limite dell'officina normale passa da {ncfg:tensuramoreskills.GRAND.fungusInfection.workshopLimitNormal} a {ncfg:tensuramoreskills.GRAND.fungusInfection.workshopLimitMastered}.",
+   "Il numero normale di diffusioni passa da {ncfg:tensuramoreskills.GRAND.fungusInfection.spreadCountNormal} a {ncfg:tensuramoreskills.GRAND.fungusInfection.spreadCountMastered}."
+  ],
+  "modes": {
+   "analyze": {
+    "text": [
+     "Preleva un effetto attivo casuale dal bersaglio che stai guardando."
+    ],
+    "mastery": []
+   },
+   "workshop": {
+    "text": [
+     "Apre l'interfaccia di Fungus Infection, che mostra gli effetti immagazzinati, lo stato dei potenziamenti, i punti potenziamento disponibili e gli effetti d'officina configurati."
+    ],
+    "mastery": []
+   },
+   "configure": {
+    "text": [
+     "Crea un equipaggiamento da officina dagli effetti salvati."
+    ],
+    "mastery": []
+   },
+   "spread": {
+    "text": [
+     "Estende gli effetti del laboratorio ai nemici vicini."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:gene_editor": {
+  "overview": [
+   "Estrai i geni di una creatura in siringhe e gestisci dati di combattimento artificiali."
+  ],
+  "mastery": [
+   "Il numero normale di abilità estratte passa da {ncfg:tensuramoreskills.GRAND.geneEditor.normalExtractSkillCount} a {ncfg:tensuramoreskills.GRAND.geneEditor.masteredExtractSkillCount}."
+  ],
+  "modes": {
+   "extract sample": {
+    "text": [
+     "Estrai i geni dalla creatura che stai mirando. Accovacciati e premi per ottenere invece una siringa vuota."
+    ],
+    "mastery": []
+   },
+   "gene archive": {
+    "text": [
+     "Apri il tuo archivio di geni, abilità e dati di combattimento estratti."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:godly_scientist": {
+  "overview": [
+   "Usa la ricerca avanzata per analizzare e sviluppare abilità."
+  ],
+  "mastery": [
+   "Non aggiunge un bonus numerico di padronanza. La sua passiva di padronanza delle magie è già attiva finché conosci l'abilità e padroneggia le magie idonee a prescindere dal grado di questa abilità."
+  ],
+  "modes": {
+   "genesis": {
+    "text": [
+     "Apri il banco di ricerca Genesis."
+    ],
+    "mastery": []
+   },
+   "divine increment": {
+    "text": [
+     "Apri il banco di lavoro di Divine Increment per sviluppare le tue ricerche."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:godly_smithery": {
+  "overview": [
+   "Crea e incanta equipaggiamento con la forgia divina."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione, non a potenziare le azioni di questa abilità."
+  ],
+  "modes": {
+   "divine construction": {
+    "text": [
+     "Apri il banco di creazione di Divine Construction."
+    ],
+    "mastery": []
+   },
+   "heavenly forge": {
+    "text": [
+     "Apri la tua forgia portatile per gli incantamenti."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:green_thumb": {
+  "overview": [
+   "Coltiva, ricevi benedizioni del raccolto e fai offerte."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "blessing": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.greenThumb.blessingCost}) MP."
+    ],
+    "mastery": []
+   },
+   "growth": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.greenThumb.growthCost}) MP."
+    ],
+    "mastery": []
+   },
+   "offering": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.greenThumb.offeringCost}) MP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:i_want_to_be_just_like_you": {
+  "overview": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato."
+  ],
+  "mastery": [
+   "Porta da 3 a 5 i cambi di carta concessi nel limbo della morte. I controlli di idoneità delle abilità dell'uccisore non cambiano."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:istaroth": {
+  "overview": [
+   "Altera il tempo per ritardare, ripetere o invertire gli eventi."
+  ],
+  "mastery": [],
+  "modes": {
+   "chronicle": {
+    "text": [
+     "Scansiona le linee temporali vicine e segnala i nemici marchiati, il Temporal Debt totale e i bersagli in loop."
+    ],
+    "mastery": []
+   },
+   "time skip": {
+    "text": [
+     "Costo base mastered ? {ncfg:tensuramoreskills.GRAND.istaroth.timeSkipCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.timeSkipCost} MP."
+    ],
+    "mastery": []
+   },
+   "duration": {
+    "text": [
+     "Costo base mastered ? {ncfg:tensuramoreskills.GRAND.istaroth.durationCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.durationCost} MP."
+    ],
+    "mastery": []
+   },
+   "stasis": {
+    "text": [
+     "Costo base: con padronanza {ncfg:tensuramoreskills.GRAND.istaroth.stasisCostMastered}, altrimenti {ncfg:tensuramoreskills.GRAND.istaroth.stasisCost} MP."
+    ],
+    "mastery": []
+   },
+   "rewind": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.istaroth.rewindCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.rewindCost} MP di costo base."
+    ],
+    "mastery": []
+   },
+   "causality": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.istaroth.causalityCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.causalityCost} MP di costo base."
+    ],
+    "mastery": []
+   },
+   "loop": {
+    "text": [
+     "Costo base mastered ? {ncfg:tensuramoreskills.GRAND.istaroth.loopCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.loopCost} MP."
+    ],
+    "mastery": []
+   },
+   "temporal banishment": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.istaroth.banishmentCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.banishmentCost} MP di costo base."
+    ],
+    "mastery": []
+   },
+   "world of still seconds": {
+    "text": [
+     "Costo base: {ncfg:tensuramoreskills.GRAND.istaroth.worldOfStillSecondsCostMastered} MP con padronanza, altrimenti {ncfg:tensuramoreskills.GRAND.istaroth.worldOfStillSecondsCost} MP."
+    ],
+    "mastery": []
+   },
+   "the last second of creation": {
+    "text": [
+     "con padronanza ? {ncfg:tensuramoreskills.GRAND.istaroth.lastSecondCostMastered} : {ncfg:tensuramoreskills.GRAND.istaroth.lastSecondCost} MP di costo base."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:kronairos_lord_of_the_endless": {
+  "overview": [
+   "Raddoppia gli EP ottenuti, ruba MP, indebolisce i nemici vicini e impone Infinite Imprisonment."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione."
+  ],
+  "modes": {
+   "taker s will": {
+    "text": [
+     "Costo base: 25000.0 MP."
+    ],
+    "mastery": []
+   },
+   "power hunger": {
+    "text": [
+     "Costo base: 35000.0 MP."
+    ],
+    "mastery": []
+   },
+   "room": {
+    "text": [
+     "Costo base: 45000.0 MP."
+    ],
+    "mastery": []
+   },
+   "isolation": {
+    "text": [
+     "Costo base: 15000.0 MP."
+    ],
+    "mastery": []
+   },
+   "divine lifesteal": {
+    "text": [
+     "Costo base: 60000.0 MP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:mammon_casino": {
+  "overview": [
+   "Ottieni Greed Chips dalle uccisioni e scommettile per oggetti o potere."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:michael_angel_of_locks": {
+  "overview": [
+   "Evoca chiavi divine e usale per sigillare, liberare e attaccare."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione."
+  ],
+  "modes": {
+   "summon key form": {
+    "text": [
+     "Evoca l'arma chiave di Michael."
+    ],
+    "mastery": []
+   },
+   "segva the key of sealing": {
+    "text": [
+     "Marchia e sigilla un bersaglio idoneo: quando il sigillo è completo, non può muoversi né usare abilità."
+    ],
+    "mastery": []
+   },
+   "lataib the key of unleashing": {
+    "text": [
+     "Apri varchi spaziali attorno al bersaglio scelto e colpiscilo con una raffica.",
+     "Ogni colpo della raffica andato a segno usa {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibBarrageDamage} danni di Gravity Press."
+    ],
+    "mastery": [
+     "Lataib Halberd Shot Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage~ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage} → {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered}."
+    ]
+   },
+   "lataib spatial storage": {
+    "text": [
+     "Apri il magazzino spaziale della chiave."
+    ],
+    "mastery": [
+     "Lataib Halberd Shot Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage~ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage} → {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered}."
+    ]
+   },
+   "lataib severing space": {
+    "text": [
+     "Scatena l'attacco di alabarda spaziale della chiave.",
+     "Il colpo d'alabarda infligge {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage} danni spaziali, o {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered} con padronanza."
+    ],
+    "mastery": [
+     "Lataib Halberd Shot Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage~ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage} → {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered}."
+    ]
+   },
+   "shifuru key of release": {
+    "text": [
+     "Prepara lo stato di rilascio, poi tieni premuto e rilascia per far piovere meteore.",
+     "Le meteore piccole infliggono 138 danni d'impatto e 68 ad area prima della padronanza, o 185 d'impatto e 92 ad area dopo. La meteora grande infligge il 78% di {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.shifuruBigMeteorDamage} danni d'impatto e il 46% ad area prima della padronanza; con padronanza i valori sono 100% e 60%. Impatto e area restano applicazioni di danno separate."
+    ],
+    "mastery": []
+   },
+   "jerez key of solution": {
+    "text": [
+     "Taglia il bersaglio selezionato con Recisione e indebolisci la sua armatura.",
+     "Il taglio tenta 80 danni base di Recisione prima del suo effetto che indebolisce l'armatura."
+    ],
+    "mastery": []
+   },
+   "keter key of crown": {
+    "text": [
+     "Tieni premuto per incanalare un raggio distruttivo dove miri.",
+     "Ogni impulso del raggio riuscito infligge {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.keterDamagePerHalfSecond} danni da Gravity Press."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:mitama_faith": {
+  "overview": [
+   "Raccogli il culto dei seguaci e spendilo in poteri divini. Questa abilità è disattivata in questo pack."
+  ],
+  "mastery": [
+   "Riapplica i bonus attuali agli attributi di Faith e, se Null è attiva, i suoi attributi Null. Non aggiunge una nuova modalità né un bonus fisso di padronanza separato."
+  ],
+  "modes": {
+   "recruit worshipper": {
+    "text": [
+     "Recluta un bersaglio idoneo come seguace."
+    ],
+    "mastery": []
+   },
+   "offering bestowal": {
+    "text": [
+     "Offri o concedi potere accumulato tramite l'interfaccia della fede."
+    ],
+    "mastery": []
+   },
+   "homing divine beams": {
+    "text": [
+     "Spara raggi divini che inseguono i bersagli."
+    ],
+    "mastery": []
+   },
+   "faith skill creation": {
+    "text": [
+     "Apri l'interfaccia di creazione delle abilità della fede."
+    ],
+    "mastery": []
+   },
+   "heaven s edict": {
+    "text": [
+     "Scatena Heaven's Edict contro i nemici vicini."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:morph": {
+  "overview": [
+   "Un'abilità extra che copia la forma esteriore degli esseri viventi più deboli."
+  ],
+  "mastery": [
+   "Non aggiunge cambiamenti a danni, costi, ricarica o modalità. Altre abilità possono comunque richiedere Morph padroneggiata prima dell'acquisizione."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:naberius": {
+  "overview": [
+   "Archivia creature e comanda la vita creata."
+  ],
+  "mastery": [
+   "Aggiunge in modo permanente {ncfg:tensuramoreskills.GRAND.naberius.masteredResistanceDegradation} al degrado delle resistenze e il {ncfg:tensuramoreskills.GRAND.naberius.masteredProjectileDodgeChance|pct} di probabilità di schivare in automatico i proiettili. Sblocca il salvataggio dai colpi letali attivabile, con un proprio timer di recupero."
+  ],
+  "modes": {
+   "0": {
+    "text": [
+     "Apri l'archivio delle vite custodite. Accovacciati per passare dalla postura d'archivio a quella da combattimento."
+    ],
+    "mastery": []
+   },
+   "1": {
+    "text": [
+     "Danni di Life Drain: {ncfg:tensuramoreskills.GRAND.naberius.lifeDrainDamage}.",
+     "Rapporto di cura delle evocazioni di Life Drain: {ncfg:tensuramoreskills.GRAND.naberius.lifeDrainSummonHealRatio}."
+    ],
+    "mastery": []
+   },
+   "2": {
+    "text": [
+     "Evoca la creatura archiviata selezionata."
+    ],
+    "mastery": []
+   },
+   "3": {
+    "text": [
+     "Apri l'interfaccia di creazione delle chimere."
+    ],
+    "mastery": []
+   },
+   "4": {
+    "text": [
+     "Tieni premuto e rilascia per far sbocciare un dominio che rafforza le tue evocazioni."
+    ],
+    "mastery": []
+   },
+   "5": {
+    "text": [
+     "Prosciuga la vita di un bersaglio. Accovacciati per tentare invece di rubarne le evocazioni."
+    ],
+    "mastery": []
+   },
+   "6": {
+    "text": [
+     "Attacca il bersaglio con Organ Failure."
+    ],
+    "mastery": []
+   },
+   "7": {
+    "text": [
+     "Attiva lo stato di combattimento Hinata Fusion."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:nirvana": {
+  "overview": [
+   "Quando muori in modo valido, archivia la vita attuale e reincarnati con un reset del personaggio, conservando Nirvana e il suo archivio. Non è una rinascita gratuita che mantiene razza, EP ed equipaggiamento attuali.",
+   "Ottieni Karma da una vita abbastanza lunga, dagli EP, dai traguardi e dai boss. Le vite brevi passate a morire apposta non danno Karma. Spendilo per trasferire le modalità archiviate idonee dalle vite che hai giocato davvero."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "migration": {
+    "text": [
+     "Premi per aprire l'archivio della vita. Scegli una modalità di abilità archiviata e paga il costo in Karma della sua categoria. I record mancanti, già migrati o vietati dalla configurazione vengono rifiutati; una migrazione di sotto-modalità fallita rimborsa il Karma.",
+     "Le modalità migrate rimandano alle abilità originali. Alcune abilità passive o set di modalità completi vengono ripristinati come abilità intere. La migrazione delle supreme è attiva in questo pack e costa 500.000 Karma per modalità; serve una suprema registrata da una vita precedente."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:pain_lord_of_six_paths": {
+  "overview": [
+   "Controlla le forze di attrazione e repulsione e comanda i Sei Sentieri."
+  ],
+  "mastery": [],
+  "modes": {
+   "almighty push": {
+    "text": [
+     "Carica e rilascia una forza repulsiva che respinge i nemici."
+    ],
+    "mastery": [
+     "Almighty Push Max Damage cambia di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushMaxDamage~ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushMaxDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushMaxDamage} → {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushMaxDamageMastered}."
+    ]
+   },
+   "universal pull": {
+    "text": [
+     "Attira verso di te il bersaglio selezionato."
+    ],
+    "mastery": []
+   },
+   "six paths": {
+    "text": [
+     "Usa il Path selezionato. Accovacciati e premi per cambiare Path."
+    ],
+    "mastery": []
+   },
+   "heavenly rupture": {
+    "text": [
+     "Colpisci il bersaglio con {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamage} danni gravitazionali, scaglialo in alto e infliggi Fardello."
+    ],
+    "mastery": [
+     "I danni aumentano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamage~ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamageMastered|plus}, da {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamage} a {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamageMastered}."
+    ]
+   },
+   "planetary devastation": {
+    "text": [
+     "Crea una prigione gravitazionale che raccoglie materia attorno al bersaglio. Accovacciati per lasciarla cadere."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:parasite": {
+  "overview": [
+   "Legati a un altro corpo tramite un legame parassitario."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "merger bond": {
+    "text": [
+     "Tenta un legame di fusione con l'ospite selezionato."
+    ],
+    "mastery": []
+   },
+   "hostile bond": {
+    "text": [
+     "Tenta un legame ostile con l'ospite selezionato."
+    ],
+    "mastery": []
+   },
+   "leave host": {
+    "text": [
+     "Abbandona l'ospite attuale e perdi le abilità del corpo preso in prestito."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:phainon": {
+  "overview": [
+   "Raccogli Core Flames per sbloccare i poteri di combattimento del Deliverer."
+  ],
+  "mastery": [
+   "Dimezza la ricarica dell'azione The Deliverer da 24,000 a 12,000 secondi."
+  ],
+  "modes": {
+   "twelve flames of origin": {
+    "text": [
+     "Controlla i tuoi progressi nella raccolta di tutte le 12 Fiamme del Nucleo."
+    ],
+    "mastery": []
+   },
+   "dawnmaker": {
+    "text": [
+     "Costo base: 25000.0 MP."
+    ],
+    "mastery": []
+   },
+   "worldbearer pyre": {
+    "text": [
+     "Costo base: 500000.0 MP."
+    ],
+    "mastery": []
+   },
+   "genesis of light": {
+    "text": [
+     "Costo base: 25000.0 MP."
+    ],
+    "mastery": []
+   },
+   "soulscorch edict": {
+    "text": [
+     "Costo base: 75000.0 MP."
+    ],
+    "mastery": []
+   },
+   "stardeath verdict": {
+    "text": [
+     "150000.0 MP di costo base."
+    ],
+    "mastery": []
+   },
+   "era nova": {
+    "text": [
+     "Costo base: 1000000.0 MP."
+    ],
+    "mastery": []
+   },
+   "fall before the dawn": {
+    "text": [
+     "Usa l'attacco finale sbloccato per devastare i bersagli vicini al prezzo della tua stessa vita."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:purifier": {
+  "overview": [
+   "Ripulisci il mondo dall'infezione del Sangue Nero."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione."
+  ],
+  "modes": {
+   "single purification": {
+    "text": [
+     "Ripulisci il blocco infetto che stai guardando."
+    ],
+    "mastery": []
+   },
+   "area purification": {
+    "text": [
+     "Purifica l'infezione attorno al blocco che stai guardando; questa modalità ha una ricarica di 20 secondi."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:ronova": {
+  "overview": [
+   "Attivala per comandare la protezione dell'anima, il sacrificio e un campo di morte."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "spiritual force": {
+    "text": [
+     "Attiva o disattiva lo stato di combattimento Spiritual Force."
+    ],
+    "mastery": []
+   },
+   "salvation lord": {
+    "text": [
+     "Prova a salvarti grazie alla protezione dell'anima accumulata."
+    ],
+    "mastery": []
+   },
+   "ally sacrifice": {
+    "text": [
+     "Sacrifica un alleato idoneo con l'autorità di morte di Ronova."
+    ],
+    "mastery": []
+   },
+   "death field": {
+    "text": [
+     "Tieni premuto e rilascia per creare un campo di morte."
+    ],
+    "mastery": []
+   },
+   "finality": {
+    "text": [
+     "Invoca l'azione di cancellazione distruttiva di Finality."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:satella": {
+  "overview": [
+   "Usa tentacoli d'ombra e oscurità divorante per attaccare i nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "shadow tendrils": {
+    "text": [
+     "Lancia 5 tentacoli d'ombra contro i nemici, che diventano 10 con la padronanza.",
+     "Danni fisici di Shadow Tendrils: {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsPhysicalDamage}.",
+     "Danni spirituali di Shadow Tendrils: {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsSpiritualDamage}."
+    ],
+    "mastery": []
+   },
+   "devouring shadows": {
+    "text": [
+     "Scatena ombre divoratrici contro i bersagli vicini."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:schwi_ex_machina": {
+  "overview": [
+   "Accumula cumuli di Calculation in combattimento per ottimizzare danni e cicli di ricarica."
+  ],
+  "mastery": [
+   "I cumuli massimi base passano da {ncfg:tensuramoreskills.GRAND.schwiExMachina.maxStacksBase} a {ncfg:tensuramoreskills.GRAND.schwiExMachina.maxStacksMastered}."
+  ],
+  "modes": {
+   "tactical weapon deployment": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.schwiExMachina.autoShootingCost}) MP."
+    ],
+    "mastery": []
+   },
+   "target elimination protocol": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.schwiExMachina.lockCost}) MP."
+    ],
+    "mastery": []
+   },
+   "continuous fire sequence": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.schwiExMachina.continuousFireCost}) MP.",
+     "Danni base del fuoco: {ncfg:tensuramoreskills.GRAND.schwiExMachina.fireBaseDamage}."
+    ],
+    "mastery": []
+   },
+   "structural analysis": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.schwiExMachina.structuralAnalysisCost}) MP.",
+     "Bonus ai danni subiti per analisi: {ncfg:tensuramoreskills.GRAND.schwiExMachina.analysisDamageTakenBonus}."
+    ],
+    "mastery": []
+   },
+   "final calculation": {
+    "text": [
+     "Costo base: ({ncfg:tensuramoreskills.GRAND.schwiExMachina.finalCost}) MP.",
+     "Moltiplicatore finale della velocità d'attacco: {ncfg:tensuramoreskills.GRAND.schwiExMachina.finalAttackSpeedMultiplier}.",
+     "Bonus finale di resistenza al contraccolpo: {ncfg:tensuramoreskills.GRAND.schwiExMachina.finalKnockbackResistanceBonus}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:symbiote": {
+  "overview": [
+   "Trasformati nella vera forma del parassita."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tensuramoreskills:true_authority_of_greed": {
+  "overview": [
+   "Regole del pack: richiede Greed base padroneggiata, che viene consumata all'apprendimento."
+  ],
+  "mastery": [],
+  "modes": {
+   "lionheart": {
+    "text": [
+     "Dopo la carica, conferisce di continuo tutti gli effetti di Little King."
+    ],
+    "mastery": []
+   },
+   "little king": {
+    "text": [
+     "Finché uno pseudo-cuore è piazzato su un'entità vicina, diventi invulnerabile agli attacchi fisici, non hai più bisogno di respirare e blocchi lo stato di mana e Aura."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:void_archive": {
+  "overview": [
+   "Registra i colpi e gli effetti che subisci, e con questi crei mosse tue. Ogni registrazione abbassa per sempre un po' le tue magicule massime: l'1% per un danno, meno per un effetto. A volte copia un'abilità della creatura che ti colpisce, ma succede di rado (circa 1 volta su 100, poi 100 secondi di attesa) e ogni copia costa altre magicule massime."
+  ],
+  "mastery": [
+   "Con la padronanza tieni più cose: 16 danni registrati invece di 10, 12 effetti invece di 8, 6 abilità copiate invece di 3, 24 mosse create invece di 16, 8 mosse pronte invece di 5 e 10 armi potenziate invece di 6. Registri anche gli effetti buoni che ti danno gli altri. Le mosse create fanno 12 danni, più 1 ogni 120 punti di padronanza."
+  ],
+  "modes": {
+   "archive library": {
+    "text": [
+     "Apre la tua biblioteca: qui vedi i danni, gli effetti e le abilità che hai registrato."
+    ],
+    "mastery": []
+   },
+   "move forge": {
+    "text": [
+     "Apre la forgia: unisci danni ed effetti registrati per creare una mossa nuova. Ogni mossa costa il 2% delle magicule massime."
+    ],
+    "mastery": []
+   },
+   "move loadout": {
+    "text": [
+     "Scegli quali mosse create tenere pronte. Accovacciati e premi il tasto per lanciare quella selezionata. Dopo ogni mossa la ricarica dura 80 secondi."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:witch_of_envy_satella": {
+  "overview": [
+   "Usa tentacoli d'ombra e oscurità divorante per attaccare i nemici."
+  ],
+  "mastery": [],
+  "modes": {
+   "shadow tendrils": {
+    "text": [
+     "Spara 15 tentacoli d'ombra ai nemici, che diventano 30 con la padronanza.",
+     "Danni fisici di Shadow Hand: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage}.",
+     "Danni spirituali della mano d'ombra: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage}."
+    ],
+    "mastery": [
+     "I danni fisici di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered}.",
+     "I danni spirituali di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered}."
+    ]
+   },
+   "shadow hand": {
+    "text": [
+     "Una mano d'ombra si allunga dal tuo corpo, penetra nel nemico e gli schiaccia il cuore.",
+     "Danni fisici di Shadow Hand: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage}.",
+     "Danni spirituali della mano d'ombra: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage}."
+    ],
+    "mastery": [
+     "I danni fisici di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered}.",
+     "I danni spirituali di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered}."
+    ]
+   },
+   "shadow hands": {
+    "text": [
+     "Libera dal tuo corpo 15 mani d'ombra, 20 con padronanza, che cercano di stritolare i nemici.",
+     "Danni fisici di Shadow Hand: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage}.",
+     "Danni spirituali della mano d'ombra: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage}."
+    ],
+    "mastery": [
+     "I danni fisici di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandPhysicalDamageMastered}.",
+     "I danni spirituali di Shadow Hand cambiano di {calc:compact.delta:ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage~ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered|plus}: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamage} → {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandSpiritualDamageMastered}."
+    ]
+   },
+   "authority of envy": {
+    "text": [
+     "Costo base in MP: accovacciato ? {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.checkpointCost} : {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.authorityOfEnvyCost}."
+    ],
+    "mastery": []
+   },
+   "devouring shadows": {
+    "text": [
+     "Scatena ombre divoratrici contro i bersagli vicini."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:witch_of_vainglory": {
+  "overview": [
+   "Altera la realtà, cancella una linea temporale o nascondi un evento alla percezione."
+  ],
+  "mastery": [
+   "Non aggiunge modifiche separate a danni, costo, ricarica o modalità. Sono i controlli dei prerequisiti padroneggiati a decidere l'acquisizione."
+  ],
+  "modes": {
+   "reality change": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.witchOfVainglory.realityChangeCost}) MP."
+    ],
+    "mastery": []
+   },
+   "deleted timeline": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.witchOfVainglory.deletedTimelineCost}) MP."
+    ],
+    "mastery": []
+   },
+   "false perception": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.witchOfVainglory.falsePerceptionCost}) MP."
+    ],
+    "mastery": []
+   },
+   "you were never here": {
+    "text": [
+     "Costo base ({ncfg:tensuramoreskills.GRAND.witchOfVainglory.neverHereCost}) MP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:hellfire": {
+  "overview": [
+   "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori."
+  ],
+  "mastery": [
+   "La padronanza migliora i danni configurati, l'annullamento della schivata, i valori di esecuzione e drenaggio e gli attacchi caricati disponibili."
+  ],
+  "modes": {
+   "absolution beam": {
+    "text": [
+     "Tieni premuto per caricare Absolution, poi rilascia il raggio. Con un'abilità suprema, accovacciati e premi per alternare raggio singolo e multiplo; Vanitas offre anche Heaven. Le fasi di recitazione migliorano l'attacco e ne alzano il prezzo in MP.",
+     "Ogni impulso a raggio singolo andato a segno usa {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.beamDamage} danni da fuoco. Gli impulsi a più raggi usano {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.multiDamage} per ogni bersaglio scelto."
+    ],
+    "mastery": []
+   },
+   "rip apart and consume": {
+    "text": [
+     "Premi guardando un nemico per pagare MP, ferirlo e consumarne le abilità idonee. I bersagli molto più deboli possono essere giustiziati. Le versioni supreme prosciugano anche energia; Vanitas riduce il prosciugamento ripetuto sullo stesso bersaglio. I bersagli protetti dal furto e le abilità non saccheggiabili restano esclusi.",
+     "Il colpo di consumo normale usa {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamage} danni da fuoco, o {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamageMastered} con padronanza, prima di qualsiasi esecuzione o furto di energia idoneo."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:vanir_lord_of_hellfire": {
+  "overview": [
+   "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori."
+  ],
+  "mastery": [
+   "La padronanza migliora i danni configurati, l'annullamento della schivata, i valori di esecuzione e drenaggio e gli attacchi caricati disponibili."
+  ],
+  "modes": {
+   "all burning flames": {
+    "text": [
+     "Tieni premuto per mantenere All Burning Flames attorno a te. Paga MP all'inizio e ogni secondo; danneggia i nemici nel campo. Rilascia per terminarla e avviare la ricarica.",
+     "Ogni impulso riuscito del campo infligge {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.fieldDamage} danni da fuoco per bersaglio."
+    ],
+    "mastery": []
+   },
+   "absolution beam": {
+    "text": [
+     "Tieni premuto per caricare Absolution, poi rilascia il raggio. Con un'abilità suprema, accovacciati e premi per alternare raggio singolo e multiplo; Vanitas offre anche Heaven. Le fasi di recitazione migliorano l'attacco e ne alzano il prezzo in MP.",
+     "Ogni impulso riuscito a raggio singolo usa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.beamDamage} danni da fuoco. Gli impulsi a raggi multipli usano {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.multiDamage} per ogni bersaglio selezionato."
+    ],
+    "mastery": []
+   },
+   "sentry automatic": {
+    "text": [
+     "Premi per attivare/disattivare Sentry automatico. Quando è attivo individua periodicamente un nemico e paga un attacco automatico. Premi di nuovo per fermarlo.",
+     "Ogni colpo riuscito di Sentry parte da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.sentryDamage} danni da fuoco."
+    ],
+    "mastery": []
+   },
+   "rip apart and consume": {
+    "text": [
+     "Premi guardando un nemico per pagare MP, ferirlo e consumarne le abilità idonee. I bersagli molto più deboli possono essere giustiziati. Le versioni supreme prosciugano anche energia; Vanitas riduce il prosciugamento ripetuto sullo stesso bersaglio. I bersagli protetti dal furto e le abilità non saccheggiabili restano esclusi.",
+     "Il normale colpo di consumo infligge {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.consumeDamage} danni da fuoco, oppure {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.consumeDamageMastered} con padronanza, prima di qualsiasi esecuzione o furto di energia idoneo."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:vanitas_king_of_injustice": {
+  "overview": [
+   "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori."
+  ],
+  "mastery": [
+   "La padronanza migliora i danni configurati, l'annullamento della schivata, i valori di esecuzione e drenaggio e gli attacchi caricati disponibili."
+  ],
+  "modes": {
+   "all burning flames": {
+    "text": [
+     "Tieni premuto per mantenere All Burning Flames attorno a te. Paga MP all'inizio e ogni secondo; danneggia i nemici nel campo. Rilascia per terminarla e avviare la ricarica.",
+     "Ogni impulso del campo andato a segno infligge {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.fieldDamage} danni da fuoco per bersaglio."
+    ],
+    "mastery": []
+   },
+   "absolution beam": {
+    "text": [
+     "Tieni premuto per caricare Absolution, poi rilascia il raggio. Con un'abilità suprema, accovacciati e premi per alternare raggio singolo e multiplo; Vanitas offre anche Heaven. Le fasi di recitazione migliorano l'attacco e ne alzano il prezzo in MP.",
+     "Ogni impulso a raggio singolo andato a segno usa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.beamDamage} danni da fuoco. Gli impulsi a raggio multiplo usano {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.multiDamage} per bersaglio selezionato.",
+     "Il colpo separato di Heaven usa {ncfg:tensuramoreskills.GRAND.hellfireLine.heavenDamage} danni da fuoco."
+    ],
+    "mastery": []
+   },
+   "sentry automatic": {
+    "text": [
+     "Premi per attivare/disattivare Sentry automatico. Quando è attivo individua periodicamente un nemico e paga un attacco automatico. Premi di nuovo per fermarlo.",
+     "Ogni colpo riuscito di Sentry parte da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.sentryDamage} danni da fuoco."
+    ],
+    "mastery": []
+   },
+   "rip apart and consume": {
+    "text": [
+     "Premi guardando un nemico per pagare MP, ferirlo e consumarne le abilità idonee. I bersagli molto più deboli possono essere giustiziati. Le versioni supreme prosciugano anche energia; Vanitas riduce il prosciugamento ripetuto sullo stesso bersaglio. I bersagli protetti dal furto e le abilità non saccheggiabili restano esclusi.",
+     "Il normale colpo di consumo infligge {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.consumeDamage} danni da fuoco, o {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.consumeDamageMastered} con padronanza, prima di eventuali esecuzioni o furti di energia idonei."
+    ],
+    "mastery": []
+   },
+   "domainbreaker": {
+    "text": [
+     "Tieni premuto per completare il canto di Domainbreaker e lanciare l'attacco nativo che spezza i domini. Richiede il costo in MP configurato e applica una propria ricarica; rilasciare prima annulla il canto incompiuto.",
+     "L'attacco del dominio completato infligge {ncfg:tensuramoreskills.GRAND.hellfireLine.domainDamage} danni da fuoco per ogni bersaglio colpito."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:arthur_once_and_future_king": {
+  "overview": [
+   "Brandisci Excalibur e la luce sacra per sopraffare i nemici, o sopprimi chi usa abilità nei paraggi."
+  ],
+  "mastery": [
+   "Il bonus fisso ai danni d'attacco della forma spada sale da 15 a 18 e il bonus totale alla velocità d'attacco dal 32% al 42%; la sua Forza sale da V a VI. Il bonus totale alla velocità di scavo della forma piccone sale dal 60% all'80% e Rapidità da III a IV."
+  ],
+  "modes": {
+   "true excalibur": {
+    "text": [
+     "Fai evolvere l'Excalibur che impugni in True Excalibur."
+    ],
+    "mastery": []
+   },
+   "holy order": {
+    "text": [
+     "Sprigiona Hero's Haki e un'onda d'urto sacra attorno a te. L'onda infligge più danni man mano che cresce il potere della tua anima."
+    ],
+    "mastery": []
+   },
+   "light domination": {
+    "text": [
+     "Tieni premuto per far scorrere un raggio di luce sui nemici, con {calc:compact.times:ncfg:tensuramoreskills.GRAND.arthur.lightDominationDamage~0.3} danni per impulso; rilascia per far esplodere la sua scia con {ncfg:tensuramoreskills.GRAND.arthur.lightDominationDamage} danni sacri."
+    ],
+    "mastery": []
+   },
+   "holy disintegration": {
+    "text": [
+     "Segna un bersaglio, poi dopo 5 secondi colpisci la sua posizione con {ncfg:tensuramoreskills.GRAND.arthur.holyDisintegrationDamage} danni, divisi tra sacri e di luce."
+    ],
+    "mastery": []
+   },
+   "holy aura": {
+    "text": [
+     "Attiva o disattiva un'aura da arma sacra che aggiunge potere di luce e riveste i tuoi attacchi di Aura Sword e danni sacri."
+    ],
+    "mastery": []
+   },
+   "king s battle": {
+    "text": [
+     "Tieni premuto per sopprimere abilità, magia e parola entro {ncfg:tensuramoreskills.GRAND.arthur.kingsBattleRadius} blocchi. Il campo colpisce anche te e gli alleati."
+    ],
+    "mastery": []
+   },
+   "excalibur sword of promised victory": {
+    "text": [
+     "Con Excalibur in mano, scatena un'ampia ondata di spada sacra seguita da un impatto esplosivo. I danni crescono con il potere della tua anima."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tensuramoreskills:avalon_god_of_eternal_kingdom": {
+  "overview": [
+   "Domina un campo di battaglia privato con armi sacre, luce protettiva e leggi valide per tutto il regno."
+  ],
+  "mastery": [
+   "Il moltiplicatore d'attacco fisico sale da 3x a 4x. Il bonus fisso ai danni d'attacco della forma di spada sale da 24 a 30 e Forza da VIII a X. Il bonus totale alla velocità di scavo della forma di piccone sale dal 120% al 160% e Rapidità da VI a VIII."
+  ],
+  "modes": {
+   "divine excalibur": {
+    "text": [
+     "Fai evolvere la True Excalibur nella mano principale in Divine Excalibur."
+    ],
+    "mastery": []
+   },
+   "kingdom of avalon": {
+    "text": [
+     "Porta il nemico che stai guardando nella tua arena di Avalon per {ncfg:tensuramoreskills.GRAND.avalon.kingdomDurationTicks|sec}. Accovacciati e premi di nuovo per terminare lo scontro e riportare indietro entrambi."
+    ],
+    "mastery": []
+   },
+   "royal laws": {
+    "text": [
+     "Dentro il tuo Kingdom of Avalon, accovacciati e premi per scegliere una legge, poi premi per proclamarla o revocarla. Può essere attiva una sola legge; la sua regola può sopprimere i nemici, proteggere gli alleati o deviare gli attacchi."
+    ],
+    "mastery": []
+   },
+   "sovereign light": {
+    "text": [
+     "Accovacciati e premi per scegliere Judgement, Heaven's Fall o Sanctuary: un raggio continuo, colpi sacri dal cielo o un campo curativo che ripristina gli alleati e danneggia i nemici."
+    ],
+    "mastery": []
+   },
+   "divine disintegration": {
+    "text": [
+     "Marchia un nemico per un colpo ad area dopo {ncfg:tensuramoreskills.GRAND.avalon.divineDisintegrationChargeTicks|sec}. Infligge {ncfg:tensuramoreskills.GRAND.avalon.divineDisintegrationDamage} danni, divisi tra Sacro e Disintegrazione."
+    ],
+    "mastery": []
+   },
+   "excalibur eternal victory": {
+    "text": [
+     "Impugnando Divine Excalibur, scatena un ampio fendente di spada sacra seguito da un'esplosione. I danni crescono con il potere della tua anima."
+    ],
+    "mastery": []
+   },
+   "holy aura": {
+    "text": [
+     "Attiva/disattiva un'aura sacra dannosa che rafforza la tua arma. I nemici vicini subiscono {ncfg:tensuramoreskills.GRAND.avalon.holyAuraDamage} danni sacri e di luce ogni 0.5 secondi."
+    ],
+    "mastery": []
+   },
+   "round table": {
+    "text": [
+     "Evoca i cavalieri della tua Tavola Rotonda che combattano al tuo fianco per {ncfg:tensuramoreskills.GRAND.avalon.roundTableLifetimeTicks|sec}. Lanciandola di nuovo sostituisci i cavalieri precedenti."
+    ],
+    "mastery": []
+   }
+  }
+ }
+}

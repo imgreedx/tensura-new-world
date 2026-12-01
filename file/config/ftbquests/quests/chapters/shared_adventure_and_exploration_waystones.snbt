@@ -1,0 +1,589 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shared_adventure_and_exploration_waystones"
+	group: "33322506917678CD"
+	icon: {
+		id: "waystones:warp_stone"
+	}
+	id: "770770561AE87721"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "56334953E6F1191A"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 3.63d
+			y: 6.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "64F185908223C446"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: 4.25d
+		}
+	]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49CC0C65326271B1"]
+			id: "6B9C1ECDB282C025"
+			rewards: [
+				{
+					id: "3BCDAA68C37BBB1B"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "4E1073204A1EE968"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40804A7A3053DCC5"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			id: "65449AF5E6EFA95D"
+			rewards: [
+				{
+					id: "2CD47927BE331564"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 4
+					id: "2658AE6B371D570A"
+					item: {
+						count: 1
+						id: "minecraft:flint"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B8238C0A9F91221"
+				item: { count: 1, id: "waystones:warp_dust" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["65449AF5E6EFA95D"]
+			id: "7D438804EB63F8EE"
+			rewards: [
+				{
+					id: "718BA342E076078E"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "78A69B1E0ED1FF19"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B6284234A41ED61"
+				item: { count: 1, id: "waystones:dormant_shard" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6B9C1ECDB282C025"]
+			id: "21E5EA847F58CD68"
+			rewards: [{
+				id: "0145A00567CE8D01"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "3281AB95B4200EDC"
+				item: { count: 1, id: "waystones:sandy_waystone" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7D438804EB63F8EE"]
+			id: "7F39B553CF054813"
+			rewards: [{
+				id: "164FADE71D973887"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "48D9771E994831B8"
+				item: { count: 1, id: "waystones:warp_plate" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["6B9C1ECDB282C025"]
+			id: "356E36EE07AF27D2"
+			rewards: [{
+				id: "3492A1C853E07E1A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5214724ADC963096"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			hide_dependency_lines: true
+			id: "5912CDA5AE5C337A"
+			rewards: [{
+				id: "213FD80CC4C3D7B0"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "16071706C22FB13C"
+				item: { count: 1, id: "waystones:blank_scroll" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			id: "0D1F24F3EE085ECB"
+			rewards: [{
+				id: "224E617BBBEA0888"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "4E4C482D0EC3BE8D"
+				item: { count: 1, id: "waystones:portal_scroll" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			hide_dependency_lines: true
+			id: "176BF5727D4F48A8"
+			rewards: [{
+				id: "2684DE7ACF835D70"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "4A8CBD62C7E9A3B1"
+				item: { count: 1, id: "waystones:return_scroll" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			hide_dependency_lines: true
+			id: "0C3272873BD902DE"
+			rewards: [{
+				id: "4B4642C0248B3175"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5E4F94F5DD2BAB3F"
+				item: { count: 1, id: "waystones:warp_scroll" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["4A29AC54A4E2CA29"]
+			id: "59F580AB7D64415C"
+			rewards: [{
+				id: "41E092F00E1636A2"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "7B294B86BCE2F09E"
+				item: { count: 1, id: "waystones:deepslate_shard" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["49CC0C65326271B1"]
+			id: "32761B316D0D84E5"
+			rewards: [{
+				id: "172ACF22ACAE1B40"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "1D5B73FF01888545"
+				item: { count: 1, id: "waystones:attuned_shard" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A70000100000007"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "49CC0C65326271B1"
+			rewards: [{
+				id: "33CC6AB195AEDFF5"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "5C7A6D7C2C9BEDFB"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["49CC0C65326271B1"]
+			icon: {
+				id: "waystones:warp_dust"
+			}
+			id: "4A29AC54A4E2CA29"
+			rewards: [{
+				id: "5872C6C9B2C719C5"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "6AC957F8B31BD47B"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A70000100000007"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "79BFB824988F500E"
+			rewards: [{
+				id: "09F15131C062607B"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "7BD7D807F2CD5663"
+				structure: "tensura_boss_structure:shizhu_school"
+				type: "structure"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5A70000100000007"]
+			id: "3DEC3F8F1EFD9EA1"
+			rewards: [{
+				id: "73EE24E159BF5AE9"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "0CD65F8012A8D03F"
+				item: { count: 1, id: "tensura_boss_structure:slime_king_summon" }
+				type: "item"
+			}]
+			x: 13.75d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5A70000100000007"]
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+			}
+			id: "30D974752A3A7866"
+			optional: true
+			rewards: [{
+				id: "559E304ADD0CCBB6"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdeserttemples:root"
+				criterion: ""
+				icon: {
+					id: "minecraft:chiseled_sandstone"
+				}
+				id: "3229ED7664E1E0D3"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["30D974752A3A7866"]
+			icon: {
+				id: "minecraft:golden_sword"
+			}
+			id: "47631E9CD0310E73"
+			rewards: [{
+				id: "25D4CCCF1896FF24"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdeserttemples:temple_entry"
+				criterion: ""
+				icon: {
+					id: "minecraft:golden_sword"
+				}
+				id: "0158311C10E60025"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 10.5d
+		}
+		{
+			dependencies: ["47631E9CD0310E73"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "2AE8435C9F2F72DC"
+			rewards: [
+				{
+					id: "67C0E0EB90B99C54"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "4BFA58A57E893BBC"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "betterdeserttemples:temple_clear"
+				criterion: ""
+				icon: {
+					id: "minecraft:totem_of_undying"
+				}
+				id: "7C2F526B00CEBC9E"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A70000100000007"]
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "777868EFC8D7ED94"
+			optional: true
+			rewards: [{
+				id: "03779259361E2C37"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:root"
+				criterion: ""
+				icon: {
+					id: "minecraft:mossy_stone_bricks"
+				}
+				id: "503DFFD79C10EE97"
+				type: "advancement"
+			}]
+			x: 11.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "581C401A354CE097"
+			rewards: [{
+				id: "320975B2EB5F3C23"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:all_dungeons"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond_sword"
+				}
+				id: "24B50DD939908998"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "30A4A63B30CE4F01"
+			rewards: [{
+				id: "1BF60D8C430B3D4F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:skeleton_dungeon"
+				criterion: ""
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "7F8072A0DAC388C5"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "72E639EDBDFF0A8F"
+			rewards: [{
+				id: "080088634F6C1374"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:small_dungeon"
+				criterion: ""
+				icon: {
+					id: "minecraft:spawner"
+				}
+				id: "490B34641A48211A"
+				type: "advancement"
+			}]
+			x: 10.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:red_nether_bricks"
+			}
+			id: "68A5F4260BA13A73"
+			optional: true
+			rewards: [{
+				id: "3BD1AB766EBD4763"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:small_nether_dungeon"
+				criterion: ""
+				icon: {
+					id: "minecraft:red_nether_bricks"
+				}
+				id: "4D32BB2BA50F538C"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:string"
+			}
+			id: "2E8ECD3FE3BC9E9B"
+			rewards: [{
+				id: "371B6D6978EFF377"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:spider_dungeon"
+				criterion: ""
+				icon: {
+					id: "minecraft:string"
+				}
+				id: "259299965590CAF1"
+				type: "advancement"
+			}]
+			x: 13.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["777868EFC8D7ED94"]
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "3037EE80F22007C1"
+			rewards: [{
+				id: "7967565E640D35A9"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "betterdungeons:zombie_dungeon"
+				criterion: ""
+				icon: {
+					id: "minecraft:rotten_flesh"
+				}
+				id: "7D88B7C06AF76C64"
+				type: "advancement"
+			}]
+			x: 15.5d
+			y: 12.0d
+		}
+	]
+}

@@ -1,0 +1,652 @@
+{
+ "trstarlight:abnormally_lucky": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per aumentare la tua Fortuna attuale del {cfg:starlight_ars.abnormallyLucky.luckBonusUnmastered|pct} e la probabilità di colpo critico attuale del {cfg:starlight_ars.abnormallyLucky.critChanceBonusUnmastered|pct}, e aggiungere {cfg:starlight_ars.abnormallyLucky.lootingBonusUnmastered} al bonus di bottino del Drygmy di Ars Nouveau. Il bonus al critico moltiplica la probabilità che hai già.",
+  "text": [
+   "Attivala per aumentare la tua Fortuna attuale del {cfg:starlight_ars.abnormallyLucky.luckBonusUnmastered|pct} e la probabilità di colpo critico attuale del {cfg:starlight_ars.abnormallyLucky.critChanceBonusUnmastered|pct}, e aggiungere {cfg:starlight_ars.abnormallyLucky.lootingBonusUnmastered} al bonus di bottino del Drygmy di Ars Nouveau. Il bonus al critico moltiplica la probabilità che hai già.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza o la rinascita, disattivala e riattivala per aggiornare i bonus.",
+   "Nessuna azione attiva: non c'è nulla da premere; attiva l'abilità per ricevere questi bonus.",
+   "Con padronanza: porta l'aumento di Fortuna a {cfg:starlight_ars.abnormallyLucky.luckBonusMastered|pct}, l'aumento della probabilità di critico a {cfg:starlight_ars.abnormallyLucky.critChanceBonusMastered|pct} e il bonus di saccheggio del Drygmy a {cfg:starlight_ars.abnormallyLucky.lootingBonusMastered}."
+  ],
+  "block": [
+   "Attivala per aumentare la tua Fortuna attuale del {cfg:starlight_ars.abnormallyLucky.luckBonusUnmastered|pct} e la probabilità di colpo critico attuale del {cfg:starlight_ars.abnormallyLucky.critChanceBonusUnmastered|pct}, e aggiungere {cfg:starlight_ars.abnormallyLucky.lootingBonusUnmastered} al bonus di bottino del Drygmy di Ars Nouveau. Il bonus al critico moltiplica la probabilità che hai già.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza o la rinascita, disattivala e riattivala per aggiornare i bonus.",
+   "Nessuna azione attiva: non c'è nulla da premere; attiva l'abilità per ricevere questi bonus.",
+   "Con padronanza: porta l'aumento di Fortuna a {cfg:starlight_ars.abnormallyLucky.luckBonusMastered|pct}, l'aumento della probabilità di critico a {cfg:starlight_ars.abnormallyLucky.critChanceBonusMastered|pct} e il bonus di saccheggio del Drygmy a {cfg:starlight_ars.abnormallyLucky.lootingBonusMastered}."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:amethyst_golem_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Resisti al contraccolpo e respingi gli attaccanti vivi quando ti colpiscono. Quando è attiva, concede resistenza al contraccolpo {cfg:starlight_ars.amethystGolemGenetics.kbResistUnmastered|plus}.",
+  "text": [
+   "Resisti al contraccolpo e respingi gli attaccanti vivi quando ti colpiscono. Quando è attiva, concede resistenza al contraccolpo {cfg:starlight_ars.amethystGolemGenetics.kbResistUnmastered|plus}.",
+   "La spinta di ritorsione ha forza {cfg:starlight_ars.amethystGolemGenetics.knockbackStrength}; la padronanza non la modifica.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta il bonus alla resistenza al contraccolpo a {cfg:starlight_ars.amethystGolemGenetics.kbResistMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Resisti al contraccolpo e respingi gli attaccanti vivi quando ti colpiscono. Quando è attiva, concede resistenza al contraccolpo {cfg:starlight_ars.amethystGolemGenetics.kbResistUnmastered|plus}.",
+   "La spinta di ritorsione ha forza {cfg:starlight_ars.amethystGolemGenetics.knockbackStrength}; la padronanza non la modifica.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta il bonus alla resistenza al contraccolpo a {cfg:starlight_ars.amethystGolemGenetics.kbResistMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:current_unbroken": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "La tua magia di Tensura infligge {cfg:starlight_aspect.CurrentUnbroken.tensuraMagicDamageModifier|mult} danni. Ogni 5 secondi in movimento recuperi {cfg:starlight_aspect.CurrentUnbroken.unmasteredMPRegen} MP, se il recupero non supera gli MP massimi.",
+  "text": [
+   "La tua magia di Tensura infligge {cfg:starlight_aspect.CurrentUnbroken.tensuraMagicDamageModifier|mult} danni. Ogni 5 secondi in movimento recuperi {cfg:starlight_aspect.CurrentUnbroken.unmasteredMPRegen} MP, se il recupero non supera gli MP massimi.",
+   "Mentre è attiva, riduce la magia di Tensura in arrivo al {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistance|pct} dei suoi danni, bloccandone al massimo {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistCapUnmastered} per colpo. La quantità evitata rafforza la tua barriera multistrato. Nessun costo in MP di attivazione né ricarica.",
+   "Con padronanza: alza il limite di blocco magico per colpo di {calc:compact.delta:starlight_aspect.CurrentUnbroken.magicDamageResistCapUnmastered~starlight_aspect.CurrentUnbroken.magicDamageResistCapMastered|plus}, portandolo a {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistCapMastered}. Il recupero di MP in movimento sale di {calc:compact.delta:starlight_aspect.CurrentUnbroken.unmasteredMPRegen~starlight_aspect.CurrentUnbroken.masteredMPRegen|plus}, arrivando a {cfg:starlight_aspect.CurrentUnbroken.masteredMPRegen} ogni 5 secondi."
+  ],
+  "block": [
+   "La tua magia di Tensura infligge {cfg:starlight_aspect.CurrentUnbroken.tensuraMagicDamageModifier|mult} danni. Ogni 5 secondi in movimento recuperi {cfg:starlight_aspect.CurrentUnbroken.unmasteredMPRegen} MP, se il recupero non supera gli MP massimi.",
+   "Mentre è attiva, riduce la magia di Tensura in arrivo al {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistance|pct} dei suoi danni, bloccandone al massimo {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistCapUnmastered} per colpo. La quantità evitata rafforza la tua barriera multistrato. Nessun costo in MP di attivazione né ricarica.",
+   "Con padronanza: alza il limite di blocco magico per colpo di {calc:compact.delta:starlight_aspect.CurrentUnbroken.magicDamageResistCapUnmastered~starlight_aspect.CurrentUnbroken.magicDamageResistCapMastered|plus}, portandolo a {cfg:starlight_aspect.CurrentUnbroken.magicDamageResistCapMastered}. Il recupero di MP in movimento sale di {calc:compact.delta:starlight_aspect.CurrentUnbroken.unmasteredMPRegen~starlight_aspect.CurrentUnbroken.masteredMPRegen|plus}, arrivando a {cfg:starlight_aspect.CurrentUnbroken.masteredMPRegen} ogni 5 secondi."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:drygmy_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Migliora bottino, fortuna e incantesimi di terra di Ars Nouveau. Quando è attiva, concede saccheggio Drygmy {cfg:starlight_ars.drygmyGenetics.lootingBonusUnmastered|plus}, Potere della terra {cfg:starlight_ars.drygmyGenetics.earthPowerBonusUnmastered|plus} e fortuna {cfg:starlight_ars.drygmyGenetics.luckBonusUnmastered|plus}.",
+  "text": [
+   "Migliora bottino, fortuna e incantesimi di terra di Ars Nouveau. Quando è attiva, concede saccheggio Drygmy {cfg:starlight_ars.drygmyGenetics.lootingBonusUnmastered|plus}, Potere della terra {cfg:starlight_ars.drygmyGenetics.earthPowerBonusUnmastered|plus} e fortuna {cfg:starlight_ars.drygmyGenetics.luckBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: il bonus diventa saccheggio Drygmy {cfg:starlight_ars.drygmyGenetics.lootingBonusMastered|plus}, Potere della terra {cfg:starlight_ars.drygmyGenetics.earthPowerBonusMastered|plus} e fortuna {cfg:starlight_ars.drygmyGenetics.luckBonusMastered|plus}. Dopo la padronanza disattiva e riattiva l'abilità per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Migliora bottino, fortuna e incantesimi di terra di Ars Nouveau. Quando è attiva, concede saccheggio Drygmy {cfg:starlight_ars.drygmyGenetics.lootingBonusUnmastered|plus}, Potere della terra {cfg:starlight_ars.drygmyGenetics.earthPowerBonusUnmastered|plus} e fortuna {cfg:starlight_ars.drygmyGenetics.luckBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: il bonus diventa saccheggio Drygmy {cfg:starlight_ars.drygmyGenetics.lootingBonusMastered|plus}, Potere della terra {cfg:starlight_ars.drygmyGenetics.earthPowerBonusMastered|plus} e fortuna {cfg:starlight_ars.drygmyGenetics.luckBonusMastered|plus}. Dopo la padronanza disattiva e riattiva l'abilità per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:echo_endures": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva, ogni colpo che fa danni infligge Silenzio {cfg:starlight_aspect.EchoEndures.silenceAmplifier|level} per {cfg:starlight_aspect.EchoEndures.silenceDurationUnmastered|sec}. Attivarla da equipaggiata concede anche +1 a Resistance Degradation, che aiuta gli attacchi a superare le resistenze.",
+  "text": [
+   "Quando è attiva, ogni colpo che fa danni infligge Silenzio {cfg:starlight_aspect.EchoEndures.silenceAmplifier|level} per {cfg:starlight_aspect.EchoEndures.silenceDurationUnmastered|sec}. Attivarla da equipaggiata concede anche +1 a Resistance Degradation, che aiuta gli attacchi a superare le resistenze.",
+   "Nessun costo di attivazione né di mantenimento.",
+   "Sound Burst: colpisci le creature visibili in un cono di {cfg:starlight_aspect.EchoEndures.soundBurstConeAngle} gradi fino a {cfg:starlight_aspect.EchoEndures.soundBurstConeLength} blocchi davanti a te con {cfg:starlight_aspect.EchoEndures.soundBurstUnmasteredDamage} danni sonori base. Infligge anche Silence I per 8 secondi, indipendentemente dalla durata dell'attivazione al colpo.",
+   "Sound Burst: costa {cfg:starlight_aspect.EchoEndures.soundBurstManaCost|int} MP base prima degli sconti sull'energia, anche senza bersaglio. Ricarica: {cfg:starlight_aspect.EchoEndures.soundBurstCooldown} secondi.",
+   "Sound Burst padroneggiata: porta Sound Burst a {cfg:starlight_aspect.EchoEndures.soundBurstMasteredDamage} danni base. Costo, cono, Silenzio di 8 secondi e ricarica restano uguali.",
+   "Con padronanza: estende il Silenzio al colpo a {cfg:starlight_aspect.EchoEndures.silenceDurationMastered|sec}. Il suo bonus da attiva di +1 a Resistance Degradation si applica anche senza equipaggiare l'abilità; disattivala e riattivala per aggiornarlo."
+  ],
+  "block": [
+   "Quando è attiva, ogni colpo che fa danni infligge Silenzio {cfg:starlight_aspect.EchoEndures.silenceAmplifier|level} per {cfg:starlight_aspect.EchoEndures.silenceDurationUnmastered|sec}. Attivarla da equipaggiata concede anche +1 a Resistance Degradation, che aiuta gli attacchi a superare le resistenze.",
+   "Nessun costo di attivazione né di mantenimento.",
+   "Sound Burst: colpisci le creature visibili in un cono di {cfg:starlight_aspect.EchoEndures.soundBurstConeAngle} gradi fino a {cfg:starlight_aspect.EchoEndures.soundBurstConeLength} blocchi davanti a te con {cfg:starlight_aspect.EchoEndures.soundBurstUnmasteredDamage} danni sonori base. Infligge anche Silence I per 8 secondi, indipendentemente dalla durata dell'attivazione al colpo.",
+   "Sound Burst: costa {cfg:starlight_aspect.EchoEndures.soundBurstManaCost|int} MP base prima degli sconti sull'energia, anche senza bersaglio. Ricarica: {cfg:starlight_aspect.EchoEndures.soundBurstCooldown} secondi.",
+   "Sound Burst padroneggiata: porta Sound Burst a {cfg:starlight_aspect.EchoEndures.soundBurstMasteredDamage} danni base. Costo, cono, Silenzio di 8 secondi e ricarica restano uguali.",
+   "Con padronanza: estende il Silenzio al colpo a {cfg:starlight_aspect.EchoEndures.silenceDurationMastered|sec}. Il suo bonus da attiva di +1 a Resistance Degradation si applica anche senza equipaggiare l'abilità; disattivala e riattivala per aggiornarlo."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:ember_remains": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Danneggiare un nemico concede Flusso di combattimento I per {cfg:starlight_aspect.EmberRemains.combatFlowDurationFirstHit|seconds2}. I colpi successivi aggiungono {cfg:starlight_aspect.EmberRemains.combatFlowDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.EmberRemains.combatFlowAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino a {cfg:starlight_aspect.EmberRemains.combatFlowMaxAmplifier|level}. Ogni livello aggiunge {cfg:starlight_buffs.CombatFlow.attackMod} danni d'attacco, senza mantenimento in MP.",
+  "text": [
+   "Danneggiare un nemico concede Flusso di combattimento I per {cfg:starlight_aspect.EmberRemains.combatFlowDurationFirstHit|seconds2}. I colpi successivi aggiungono {cfg:starlight_aspect.EmberRemains.combatFlowDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.EmberRemains.combatFlowAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino a {cfg:starlight_aspect.EmberRemains.combatFlowMaxAmplifier|level}. Ogni livello aggiunge {cfg:starlight_buffs.CombatFlow.attackMod} danni d'attacco, senza mantenimento in MP.",
+   "Mentre è attiva, sopravvivi a un colpo fatale quando la protezione dalla morte è pronta. Rimuovi tutti gli effetti di stato, torna con 1 HP più il {cfg:starlight_aspect.EmberRemains.deathBypassHealthReturn|pct} degli HP massimi e ottieni Strengthen {cfg:starlight_aspect.EmberRemains.deathBypassStrengthenAmplifier|level} per {cfg:starlight_aspect.EmberRemains.deathBypassStrengthenDuration|seconds2} e Resistenza {cfg:starlight_aspect.EmberRemains.deathBypassResistanceAmplifier|level} per {cfg:starlight_aspect.EmberRemains.deathBypassResistanceDuration|seconds2}. La protezione si ricarica dopo {cfg:starlight_aspect.EmberRemains.deathBypassCooldown|duration}.",
+   "Kindle Flames: premi per prolungare ogni effetto di stato benefico che hai di {cfg:starlight_aspect.EmberRemains.kindleFlamesDurationIncrease|seconds2}. Costa {cfg:starlight_aspect.EmberRemains.kindleFlamesManaCost} MP per ogni effetto prolungato, qualunque sia il livello. Ricarica: {cfg:starlight_aspect.EmberRemains.kindleFlamesCooldown|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "No Actives: questa selezione non ha un'azione da premere. Attivala per avere la protezione dalla morte.",
+   "Con padronanza: non cambia Combat Flow, la protezione dalla morte, i costi in MP o le ricariche di questa abilità."
+  ],
+  "block": [
+   "Danneggiare un nemico concede Flusso di combattimento I per {cfg:starlight_aspect.EmberRemains.combatFlowDurationFirstHit|seconds2}. I colpi successivi aggiungono {cfg:starlight_aspect.EmberRemains.combatFlowDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.EmberRemains.combatFlowAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino a {cfg:starlight_aspect.EmberRemains.combatFlowMaxAmplifier|level}. Ogni livello aggiunge {cfg:starlight_buffs.CombatFlow.attackMod} danni d'attacco, senza mantenimento in MP.",
+   "Mentre è attiva, sopravvivi a un colpo fatale quando la protezione dalla morte è pronta. Rimuovi tutti gli effetti di stato, torna con 1 HP più il {cfg:starlight_aspect.EmberRemains.deathBypassHealthReturn|pct} degli HP massimi e ottieni Strengthen {cfg:starlight_aspect.EmberRemains.deathBypassStrengthenAmplifier|level} per {cfg:starlight_aspect.EmberRemains.deathBypassStrengthenDuration|seconds2} e Resistenza {cfg:starlight_aspect.EmberRemains.deathBypassResistanceAmplifier|level} per {cfg:starlight_aspect.EmberRemains.deathBypassResistanceDuration|seconds2}. La protezione si ricarica dopo {cfg:starlight_aspect.EmberRemains.deathBypassCooldown|duration}.",
+   "Kindle Flames: premi per prolungare ogni effetto di stato benefico che hai di {cfg:starlight_aspect.EmberRemains.kindleFlamesDurationIncrease|seconds2}. Costa {cfg:starlight_aspect.EmberRemains.kindleFlamesManaCost} MP per ogni effetto prolungato, qualunque sia il livello. Ricarica: {cfg:starlight_aspect.EmberRemains.kindleFlamesCooldown|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "No Actives: questa selezione non ha un'azione da premere. Attivala per avere la protezione dalla morte.",
+   "Con padronanza: non cambia Combat Flow, la protezione dalla morte, i costi in MP o le ricariche di questa abilità."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:flarecannon_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Potenzia gli incantesimi di fuoco di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Fire Power {cfg:starlight_ars.flarecannonGenetics.fireSpellBonusUnmastered|plus}, Mana Discount {cfg:starlight_ars.flarecannonGenetics.manaDiscountBonusUnmastered|plus}.",
+  "text": [
+   "Potenzia gli incantesimi di fuoco di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Fire Power {cfg:starlight_ars.flarecannonGenetics.fireSpellBonusUnmastered|plus}, Mana Discount {cfg:starlight_ars.flarecannonGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a Fire Power {cfg:starlight_ars.flarecannonGenetics.fireSpellBonusMastered|plus} e Mana Discount {cfg:starlight_ars.flarecannonGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza, disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Potenzia gli incantesimi di fuoco di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Fire Power {cfg:starlight_ars.flarecannonGenetics.fireSpellBonusUnmastered|plus}, Mana Discount {cfg:starlight_ars.flarecannonGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a Fire Power {cfg:starlight_ars.flarecannonGenetics.fireSpellBonusMastered|plus} e Mana Discount {cfg:starlight_ars.flarecannonGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza, disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:flashjack_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rafforza gli incantesimi d'aria di Ars Nouveau e ne riduce il costo in mana. Mentre è attivata, concede Potere dell'aria {cfg:starlight_ars.flashjackGenetics.airSpellBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.flashjackGenetics.manaDiscountBonusUnmastered|plus}.",
+  "text": [
+   "Rafforza gli incantesimi d'aria di Ars Nouveau e ne riduce il costo in mana. Mentre è attivata, concede Potere dell'aria {cfg:starlight_ars.flashjackGenetics.airSpellBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.flashjackGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a Potere dell'aria {cfg:starlight_ars.flashjackGenetics.airSpellBonusMastered|plus}, Sconto mana {cfg:starlight_ars.flashjackGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza, disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Rafforza gli incantesimi d'aria di Ars Nouveau e ne riduce il costo in mana. Mentre è attivata, concede Potere dell'aria {cfg:starlight_ars.flashjackGenetics.airSpellBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.flashjackGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a Potere dell'aria {cfg:starlight_ars.flashjackGenetics.airSpellBonusMastered|plus}, Sconto mana {cfg:starlight_ars.flashjackGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza, disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:hyper_metabolistic": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per aggiungere {cfg:starlight_ars.hyperMetabolistic.satietyBonusUnmastered} al bonus di nutrimento di Whirlisprig di Ars Nouveau e {cfg:starlight_ars.hyperMetabolistic.potionDurationBonusUnmastered} al bonus di durata delle pozioni di Wixie. Aumenta anche le cure ricevute del {cfg:starlight_ars.hyperMetabolistic.healingRecievedBonusUnmastered|pct} del moltiplicatore di cura base.",
+  "text": [
+   "Attivala per aggiungere {cfg:starlight_ars.hyperMetabolistic.satietyBonusUnmastered} al bonus di nutrimento di Whirlisprig di Ars Nouveau e {cfg:starlight_ars.hyperMetabolistic.potionDurationBonusUnmastered} al bonus di durata delle pozioni di Wixie. Aumenta anche le cure ricevute del {cfg:starlight_ars.hyperMetabolistic.healingRecievedBonusUnmastered|pct} del moltiplicatore di cura base.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare i bonus.",
+   "Con padronanza: il bonus al nutrimento diventa {cfg:starlight_ars.hyperMetabolistic.satietyBonusMastered}, quello alla durata delle pozioni {cfg:starlight_ars.hyperMetabolistic.potionDurationBonusMastered} e il bonus alle cure {cfg:starlight_ars.hyperMetabolistic.healingRecievedBonusMastered|pct}. Se i valori prima e dopo sono uguali, quel bonus resta invariato."
+  ],
+  "block": [
+   "Attivala per aggiungere {cfg:starlight_ars.hyperMetabolistic.satietyBonusUnmastered} al bonus di nutrimento di Whirlisprig di Ars Nouveau e {cfg:starlight_ars.hyperMetabolistic.potionDurationBonusUnmastered} al bonus di durata delle pozioni di Wixie. Aumenta anche le cure ricevute del {cfg:starlight_ars.hyperMetabolistic.healingRecievedBonusUnmastered|pct} del moltiplicatore di cura base.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare i bonus.",
+   "Con padronanza: il bonus al nutrimento diventa {cfg:starlight_ars.hyperMetabolistic.satietyBonusMastered}, quello alla durata delle pozioni {cfg:starlight_ars.hyperMetabolistic.potionDurationBonusMastered} e il bonus alle cure {cfg:starlight_ars.hyperMetabolistic.healingRecievedBonusMastered|pct}. Se i valori prima e dopo sono uguali, quel bonus resta invariato."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:lethe_lady_of_phantasm": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Questa versione definisce i requisiti per ottenere Lethe ma non implementa la sua azione Block Memory.",
+  "text": [
+   "Questa versione definisce i requisiti per ottenere Lethe ma non implementa la sua azione Block Memory.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Questa versione definisce i requisiti per ottenere Lethe ma non implementa la sua azione Block Memory.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "trstarlight:life_returns": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per recuperare {cfg:starlight_aspect.LifeReturns.regenHPAmountUnmastered} HP e {cfg:starlight_aspect.LifeReturns.regenSHPAmountUnmastered} SHP ogni 5 secondi quando una delle due riserve di salute non è al massimo. Costa {cfg:starlight_aspect.LifeReturns.regenMPCostUnmastered|int} MP base ogni 5 secondi da attiva, anche con entrambe le riserve piene o con le cure bloccate. Si disattiva se non puoi pagare.",
+  "text": [
+   "Attivala per recuperare {cfg:starlight_aspect.LifeReturns.regenHPAmountUnmastered} HP e {cfg:starlight_aspect.LifeReturns.regenSHPAmountUnmastered} SHP ogni 5 secondi quando una delle due riserve di salute non è al massimo. Costa {cfg:starlight_aspect.LifeReturns.regenMPCostUnmastered|int} MP base ogni 5 secondi da attiva, anche con entrambe le riserve piene o con le cure bloccate. Si disattiva se non puoi pagare.",
+   "Quando arriva un colpo fatale con la protezione pronta, rimuovi tutti gli effetti di stato, torna con 1 HP più il {cfg:starlight_aspect.LifeReturns.deathBypassHealthReturn|pct} degli HP massimi, ottieni 3 secondi di invulnerabilità ai danni e torna al tuo punto di rinascita. La protezione è di nuovo pronta dopo {cfg:starlight_aspect.LifeReturns.deathBypassCooldown|duration}. Le cure si fermano finché a questa ricarica mancano più di 16 minuti e 40 secondi; il mantenimento in MP continua.",
+   "Non c'è un'azione alla pressione né un costo di attivazione separato.",
+   "Con padronanza: porta ogni recupero a {cfg:starlight_aspect.LifeReturns.regenHPAmountMastered} HP e {cfg:starlight_aspect.LifeReturns.regenSHPAmountMastered} SHP, e cambia il mantenimento ogni 5 secondi in {cfg:starlight_aspect.LifeReturns.regenMPCostMastered|int} MP base. Salute restituita e ricarica della protezione dalla morte restano invariate."
+  ],
+  "block": [
+   "Attivala per recuperare {cfg:starlight_aspect.LifeReturns.regenHPAmountUnmastered} HP e {cfg:starlight_aspect.LifeReturns.regenSHPAmountUnmastered} SHP ogni 5 secondi quando una delle due riserve di salute non è al massimo. Costa {cfg:starlight_aspect.LifeReturns.regenMPCostUnmastered|int} MP base ogni 5 secondi da attiva, anche con entrambe le riserve piene o con le cure bloccate. Si disattiva se non puoi pagare.",
+   "Quando arriva un colpo fatale con la protezione pronta, rimuovi tutti gli effetti di stato, torna con 1 HP più il {cfg:starlight_aspect.LifeReturns.deathBypassHealthReturn|pct} degli HP massimi, ottieni 3 secondi di invulnerabilità ai danni e torna al tuo punto di rinascita. La protezione è di nuovo pronta dopo {cfg:starlight_aspect.LifeReturns.deathBypassCooldown|duration}. Le cure si fermano finché a questa ricarica mancano più di 16 minuti e 40 secondi; il mantenimento in MP continua.",
+   "Non c'è un'azione alla pressione né un costo di attivazione separato.",
+   "Con padronanza: porta ogni recupero a {cfg:starlight_aspect.LifeReturns.regenHPAmountMastered} HP e {cfg:starlight_aspect.LifeReturns.regenSHPAmountMastered} SHP, e cambia il mantenimento ogni 5 secondi in {cfg:starlight_aspect.LifeReturns.regenMPCostMastered|int} MP base. Salute restituita e ricarica della protezione dalla morte restano invariate."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:light_remains": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Se equipaggiata, moltiplica i tuoi danni da luce per {cfg:starlight_aspect.LightRemains.damageModUnmastered|mult}. Questo bonus cede il passo a Vestiges of Eidolons quando quell'abilità è attiva. Apprendere Light Remains insegna anche Magic Sense e aggiunge {cfg:starlight_aspect.LightRemains.auraGainPercent|plus} al moltiplicatore di crescita degli AP e {cfg:starlight_aspect.LightRemains.manaGainPercent|plus} a quello degli MP.",
+  "text": [
+   "Se equipaggiata, moltiplica i tuoi danni da luce per {cfg:starlight_aspect.LightRemains.damageModUnmastered|mult}. Questo bonus cede il passo a Vestiges of Eidolons quando quell'abilità è attiva. Apprendere Light Remains insegna anche Magic Sense e aggiunge {cfg:starlight_aspect.LightRemains.auraGainPercent|plus} al moltiplicatore di crescita degli AP e {cfg:starlight_aspect.LightRemains.manaGainPercent|plus} a quello degli MP.",
+   "Nessun mantenimento periodico in MP/AP. I costi degli attacchi qui sotto si pagano una volta per lancio, prima degli sconti sull'energia.",
+   "Blinding Light: colpisci le creature visibili in un cono di {cfg:starlight_aspect.LightRemains.blindingLightConeAngle} gradi fino a {cfg:starlight_aspect.LightRemains.blindingLightConeLength} blocchi davanti a te. Infligge {cfg:starlight_aspect.LightRemains.blindingLightDamageUnmastered} danni di luce base prima del moltiplicatore di luce di questa abilità e infligge Oscurità {cfg:starlight_aspect.LightRemains.blindingLightDarknessAmplifier|level} per {cfg:starlight_aspect.LightRemains.blindingLightDarknessDuration|sec}.",
+   "Blinding Light: costa {cfg:starlight_aspect.LightRemains.blindingLightManaCost|int} MP base e avvia una ricarica di {cfg:starlight_aspect.LightRemains.blindingLightCooldown} secondi, anche se il cono non trova bersagli.",
+   "Blinding Light padroneggiata: alza il colpo di luce base a {cfg:starlight_aspect.LightRemains.blindingLightDamageMastered}. Costo, gittata, Oscurità e ricarica restano invariati.",
+   "Overbearing Light: colpisci la creatura che miri entro {cfg:starlight_aspect.LightRemains.overbearingLightRange} blocchi. Parte da {cfg:starlight_aspect.LightRemains.overbearingLightDamageUnmastered} danni di luce base, poi converte il colpo in danni spirituali diretti. Se uccide il bersaglio, aggiungi il {cfg:starlight_aspect.LightRemains.overbearingLightManaGain|pct} degli MP massimi del bersaglio ai tuoi MP massimi.",
+   "Overbearing Light: costa {cfg:starlight_aspect.LightRemains.overbearingLightManaCost|int} MP base e avvia una ricarica di {cfg:starlight_aspect.LightRemains.overbearingLightCooldown} secondi quando trova un bersaglio. Se non miri nulla non costa niente.",
+   "Overbearing Light padroneggiata: alza il colpo di luce base a {cfg:starlight_aspect.LightRemains.overbearingLightDamageMastered} prima della conversione. Costo, portata, guadagno di MP massimi e ricarica restano invariati.",
+   "Con padronanza: alza il moltiplicatore dei danni di luce da equipaggiata a {cfg:starlight_aspect.LightRemains.damageModMastered|mult}. Sblocca anche il suo attiva/disattiva: da attiva fuori dallo slot mantieni il moltiplicatore di luce più debole {cfg:starlight_aspect.LightRemains.damageModUnmastered|mult}. I bonus di crescita restano invariati."
+  ],
+  "block": [
+   "Se equipaggiata, moltiplica i tuoi danni da luce per {cfg:starlight_aspect.LightRemains.damageModUnmastered|mult}. Questo bonus cede il passo a Vestiges of Eidolons quando quell'abilità è attiva. Apprendere Light Remains insegna anche Magic Sense e aggiunge {cfg:starlight_aspect.LightRemains.auraGainPercent|plus} al moltiplicatore di crescita degli AP e {cfg:starlight_aspect.LightRemains.manaGainPercent|plus} a quello degli MP.",
+   "Nessun mantenimento periodico in MP/AP. I costi degli attacchi qui sotto si pagano una volta per lancio, prima degli sconti sull'energia.",
+   "Blinding Light: colpisci le creature visibili in un cono di {cfg:starlight_aspect.LightRemains.blindingLightConeAngle} gradi fino a {cfg:starlight_aspect.LightRemains.blindingLightConeLength} blocchi davanti a te. Infligge {cfg:starlight_aspect.LightRemains.blindingLightDamageUnmastered} danni di luce base prima del moltiplicatore di luce di questa abilità e infligge Oscurità {cfg:starlight_aspect.LightRemains.blindingLightDarknessAmplifier|level} per {cfg:starlight_aspect.LightRemains.blindingLightDarknessDuration|sec}.",
+   "Blinding Light: costa {cfg:starlight_aspect.LightRemains.blindingLightManaCost|int} MP base e avvia una ricarica di {cfg:starlight_aspect.LightRemains.blindingLightCooldown} secondi, anche se il cono non trova bersagli.",
+   "Blinding Light padroneggiata: alza il colpo di luce base a {cfg:starlight_aspect.LightRemains.blindingLightDamageMastered}. Costo, gittata, Oscurità e ricarica restano invariati.",
+   "Overbearing Light: colpisci la creatura che miri entro {cfg:starlight_aspect.LightRemains.overbearingLightRange} blocchi. Parte da {cfg:starlight_aspect.LightRemains.overbearingLightDamageUnmastered} danni di luce base, poi converte il colpo in danni spirituali diretti. Se uccide il bersaglio, aggiungi il {cfg:starlight_aspect.LightRemains.overbearingLightManaGain|pct} degli MP massimi del bersaglio ai tuoi MP massimi.",
+   "Overbearing Light: costa {cfg:starlight_aspect.LightRemains.overbearingLightManaCost|int} MP base e avvia una ricarica di {cfg:starlight_aspect.LightRemains.overbearingLightCooldown} secondi quando trova un bersaglio. Se non miri nulla non costa niente.",
+   "Overbearing Light padroneggiata: alza il colpo di luce base a {cfg:starlight_aspect.LightRemains.overbearingLightDamageMastered} prima della conversione. Costo, portata, guadagno di MP massimi e ricarica restano invariati.",
+   "Con padronanza: alza il moltiplicatore dei danni di luce da equipaggiata a {cfg:starlight_aspect.LightRemains.damageModMastered|mult}. Sblocca anche il suo attiva/disattiva: da attiva fuori dallo slot mantieni il moltiplicatore di luce più debole {cfg:starlight_aspect.LightRemains.damageModUnmastered|mult}. I bonus di crescita restano invariati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:lucky": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per ottenere {cfg:starlight_intrinsic.lucky.luckBonusUnmastered|plus} Fortuna.",
+  "text": [
+   "Attivala per ottenere {cfg:starlight_intrinsic.lucky.luckBonusUnmastered|plus} Fortuna.",
+   "Con padronanza: il bonus fisso alla Fortuna passa da {cfg:starlight_intrinsic.lucky.luckBonusUnmastered|plus} a {cfg:starlight_intrinsic.lucky.luckBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare un modificatore già attivo."
+  ],
+  "block": [
+   "Attivala per ottenere {cfg:starlight_intrinsic.lucky.luckBonusUnmastered|plus} Fortuna.",
+   "Con padronanza: il bonus fisso alla Fortuna passa da {cfg:starlight_intrinsic.lucky.luckBonusUnmastered|plus} a {cfg:starlight_intrinsic.lucky.luckBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare un modificatore già attivo."
+  ],
+  "custom_cost": false
+ },
+ "trstarlight:magicule_engravement": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Prova ad aggiungere incisioni casuali consentite all'oggetto nella mano principale. Fa {cfg:starlight_aspect.MagiculeEngravement.engraveCount|int} tentativi di incisione di livello {cfg:starlight_aspect.MagiculeEngravement.engraveLevelUnmastered|int}; ogni tentativo ha il {cfg:starlight_aspect.MagiculeEngravement.engraveSuccessRate|pct} di probabilità di riuscita. Le incisioni escluse non possono uscire.",
+  "text": [
+   "Prova ad aggiungere incisioni casuali consentite all'oggetto nella mano principale. Fa {cfg:starlight_aspect.MagiculeEngravement.engraveCount|int} tentativi di incisione di livello {cfg:starlight_aspect.MagiculeEngravement.engraveLevelUnmastered|int}; ogni tentativo ha il {cfg:starlight_aspect.MagiculeEngravement.engraveSuccessRate|pct} di probabilità di riuscita. Le incisioni escluse non possono uscire.",
+   "Ogni pressione costa {cfg:starlight_aspect.MagiculeEngravement.engraveAPCostFlat|int} AP più il {cfg:starlight_aspect.MagiculeEngravement.engraveAPCostPercent|pct} degli AP massimi, e {cfg:starlight_aspect.MagiculeEngravement.engraveMPCostFlat|int} MP più il {cfg:starlight_aspect.MagiculeEngravement.engraveMPCostPercent|pct} degli MP massimi. Si pagano con l'energia attuale; la capacità massima resta intatta. Ogni pressione avvia una ricarica di {cfg:starlight_aspect.MagiculeEngravement.cooldown} secondi anche se fallisce.",
+   "Ogni incisione riuscita ha il {cfg:starlight_aspect.MagiculeEngravement.engraveDestroyRate|pct} di probabilità di consumare un oggetto in mano. L'energia viene pagata prima di controllare se la mano è vuota.",
+   "Engrave Imbuement: tieni in mano principale l'oggetto da incidere e premi.",
+   "Con padronanza: alza il livello di incisione da {cfg:starlight_aspect.MagiculeEngravement.engraveLevelUnmastered|int} a {cfg:starlight_aspect.MagiculeEngravement.engraveLevelMastered|int}. Costi, probabilità di successo, numero di tentativi e ricarica restano invariati."
+  ],
+  "block": [
+   "Prova ad aggiungere incisioni casuali consentite all'oggetto nella mano principale. Fa {cfg:starlight_aspect.MagiculeEngravement.engraveCount|int} tentativi di incisione di livello {cfg:starlight_aspect.MagiculeEngravement.engraveLevelUnmastered|int}; ogni tentativo ha il {cfg:starlight_aspect.MagiculeEngravement.engraveSuccessRate|pct} di probabilità di riuscita. Le incisioni escluse non possono uscire.",
+   "Ogni pressione costa {cfg:starlight_aspect.MagiculeEngravement.engraveAPCostFlat|int} AP più il {cfg:starlight_aspect.MagiculeEngravement.engraveAPCostPercent|pct} degli AP massimi, e {cfg:starlight_aspect.MagiculeEngravement.engraveMPCostFlat|int} MP più il {cfg:starlight_aspect.MagiculeEngravement.engraveMPCostPercent|pct} degli MP massimi. Si pagano con l'energia attuale; la capacità massima resta intatta. Ogni pressione avvia una ricarica di {cfg:starlight_aspect.MagiculeEngravement.cooldown} secondi anche se fallisce.",
+   "Ogni incisione riuscita ha il {cfg:starlight_aspect.MagiculeEngravement.engraveDestroyRate|pct} di probabilità di consumare un oggetto in mano. L'energia viene pagata prima di controllare se la mano è vuota.",
+   "Engrave Imbuement: tieni in mano principale l'oggetto da incidere e premi.",
+   "Con padronanza: alza il livello di incisione da {cfg:starlight_aspect.MagiculeEngravement.engraveLevelUnmastered|int} a {cfg:starlight_aspect.MagiculeEngravement.engraveLevelMastered|int}. Costi, probabilità di successo, numero di tentativi e ricarica restano invariati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:malignant_body": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Danni alla resistenza magica: {cfg:starlight_malum.malignantBody.magicResistanceDamageModMastered}",
+  "text": [
+   "Il tuo corpo ha iniziato ad assumere attributi molto simili a quelli del Peltro Maligno.",
+   "Costo: questa classe di abilità non richiede energia per l'attivazione né mantenimento.",
+   "Bonus di resistenza magica con padronanza: {cfg:starlight_malum.malignantBody.magicResistanceBonusMastered}.",
+   "Bonus di resistenza magica senza padronanza: {cfg:starlight_malum.malignantBody.magicResistanceBonusUnmastered}.",
+   "Bonus di conversione maligna con padronanza: {cfg:starlight_malum.malignantBody.malignantConversionBonusMastered}.",
+   "Bonus di conversione maligna senza padronanza: {cfg:starlight_malum.malignantBody.malignantConversionBonusUnmastered}.",
+   "Modificatore dei danni alla resistenza magica con padronanza: {cfg:starlight_malum.malignantBody.magicResistanceDamageModMastered}.",
+   "Modificatore dei danni della resistenza magica senza padronanza: {cfg:starlight_malum.malignantBody.magicResistanceDamageModUnmastered}.",
+   "Quanti MP deve costare questa abilità per essere acquisita/saccheggiata/copiata in condizioni normali: {cfg:starlight_malum.malignantBody.acquirementCost}.",
+   "Quanta padronanza dovrebbe avere questa abilità di base? Qualsiasi valore sopra 1 = X di padronanza all'acquisizione; 0 = va appresa; qualsiasi valore sotto 0 = richiede X punti apprendimento: {cfg:starlight_malum.malignantBody.acquirementMastery}.",
+   "Padronanza: confronta i valori indicati come «con padronanza» con quelli normali: bonus di resistenza magica con e senza padronanza, bonus di conversione maligna con e senza padronanza, modificatore dei danni della resistenza magica con e senza padronanza.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Bonus di resistenza magica con padronanza: {cfg:starlight_malum.malignantBody.magicResistanceBonusMastered}.",
+   "Bonus di resistenza magica senza padronanza: {cfg:starlight_malum.malignantBody.magicResistanceBonusUnmastered}.",
+   "Bonus di conversione maligna con padronanza: {cfg:starlight_malum.malignantBody.malignantConversionBonusMastered}.",
+   "Bonus di conversione maligna senza padronanza: {cfg:starlight_malum.malignantBody.malignantConversionBonusUnmastered}.",
+   "Modificatore dei danni alla resistenza magica con padronanza: {cfg:starlight_malum.malignantBody.magicResistanceDamageModMastered}."
+  ]
+ },
+ "trstarlight:memory_recreation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ricrea i drop di un blocco che stai guardando entro {cfg:starlight_aspect.MemoryRecreation.blockMemoryRange} blocchi. Fa un tentativo di copia iniziale e {cfg:starlight_aspect.MemoryRecreation.blockMemoryCopies|int} tentativi extra, ognuno con il {cfg:starlight_aspect.MemoryRecreation.blockMemorySuccessRate|pct} di probabilità di successo. Produce i normali drop del blocco a mani nude, senza garantire il blocco stesso.",
+  "text": [
+   "Ricrea i drop di un blocco che stai guardando entro {cfg:starlight_aspect.MemoryRecreation.blockMemoryRange} blocchi. Fa un tentativo di copia iniziale e {cfg:starlight_aspect.MemoryRecreation.blockMemoryCopies|int} tentativi extra, ognuno con il {cfg:starlight_aspect.MemoryRecreation.blockMemorySuccessRate|pct} di probabilità di successo. Produce i normali drop del blocco a mani nude, senza garantire il blocco stesso.",
+   "Ogni pressione costa {cfg:starlight_aspect.MemoryRecreation.blockMemoryAPCostFlat|int} AP più il {cfg:starlight_aspect.MemoryRecreation.blockMemoryAPCostPercent|pct} degli AP massimi, e {cfg:starlight_aspect.MemoryRecreation.blockMemoryMPCostFlat|int} MP più il {cfg:starlight_aspect.MemoryRecreation.blockMemoryMPCostPercent|pct} degli MP massimi. Si pagano dall'energia attuale; la capacità massima resta intatta. Ogni pressione avvia una ricarica di {cfg:starlight_aspect.MemoryRecreation.cooldown} secondi, anche se il tentativo fallisce.",
+   "Il blocco originale ha una probabilità del {cfg:starlight_aspect.MemoryRecreation.blockMemoryDestroyRate|pct} di essere distrutto. L'energia viene addebitata prima di controllare il bersaglio.",
+   "Block Memory: mira a un blocco e premi per provare a ricrearne i drop.",
+   "Con padronanza: la padronanza non cambia costi, portata, probabilità di copia o ricarica."
+  ],
+  "block": [
+   "Ricrea i drop di un blocco che stai guardando entro {cfg:starlight_aspect.MemoryRecreation.blockMemoryRange} blocchi. Fa un tentativo di copia iniziale e {cfg:starlight_aspect.MemoryRecreation.blockMemoryCopies|int} tentativi extra, ognuno con il {cfg:starlight_aspect.MemoryRecreation.blockMemorySuccessRate|pct} di probabilità di successo. Produce i normali drop del blocco a mani nude, senza garantire il blocco stesso.",
+   "Ogni pressione costa {cfg:starlight_aspect.MemoryRecreation.blockMemoryAPCostFlat|int} AP più il {cfg:starlight_aspect.MemoryRecreation.blockMemoryAPCostPercent|pct} degli AP massimi, e {cfg:starlight_aspect.MemoryRecreation.blockMemoryMPCostFlat|int} MP più il {cfg:starlight_aspect.MemoryRecreation.blockMemoryMPCostPercent|pct} degli MP massimi. Si pagano dall'energia attuale; la capacità massima resta intatta. Ogni pressione avvia una ricarica di {cfg:starlight_aspect.MemoryRecreation.cooldown} secondi, anche se il tentativo fallisce.",
+   "Il blocco originale ha una probabilità del {cfg:starlight_aspect.MemoryRecreation.blockMemoryDestroyRate|pct} di essere distrutto. L'energia viene addebitata prima di controllare il bersaglio.",
+   "Block Memory: mira a un blocco e premi per provare a ricrearne i drop.",
+   "Con padronanza: la padronanza non cambia costi, portata, probabilità di copia o ricarica."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:phantasmal_creation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ricrea i drop dei blocchi, aggiungi incisioni casuali consentite o copia l'oggetto nella mano principale. I costi in energia attuale e le perdite permanenti di capacità sono pagamenti separati, calcolati su AP e MP massimi prima dell'uso.",
+  "text": [
+   "Ricrea i drop dei blocchi, aggiungi incisioni casuali consentite o copia l'oggetto nella mano principale. I costi in energia attuale e le perdite permanenti di capacità sono pagamenti separati, calcolati su AP e MP massimi prima dell'uso.",
+   "Un'azione richiede che sia gli AP massimi sia gli MP massimi restino almeno a 2.000 dopo la perdita permanente. Superato questo controllo, perdite permanenti e ricarica si applicano anche se la copia fallisce, se hai la mano o la mira vuota o se ti manca l'energia richiesta dalla copia. Nessun mantenimento periodico.",
+   "Block Creation: ricrea i drop a mano vuota del blocco che miri entro {cfg:starlight_aspect.PhantasmalCreation.blockMemoryRangeUnmastered} blocchi. Fa un tentativo di copia iniziale più {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCopiesUnmastered|int} tentativi extra, ognuno con il {cfg:starlight_aspect.PhantasmalCreation.blockMemorySuccessRateUnmastered|pct} di probabilità di successo. Il blocco originale ha il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryDestroyRateUnmastered|pct} di probabilità di essere distrutto.",
+   "Block Creation: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCooldownUnmastered} secondi.",
+   "Block Creation padroneggiata: la portata diventa di {cfg:starlight_aspect.PhantasmalCreation.blockMemoryRangeMastered} blocchi, i tentativi extra {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCopiesMastered|int}, il successo del {cfg:starlight_aspect.PhantasmalCreation.blockMemorySuccessRateMastered|pct} e la distruzione del {cfg:starlight_aspect.PhantasmalCreation.blockMemoryDestroyRateMastered|pct}. La ricarica diventa di {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCooldownMastered} secondi.",
+   "Block Creation padroneggiata: il costo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Engrave Imbuement: fai {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCopiesUnmastered|int} tentativi di aggiungere all'oggetto nella mano principale un'incisione casuale consentita di livello {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementLevelUnmastered|int}. Ogni tentativo ha il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementSuccessRateUnmastered|pct} di probabilità di successo; ogni successo ha il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementDestroyRateUnmastered|pct} di probabilità di consumare un oggetto impugnato.",
+   "Engrave Imbuement: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCooldownUnmastered} secondi.",
+   "Engrave Imbuement padroneggiata: usa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCopiesMastered|int} tentativi al livello {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementLevelMastered|int}; il successo diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementSuccessRateMastered|pct} e la distruzione {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementDestroyRateMastered|pct}. La ricarica diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCooldownMastered} secondi.",
+   "Engrave Imbuement padroneggiata: il prezzo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Item Creation: fai {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCopiesUnmastered|int} tentativo di copiare un oggetto dalla mano principale. Ogni tentativo ha il {cfg:starlight_aspect.PhantasmalCreation.itemMemorySuccessRateUnmastered|pct} di probabilità di successo e, a parte, il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryDestroyRateUnmastered|pct} di probabilità di consumare un oggetto originale.",
+   "Item Creation: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCooldownUnmastered} secondi.",
+   "Item Creation padroneggiata: fa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCopiesMastered|int} tentativi, con il {cfg:starlight_aspect.PhantasmalCreation.itemMemorySuccessRateMastered|pct} di successo e il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryDestroyRateMastered|pct} di distruzione per tentativo. La ricarica diventa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCooldownMastered} secondi.",
+   "Item Creation padroneggiata: il costo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Con padronanza: migliora ogni modalità separatamente; le nuove probabilità, portate, costi e ricariche compaiono con la modalità scelta."
+  ],
+  "block": [
+   "Ricrea i drop dei blocchi, aggiungi incisioni casuali consentite o copia l'oggetto nella mano principale. I costi in energia attuale e le perdite permanenti di capacità sono pagamenti separati, calcolati su AP e MP massimi prima dell'uso.",
+   "Un'azione richiede che sia gli AP massimi sia gli MP massimi restino almeno a 2.000 dopo la perdita permanente. Superato questo controllo, perdite permanenti e ricarica si applicano anche se la copia fallisce, se hai la mano o la mira vuota o se ti manca l'energia richiesta dalla copia. Nessun mantenimento periodico.",
+   "Block Creation: ricrea i drop a mano vuota del blocco che miri entro {cfg:starlight_aspect.PhantasmalCreation.blockMemoryRangeUnmastered} blocchi. Fa un tentativo di copia iniziale più {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCopiesUnmastered|int} tentativi extra, ognuno con il {cfg:starlight_aspect.PhantasmalCreation.blockMemorySuccessRateUnmastered|pct} di probabilità di successo. Il blocco originale ha il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryDestroyRateUnmastered|pct} di probabilità di essere distrutto.",
+   "Block Creation: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCooldownUnmastered} secondi.",
+   "Block Creation padroneggiata: la portata diventa di {cfg:starlight_aspect.PhantasmalCreation.blockMemoryRangeMastered} blocchi, i tentativi extra {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCopiesMastered|int}, il successo del {cfg:starlight_aspect.PhantasmalCreation.blockMemorySuccessRateMastered|pct} e la distruzione del {cfg:starlight_aspect.PhantasmalCreation.blockMemoryDestroyRateMastered|pct}. La ricarica diventa di {cfg:starlight_aspect.PhantasmalCreation.blockMemoryCooldownMastered} secondi.",
+   "Block Creation padroneggiata: il costo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.blockMemoryMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Engrave Imbuement: fai {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCopiesUnmastered|int} tentativi di aggiungere all'oggetto nella mano principale un'incisione casuale consentita di livello {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementLevelUnmastered|int}. Ogni tentativo ha il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementSuccessRateUnmastered|pct} di probabilità di successo; ogni successo ha il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementDestroyRateUnmastered|pct} di probabilità di consumare un oggetto impugnato.",
+   "Engrave Imbuement: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCooldownUnmastered} secondi.",
+   "Engrave Imbuement padroneggiata: usa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCopiesMastered|int} tentativi al livello {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementLevelMastered|int}; il successo diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementSuccessRateMastered|pct} e la distruzione {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementDestroyRateMastered|pct}. La ricarica diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementCooldownMastered} secondi.",
+   "Engrave Imbuement padroneggiata: il prezzo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.engraveImbuementMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Item Creation: fai {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCopiesUnmastered|int} tentativo di copiare un oggetto dalla mano principale. Ogni tentativo ha il {cfg:starlight_aspect.PhantasmalCreation.itemMemorySuccessRateUnmastered|pct} di probabilità di successo e, a parte, il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryDestroyRateUnmastered|pct} di probabilità di consumare un oggetto originale.",
+   "Item Creation: prezzo in energia attuale: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostFlatUnmastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostFlatUnmastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostPercentUnmastered|pct} degli MP massimi. Perdita permanente: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostPercentUnmastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostFlatUnmastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostPercentUnmastered|pct} degli MP massimi. Ricarica: {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCooldownUnmastered} secondi.",
+   "Item Creation padroneggiata: fa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCopiesMastered|int} tentativi, con il {cfg:starlight_aspect.PhantasmalCreation.itemMemorySuccessRateMastered|pct} di successo e il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryDestroyRateMastered|pct} di distruzione per tentativo. La ricarica diventa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryCooldownMastered} secondi.",
+   "Item Creation padroneggiata: il costo in energia attuale diventa {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostFlatMastered|int} AP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostFlatMastered|int} MP più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPCostPercentMastered|pct} degli MP massimi. Le perdite permanenti diventano {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryAPPermanentCostPercentMastered|pct} degli AP massimi, e {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostFlatMastered|int} più il {cfg:starlight_aspect.PhantasmalCreation.itemMemoryMPPermanentCostPercentMastered|pct} degli MP massimi.",
+   "Con padronanza: migliora ogni modalità separatamente; le nuove probabilità, portate, costi e ricariche compaiono con la modalità scelta."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:plasmatic_source": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per aumentare il mana massimo di Ars Nouveau del {cfg:starlight_ars.plasmaticSource.manaMaxBonusUnmastered|pct} e il suo bonus alla rigenerazione del mana del {cfg:starlight_ars.plasmaticSource.manaRegenBonusUnmastered|pct}. Entrambi gli aumenti moltiplicano i valori degli attributi esistenti.",
+  "text": [
+   "Attivala per aumentare il mana massimo di Ars Nouveau del {cfg:starlight_ars.plasmaticSource.manaMaxBonusUnmastered|pct} e il suo bonus alla rigenerazione del mana del {cfg:starlight_ars.plasmaticSource.manaRegenBonusUnmastered|pct}. Entrambi gli aumenti moltiplicano i valori degli attributi esistenti.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare i bonus.",
+   "Con padronanza: usa {cfg:starlight_ars.plasmaticSource.manaMaxBonusMastered|pct} per il mana massimo e {cfg:starlight_ars.plasmaticSource.manaRegenBonusMastered|pct} per il bonus alla rigenerazione del mana. Con le impostazioni di questo pack, uguali prima e dopo, la padronanza non aggiunge altri bonus numerici."
+  ],
+  "block": [
+   "Attivala per aumentare il mana massimo di Ars Nouveau del {cfg:starlight_ars.plasmaticSource.manaMaxBonusUnmastered|pct} e il suo bonus alla rigenerazione del mana del {cfg:starlight_ars.plasmaticSource.manaRegenBonusUnmastered|pct}. Entrambi gli aumenti moltiplicano i valori degli attributi esistenti.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare i bonus.",
+   "Con padronanza: usa {cfg:starlight_ars.plasmaticSource.manaMaxBonusMastered|pct} per il mana massimo e {cfg:starlight_ars.plasmaticSource.manaRegenBonusMastered|pct} per il bonus alla rigenerazione del mana. Con le impostazioni di questo pack, uguali prima e dopo, la padronanza non aggiunge altri bonus numerici."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:remnants_of_ascension": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Recupera {cfg:starlight_aspect.RemnantsOfAscension.existenceMPRegenUnmastered} MP e {cfg:starlight_aspect.RemnantsOfAscension.existenceAPRegenUnmastered} AP ogni 5 secondi. Quando è attiva, ottieni {cfg:starlight_aspect.RemnantsOfAscension.coreFractureAttackMod|pct} danni d'attacco, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureCritDamageMod|pct} danni critici aggiuntivi, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureArmorShredMod|pct} di riduzione dell'armatura e {cfg:starlight_aspect.RemnantsOfAscension.coreFractureProtPierceMod} di penetrazione della protezione.",
+  "text": [
+   "Recupera {cfg:starlight_aspect.RemnantsOfAscension.existenceMPRegenUnmastered} MP e {cfg:starlight_aspect.RemnantsOfAscension.existenceAPRegenUnmastered} AP ogni 5 secondi. Quando è attiva, ottieni {cfg:starlight_aspect.RemnantsOfAscension.coreFractureAttackMod|pct} danni d'attacco, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureCritDamageMod|pct} danni critici aggiuntivi, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureArmorShredMod|pct} di riduzione dell'armatura e {cfg:starlight_aspect.RemnantsOfAscension.coreFractureProtPierceMod} di penetrazione della protezione.",
+   "I colpi da almeno {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDamageTrigger} danni accumulano armatura per {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDurationFirstHit|seconds2}; i colpi validi successivi aggiungono {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDurationConsecutiveHit|seconds2}. Ogni {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormAmpliDurationScaling|seconds2} in più oltre la durata iniziale alza il livello dell'armatura, fino a {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormBuffMaxAmplifier|level}. Il rinnovo costa 500 MP base per ogni livello oltre il I. L'armatura già presente blocca {cfg:starlight_aspect.RemnantsOfAscension.damageNegationUnmastered} danni per livello dai colpi validi.",
+   "Quando è attiva, la magia di Tensura e i danni elementali naturali in arrivo vengono invece ridotti al {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageResistanceMod|pct} dei danni originali, bloccandone al massimo {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapUnmastered} per colpo e rafforzando la tua barriera multistrato della quantità evitata.",
+   "Quando è attiva e la protezione dalla morte è pronta, sopravvivi a un colpo mortale, rimuovi tutti gli effetti, torni con 1 HP più il {cfg:starlight_aspect.RemnantsOfAscension.deathBypassHealthReturn|pct} degli HP massimi e ottieni Resistenza {cfg:starlight_aspect.RemnantsOfAscension.deathBypassResistanceAmplifier|level} per {cfg:starlight_aspect.RemnantsOfAscension.deathBypassResistanceDuration|seconds2}. La protezione dalla morte si ricarica dopo {cfg:starlight_aspect.RemnantsOfAscension.deathBypassCooldown|duration}.",
+   "Flaring Form: premi per prolungare ogni effetto di stato benefico di {cfg:starlight_aspect.RemnantsOfAscension.flaringFormBuffDurationBonus|seconds2} e rimuovere ogni effetto di stato dannoso. Ogni effetto benefico prolungato costa {cfg:starlight_aspect.RemnantsOfAscension.flaringFormBuffMPCostPerDurationBonus} MP; ogni livello di effetto dannoso rimosso costa {cfg:starlight_aspect.RemnantsOfAscension.flaringFormDebuffMPCostPerLevel} MP. Ricarica: {cfg:starlight_aspect.RemnantsOfAscension.flaringFormCooldownUnmastered|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "Flaring Form padroneggiata: riduce la ricarica di Flaring Form di {calc:compact.reduction:starlight_aspect.RemnantsOfAscension.flaringFormCooldownUnmastered~starlight_aspect.RemnantsOfAscension.flaringFormCooldownMastered|duration}, portandola a {cfg:starlight_aspect.RemnantsOfAscension.flaringFormCooldownMastered|duration}. I costi in MP restano uguali.",
+   "No Actives: questa selezione non ha azione a pressione. Attivala per ottenere gli attributi di combattimento, la protezione elementale e la protezione dalla morte.",
+   "Con padronanza: il recupero di MP e AP sale a {cfg:starlight_aspect.RemnantsOfAscension.existenceMPRegenMastered} MP e {cfg:starlight_aspect.RemnantsOfAscension.existenceAPRegenMastered} AP ogni 5 secondi. L'armatura blocca {calc:compact.delta:starlight_aspect.RemnantsOfAscension.damageNegationUnmastered~starlight_aspect.RemnantsOfAscension.damageNegationMastered|plus} danni in più per livello, arrivando a {cfg:starlight_aspect.RemnantsOfAscension.damageNegationMastered}; il limite di blocco elementale sale di {calc:compact.delta:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapUnmastered~starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapMastered|plus}, arrivando a {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapMastered} per colpo."
+  ],
+  "block": [
+   "Recupera {cfg:starlight_aspect.RemnantsOfAscension.existenceMPRegenUnmastered} MP e {cfg:starlight_aspect.RemnantsOfAscension.existenceAPRegenUnmastered} AP ogni 5 secondi. Quando è attiva, ottieni {cfg:starlight_aspect.RemnantsOfAscension.coreFractureAttackMod|pct} danni d'attacco, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureCritDamageMod|pct} danni critici aggiuntivi, {cfg:starlight_aspect.RemnantsOfAscension.coreFractureArmorShredMod|pct} di riduzione dell'armatura e {cfg:starlight_aspect.RemnantsOfAscension.coreFractureProtPierceMod} di penetrazione della protezione.",
+   "I colpi da almeno {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDamageTrigger} danni accumulano armatura per {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDurationFirstHit|seconds2}; i colpi validi successivi aggiungono {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormDurationConsecutiveHit|seconds2}. Ogni {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormAmpliDurationScaling|seconds2} in più oltre la durata iniziale alza il livello dell'armatura, fino a {cfg:starlight_aspect.RemnantsOfAscension.shiftingFormBuffMaxAmplifier|level}. Il rinnovo costa 500 MP base per ogni livello oltre il I. L'armatura già presente blocca {cfg:starlight_aspect.RemnantsOfAscension.damageNegationUnmastered} danni per livello dai colpi validi.",
+   "Quando è attiva, la magia di Tensura e i danni elementali naturali in arrivo vengono invece ridotti al {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageResistanceMod|pct} dei danni originali, bloccandone al massimo {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapUnmastered} per colpo e rafforzando la tua barriera multistrato della quantità evitata.",
+   "Quando è attiva e la protezione dalla morte è pronta, sopravvivi a un colpo mortale, rimuovi tutti gli effetti, torni con 1 HP più il {cfg:starlight_aspect.RemnantsOfAscension.deathBypassHealthReturn|pct} degli HP massimi e ottieni Resistenza {cfg:starlight_aspect.RemnantsOfAscension.deathBypassResistanceAmplifier|level} per {cfg:starlight_aspect.RemnantsOfAscension.deathBypassResistanceDuration|seconds2}. La protezione dalla morte si ricarica dopo {cfg:starlight_aspect.RemnantsOfAscension.deathBypassCooldown|duration}.",
+   "Flaring Form: premi per prolungare ogni effetto di stato benefico di {cfg:starlight_aspect.RemnantsOfAscension.flaringFormBuffDurationBonus|seconds2} e rimuovere ogni effetto di stato dannoso. Ogni effetto benefico prolungato costa {cfg:starlight_aspect.RemnantsOfAscension.flaringFormBuffMPCostPerDurationBonus} MP; ogni livello di effetto dannoso rimosso costa {cfg:starlight_aspect.RemnantsOfAscension.flaringFormDebuffMPCostPerLevel} MP. Ricarica: {cfg:starlight_aspect.RemnantsOfAscension.flaringFormCooldownUnmastered|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "Flaring Form padroneggiata: riduce la ricarica di Flaring Form di {calc:compact.reduction:starlight_aspect.RemnantsOfAscension.flaringFormCooldownUnmastered~starlight_aspect.RemnantsOfAscension.flaringFormCooldownMastered|duration}, portandola a {cfg:starlight_aspect.RemnantsOfAscension.flaringFormCooldownMastered|duration}. I costi in MP restano uguali.",
+   "No Actives: questa selezione non ha azione a pressione. Attivala per ottenere gli attributi di combattimento, la protezione elementale e la protezione dalla morte.",
+   "Con padronanza: il recupero di MP e AP sale a {cfg:starlight_aspect.RemnantsOfAscension.existenceMPRegenMastered} MP e {cfg:starlight_aspect.RemnantsOfAscension.existenceAPRegenMastered} AP ogni 5 secondi. L'armatura blocca {calc:compact.delta:starlight_aspect.RemnantsOfAscension.damageNegationUnmastered~starlight_aspect.RemnantsOfAscension.damageNegationMastered|plus} danni in più per livello, arrivando a {cfg:starlight_aspect.RemnantsOfAscension.damageNegationMastered}; il limite di blocco elementale sale di {calc:compact.delta:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapUnmastered~starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapMastered|plus}, arrivando a {cfg:starlight_aspect.RemnantsOfAscension.elementalDamageNegationCapMastered} per colpo."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:shape_forgotten": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Subire almeno {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDamageTrigger} danni concede Armatura mutevole I per {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationFirstHit|seconds2}. Gli altri colpi validi aggiungono {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.ShapeForgotten.shiftingArmorAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino al livello {cfg:starlight_aspect.ShapeForgotten.armorBuffMaxAmplifier|level}.",
+  "text": [
+   "Subire almeno {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDamageTrigger} danni concede Armatura mutevole I per {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationFirstHit|seconds2}. Gli altri colpi validi aggiungono {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.ShapeForgotten.shiftingArmorAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino al livello {cfg:starlight_aspect.ShapeForgotten.armorBuffMaxAmplifier|level}.",
+   "Creare o rinnovare l'armatura costa 200 MP base per ogni livello oltre il I; il livello I è gratis. Quando è attiva, l'armatura già presente prima di un colpo toglie {cfg:starlight_aspect.ShapeForgotten.damageNegationUnmastered} danni per livello d'armatura, o {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPUnmastered} per livello quando hai HP pari o inferiori al {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPThresh|pct}. Il colpo che crea l'armatura non riceve questa riduzione.",
+   "Slippery Form: premi per rimuovere da te tutti gli effetti di stato dannosi. Costa {cfg:starlight_aspect.ShapeForgotten.shiftingFormMPCost} MP per ogni livello d'effetto rimosso: rimuovere solo Veleno II costa {calc:compact.times:starlight_aspect.ShapeForgotten.shiftingFormMPCost~2} MP. Non c'è un costo fisso aggiuntivo di attivazione. Ricarica: {cfg:starlight_aspect.ShapeForgotten.shiftingFormCooldown|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "No Actives: questa selezione non ha un'azione alla pressione. Attiva l'abilità per usare la riduzione dei danni di Shifting Armor.",
+   "Con padronanza: blocca {calc:compact.delta:starlight_aspect.ShapeForgotten.damageNegationUnmastered~starlight_aspect.ShapeForgotten.damageNegationMastered|plus} danni in più per livello di armatura, arrivando a {cfg:starlight_aspect.ShapeForgotten.damageNegationMastered}. Con pochi HP blocca {calc:compact.delta:starlight_aspect.ShapeForgotten.damageNegationLowHPUnmastered~starlight_aspect.ShapeForgotten.damageNegationLowHPMastered|plus} in più per livello, arrivando a {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPMastered}. Costo in MP e ricarica di Slippery Form restano uguali."
+  ],
+  "block": [
+   "Subire almeno {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDamageTrigger} danni concede Armatura mutevole I per {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationFirstHit|seconds2}. Gli altri colpi validi aggiungono {cfg:starlight_aspect.ShapeForgotten.shiftingArmorDurationConsecutiveHit|seconds2}; ogni {cfg:starlight_aspect.ShapeForgotten.shiftingArmorAmpliDurationScaling|seconds2} in più oltre la durata iniziale ne alza il livello, fino al livello {cfg:starlight_aspect.ShapeForgotten.armorBuffMaxAmplifier|level}.",
+   "Creare o rinnovare l'armatura costa 200 MP base per ogni livello oltre il I; il livello I è gratis. Quando è attiva, l'armatura già presente prima di un colpo toglie {cfg:starlight_aspect.ShapeForgotten.damageNegationUnmastered} danni per livello d'armatura, o {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPUnmastered} per livello quando hai HP pari o inferiori al {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPThresh|pct}. Il colpo che crea l'armatura non riceve questa riduzione.",
+   "Slippery Form: premi per rimuovere da te tutti gli effetti di stato dannosi. Costa {cfg:starlight_aspect.ShapeForgotten.shiftingFormMPCost} MP per ogni livello d'effetto rimosso: rimuovere solo Veleno II costa {calc:compact.times:starlight_aspect.ShapeForgotten.shiftingFormMPCost~2} MP. Non c'è un costo fisso aggiuntivo di attivazione. Ricarica: {cfg:starlight_aspect.ShapeForgotten.shiftingFormCooldown|duration}. Gli sconti sul costo in MP non riducono questo pagamento.",
+   "No Actives: questa selezione non ha un'azione alla pressione. Attiva l'abilità per usare la riduzione dei danni di Shifting Armor.",
+   "Con padronanza: blocca {calc:compact.delta:starlight_aspect.ShapeForgotten.damageNegationUnmastered~starlight_aspect.ShapeForgotten.damageNegationMastered|plus} danni in più per livello di armatura, arrivando a {cfg:starlight_aspect.ShapeForgotten.damageNegationMastered}. Con pochi HP blocca {calc:compact.delta:starlight_aspect.ShapeForgotten.damageNegationLowHPUnmastered~starlight_aspect.ShapeForgotten.damageNegationLowHPMastered|plus} in più per livello, arrivando a {cfg:starlight_aspect.ShapeForgotten.damageNegationLowHPMastered}. Costo in MP e ricarica di Slippery Form restano uguali."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:siren_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rafforza gli incantesimi d'acqua di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Potere dell'acqua {cfg:starlight_ars.sirenGenetics.waterSpellBonusUnmastered|plus} e Sconto sul mana {cfg:starlight_ars.sirenGenetics.manaDiscountBonusUnmastered|plus}.",
+  "text": [
+   "Rafforza gli incantesimi d'acqua di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Potere dell'acqua {cfg:starlight_ars.sirenGenetics.waterSpellBonusUnmastered|plus} e Sconto sul mana {cfg:starlight_ars.sirenGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus in Water Power {cfg:starlight_ars.sirenGenetics.waterSpellBonusMastered|plus}, Mana Discount {cfg:starlight_ars.sirenGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Rafforza gli incantesimi d'acqua di Ars Nouveau e ne riduce il costo in mana. Quando è attiva, concede Potere dell'acqua {cfg:starlight_ars.sirenGenetics.waterSpellBonusUnmastered|plus} e Sconto sul mana {cfg:starlight_ars.sirenGenetics.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus in Water Power {cfg:starlight_ars.sirenGenetics.waterSpellBonusMastered|plus}, Mana Discount {cfg:starlight_ars.sirenGenetics.manaDiscountBonusMastered|plus}. Dopo la padronanza disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:soul_plunderer": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Raccogli più spoglie spirituali dalle creature sconfitte.",
+  "text": [
+   "Raccogli più spoglie spirituali dalle creature sconfitte.",
+   "Con padronanza: il bonus alle spoglie spirituali passa da {cfg:starlight_malum.soulPlunderer.spiritSpoilsBonusUnmastered} a {cfg:starlight_malum.soulPlunderer.spiritSpoilsBonusMastered}."
+  ],
+  "block": [
+   "Raccogli più spoglie spirituali dalle creature sconfitte.",
+   "Con padronanza: il bonus alle spoglie spirituali passa da {cfg:starlight_malum.soulPlunderer.spiritSpoilsBonusUnmastered} a {cfg:starlight_malum.soulPlunderer.spiritSpoilsBonusMastered}."
+  ],
+  "custom_cost": false
+ },
+ "trstarlight:source_powered": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rafforza gli incantesimi elementali di Ars Nouveau, resisti agli incantesimi elementali e riduci i costi di mana. Mentre è attiva conferisce Potere elementale {cfg:starlight_ars.sourcePowered.elementalPowerBonusUnmastered|plus}, Resistenza alla terra {cfg:starlight_ars.sourcePowered.earthResistBonusUnmastered|plus}, Resistenza al fuoco {cfg:starlight_ars.sourcePowered.fireResistBonusUnmastered|plus}, Resistenza all'acqua {cfg:starlight_ars.sourcePowered.waterResistBonusUnmastered|plus}, Resistenza all'aria {cfg:starlight_ars.sourcePowered.airResistBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.sourcePowered.manaDiscountBonusUnmastered|plus}.",
+  "text": [
+   "Rafforza gli incantesimi elementali di Ars Nouveau, resisti agli incantesimi elementali e riduci i costi di mana. Mentre è attiva conferisce Potere elementale {cfg:starlight_ars.sourcePowered.elementalPowerBonusUnmastered|plus}, Resistenza alla terra {cfg:starlight_ars.sourcePowered.earthResistBonusUnmastered|plus}, Resistenza al fuoco {cfg:starlight_ars.sourcePowered.fireResistBonusUnmastered|plus}, Resistenza all'acqua {cfg:starlight_ars.sourcePowered.waterResistBonusUnmastered|plus}, Resistenza all'aria {cfg:starlight_ars.sourcePowered.airResistBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.sourcePowered.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus in Potere elementale {cfg:starlight_ars.sourcePowered.elementalPowerBonusMastered|plus}, Resistenza alla terra {cfg:starlight_ars.sourcePowered.earthResistBonusMastered|plus}, Resistenza al fuoco {cfg:starlight_ars.sourcePowered.fireResistBonusMastered|plus}, Resistenza all'acqua {cfg:starlight_ars.sourcePowered.waterResistBonusMastered|plus}, Resistenza all'aria {cfg:starlight_ars.sourcePowered.airResistBonusMastered|plus}, Sconto sul mana {cfg:starlight_ars.sourcePowered.manaDiscountBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Rafforza gli incantesimi elementali di Ars Nouveau, resisti agli incantesimi elementali e riduci i costi di mana. Mentre è attiva conferisce Potere elementale {cfg:starlight_ars.sourcePowered.elementalPowerBonusUnmastered|plus}, Resistenza alla terra {cfg:starlight_ars.sourcePowered.earthResistBonusUnmastered|plus}, Resistenza al fuoco {cfg:starlight_ars.sourcePowered.fireResistBonusUnmastered|plus}, Resistenza all'acqua {cfg:starlight_ars.sourcePowered.waterResistBonusUnmastered|plus}, Resistenza all'aria {cfg:starlight_ars.sourcePowered.airResistBonusUnmastered|plus}, Sconto mana {cfg:starlight_ars.sourcePowered.manaDiscountBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus in Potere elementale {cfg:starlight_ars.sourcePowered.elementalPowerBonusMastered|plus}, Resistenza alla terra {cfg:starlight_ars.sourcePowered.earthResistBonusMastered|plus}, Resistenza al fuoco {cfg:starlight_ars.sourcePowered.fireResistBonusMastered|plus}, Resistenza all'acqua {cfg:starlight_ars.sourcePowered.waterResistBonusMastered|plus}, Resistenza all'aria {cfg:starlight_ars.sourcePowered.airResistBonusMastered|plus}, Sconto sul mana {cfg:starlight_ars.sourcePowered.manaDiscountBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:spirit_sorcerer": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attiva per aumentare la capacità base di Soul Ward del {cfg:starlight_malum.spiritSorcerer.soulWardMultiUnmastered|pct} e aggiungere {cfg:starlight_malum.spiritSorcerer.soulWardIntegrityBonusUnmastered|plus} di Soul Ward Integrity. Soul Ward ti protegge tramite il sistema di protezioni di Malum; Integrity rafforza quella protezione.",
+  "text": [
+   "Attiva per aumentare la capacità base di Soul Ward del {cfg:starlight_malum.spiritSorcerer.soulWardMultiUnmastered|pct} e aggiungere {cfg:starlight_malum.spiritSorcerer.soulWardIntegrityBonusUnmastered|plus} di Soul Ward Integrity. Soul Ward ti protegge tramite il sistema di protezioni di Malum; Integrity rafforza quella protezione.",
+   "La modalità non ha costi né mantenimento in MP/AP. Dopo la padronanza, disattivala e riattivala per aggiornare i bonus.",
+   "Soul Aegis: converte temporaneamente la capacità di Soul Ward in Malignant Aegis. Richiede almeno {calc:compact.times:cfg:starlight_buffs.soulAegis.soulWardBonus~-1} di capacità di Soul Ward. Dividi la capacità attuale per quel requisito: il risultato, arrotondato all'intero più vicino, è il livello di Aegis. La durata è il risultato non arrotondato moltiplicato per {cfg:starlight_buffs.soulAegis.soulAegisBaseDuration|sec}.",
+   "Soul Aegis: ogni livello di Aegis modifica la capacità di Soul Ward di {cfg:starlight_buffs.soulAegis.soulWardBonus}, aggiunge {cfg:starlight_buffs.soulAegis.malignantAegisBonus} di capacità di Malignant Aegis e aumenta l'Arcane Resonance base del {cfg:starlight_buffs.soulAegis.arcaneResonanceMod|pct} per tutta la durata.",
+   "Soul Aegis: per ora questa azione non spende MP né AP; il costo in MP indicato non viene addebitato. Un uso riuscito avvia una ricarica di {cfg:starlight_malum.spiritSorcerer.soulAegisCooldown} secondi.",
+   "Soul Aegis padroneggiata: formula di conversione e ricarica restano uguali. La padronanza migliora invece la capacità e i bonus di Integrity da attiva.",
+   "Con padronanza: alza il bonus di capacità di Soul Ward a {cfg:starlight_malum.spiritSorcerer.soulWardMultiMastered|pct} e l'aggiunta di Integrità a {cfg:starlight_malum.spiritSorcerer.soulWardIntegrityBonusMastered|plus}. Una capacità maggiore può produrre un Soul Aegis più forte e duraturo."
+  ],
+  "block": [
+   "Attiva per aumentare la capacità base di Soul Ward del {cfg:starlight_malum.spiritSorcerer.soulWardMultiUnmastered|pct} e aggiungere {cfg:starlight_malum.spiritSorcerer.soulWardIntegrityBonusUnmastered|plus} di Soul Ward Integrity. Soul Ward ti protegge tramite il sistema di protezioni di Malum; Integrity rafforza quella protezione.",
+   "La modalità non ha costi né mantenimento in MP/AP. Dopo la padronanza, disattivala e riattivala per aggiornare i bonus.",
+   "Soul Aegis: converte temporaneamente la capacità di Soul Ward in Malignant Aegis. Richiede almeno {calc:compact.times:cfg:starlight_buffs.soulAegis.soulWardBonus~-1} di capacità di Soul Ward. Dividi la capacità attuale per quel requisito: il risultato, arrotondato all'intero più vicino, è il livello di Aegis. La durata è il risultato non arrotondato moltiplicato per {cfg:starlight_buffs.soulAegis.soulAegisBaseDuration|sec}.",
+   "Soul Aegis: ogni livello di Aegis modifica la capacità di Soul Ward di {cfg:starlight_buffs.soulAegis.soulWardBonus}, aggiunge {cfg:starlight_buffs.soulAegis.malignantAegisBonus} di capacità di Malignant Aegis e aumenta l'Arcane Resonance base del {cfg:starlight_buffs.soulAegis.arcaneResonanceMod|pct} per tutta la durata.",
+   "Soul Aegis: per ora questa azione non spende MP né AP; il costo in MP indicato non viene addebitato. Un uso riuscito avvia una ricarica di {cfg:starlight_malum.spiritSorcerer.soulAegisCooldown} secondi.",
+   "Soul Aegis padroneggiata: formula di conversione e ricarica restano uguali. La padronanza migliora invece la capacità e i bonus di Integrity da attiva.",
+   "Con padronanza: alza il bonus di capacità di Soul Ward a {cfg:starlight_malum.spiritSorcerer.soulWardMultiMastered|pct} e l'aggiunta di Integrità a {cfg:starlight_malum.spiritSorcerer.soulWardIntegrityBonusMastered|plus}. Una capacità maggiore può produrre un Soul Aegis più forte e duraturo."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:starbuncle_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Muoviti più veloce. Quando è attiva, concede velocità di movimento {cfg:starlight_ars.starbuncleGenetics.speedBonusUnmastered|plus}.",
+  "text": [
+   "Muoviti più veloce. Quando è attiva, concede velocità di movimento {cfg:starlight_ars.starbuncleGenetics.speedBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus alla velocità di movimento a {cfg:starlight_ars.starbuncleGenetics.speedBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Muoviti più veloce. Quando è attiva, concede velocità di movimento {cfg:starlight_ars.starbuncleGenetics.speedBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus alla velocità di movimento a {cfg:starlight_ars.starbuncleGenetics.speedBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:unleashed_dead_end": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva e hai nella mano principale un oggetto incantato con Dead End Rainbow, ogni colpo dannoso infligge danni spirituali diretti extra pari al {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamagePercentUnmastered|pct} degli SHP attuali del bersaglio, fino a {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamageCapUnmastered} per colpo.",
+  "text": [
+   "Quando è attiva e hai nella mano principale un oggetto incantato con Dead End Rainbow, ogni colpo dannoso infligge danni spirituali diretti extra pari al {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamagePercentUnmastered|pct} degli SHP attuali del bersaglio, fino a {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamageCapUnmastered} per colpo.",
+   "Ogni colpo toglie anche il {cfg:starlight_item.deadEndRainbowSkill.cookDamagePercentUnmastered|pct} degli SHP attuali del bersaglio dai suoi SHP massimi, accumulandosi di colpo in colpo. Con il limite di perdita del pack attivo, la perdita totale di SHP massimi è limitata al {ncfg:fix_unleashed_dead_end.MAX_REDUCTION_FRACTION|pct} del massimo originale del bersaglio e non toglie mai l'ultimo punto. Senza padronanza, la perdita totale è limitata anche a {cfg:starlight_item.deadEndRainbowSkill.cookDamageCapUnmastered}.",
+   "Nessun costo d'uso in MP/AP né ricarica. Con l'impostazione del pack sulla perdita temporanea per i giocatori attiva, la perdita di SHP massimi di un giocatore sparisce al logout, alla morte o al riavvio del server; un mob la mantiene fino alla morte.",
+   "Con padronanza: porta il colpo spirituale diretto extra al {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamagePercentMastered|pct} degli SHP attuali e ne rimuove il limite per colpo. Porta ogni riduzione degli SHP massimi al {cfg:starlight_item.deadEndRainbowSkill.cookDamagePercentMastered|pct} degli SHP attuali e rimuove il limite fisso di perdita totale senza padronanza. Il limite percentuale del pack e la protezione dell'ultimo punto restano validi se attivi."
+  ],
+  "block": [
+   "Quando è attiva e hai nella mano principale un oggetto incantato con Dead End Rainbow, ogni colpo dannoso infligge danni spirituali diretti extra pari al {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamagePercentUnmastered|pct} degli SHP attuali del bersaglio, fino a {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamageCapUnmastered} per colpo.",
+   "Ogni colpo toglie anche il {cfg:starlight_item.deadEndRainbowSkill.cookDamagePercentUnmastered|pct} degli SHP attuali del bersaglio dai suoi SHP massimi, accumulandosi di colpo in colpo. Con il limite di perdita del pack attivo, la perdita totale di SHP massimi è limitata al {ncfg:fix_unleashed_dead_end.MAX_REDUCTION_FRACTION|pct} del massimo originale del bersaglio e non toglie mai l'ultimo punto. Senza padronanza, la perdita totale è limitata anche a {cfg:starlight_item.deadEndRainbowSkill.cookDamageCapUnmastered}.",
+   "Nessun costo d'uso in MP/AP né ricarica. Con l'impostazione del pack sulla perdita temporanea per i giocatori attiva, la perdita di SHP massimi di un giocatore sparisce al logout, alla morte o al riavvio del server; un mob la mantiene fino alla morte.",
+   "Con padronanza: porta il colpo spirituale diretto extra al {cfg:starlight_item.deadEndRainbowSkill.currentSHPBonusDamagePercentMastered|pct} degli SHP attuali e ne rimuove il limite per colpo. Porta ogni riduzione degli SHP massimi al {cfg:starlight_item.deadEndRainbowSkill.cookDamagePercentMastered|pct} degli SHP attuali e rimuove il limite fisso di perdita totale senza padronanza. Il limite percentuale del pack e la protezione dell'ultimo punto restano validi se attivi."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:vestiges_of_eidolons": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva: due attacchi a cono, rigenerazione, sensi potenziati e salvataggio automatico dalla morte.",
+  "text": [
+   "Unisce attacchi a cono di luce e oscurità a rigenerazione, sensi più acuti e un salvataggio dalla morte. Attiva l'abilità per abilitare i benefici continui e la protezione dalla morte.",
+   "Solar Echo: premi per colpire i bersagli viventi visibili in un cono con danni di luce e fuoco, poi applica Oscurità, Fragility e Silence. Con la correzione di Solar Echo di questo pack attiva, ciascun tipo di danno riceve il 50% dei danni base qui sotto.",
+   "Solar Echo: portata {cfg:starlight_aspect.VestigesOfEidolons.solarEchoConeLength} blocchi; angolo del cono {cfg:starlight_aspect.VestigesOfEidolons.solarEchoConeAngle} gradi; danni base {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDamageUnmastered} normalmente o {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDamageMastered} con padronanza. Costa {cfg:starlight_aspect.VestigesOfEidolons.solarEchoMPCost} MP; ricarica {cfg:starlight_aspect.VestigesOfEidolons.solarEchoCooldown} secondi.",
+   "Solar Echo: Oscurità dura {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDarknessDuration|sec}, Fragilità {cfg:starlight_aspect.VestigesOfEidolons.solarEchoFragilityDuration|sec} e Silenzio {cfg:starlight_aspect.VestigesOfEidolons.solarEchoSilenceDuration|sec}. I loro amplificatori configurati sono rispettivamente {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDarknessAmplifier}, {cfg:starlight_aspect.VestigesOfEidolons.solarEchoFragilityAmplifier} e {cfg:starlight_aspect.VestigesOfEidolons.solarEchoSilenceAmplifier} (zero significa livello I).",
+   "Judgement of Past: premi per colpire subito con danni oscuri i bersagli viventi visibili in un cono davanti a te, poi con danni di luce un secondo dopo. Entrambi i colpi prendono gli stessi bersagli.",
+   "Judgement of Past: portata {cfg:starlight_aspect.VestigesOfEidolons.judgementConeLength} blocchi; angolo del cono {cfg:starlight_aspect.VestigesOfEidolons.judgementConeAngle} gradi. Primo colpo: {cfg:starlight_aspect.VestigesOfEidolons.judgementFirstDamageUnmastered} danni base, o {cfg:starlight_aspect.VestigesOfEidolons.judgementFirstDamageMastered} con padronanza; secondo colpo: {cfg:starlight_aspect.VestigesOfEidolons.judgementSecondDamageUnmastered}, o {cfg:starlight_aspect.VestigesOfEidolons.judgementSecondDamageMastered} con padronanza. Costa {cfg:starlight_aspect.VestigesOfEidolons.judgementMPCost} MP; ricarica {cfg:starlight_aspect.VestigesOfEidolons.judgementCooldown} secondi.",
+   "Death Bypass: protezione automatica, non un proiettile né un'abilità da premere. Se l'abilità è attiva e la ricarica di questa modalità è pronta quando stai per morire, annulla la morte, rimuove tutti gli effetti di stato (anche quelli benefici), ripristina la salute e ti teletrasporta al punto di rinascita. Concede anche 60 tick di immunità ai danni.",
+   "Death Bypass: ripristina il {cfg:starlight_aspect.VestigesOfEidolons.deathBypassHealthReturn|pct} della salute massima più 1 HP. Ricarica dopo un salvataggio: {cfg:starlight_aspect.VestigesOfEidolons.deathBypassCooldownUnmastered} secondi normalmente, o {cfg:starlight_aspect.VestigesOfEidolons.deathBypassCooldownMastered} secondi con padronanza. Selezionare questa modalità non attiva da solo il salvataggio; l'abilità deve essere attiva. Nessun costo MP di attivazione.",
+   "Quando è attiva: rigenera HP, salute spirituale, MP e AP; concede i sensi di presenza, calore e suono; aumenta i danni di luce/oscurità e quelli contro i bersagli nascosti.",
+   "Rigenerazione per tick dell'abilità: {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingHPRegenUnmastered} HP e {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingSHPRegenUnmastered} HP spirituali di norma; {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingHPRegenMastered} HP e {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingSHPRegenMastered} HP spirituali con padronanza. Il recupero di MP usa il {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingMPRegenPercent|pct2} degli MP massimi; quello di AP il {cfg:starlight_aspect.VestigesOfEidolons.immutableBeingAPRegenPercent|pct2} degli AP massimi.",
+   "Sensi quando attiva: percezione della presenza {cfg:starlight_aspect.VestigesOfEidolons.presenceSenseLevel}, raggio del calore {cfg:starlight_aspect.VestigesOfEidolons.heatSenseRadius} blocchi e raggio del suono {cfg:starlight_aspect.VestigesOfEidolons.soundSenseRadius} blocchi.",
+   "Bonus ai danni quando è attiva: i danni da luce/oscuri aumentano del {cfg:starlight_aspect.VestigesOfEidolons.lightDarkElementModUnmastered|pct} normalmente o del {cfg:starlight_aspect.VestigesOfEidolons.lightDarkElementModMastered|pct} con padronanza. Contro bersagli con occultamento della presenza positivo, aumentano del {cfg:starlight_aspect.VestigesOfEidolons.concealedTargetDamageModUnmastered|pct} normalmente o del {cfg:starlight_aspect.VestigesOfEidolons.concealedTargetDamageModMastered|pct} con padronanza.",
+   "Attributi appresi: +0.75 AP ottenuti, +2.25 MP ottenuti, +1 degrado delle resistenze, {cfg:starlight_aspect.VestigesOfEidolons.strikeCritRate|plus} probabilità di critico e {cfg:starlight_aspect.VestigesOfEidolons.strikeCritDamage|plus} danni critici. Questi bonus vengono ripristinati alla rinascita.",
+   "I valori di danno sono danni base, prima di attributi e scaling di chi lancia e delle difese del bersaglio."
+  ],
+  "block": [
+   "Solar Echo: premi per colpire i bersagli viventi visibili in un cono con danni di luce e fuoco, poi applica Oscurità, Fragility e Silence. Con la correzione di Solar Echo di questo pack attiva, ciascun tipo di danno riceve il 50% dei danni base qui sotto.",
+   "Solar Echo: portata {cfg:starlight_aspect.VestigesOfEidolons.solarEchoConeLength} blocchi; angolo del cono {cfg:starlight_aspect.VestigesOfEidolons.solarEchoConeAngle} gradi; danni base {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDamageUnmastered} normalmente o {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDamageMastered} con padronanza. Costa {cfg:starlight_aspect.VestigesOfEidolons.solarEchoMPCost} MP; ricarica {cfg:starlight_aspect.VestigesOfEidolons.solarEchoCooldown} secondi.",
+   "Solar Echo: Oscurità dura {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDarknessDuration|sec}, Fragilità {cfg:starlight_aspect.VestigesOfEidolons.solarEchoFragilityDuration|sec} e Silenzio {cfg:starlight_aspect.VestigesOfEidolons.solarEchoSilenceDuration|sec}. I loro amplificatori configurati sono rispettivamente {cfg:starlight_aspect.VestigesOfEidolons.solarEchoDarknessAmplifier}, {cfg:starlight_aspect.VestigesOfEidolons.solarEchoFragilityAmplifier} e {cfg:starlight_aspect.VestigesOfEidolons.solarEchoSilenceAmplifier} (zero significa livello I)."
+  ]
+ },
+ "trstarlight:warded_soul": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "La tua anima ha una protezione unica contro i danni, che ti permette di alzare le difese più in fretta o con più forza.",
+  "text": [
+   "La tua anima ha una protezione unica contro i danni, che ti permette di alzare le difese più in fretta o con più forza.",
+   "Con padronanza: il bonus di protezione dell'anima passa da {cfg:starlight_malum.wardedSoul.soulWardBonusUnmastered} a {cfg:starlight_malum.wardedSoul.soulWardBonusMastered}.",
+   "Con padronanza: il bonus di carica di Soul Ward passa da {cfg:starlight_malum.wardedSoul.soulWardChargeBonusUnmastered} a {cfg:starlight_malum.wardedSoul.soulWardChargeBonusMastered}.",
+   "Con padronanza: il bonus Soul Ward unmastered2 passa da {cfg:starlight_malum.wardedSoul.soulWardBonusUnmastered2} a {cfg:starlight_malum.wardedSoul.soulWardBonusMastered2}.",
+   "Con padronanza: il bonus di carica della protezione dell'anima (2) passa da {cfg:starlight_malum.wardedSoul.soulWardChargeBonusUnmastered2} a {cfg:starlight_malum.wardedSoul.soulWardChargeBonusMastered2}."
+  ],
+  "block": [
+   "La tua anima ha una protezione unica contro i danni, che ti permette di alzare le difese più in fretta o con più forza.",
+   "Con padronanza: il bonus di protezione dell'anima passa da {cfg:starlight_malum.wardedSoul.soulWardBonusUnmastered} a {cfg:starlight_malum.wardedSoul.soulWardBonusMastered}.",
+   "Con padronanza: il bonus di carica di Soul Ward passa da {cfg:starlight_malum.wardedSoul.soulWardChargeBonusUnmastered} a {cfg:starlight_malum.wardedSoul.soulWardChargeBonusMastered}.",
+   "Con padronanza: il bonus Soul Ward unmastered2 passa da {cfg:starlight_malum.wardedSoul.soulWardBonusUnmastered2} a {cfg:starlight_malum.wardedSoul.soulWardBonusMastered2}.",
+   "Con padronanza: il bonus di carica della protezione dell'anima (2) passa da {cfg:starlight_malum.wardedSoul.soulWardChargeBonusUnmastered2} a {cfg:starlight_malum.wardedSoul.soulWardChargeBonusMastered2}."
+  ],
+  "custom_cost": false
+ },
+ "trstarlight:whirlisprig_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ottieni più nutrimento grazie al bonus Whirlisprig di Ars Nouveau. Mentre è attivata, concede nutrimento Whirlisprig {cfg:starlight_ars.whirlisprigGenetics.satietyBonusUnmastered|plus}.",
+  "text": [
+   "Ottieni più nutrimento grazie al bonus Whirlisprig di Ars Nouveau. Mentre è attivata, concede nutrimento Whirlisprig {cfg:starlight_ars.whirlisprigGenetics.satietyBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus al nutrimento di Whirlisprig {cfg:starlight_ars.whirlisprigGenetics.satietyBonusMastered|plus}. Dopo la padronanza disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Ottieni più nutrimento grazie al bonus Whirlisprig di Ars Nouveau. Mentre è attivata, concede nutrimento Whirlisprig {cfg:starlight_ars.whirlisprigGenetics.satietyBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: cambia i bonus al nutrimento di Whirlisprig {cfg:starlight_ars.whirlisprigGenetics.satietyBonusMastered|plus}. Dopo la padronanza disattiva e riattiva per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:wilden_guardian_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Aumenta la tua salute massima. Quando è attiva, concede HP massimi {cfg:starlight_ars.wildenGuardianGenetics.healthBonusUnmastered|plus}.",
+  "text": [
+   "Aumenta la tua salute massima. Quando è attiva, concede HP massimi {cfg:starlight_ars.wildenGuardianGenetics.healthBonusUnmastered|plus}.",
+   "Quando un attaccante vivo ti colpisce, restituisci il {calc:compact.product:starlight_ars.wildenGuardianGenetics.reflectDamageResistUnmastered~starlight_ars.wildenGuardianGenetics.reflectPercentUnmastered|pct2} dei danni subiti come danni magici, se raggiungi la soglia di riflessione. Questa rappresaglia non riduce il colpo ricevuto.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus agli HP massimi a {cfg:starlight_ars.wildenGuardianGenetics.healthBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati.",
+   "Con padronanza: i danni riflessi diventano il {calc:compact.product:starlight_ars.wildenGuardianGenetics.reflectDamageResistMastered~starlight_ars.wildenGuardianGenetics.reflectPercentMastered|pct2} del colpo subito. Il bonus agli HP massimi richiede l'attivazione; la rappresaglia è una risposta ai danni separata."
+  ],
+  "block": [
+   "Aumenta la tua salute massima. Quando è attiva, concede HP massimi {cfg:starlight_ars.wildenGuardianGenetics.healthBonusUnmastered|plus}.",
+   "Quando un attaccante vivo ti colpisce, restituisci il {calc:compact.product:starlight_ars.wildenGuardianGenetics.reflectDamageResistUnmastered~starlight_ars.wildenGuardianGenetics.reflectPercentUnmastered|pct2} dei danni subiti come danni magici, se raggiungi la soglia di riflessione. Questa rappresaglia non riduce il colpo ricevuto.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus agli HP massimi a {cfg:starlight_ars.wildenGuardianGenetics.healthBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati.",
+   "Con padronanza: i danni riflessi diventano il {calc:compact.product:starlight_ars.wildenGuardianGenetics.reflectDamageResistMastered~starlight_ars.wildenGuardianGenetics.reflectPercentMastered|pct2} del colpo subito. Il bonus agli HP massimi richiede l'attivazione; la rappresaglia è una risposta ai danni separata."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:wilden_hunter_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Tendi l'arco più in fretta e scocca frecce più veloci. Se attiva, concede {cfg:starlight_ars.wildenHunterGenetics.drawSpeedBonusUnmastered|plus} alla velocità di tensione e {cfg:starlight_ars.wildenHunterGenetics.arrowVelocityBonusUnmastered|plus} alla velocità delle frecce.",
+  "text": [
+   "Tendi l'arco più in fretta e scocca frecce più veloci. Se attiva, concede {cfg:starlight_ars.wildenHunterGenetics.drawSpeedBonusUnmastered|plus} alla velocità di tensione e {cfg:starlight_ars.wildenHunterGenetics.arrowVelocityBonusUnmastered|plus} alla velocità delle frecce.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus alla velocità di tensione dell'arco a {cfg:starlight_ars.wildenHunterGenetics.drawSpeedBonusMastered|plus} e alla velocità delle frecce a {cfg:starlight_ars.wildenHunterGenetics.arrowVelocityBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Tendi l'arco più in fretta e scocca frecce più veloci. Se attiva, concede {cfg:starlight_ars.wildenHunterGenetics.drawSpeedBonusUnmastered|plus} alla velocità di tensione e {cfg:starlight_ars.wildenHunterGenetics.arrowVelocityBonusUnmastered|plus} alla velocità delle frecce.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus alla velocità di tensione dell'arco a {cfg:starlight_ars.wildenHunterGenetics.drawSpeedBonusMastered|plus} e alla velocità delle frecce a {cfg:starlight_ars.wildenHunterGenetics.arrowVelocityBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:wilden_stalk": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Attivala per aumentare i danni delle frecce del {cfg:starlight_ars.wildenStalk.arrowDamageBonusUnmastered|pct} del moltiplicatore base dei danni delle frecce.",
+  "text": [
+   "Attivala per aumentare i danni delle frecce del {cfg:starlight_ars.wildenStalk.arrowDamageBonusUnmastered|pct} del moltiplicatore base dei danni delle frecce.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare il bonus.",
+   "Con padronanza: il bonus ai danni delle frecce sale a {cfg:starlight_ars.wildenStalk.arrowDamageBonusMastered|pct}."
+  ],
+  "block": [
+   "Attivala per aumentare i danni delle frecce del {cfg:starlight_ars.wildenStalk.arrowDamageBonusUnmastered|pct} del moltiplicatore base dei danni delle frecce.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. Dopo la padronanza disattivala e riattivala per aggiornare il bonus.",
+   "Con padronanza: il bonus ai danni delle frecce sale a {cfg:starlight_ars.wildenStalk.arrowDamageBonusMastered|pct}."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:wilden_stalker_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Cambia movimento da accovacciato e gravità. Quando è attiva, concede velocità da accovacciato {cfg:starlight_ars.wildenStalkerGenetics.sneakSpeedBonusUnmastered|plus} e gravità {cfg:starlight_ars.wildenStalkerGenetics.gravityBonusUnmastered|plus}.",
+  "text": [
+   "Cambia movimento da accovacciato e gravità. Quando è attiva, concede velocità da accovacciato {cfg:starlight_ars.wildenStalkerGenetics.sneakSpeedBonusUnmastered|plus} e gravità {cfg:starlight_ars.wildenStalkerGenetics.gravityBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a velocità da accovacciato {cfg:starlight_ars.wildenStalkerGenetics.sneakSpeedBonusMastered|plus} e gravità {cfg:starlight_ars.wildenStalkerGenetics.gravityBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Cambia movimento da accovacciato e gravità. Quando è attiva, concede velocità da accovacciato {cfg:starlight_ars.wildenStalkerGenetics.sneakSpeedBonusUnmastered|plus} e gravità {cfg:starlight_ars.wildenStalkerGenetics.gravityBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: porta i bonus a velocità da accovacciato {cfg:starlight_ars.wildenStalkerGenetics.sneakSpeedBonusMastered|plus} e gravità {cfg:starlight_ars.wildenStalkerGenetics.gravityBonusMastered|plus}. Dopo la padronanza disattivala e riattivala per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ },
+ "trstarlight:wixie_genetics": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Prolunga la durata delle pozioni tramite il bonus Wixie di Ars Nouveau. Da attiva, concede un bonus Wixie di {cfg:starlight_ars.wixieGenetics.potionDurationBonusUnmastered|plus}.",
+  "text": [
+   "Prolunga la durata delle pozioni tramite il bonus Wixie di Ars Nouveau. Da attiva, concede un bonus Wixie di {cfg:starlight_ars.wixieGenetics.potionDurationBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: il bonus diventa Wixie {cfg:starlight_ars.wixieGenetics.potionDurationBonusMastered|plus}. Dopo la padronanza disattiva e riattiva l'abilità per aggiornare i bonus applicati."
+  ],
+  "block": [
+   "Prolunga la durata delle pozioni tramite il bonus Wixie di Ars Nouveau. Da attiva, concede un bonus Wixie di {cfg:starlight_ars.wixieGenetics.potionDurationBonusUnmastered|plus}.",
+   "Nessun costo di attivazione in MP o AP, nessun mantenimento né ricarica. I bonus sono aggiunte fisse.",
+   "Con padronanza: il bonus diventa Wixie {cfg:starlight_ars.wixieGenetics.potionDurationBonusMastered|plus}. Dopo la padronanza disattiva e riattiva l'abilità per aggiornare i bonus applicati."
+  ],
+  "custom_cost": true
+ }
+}

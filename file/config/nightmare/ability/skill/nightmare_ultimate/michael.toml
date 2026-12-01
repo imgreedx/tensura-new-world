@@ -1,0 +1,56 @@
+#Magicule obtainment cost.
+mpAcquirement = 900000.0
+#Castle Guard minimum subordinate count required.
+castleGuardRequiredSubordinates = 3
+#Castle Guard active duration (ticks).
+castleGuardDurationTicks = 3600
+#Castle Guard MP drain per second when not mastered.
+castleGuardMpDrain = 10000
+#Castle Guard MP drain per second when mastered.
+castleGuardMpDrainMastered = 5000
+#Armageddon hold duration (ticks).
+armageddonHoldTicks = 400
+#Armageddon hold duration when mastered (ticks).
+armageddonHoldTicksMastered = 100
+#Armageddon cooldown (Tensura seconds).
+armageddonCooldownSeconds = 300
+#Armageddon angel knight summon count when not mastered.
+armageddonSummonCount = 3
+#Armageddon angel knight summon count when mastered.
+armageddonSummonCountMastered = 6
+#Armageddon angel knight HP when not mastered.
+armageddonSummonHp = 500.0
+#Armageddon angel knight HP when mastered.
+armageddonSummonHpMastered = 1000.0
+#Regalia hold duration (ticks).
+regaliaHoldTicks = 1200
+#Regalia hold duration when mastered (ticks).
+regaliaHoldTicksMastered = 600
+#Regalia targeting range (blocks).
+regaliaTargetRange = 8.0
+#Regalia domination strength multiplier.
+regaliaDominanceStrength = 1.2
+#Regalia domination duration.
+regaliaDominationTicks = 60
+#Regalia cooldown.
+regaliaCooldownSeconds = 180
+#Ultimate Dominion targeting range (blocks).
+ultimateDominionTargetRange = 12.0
+#Ultimate Dominion cooldown.
+ultimateDominionCooldownSeconds = 120
+#Sariel bond points required for subordinate dominion (no Virtue Skill needed).
+subordinateBondThreshold = 1500
+#Alternative grant variants Michael can bestow before the set is exhausted.
+alternativeGrantLimit = 8
+#Ultimate Enchantment cooldown in seconds.
+ultimateEnchantmentCooldownSeconds = 2400
+#Ultimate skills blacklisted from Ultimate Enchantment.
+ultimateEnchantmentBlacklist = ["trnightmare:akashic_records", "trnightmare:azathoth", "trnightmare:nodens", "trnightmare:yog-sothort", "trnightmare:michael"]
+#Raid wins required to evolve Dominator into Michael.
+evolutionRaidWins = 25
+#Mob kills required to evolve Dominator into Michael.
+evolutionMobKills = 5000
+#Virtue skills that Ultimate Dominion can copy from targets.
+virtueDominionSkills = ["trnightmare:gabriel", "trnightmare:michael", "trnightmare:raguel", "trnightmare:sariel", "trnightmare:sandalphon_judgement", "trnightmare:sandalphon_punishment", "trnightmare:haniel", "trnightmare:metatron", "trnightmare:uriel_lord_of_oath", "trnightmare:uriel_lord_of_vow", "trnightmare:raphael_knowledge", "trnightmare:raphael_wisdom", "trnightmare:astarte", "trnightmare:stasis", "trnightmare:cadence", "trnightmare:glorius", "trnightmare:designer", "trnightmare:saint", "trnightmare:endorse", "tensura:infinity_prison", "tenura:murderer", "tensura:great_sage", "tensura:unyielding"]
+#Whether Michael evolution is allowed.
+enableUltimateEvolution = true

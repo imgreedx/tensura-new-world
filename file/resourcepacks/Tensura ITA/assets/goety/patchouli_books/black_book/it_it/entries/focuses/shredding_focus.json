@@ -1,0 +1,16 @@
+{
+  "name": "Shredding Focus",
+  "icon": "goety:shredding_focus",
+  "category": "goety:focuses",
+  "advancement": "goety:goety/get_ruby",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evoca davanti a te una fila di spuntoni magici regali che infliggono danni continui, ignorando l'armatura (a meno che non sia incantata), a chiunque ci resti intrappolato. Se sei accovacciato, gli spuntoni compariranno in cerchio tutto intorno a te."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/shredding_focus"
+    }
+  ]
+}

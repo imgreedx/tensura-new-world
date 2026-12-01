@@ -1,0 +1,22 @@
+{
+  "name": "Hook Bell",
+  "icon": "goety:hook_bell",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Durante le incursioni, alcuni predoni hanno la brutta abitudine di cadere nelle buche, finire in profondità sottoterra e così via. Dopo molte ricerche sei riuscito a migliorare la campana dei villager: non solo ha un raggio d'azione molto più ampio, ma teletrasporta vicino a sé qualsiasi predone che si trovi a più di 16 blocchi di distanza!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:hook_bell"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Purtroppo la nuova Hook Bell non risponde alla redstone e può essere suonata, a mano o colpendola con un proiettile, solo da esseri come te."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hook_bell": 1
+  }
+}

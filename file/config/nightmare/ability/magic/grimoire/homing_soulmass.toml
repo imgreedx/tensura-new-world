@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 25
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 30
+#Number of orbs.
+orbs = 5
+#How long the orbs wait for a target, in ticks.
+hoverTicks = 600
+#How close an enemy must be before an orb launches, in blocks.
+launchRange = 14.0
+#Ticks between launches.
+launchInterval = 12
+#Speed of each orb, in blocks per tick.
+speed = 0.8
+#How sharply orbs turn, 0 to 1.
+turn = 0.25
+#Damage of each orb.
+damage = 150.0
+#How long a launched orb flies, in ticks.
+lifeTicks = 100

@@ -1,0 +1,23 @@
+{
+  "name": "Leaping Focus",
+  "icon": "goety:leaping_focus",
+  "category": "goety:focuses/wild",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo evoca un $(l:summons/leapleaves)Leapleaves$(), un servo possente capace di saltare in alto e di abbattersi con violenza sui nemici di chi l'ha evocato."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/leaping_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() avrai la possibilità di evocare un Leapleaf aggiuntivo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:leaping_focus": 1
+  }
+}

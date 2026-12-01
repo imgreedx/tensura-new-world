@@ -1,0 +1,224 @@
+mpAcquirement = 50000.0
+#Named subordinates a player must permanently own, alive and loaded at the same time, to learn this skill.
+subordinateRequirement = 10
+#Command range in blocks; becomes 1.5x at 50% mastery and 2x once mastered.
+subordinateDetectRange = 24.0
+maxSubordinatesInMenu = 12
+#Number of subordinate groups, from 1 to 10.
+maxGroups = 10
+#Work speed bonus from one skill in a trnightmare:leader_boost/<job> skill tag (unmastered).
+skillBoostBonus = 0.15
+#Work speed bonus from one skill in a trnightmare:leader_boost/<job> skill tag (mastered).
+skillBoostMasteredBonus = 0.25
+#Work speed bonus from one skill in a trnightmare:leader_boost_strong/<job> skill tag (unmastered).
+strongSkillBoostBonus = 0.3
+#Work speed bonus from one skill in a trnightmare:leader_boost_strong/<job> skill tag (mastered).
+strongSkillBoostMasteredBonus = 0.45
+#Cap on the total job skill work speed bonus a working group can receive.
+maxSkillBoostBonus = 0.6
+#Working conditions: skill buff slots every working group (or ungrouped subordinate) has.
+groupBuffSlotsBase = 2
+#Working conditions: extra skill buff slots per job rank step of the group's highest ranked member (Skilled = 1, Expert = 2).
+groupBuffSlotsPerRank = 1
+#Working conditions: ticks between re-evaluations of a working group's active buffs.
+groupBuffRefreshTicks = 40
+#Work search radius bonus from a skill in trnightmare:leader_condition/sense (Magic Sense, Farsight, ...).
+senseRangeBonus = 0.25
+#Work search radius bonus from a skill in trnightmare:leader_condition/sense_strong (Universal Perception, ...).
+strongSenseRangeBonus = 0.5
+#Job XP gain bonus from a skill in trnightmare:leader_condition/insight (Sage).
+insightXpBonus = 0.25
+#Job XP gain bonus from a skill in trnightmare:leader_condition/insight_strong (Great Sage).
+strongInsightXpBonus = 0.5
+#Work speed bonus a Majesty holder (trnightmare:leader_condition/majesty) gives its working group.
+majestyWorkBonus = 0.1
+#Job XP gain bonus a Majesty holder gives its working group.
+majestyXpBonus = 0.1
+#Work speed bonus a Thought Acceleration holder (trnightmare:leader_condition/thought_acceleration) gives its working group.
+thoughtAccelerationWorkBonus = 0.05
+#Whether a working group with Thought Acceleration keeps working through the nation curfew.
+thoughtAccelerationIgnoresCurfew = true
+#Slot priority of the tool-free working buff (trnightmare:leader_condition/toolless, Molecular Manipulation) for jobs that need a tool.
+toollessPriority = 0.3
+#Item a tool-free worker mines with.
+toollessPickaxe = "minecraft:iron_pickaxe"
+#Item a tool-free worker chops with.
+toollessAxe = "minecraft:iron_axe"
+#Item a tool-free worker fishes with.
+toollessFishingRod = "minecraft:fishing_rod"
+#Work speed bonus for a working group whose owner has a faith while a member is near that faith's god or one of its priests.
+faithWorkBonus = 0.1
+#Range in blocks to the faith's god or a priest for the faith work bonus.
+faithPresenceRange = 24.0
+#Days ahead a nation is warned of a raid when a member's subordinate has Danger Sense (trnightmare:leader_condition/danger_sense). 0 disables.
+dangerSenseWarningDays = 2
+#Ticks a Danger Sense subordinate keeps guarding its owner's nation after it last worked.
+dangerSenseMemoryTicks = 24000
+#Subordinate roles: whether operators (entity tag trnightmare:subordinate/operator) can also act as handlers for handled subordinates.
+subordinateOperatorsCanHandle = false
+#Subordinate roles: whether a pack alpha Direwolf counts as an operator (Star Wolves always do).
+direwolfAlphaIsOperator = true
+#Slimes (trnightmare:subordinate/species/slime): job XP bonus the first slime gives its working group.
+slimeXpBonus = 0.1
+#Slimes: each further slime adds the previous slime's bonus times this factor.
+slimeXpDecay = 0.7
+#Slimes: cap on the group's total slime job XP bonus.
+slimeXpCap = 0.3
+#Giant Ants / Army Wasps (trnightmare:subordinate/species/swarm): work speed bonus the first one gives its working group.
+swarmWorkBonus = 0.08
+#Swarm: each further ant or wasp adds the previous one's bonus times this factor.
+swarmWorkDecay = 0.75
+#Swarm: cap on the group's total swarm work speed bonus.
+swarmWorkCap = 0.3
+#Feathered Serpent: work speed bonus for its working group.
+featheredSerpentWorkBonus = 0.1
+#Feathered Serpent: Speed effect amplifier given to working group members while they work (-1 disables).
+featheredSerpentSpeedAmplifier = 0
+#Salamander: work speed bonus for crafting and smelting jobs in its working group.
+salamanderCraftBonus = 0.2
+#Sissie / Spear Toro (trnightmare:subordinate/species/aquatic): work speed bonus for group members working in water.
+aquaticWaterWorkBonus = 0.3
+#Aqua Frog: work speed bonus for group members working in water (members also get Water Breathing while working).
+aquaFrogWaterWorkBonus = 0.1
+#Orc trait: work speed bonus at breaking jobs (Mine, Lumberjack).
+orcBreakingBonus = 0.2
+#Lizardman trait: work speed bonus while water is nearby.
+lizardmanWaterBonus = 0.2
+#Lizardman trait: radius in blocks searched for nearby water.
+lizardmanWaterRadius = 4
+#Ogre trait (ogre/kijin/oni line): work speed bonus at every job.
+ogreAllRounderBonus = 0.08
+#Goblin trait: work speed penalty when it has no other subordinate in its working group.
+goblinAlonePenalty = 0.1
+#Goblin trait: work speed bonus from the first other subordinate in its working group.
+goblinAllyBonus = 0.05
+#Goblin trait: each further group ally adds the previous ally's bonus times this factor.
+goblinAllyDecay = 0.8
+#Goblin trait: cap on the goblin's total ally work speed bonus.
+goblinAllyCap = 0.25
+#Daemon trait (lesser/greater daemons): work speed bonus when it is the only daemon in its working group.
+daemonSoloBonus = 0.3
+#Daemon trait: work speed bonus when the group has more than one but at most daemonFewLimit daemons.
+daemonFewBonus = 0.15
+#Daemon trait: most daemons a working group can hold before they start to clash.
+daemonFewLimit = 2
+#Daemon trait: work speed penalty per daemon above daemonFewLimit in the group.
+daemonCrowdPenalty = 0.1
+#Daemon trait: cap on the crowding work speed penalty.
+daemonMaxPenalty = 0.5
+#Raid deterrence: fraction of a nation's nightly raid chance removed per handled subordinate of its members.
+raidHandledReduction = 0.02
+#Raid deterrence: fraction removed per unlisted beast-like subordinate (handled, with no species benefit).
+raidBeastReduction = 0.03
+#Raid deterrence: fraction removed per lesser/greater daemon subordinate.
+raidDaemonReduction = 0.04
+#Raid deterrence: fraction removed per operator subordinate.
+raidOperatorReduction = 0.08
+#Raid deterrence: cap on the total fraction of the raid chance removed.
+raidMaxReduction = 0.6
+#Raid deterrence: ticks between recounts of each nation's subordinates.
+raidDeterrenceRefreshTicks = 2400
+#Operators: ticks between nation-wide recounts of operator subordinates (also caps the raid deterrence recount interval).
+operatorRefreshTicks = 1200
+#Operators: in-game days between two skills an operator teaches the same subordinate.
+operatorTeachIntervalDays = 2
+#Operators: highest spirit magic level taught from a 'spirit:<element>' entry (lesser, medium, greater, lord).
+operatorSpiritMaxLevel = "medium"
+#Operators: skills Ifrit teaches. 'spirit:<element>' expands to that element's spirit magics up to operatorSpiritMaxLevel.
+ifritTeaches = ["spirit:fire", "tensura:body_double", "tensura:ranged_barrier", "tensura:heat_wave", "tensura:sense_heat_source"]
+#Operators: skills Undine teaches.
+undineTeaches = ["spirit:water", "tensura:poison", "tensura:water_current_control"]
+#Operators: skills Sylphide teaches.
+sylphideTeaches = ["spirit:wind", "tensura:paralysis", "tensura:danger_sense", "tensura:ultra_instinct"]
+#Operators: skills Akash teaches.
+akashTeaches = ["spirit:space", "tensura:sage", "tensura:magic_sense"]
+#Operators: skills a War Gnome teaches.
+warGnomeTeaches = ["spirit:earth", "tensura:sense_soundwave", "tensura:gravity_flight"]
+#Operators: skills a Star Direwolf (operator direwolf) teaches.
+starWolfTeaches = ["tensura:telepathy", "tensura:black_lightning", "tensura:ultra_instinct", "tensura:shadow_motion"]
+#Operators: skills an Orc Lord or Orc Disaster teaches.
+orcLordTeaches = ["tensura:corrosion", "tensura:majesty", "tensura:telepathy"]
+#Operators: skills an Arch Daemon teaches.
+archDaemonTeaches = ["trnightmare:demonic_power", "tensura:demon_dominate", "tensura:demon_marionette", "tensura:mental_crush", "tensura:explosion"]
+#Operators: skills a Supermassive Slime teaches.
+supermassiveSlimeTeaches = ["tensura:self_regeneration"]
+#Star Direwolf: work speed bonus for every direwolf subordinate in the nation.
+starWolfDirewolfWorkBonus = 0.25
+#Star Direwolf: attack damage bonus (fraction) for every direwolf subordinate in the nation.
+starWolfDirewolfAttackBonus = 0.2
+#Star Direwolf: max health bonus (fraction) for every direwolf subordinate in the nation.
+starWolfDirewolfHealthBonus = 0.2
+#Star Direwolf: extra fraction of the nightly raid chance removed, applied after the deterrence cap.
+starWolfRaidReduction = 0.25
+#Orc Lord / Orc Disaster: work speed bonus for every orc subordinate in the nation.
+orcLordOrcWorkBonus = 0.2
+#Orc Lord / Orc Disaster: ticks between two skills spread through Food Chain.
+orcLordFoodChainTicks = 6000
+#Arch Daemon: extra fraction of the nightly raid chance removed, applied after the deterrence cap.
+archDaemonRaidReduction = 0.25
+#Supermassive Slime: job XP bonus for every subordinate in the nation.
+supermassiveSlimeXpBonus = 1.0
+#Supermassive Slime: healing bonus (fraction) for every subordinate in the nation.
+supermassiveSlimeRegenBonus = 1.0
+#Storehouse provisions: ticks between a working subordinate's checks for a potion to drink.
+provisionCheckTicks = 200
+#Storehouse provisions: ticks a drunk healing potion lets a worker ignore negative working conditions.
+healingPotionTicks = 6000
+#Storehouse provisions: ticks a drunk magic potion keeps a worker at max efficiency.
+magicPotionTicks = 6000
+#Storehouse provisions: lowest work speed multiplier of a worker under a magic potion.
+magicPotionMinWorkSpeed = 2.5
+#Storehouse provisions: ticks between two storehouse skill books learned by a nation's working subordinates.
+storehouseBookTicks = 1200
+#Storehouse provisions: ticks between checks for spirits or daemons next to a storehouse holding a Bone Golem.
+boneGolemCheckTicks = 400
+#Storehouse provisions: radius in blocks around a storehouse a spirit or daemon merges into a stored Bone Golem.
+boneGolemRadius = 8.0
+#Storehouse provisions: max health bonus (fraction) of a spirit or daemon merged into a Bone Golem.
+boneGolemHealthBonus = 0.5
+#Storehouse provisions: mod id whose presence grants merged golem bodies the magisteel bonus.
+mysticismModId = "mysticism"
+#Storehouse provisions: armor bonus of a magisteel golem body.
+magisteelBodyArmorBonus = 6.0
+#Storehouse provisions: extra max health bonus (fraction) of a magisteel golem body.
+magisteelBodyHealthBonus = 0.25
+#Mass Break (armorsaurus, megalodon): block radius around each mined block also broken (1 = 3x3).
+massBreakRadius = 1
+#Mass Break: build actions per work tick multiplier for its working group (9 = a 3x3 per action).
+massBuildMultiplier = 9
+#Mob Capture (black spider): range in blocks the spider searches for passive mobs to web.
+mobCaptureRange = 16.0
+#Mob Capture: ticks between capture attempts.
+mobCaptureCooldownTicks = 100
+#Mob Capture: radius in blocks around the Pen that counts as inside it.
+penRadius = 3.0
+#Mob Capture: most animals already inside a Pen before the spider stops capturing.
+penCapacity = 16
+#Transport (tempest serpent, megalodon, direwolf): distance in blocks to a job site the group is carried across instantly.
+transportMinDistance = 32.0
+#Mount (leech/hover lizard, pegacorn, pegasus, megalodon): distance in blocks to a job site the group rides there.
+mountMinDistance = 24.0
+#Mount: range in blocks a worker looks for a free group mount.
+mountSearchRange = 24.0
+#Teleport (winged cat): closest job site distance in blocks the group teleports to.
+teleportMinDistance = 12.0
+#Teleport: farthest job site distance in blocks the group teleports to.
+teleportMaxDistance = 64.0
+#Teleport: delay in ticks before the group teleports.
+teleportDelayTicks = 100
+#Telepathy (direwolf): jobs a working group can queue up.
+telepathyQueueSize = 3
+#Telepathy: ticks a group job has to sit idle before the group moves on to its next queued job.
+telepathyAdvanceIdleTicks = 1200
+#Telepathy: work speed bonus of the group's specialized (most common) job.
+telepathySpecialistBonus = 0.25
+#Work speed penalty for mining and building while underwater (removed by an Aqua Frog or aquatic member in the group).
+underwaterWorkPenalty = 0.5
+#Subordinates in the roster; becomes 1.5x at 50% mastery and 2x once mastered, doubled again with loaded territory.
+rosterLimit = 40
+#Harpy trait: work speed bonus at scouting jobs (Patrol, Hunt Food).
+harpyScoutBonus = 0.2
+#Giant trait: work speed bonus at heavy jobs (Mine, Lumberjack, Build).
+giantLabourBonus = 0.2
+#Mystic Fox trait: work speed bonus at careful jobs (Craft, Organize).
+mysticFoxCraftBonus = 0.2

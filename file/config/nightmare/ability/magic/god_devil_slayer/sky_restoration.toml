@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 15000.0
+#Cooldown in seconds.
+cooldown = 30
+#The reach for healing an ally in blocks; with no ally in sight the caster is healed.
+range = 12.0
+#Share of max health restored (0.6 = 60%).
+healShare = 0.6
+#Seconds of Regeneration granted.
+regenerationSeconds = 10
+#Amplifier of the Regeneration (0 = level I).
+regenerationAmplifier = 1

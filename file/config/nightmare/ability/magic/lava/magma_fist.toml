@@ -1,0 +1,22 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 4
+#Travel speed of the fist in blocks per tick.
+speed = 1.6
+#Maximum travel distance in blocks.
+range = 32.0
+#Extra reach around the fist that counts as a direct hit, in blocks.
+hitRadius = 0.8
+#Total damage to the enemy struck directly.
+damage = 81.0
+#Seconds the struck enemy burns.
+burnSeconds = 4.0
+#Radius of the molten splash on impact, in blocks.
+splashRadius = 2.5
+#Total damage of the splash to every other enemy inside it.
+splashDamage = 33.75
+#Knockback of the direct hit. Entities tagged no_forced_move are never moved.
+knockback = 0.8

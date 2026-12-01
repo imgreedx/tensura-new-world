@@ -1,0 +1,10 @@
+#Magicule cost to forge the blade.
+magiculeCost = 1500.0
+#Cooldown in seconds, counted from the cast.
+cooldown = 20
+#Seconds the blade lasts.
+durationSeconds = 15
+#Extra melee reach in blocks while the blade lasts.
+reachBonus = 2.0
+#Share of every melee hit added as ice (0.4 = +40%).
+iceShare = 0.4

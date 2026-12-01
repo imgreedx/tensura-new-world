@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 18
+#How far away the target can be, in blocks.
+range = 24.0
+#How long the shadow stays pinned, in ticks.
+durationTicks = 60
+#How long a boss's shadow stays pinned, in ticks.
+bossDurationTicks = 20
+#Movement speed taken from entities tagged no_forced_move instead of pinning them. 1.0 roots them.
+immovableSlow = 0.6
+#Whether light or holy damage to the target breaks the bind early.
+breakOnLight = true

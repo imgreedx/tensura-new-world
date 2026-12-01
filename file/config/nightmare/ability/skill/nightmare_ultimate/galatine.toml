@@ -1,0 +1,170 @@
+#Magicule cost to acquire Galatine.
+mpAcquirement = 4500000.0
+#Whether Sunshine can evolve into Galatine.
+enableUltimateEvolution = true
+#Minimum max EP required to evolve Sunshine into Galatine.
+evolutionMinEp = 3000000.0
+#Entity ids that count as a True Demon Lord when slain (any entity whose existence is a True Demon Lord also counts).
+trueDemonLordEntities = ["trnightmare:sentient_boss_gii_crimson", "trnightmare:sentient_boss_milim_wrath"]
+attackSunrise = 10.0
+attackDay = 20.0
+attackNoon = 50.0
+attackAfternoon = 20.0
+attackSunset = 10.0
+attackNight = -50.0
+healthSunrise = 50.0
+healthDay = 100.0
+healthNoon = 500.0
+healthAfternoon = 100.0
+healthSunset = 50.0
+healthNight = -500.0
+armorSunrise = 15.0
+armorDay = 30.0
+armorNoon = 60.0
+armorAfternoon = 30.0
+armorSunset = 15.0
+armorNight = -50.0
+#Sun Cleaver attack-damage multiplier: sunrise
+cleaverSunrise = 3.0
+#Sun Cleaver attack-damage multiplier: day
+cleaverDay = 5.0
+#Sun Cleaver attack-damage multiplier: noon
+cleaverNoon = 12.0
+#Sun Cleaver attack-damage multiplier: afternoon
+cleaverAfternoon = 5.0
+#Sun Cleaver attack-damage multiplier: sunset
+cleaverSunset = 2.0
+#Sun Cleaver attack-damage multiplier: night
+cleaverNight = 0.5
+#Sun Cleaver magicule cost.
+cleaverMpCost = 5000.0
+#Sun Cleaver cooldown (seconds).
+cleaverCooldown = 8
+#Cruel Sun power scale outside Noon / Night.
+cruelSunPowerScale = 10
+#Cruel Sun power scale at Noon.
+cruelSunPowerScaleNoon = 20
+#Cruel Sun power scale at Night.
+cruelSunPowerScaleNight = 1
+#Cruel Sun fire damage per power scale.
+cruelSunDamagePerScale = 50.0
+#Ticks Cruel Sun must be held to reach full charge.
+cruelSunChargeTicks = 60
+#Cruel Sun magicule cost.
+cruelSunMpCost = 20000.0
+#Cruel Sun cooldown (seconds).
+cruelSunCooldown = 30
+#Solar Charged: ticks of daylight stored at full charge (1200 = one minute).
+solarMaxCharge = 1200
+#Solar Charged: ticks the stored daylight grants Day state when released outside daytime.
+solarDayStateTicks = 1200
+#Solar Charged: ticks held (at sunrise/day, fully charged) to enter Noon state.
+solarNoonHoldTicks = 100
+#Solar Charged: ticks of Noon state granted.
+solarNoonStateTicks = 200
+#Crazy Prominence fireballs: sunrise
+prominenceSunrise = 4
+#Crazy Prominence fireballs: day
+prominenceDay = 8
+#Crazy Prominence fireballs: noon
+prominenceNoon = 12
+#Crazy Prominence fireballs: afternoon
+prominenceAfternoon = 8
+#Crazy Prominence fireballs: sunset
+prominenceSunset = 4
+#Crazy Prominence fireballs: night
+prominenceNight = 1
+#Crazy Prominence flame damage per fireball.
+prominenceDamage = 125.0
+#Crazy Prominence magicule cost.
+prominenceMpCost = 10000.0
+#Crazy Prominence cooldown (seconds).
+prominenceCooldown = 15
+#The One: share of stored daylight needed to awaken it (0.5 = 50%). All stored daylight is spent.
+theOneMinCharge = 0.8
+#The One: bonus max health.
+theOneHealth = 2500.0
+#The One: bonus armor.
+theOneArmor = 100.0
+#The One: bonus attack damage.
+theOneAttack = 100.0
+#The One: base duration (seconds).
+theOneSeconds = 60
+#The One: extra seconds when awakened with 100% stored daylight.
+theOneFullChargeSeconds = 30
+#The One: extra seconds once Galatine is mastered.
+theOneMasterySeconds = 30
+#The One: longest it can last (seconds).
+theOneMaxSeconds = 120
+#The One: whether the user's flame and heat damage bypasses Nullifications.
+theOneBypassNullification = true
+#Pinnacle of Creation attack damage, percent of base attack (100 = doubled base, -25 = a quarter less): sunrise
+attackPercentSunrise = 25.0
+#Pinnacle of Creation attack damage percent: day
+attackPercentDay = 50.0
+#Pinnacle of Creation attack damage percent: noon
+attackPercentNoon = 100.0
+#Pinnacle of Creation attack damage percent: afternoon
+attackPercentAfternoon = 50.0
+#Pinnacle of Creation attack damage percent: sunset
+attackPercentSunset = 25.0
+#Pinnacle of Creation attack damage percent: night
+attackPercentNight = -25.0
+#Pinnacle of Creation max health, percent of base max health: sunrise
+healthPercentSunrise = 12.5
+#Pinnacle of Creation max health percent: day
+healthPercentDay = 25.0
+#Pinnacle of Creation max health percent: noon
+healthPercentNoon = 50.0
+#Pinnacle of Creation max health percent: afternoon
+healthPercentAfternoon = 25.0
+#Pinnacle of Creation max health percent: sunset
+healthPercentSunset = 12.5
+#Pinnacle of Creation max health percent: night
+healthPercentNight = -25.0
+#Pinnacle of Creation armor, percent of base armor: sunrise
+armorPercentSunrise = 12.5
+#Pinnacle of Creation armor percent: day
+armorPercentDay = 25.0
+#Pinnacle of Creation armor percent: noon
+armorPercentNoon = 50.0
+#Pinnacle of Creation armor percent: afternoon
+armorPercentAfternoon = 25.0
+#Pinnacle of Creation armor percent: sunset
+armorPercentSunset = 12.5
+#Pinnacle of Creation armor percent: night
+armorPercentNight = -25.0
+#Pride: bonus damage per 100% of EP the target has over the holder (0.5 = +50% against a target with double the EP).
+prideBonusPerGap = 0.5
+#Pride: most bonus damage it can add before the sun-phase scale (1.5 = +150%).
+prideMaxBonus = 1.5
+#Pride: scale on the bonus by sun phase: sunrise
+prideScaleSunrise = 0.75
+#Pride: scale on the bonus: day
+prideScaleDay = 1.0
+#Pride: scale on the bonus: noon
+prideScaleNoon = 1.5
+#Pride: scale on the bonus: afternoon
+prideScaleAfternoon = 1.0
+#Pride: scale on the bonus: sunset
+prideScaleSunset = 0.75
+#Pride: scale on the bonus: night
+prideScaleNight = 0.5
+#Pride: effects the holder cannot be given (fear, terror and intimidation).
+prideImmuneEffects = ["tensura:fear", "tensura:insanity"]
+#Sun Authority: flame damage multiplier. Never stacks with Flame Manipulation, Flame Domination or Grace: Sunshine's Authority; the highest one applies.
+sunAuthorityMultiplier = 3.0
+#Sun Authority: whether it degrades flame nullification/resistance like a Flame Domination.
+sunAuthorityDegrade = true
+#Sun Authority: minimum max EP before it degrades resistances (0 = always).
+sunAuthorityDegradeMinEp = 0.0
+#The One: whether the user takes no flame or heat damage and cannot burn while it lasts.
+theOneFlameImmunity = true
+#The One: scorching aura radius in blocks (0 turns it off).
+theOneAuraRadius = 8.0
+#The One: scorching aura flame damage to each non-allied entity per pulse.
+theOneAuraDamage = 60.0
+#The One: ticks between scorching aura pulses.
+theOneAuraInterval = 20
+#The One: seconds the scorching aura sets its victims alight.
+theOneAuraBurnSeconds = 3

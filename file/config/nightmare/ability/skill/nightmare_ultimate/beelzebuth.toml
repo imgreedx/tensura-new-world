@@ -1,0 +1,92 @@
+#Magicule cost required to acquire Beelzebuth.
+mpAcquirement = 1500000.0
+#Magicule cost of Soul Devour.
+costSoulDevour = 25000.0
+#Magicule cost of Predation.
+costPredation = 8000.0
+#Base Predation range.
+predationRange = 15.0
+#Predation range when mastered.
+predationRangeMastered = 30.0
+#Predation damage per tick.
+predationDamage = 150.0
+#EP drained per tick of Beelzebuth's predation.
+predationEPDrain = 25.0
+#Chance (%) to steal a random skill on hit.
+predationSkillChance = 30.0
+#Maximum number of random skills stolen when predation triggers.
+predationSkillNumber = 3
+#Duration (ticks) of Corrosion applied by Predation.
+predationCorrosionDuration = 300
+#Level of Corrosion applied by Predation.
+predationCorrosionLevel = 1
+#EP steal multiplier applied on kill.
+predationEPSteal = 1.0
+#Magicule cost of Gluttonous Darkness.
+costGluttonousDarkness = 24000.0
+#Darkness radius.
+darknessRadius = 12.0
+#Darkness radius when mastered.
+darknessRadiusMastered = 18.0
+#Pull strength of Gluttonous Darkness.
+darknessPullStrength = 1.0
+#Physical damage of Gluttonous Darkness.
+darknessDamage = 50.0
+#Spiritual damage of Gluttonous Darkness.
+darknessSpiritualDamage = 20.0
+#Maximum soul damage scaling.
+darknessMaxSoulDamage = 200.0
+#Magicule cost of Imaginary Space.
+costImaginarySpace = 500.0
+#Magicule cost of Mimicry.
+costMimicry = 0.0
+#Magicule cost of Corrosion.
+costCorrosion = 500.0
+#Corrosion radius.
+corrosionRadius = 12.0
+#Corrosion damage per tick.
+corrosionDamage = 50.0
+#EP steal multiplier for Corrosion.
+corrosionEPSteal = 1.0
+#Magicule cost of Soul Steal.
+costSoulSteal = 50000.0
+#Magicule cost of Food Chain.
+costFoodChain = 15000.0
+#Food Chain (mode 7): master switch.
+foodChainEnabled = true
+#Food Chain: when not sneaking, open menu to learn a skill FROM a lined-up Subordinate.
+foodChainAllowLearnFromSubordinate = true
+#Food Chain: when sneaking, open menu to TEACH one of your skills TO a lined-up Subordinate.
+foodChainAllowTeach = true
+#Food Chain transfers: COMMON skills allowed.
+foodChainCommon = true
+#Food Chain transfers: EXTRA skills allowed.
+foodChainExtra = true
+#Food Chain transfers: INTRINSIC skills allowed.
+foodChainIntrinsic = true
+#Food Chain transfers: RESISTANCE skills allowed.
+foodChainResistance = true
+#Food Chain transfers: UNIQUE skills allowed on Beelzebuth baseline (also see raphaelBonusUnique).
+foodChainUnique = false
+#Food Chain transfers: ULTIMATE skills allowed on Beelzebuth baseline (also see raphaelBonusUltimate).
+foodChainUltimate = false
+#If true and you fully know Raphael Wisdom (trnightmare), UNIQUE is allowed without foodChainUnique.
+raphaelBonusUnique = false
+#If true and you fully know Raphael Wisdom, ULTIMATE is allowed without foodChainUltimate.
+raphaelBonusUltimate = false
+#Food Chain targeting range.
+foodChainRange = 8.0
+#Cooldown (Seconds) on Beelzebuth mode 7 after a successful transfer.
+foodChainCooldownSeconds = 5
+#Food Chain: if true, temporary/summoner-only links count (IExistence temporaryOwner/summoner path in SubordinateHelper). If false, only permanent ownership (getPermanentOwner chain or ISubordinate owner) may connect you to the target.
+foodChainAllowTemporarySubordinates = false
+#Mob kills required to evolve Gluttony into Beelzebuth.
+beelzebuthMobKills = 1500
+#Cake slices eaten required to evolve Gluttony into Beelzebuth.
+beelzebuthCakeSlices = 10
+#Magicules required to evolve Gluttony into Beelzebuth.
+beelzebuthMP = 1750000.0
+#HP percentage threshold for evolution (0.50 = 50%).
+beelzebuthHPThreshold = 0.5
+#Whether Beelzebuth evolution is allowed.
+enableUltimateEvolution = true

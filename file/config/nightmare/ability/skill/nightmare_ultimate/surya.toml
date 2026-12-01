@@ -1,0 +1,52 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 1500000.0
+#Percentage of magicules required to generate Spiritron Points.
+spiritronReqPercent = 60.0
+#Percentage of magicules paid if reduced.
+reducedMagiculeCost = 65.0
+#Spiritron Points required to reduce magicule costs.
+spReduceRequirement = 150
+#Number of Spiritrons generated (Unmastered).
+spGenerationDefault = 10
+#Number of Spiritrons generated (Mastered).
+spGenerationMastered = 15
+#Spiritron Points required to purify physical attacks.
+spPurifyRequirement = 60
+#Spiritron Points required to purify magic attacks.
+spPurifyRequirementMagic = 150
+#Amount of Holy Damage dealt by physical attacks (1.5x on mastery).
+purifyDamage = 50.0
+#Amount of Holy Damage dealt by spells attacks.
+purifyDamageMagic = 80.0
+#Amount Holy damage is buffed by Holy Miracle.
+miracleBuff = 110.0
+#Amount Holy damage is buffed by Holy Miracle when mastered.
+miracleBuffMastered = 140.0
+#Spiritron Points required to cast Disintegration.
+spDisintegrationRequirement = 60
+#Magicules required to cast Disintegration.
+mpDisintegrationRequirement = 25000.0
+#Amount of damage dealt by disintegration.
+disintegrationDamage = 250.0
+#Amount of damage dealt by disintegration Mastered.
+disintegrationDamageMastered = 300.0
+#Amount of Holy damage dealt by Melt Cut.
+meltDamage = 90.0
+#True damage dealt by Disintegration Coating.
+disCoatDamage = 50.0
+#Cooldown of Melt Cut.
+meltCooldown = 1
+#Disintegration Coating Spiritron Requirement.
+disCoatReq = 400
+#Max Spiritron points on Acquirement of Surya.
+spMax = 500
+#Max Spiritron points on mastery of Surya.
+spMaxMastered = 800
+#Holy Spells required for Surya.
+suryaSpells = 5
+#Raids required for Surya.
+suryaRaids = 15
+#Used spiritrons required for Surya.
+suryaSpiritrons = 10000
+#Whether Surya evolution is allowed.
+enableUltimateEvolution = true

@@ -1,0 +1,22 @@
+#Magicule obtainment cost.
+mpAcquirement = 100000.0
+#Max mastery.
+maxMastery = 1000
+#Ignition Control starting percentage and the cap before mastery (Hysterical Strength lifts it to 100).
+defaultIgnition = 30
+#Magicule cost of Sun Circle / Fire Moon / Red Moon, and per second of Red Sun.
+magiculeCostSunCircle = 2000.0
+magiculeCostRedSun = 1500.0
+magiculeCostFireMoon = 3000.0
+magiculeCostRedMoon = 8000.0
+#Damage at 100% ignition; scaled down by ignition with the listed floor.
+sunCircleMaxDamage = 100.0
+redSunMaxDamage = 200.0
+fireMoonMaxDamage = 100.0
+redMoonMaxDamage = 300.0
+#Fire Moon flame wall damage per second, unaffected by ignition.
+fireWallDamage = 50.0
+#Burned Out duration in ticks after Red Moon.
+burnedOutTicks = 3600
+#Share of the hit dealt to nearby enemies by Hand Sword.
+handSwordSweepRatio = 0.75

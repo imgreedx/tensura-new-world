@@ -1,0 +1,19 @@
+{
+  "name": "Soul Healer",
+  "icon": "goety:soul_healer",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Molto comuni tra gli Illager delle Woodland Mansion, questi artefatti curano chi li usa proprio come l'$(l:focuses/soul_heal_focus)incantesimo Soul Heal$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_healer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche dare un Soul Healer a un servo Illager: a ogni uccisione accumulerà nel ninnolo metà dell'Energia delle anime ottenuta e lo userà quando ne avrà abbastanza e la sua salute scenderà sotto la metà; dopodiché non potrà riusarlo per tutta la durata della ricarica dell'incantesimo."
+    }
+  ]
+}

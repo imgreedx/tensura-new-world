@@ -1,0 +1,133 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_magazzini"
+	group: "5A6F0000000000FF"
+	icon: { id: "toms_storage:storage_terminal" }
+	id: "5A6F190000000000"
+	images: [ ]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70020100000009"]
+			id: "5A6F190000000001"
+			rewards: [{ id: "5A6F190000000003", type: "xp", xp: 1 }]
+			tasks: [{ id: "5A6F190000000002", type: "checkmark" }]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F190000000001"]
+			id: "5A6F190000000004"
+			rewards: [{ id: "5A6F190000000006", type: "xp", xp: 2 }, { id: "5A6F190000000308", item: { count: 4, id: "toms_storage:trim" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_toms_storage_inventory_connector", criterion: "", icon: { id: "toms_storage:inventory_connector" }, id: "5A6F190000000005", type: "advancement" }]
+			x: 1.75d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F190000000004"]
+			id: "5A6F190000000007"
+			rewards: [{ id: "5A6F190000000009", type: "xp", xp: 1 }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_toms_storage_trim", criterion: "", icon: { id: "toms_storage:trim" }, id: "5A6F190000000008", type: "advancement" }]
+			x: 3.50d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F190000000007"]
+			id: "5A6F19000000000A"
+			rewards: [{ id: "5A6F19000000000C", type: "xp", xp: 2 }, { id: "5A6F190000000318", item: { count: 2, id: "minecraft:chest" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_toms_storage_storage_terminal", criterion: "", icon: { id: "toms_storage:storage_terminal" }, id: "5A6F19000000000B", type: "advancement" }]
+			x: 5.25d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F19000000000A"]
+			id: "5A6F19000000000D"
+			rewards: [{ id: "5A6F19000000000F", type: "xp", xp: 2 }, { id: "5A6F190000000320", item: { count: 2, id: "tensura:magic_ore_shard" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_toms_storage_crafting_terminal", criterion: "", icon: { id: "toms_storage:crafting_terminal" }, id: "5A6F19000000000E", type: "advancement" }]
+			x: 7.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F19000000000D"]
+			id: "5A6F190000000010"
+			rewards: [{ id: "5A6F190000000012", type: "xp", xp: 2 }, { id: "5A6F190000000328", item: { count: 8, id: "minecraft:redstone" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_toms_storage_basic_inventory_hopper", criterion: "", icon: { id: "toms_storage:basic_inventory_hopper" }, id: "5A6F190000000011", type: "advancement" }]
+			x: 8.75d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A6F190000000010"]
+			id: "5A6F190000000013"
+			rewards: [{ id: "5A6F190000000015", type: "xp", xp: 2 }, { id: "5A6F190000000330", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_create_item_vault", criterion: "", icon: { id: "create:item_vault" }, id: "5A6F190000000014", type: "advancement" }]
+			x: 0.00d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F190000000013"]
+			id: "5A6F190000000016"
+			rewards: [{ id: "5A6F190000000018", type: "xp", xp: 4 }, { id: "5A6F190000000338", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			tasks: [{ advancement: "tensura_voci:campagna/atto_3", criterion: "", icon: { id: "minecraft:writable_book" }, id: "5A6F190000000207", type: "advancement" }, { id: "5A6F190000000017", item: { count: 1, id: "toms_storage:wireless_terminal" }, type: "item" }]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F190000000016"]
+			id: "5A6F190000000019"
+			rewards: [{ id: "5A6F19000000001B", type: "xp", xp: 4 }, { id: "5A6F190000000340", item: { count: 16, id: "storagenetwork:kabel" }, type: "item" }]
+			tasks: [{ advancement: "tensura_voci:campagna/atto_3", criterion: "", icon: { id: "minecraft:writable_book" }, id: "5A6F190000000208", type: "advancement" }, { advancement: "tensura_guida:missioni/place_storagenetwork_master", criterion: "", icon: { id: "storagenetwork:master" }, id: "5A6F19000000001A", type: "advancement" }]
+			x: 3.50d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F190000000019"]
+			id: "5A6F19000000001C"
+			rewards: [{ id: "5A6F19000000001E", type: "xp", xp: 2 }, { id: "5A6F190000000348", item: { count: 4, id: "minecraft:chest" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_storagenetwork_storage_kabel", criterion: "", icon: { id: "storagenetwork:storage_kabel" }, id: "5A6F19000000001D", type: "advancement" }]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F19000000001C"]
+			id: "5A6F19000000001F"
+			rewards: [{ id: "5A6F190000000021", type: "xp", xp: 2 }, { id: "5A6F190000000350", item: { count: 2, id: "minecraft:gold_ingot" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_storagenetwork_request", criterion: "", icon: { id: "storagenetwork:request" }, id: "5A6F190000000020", type: "advancement" }]
+			x: 7.00d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F19000000001F"]
+			id: "5A6F190000000022"
+			rewards: [{ id: "5A6F190000000024", type: "xp", xp: 2 }, { id: "5A6F190000000358", item: { id: "storagenetwork:speed_upgrade" }, type: "item" }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_storagenetwork_export_kabel", criterion: "", icon: { id: "storagenetwork:export_kabel" }, id: "5A6F190000000023", type: "advancement" }]
+			x: 8.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F190000000022"]
+			id: "5A6F190000000025"
+			rewards: [{ id: "5A6F190000000027", type: "xp", xp: 2 }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_storagenetwork_filter_kabel", criterion: "", icon: { id: "storagenetwork:filter_kabel" }, id: "5A6F190000000026", type: "advancement" }]
+			x: 0.00d
+			y: 3.50d
+		}
+		{
+			dependencies: ["5A6F190000000025"]
+			id: "5A6F190000000028"
+			rewards: [{ id: "5A6F19000000002A", type: "xp", xp: 9 }, { id: "5A6F190000000368", item: { count: 2, id: "tensura:low_magisteel_ingot" }, type: "item" }]
+			tasks: [{ advancement: "tensura_voci:campagna/atto_4", criterion: "", icon: { id: "minecraft:writable_book" }, id: "5A6F19000000020D", type: "advancement" }, { id: "5A6F190000000029", item: { count: 1, id: "storagenetwork:inventory_remote" }, type: "item" }]
+			x: 1.75d
+			y: 3.50d
+		}
+		{
+			dependencies: ["5A6F190000000028"]
+			id: "5A6F19000000002B"
+			rewards: [{ id: "5A6F19000000002D", type: "xp", xp: 10 }, { id: "5A6F190000000370", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			tasks: [{ advancement: "tensura_voci:campagna/atto_4", criterion: "", icon: { id: "minecraft:writable_book" }, id: "5A6F19000000020E", type: "advancement" }, { id: "5A6F19000000002C", item: { count: 1, id: "storagenetwork:crafting_remote" }, type: "item" }]
+			x: 3.50d
+			y: 3.50d
+		}
+	]
+}

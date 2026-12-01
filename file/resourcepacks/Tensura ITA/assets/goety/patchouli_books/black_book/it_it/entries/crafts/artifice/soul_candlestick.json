@@ -1,0 +1,16 @@
+{
+  "name": "Soul Candlestick",
+  "icon": "goety:soul_candlestick",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alcuni congegni richiedono grandi quantità di Energia delle anime, ma non possono prelevarla direttamente dalla $(l:intro/cursed_cage)Cursed Cage$(). Dopo qualche esperimento hai scoperto come farli attingere da più Cursed Cage anziché da una sola. Di solito questi congegni lavorano più in fretta quanti più candelabri e gabbie piene ci sono attorno a loro, in genere entro 8 blocchi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_candlestick",
+      "text": "Piazzane uno sopra una $(l:intro/cursed_cage)Cursed Cage$() piena."
+    }
+  ]
+}

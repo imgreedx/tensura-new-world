@@ -1,0 +1,44 @@
+{
+ "stextras:blacksmith": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Apri un banco da fabbro portatile.",
+  "text": [
+   "Apri un banco da fabbro portatile.",
+   "Con padronanza: sblocca l'attivazione/disattivazione e porta la ricarica dell'azione del menu da fabbro da {cfg:stextras_intrinsic.Blacksmith.cooldown} s a {cfg:stextras_intrinsic.Blacksmith.cooldownMastered} s."
+  ],
+  "block": [
+   "Apri un banco da fabbro portatile.",
+   "Con padronanza: sblocca l'attivazione/disattivazione e porta la ricarica dell'azione del menu da fabbro da {cfg:stextras_intrinsic.Blacksmith.cooldown} s a {cfg:stextras_intrinsic.Blacksmith.cooldownMastered} s."
+  ],
+  "custom_cost": false
+ },
+ "stextras:imitator": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
+  "text": [
+   "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "stextras:keen_nose": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rileva oggetti di valore o materiali rari nelle vicinanze.",
+  "text": [
+   "Rileva oggetti di valore o materiali rari nelle vicinanze.",
+   "Con padronanza: la durata della pressione passa da {cfg:stextras_extra.KeenNose.hold_duration} a {cfg:stextras_extra.KeenNose.hold_duration_mastered}."
+  ],
+  "block": [
+   "Rileva oggetti di valore o materiali rari nelle vicinanze.",
+   "Con padronanza: la durata della pressione passa da {cfg:stextras_extra.KeenNose.hold_duration} a {cfg:stextras_extra.KeenNose.hold_duration_mastered}."
+  ],
+  "custom_cost": false
+ }
+}

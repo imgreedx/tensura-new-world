@@ -1,0 +1,29 @@
+{
+  "name": "Dark Robe",
+  "icon": "goety:dark_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Evoker indossano vesti così eleganti che ti chiedi se siano solo scena o abbiano qualcosa di speciale. Usando Dark Fabric e Magic Fabric non solo sei riuscito a replicarle, ma ci hai aggiunto qualche novità, scoprendo che possiedono proprietà speciali."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_robe",
+      "text": "Le vesti indossate dagli Evoker li aiutano a incanalare la magia con più efficienza, risparmiando il 15%% del costo in anime necessario per lanciare un incantesimo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_hat",
+      "text": "La Dark Hat ti aiuta a concentrarti sugli incantesimi, riducendo il tempo necessario per lanciarli."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_crown",
+      "text": "Anche la Dark Crown riduce il tempo di lancio degli incantesimi. Un copricapo più adatto a chi presto siederà su un trono."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_robe_fancy": 1
+  }
+}

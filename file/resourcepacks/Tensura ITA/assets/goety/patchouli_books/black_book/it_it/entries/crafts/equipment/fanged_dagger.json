@@ -1,0 +1,19 @@
+{
+  "name": "Fanged Dagger",
+  "icon": "goety:fanged_dagger",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Fanged Dagger non sembrerà granché, ma attacca molto più rapidamente di una spada e avvelena i bersagli. Quando uccidi una creatura, ottieni più Energia delle anime del solito."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:fanged_dagger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il pugnale si ripara sull'incudine con un $(l:intro/magical_components)Cursed Metal Ingot$(). Aggiunto su suggerimento di pantman687"
+    }
+  ]
+}

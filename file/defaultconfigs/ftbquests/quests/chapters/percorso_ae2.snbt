@@ -1,0 +1,226 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_ae2"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "5A6F030000000000"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7003010000000C"]
+			id: "5A6F030000000001"
+			rewards: [{
+				id: "5A6F030000000003"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F030000000002"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F030000000001"]
+			id: "5A6F030000000004"
+			rewards: [{
+				id: "5A6F030000000006"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F030000000005"
+				item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F030000000004"]
+			id: "5A6F030000000007"
+			rewards: [{
+				id: "5A6F030000000009"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F030000000008"
+				item: { count: 1, id: "ae2:fluix_crystal" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F030000000007"]
+			id: "5A6F03000000000A"
+			rewards: [{
+				id: "5A6F03000000000C"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_ae2_inscriber"
+				criterion: ""
+				icon: {
+					id: "ae2:inscriber"
+				}
+				id: "5A6F03000000000B"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F03000000000A"]
+			id: "5A6F03000000000D"
+			rewards: [{
+				id: "5A6F03000000000F"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F03000000000E"
+				item: { count: 1, id: "ae2:logic_processor" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F03000000000D"]
+			id: "5A6F030000000010"
+			rewards: [{
+				id: "5A6F030000000012"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F030000000011"
+				item: { count: 1, id: "ae2:calculation_processor" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F030000000010"]
+			id: "5A6F030000000013"
+			rewards: [{
+				id: "5A6F030000000015"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F030000000014"
+				item: { count: 1, id: "ae2:engineering_processor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F030000000013"]
+			id: "5A6F030000000016"
+			rewards: [{
+				id: "5A6F030000000018"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_ae2_controller"
+				criterion: ""
+				icon: {
+					id: "ae2:controller"
+				}
+				id: "5A6F030000000017"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F030000000016"]
+			id: "5A6F030000000019"
+			rewards: [{
+				id: "5A6F03000000001B"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F03000000001A"
+				item: { count: 1, id: "ae2:item_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F030000000019"]
+			id: "5A6F03000000001C"
+			rewards: [{
+				id: "5A6F03000000001E"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5A6F03000000001D"
+				item: { count: 1, id: "ae2:crafting_terminal" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F03000000001C"]
+			id: "5A6F03000000001F"
+			rewards: [{
+				id: "5A6F030000000021"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_ae2_molecular_assembler"
+				criterion: ""
+				icon: {
+					id: "ae2:molecular_assembler"
+				}
+				id: "5A6F030000000020"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F03000000001F"]
+			id: "5A6F030000000022"
+			rewards: [{
+				id: "5A6F030000000024"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5A6F030000000023"
+				item: { count: 1, id: "ae2:wireless_terminal" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 1.75d
+		}
+	]
+}

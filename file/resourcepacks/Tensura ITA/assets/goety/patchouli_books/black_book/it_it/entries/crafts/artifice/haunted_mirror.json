@@ -1,0 +1,27 @@
+{
+  "name": "Haunted Mirror",
+  "icon": "goety:haunted_mirror",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un po' di studio e di esperimenti, hai scoperto come trasformare un pezzo di Haunted Glass in uno specchio che ti permette, in sostanza, di teletrasportarti da un posto all'altro."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:haunted/haunted_mirror"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per teletrasportarti con gli specchi devi piazzarne due nel mondo allineati sugli assi X e Z oppure sull'asse Y. Per gli assi X e Z, cioè in orizzontale, i due specchi devono stare alla stessa altezza Y, rivolti in direzioni opposte, entro 32 blocchi l'uno dall'altro, come un tunnel o un varco tra due pareti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per l'asse Y, cioè in verticale, gli specchi devono essere rivolti nella stessa direzione e condividere le stesse coordinate XZ, a 16 blocchi l'uno sopra o sotto l'altro. Uno specchio cerca prima un altro specchio sopra di sé e solo dopo sotto."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:haunted_mirror": 1
+  }
+}

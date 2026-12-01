@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 15
+#The length of the breath cone in blocks.
+length = 10.0
+#The half-angle of the breath cone in degrees.
+coneAngle = 20.0
+#Damage pulses the breath deals.
+pulses = 4
+#Ticks between two damage pulses.
+pulseTicks = 8
+#The damage of each pulse.
+pulseDamage = 36.25
+#The damage of each pulse when mastered.
+masteredPulseDamage = 50.75
+#Extra durability damage dealt to every worn armour piece of each target per pulse.
+armorShred = 3
+#The push of each pulse.
+knockback = 0.15

@@ -1,0 +1,25 @@
+{
+  "name": "Servo avanguardia",
+  "icon": "goety:vanguard_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi antichi guerrieri un tempo servivano un negromante che aveva rubato un frammento di magia oscura. I loro falcioni arrivano più lontano della maggior parte delle spade e colpiscono più nemici davanti a loro. I loro scudi possono rompersi al primo colpo, ma lo assorbono completamente."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vanguard_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se restano senza scudo, cliccali con il tasto destro con delle assi di legno di qualsiasi tipo quando non stanno attaccando per restituirglielo.$(br)Puoi richiamare queste creature con un $(l:focuses/necromancy/vanguard_focus)Vanguard Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_vanguard_thrall"
+    }
+  ]
+}

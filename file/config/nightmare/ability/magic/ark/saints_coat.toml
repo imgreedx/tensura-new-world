@@ -1,0 +1,10 @@
+#Saint's Coat: magicules drained each second while held.
+coatMagiculePerSecond = 5000.0
+#Saint's Coat: Holy Power (spiritrons) drained each second while held.
+coatSpiritronPerSecond = 5
+#Saint's Coat: share of incoming damage blocked.
+coatReduction = 0.5
+#Saint's Coat: share of incoming damage blocked when the attacker is Majin.
+coatMajinReduction = 0.75
+#Saint's Coat: light damage dealt back to Majin who strike the wearer in melee.
+coatScorchDamage = 20.0

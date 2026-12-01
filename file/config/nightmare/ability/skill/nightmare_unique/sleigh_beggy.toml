@@ -1,0 +1,70 @@
+#Magicules needed to acquire Sleigh Beggy.
+magiculeAcquirement = 50000.0
+#Beloved Child of the Night: multiplier on the chance of every spirit tier at the Praying Path.
+spiritChanceMultiplier = 1.5
+#Weak Heart: most it can hold, as a share of max MP.
+weakHeartCapacity = 0.25
+#Weak Heart: share of max MP it gains each second while MP is full.
+weakHeartGainPerSecond = 0.0025
+#Weak Heart: starts refilling MP when MP falls below this share of max MP.
+weakHeartRefillBelow = 0.2
+#Weak Heart: share of max MP it refills each second while MP is low.
+weakHeartRefillPerSecond = 0.05
+#Spirit Manipulation: MP to call a familiar.
+summonCost = 1000.0
+#Spirit Manipulation: ticks the key must be held before the radial menu opens.
+radialHoldTicks = 6
+#Spirit Manipulation: ticks before a familiar that died can be called again.
+deathCooldownTicks = 1200
+#Spirit Manipulation: a familiar further than this many blocks from its owner returns to them.
+leashRange = 48.0
+#Spirit Manipulation: blocks around the owner searched for a Direwolf or Ifrit subordinate.
+unlockSearchRange = 64.0
+#Phoenix form: share of max MP burned each second, taken from Weak Heart first.
+phoenixDrainPerSecond = 0.01
+#Phoenix form: flying speed. Vanilla creative flight is 0.05.
+phoenixFlySpeed = 0.12
+#Phoenix form: damage to enemies touching the flames, twice a second.
+phoenixBurnDamage = 15.0
+#Phoenix form: reach of the flames around you, in blocks.
+phoenixBurnRadius = 3.0
+#All forms: ticks before any form can be used again after changing back.
+formCooldown = 600
+#Phoenix form: size of the bird. 1.0 has a wingspan of about 13 blocks.
+phoenixSize = 0.6
+#Astral Flight: share of max MP burned each second, taken from Weak Heart first.
+astralDrainPerSecond = 0.005
+#Astral Flight: flying speed.
+astralFlySpeed = 0.2
+#Red Dragon: share of max MP burned each second, taken from Weak Heart first.
+dragonDrainPerSecond = 0.03
+#Red Dragon: flying speed.
+dragonFlySpeed = 0.1
+#Red Dragon: damage to enemies its body touches, twice a second.
+dragonBodyDamage = 40.0
+#Red Dragon: reach of its body around you, in blocks.
+dragonBodyRadius = 5.0
+#Red Dragon: multiplier on your melee damage.
+dragonMeleeMultiplier = 1.5
+#Ruth: max health.
+ruthHealth = 600.0
+#Ruth: bite damage.
+ruthAttack = 40.0
+#Ruth: movement speed.
+ruthSpeed = 0.34
+#Fire Spirits: max health of each.
+fireSpiritHealth = 220.0
+#Fire Spirits: damage of each fire bolt, from each spirit.
+fireSpiritAttack = 20.0
+#Fire Spirits: flying speed.
+fireSpiritSpeed = 0.45
+#Fire Spirits: range of their fire bolts, in blocks.
+fireSpiritBoltRange = 14.0
+#Fire Spirits: ticks between fire bolts.
+fireSpiritBoltCooldown = 30
+#Red Wyrmling: max health.
+wyrmlingHealth = 450.0
+#Red Wyrmling: bite damage.
+wyrmlingAttack = 50.0
+#Red Wyrmling: flying speed.
+wyrmlingSpeed = 0.5

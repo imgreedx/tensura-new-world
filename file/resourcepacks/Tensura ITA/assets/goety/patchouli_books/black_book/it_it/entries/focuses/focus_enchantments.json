@@ -1,0 +1,61 @@
+{
+  "name": "Incantamenti dei Focus",
+  "icon": "minecraft:enchanting_table",
+  "category": "goety:focuses",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Focus hanno incantamenti tutti loro, ma non tutti i Focus possono essere incantati né accettano qualsiasi incantamento. Molti incantamenti si applicano solo a determinati Focus. Un Focus incantato richiede il doppio dell'Energia delle anime per essere lanciato."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Potenza (Potency)",
+      "text": "La Potenza aumenta i danni dei tuoi incantesimi."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Durata (Duration)",
+      "text": "I tuoi incantesimi e le tue evocazioni durano più a lungo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Raggio (Radius)",
+      "text": "Aumenta il raggio d'azione dei tuoi incantesimi: di solito significa che quelli esplosivi hanno un raggio d'esplosione maggiore. Per alcuni incantesimi, il Raggio permette di individuare con più precisione il nemico più vicino da colpire."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Combustione (Burning)",
+      "text": "I tuoi incantesimi danno fuoco ai bersagli o prolungano il tempo in cui continuano a bruciare."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Portata (Range)",
+      "text": "I tuoi incantesimi arrivano 2 blocchi più lontano per ogni livello. È il più comune tra gli incantamenti."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Assorbimento vitale (Life Absorb)",
+      "text": "I tuoi incantesimi assorbono salute dai bersagli che colpiscono. Molto raro e incompatibile con Potenza."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Magnetismo (Magnetize)",
+      "text": "I blocchi rotti dai tuoi incantesimi finiscono subito nel tuo inventario. Molto raro."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Velocità (Velocity)",
+      "text": "I proiettili generati dai tuoi incantesimi viaggiano più veloci."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Soul Shield Amulet",
+  "icon": "goety:star_amulet",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Soul Shield Amulet imita lo scudo del Wither quando il suo potere si affievolisce. Se chi lo indossa scende a metà della salute massima o meno, le frecce gli rimbalzeranno addosso. Chi è in grado di volare come in Creativa senza esserlo si ritroverà a terra finché lo scudo è attivo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:star_amulet"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:star_amulet": 1
+  }
+}

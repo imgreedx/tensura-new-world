@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 18
+#How far away an enemy can be imprisoned, in blocks.
+range = 24.0
+#How long the prison holds, in ticks.
+durationTicks = 60
+#How long the prison holds a boss, in ticks.
+bossDurationTicks = 20
+#Shell health as a fraction of the prisoner's max health. Any damage to the prisoner hits the shell instead.
+shellHealthFraction = 0.15
+#Minimum shell health.
+minShellHealth = 20.0
+#Earth damage dealt to the prisoner when the shell shatters or expires.
+shatterDamage = 54.38
+#Movement slow applied instead of pinning to entities tagged no_forced_move. 0.6 means -60% speed.
+immovableSlow = 0.6

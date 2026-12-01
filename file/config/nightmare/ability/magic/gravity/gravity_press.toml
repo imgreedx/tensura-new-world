@@ -1,0 +1,18 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 6
+#How far away the target can be, in blocks.
+range = 24.0
+#Gravity damage dealt to the target.
+damage = 59.06
+#Slowness duration in ticks.
+slownessTicks = 60
+#Slowness duration in ticks on bosses.
+bossSlownessTicks = 20
+#Slowness amplifier. 2 means Slowness III.
+slownessAmplifier = 2
+#Downward speed an airborne target is slammed with, in blocks per tick. Entities tagged no_forced_move are never moved.
+slamSpeed = 2.5

@@ -1,0 +1,27 @@
+{
+  "name": "Ominous Idol",
+  "icon": "goety:ominous_idol",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/kill_a_evoker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una statua sinistra capace di salvare la vita agli Illager e ai loro simili che vi sono legati."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_idol"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Invece di morire, chi è legato all'idolo vi verrà teletrasportato sull'orlo della morte, a meno che non sia stato il padrone a congedarlo con una Bacchetta o un Bastone, o che l'idolo si trovi in un'altra dimensione. Resterà però gravemente ferito, non potrà essere rianimato per un giorno di Minecraft e rimarrà menomato per 5 minuti, finché non si sarà ripreso a sufficienza."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per legare un servo all'idolo usa una Waystone, legala alla statua e cliccaci col tasto destro sul servo. L'idolo può ospitare al massimo 16 servi (di default) e non ne accetterà altri. Come altri artifici, richiede Energia delle anime per funzionare, che ottiene se lo piazzi sopra una $(l:intro/cursed_cage)Cursed Cage$() piena."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_idol": 1
+  }
+}

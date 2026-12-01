@@ -1,0 +1,25 @@
+{
+  "name": "Rituale del Nether da esperto",
+  "icon": "minecraft:nether_bricks",
+  "category": "goety:rituals",
+  "advancement": "minecraft:story/enter_the_nether",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Trovarsi nel Nether $(li)4 Wither Skeleton Skull $(li)32 Nether Brick o Red Nether Brick $(li)8 Nether Wart"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/expert_nether.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gli Scheletri wither sono i resti carbonizzati degli abitanti originari delle Fortezze, quelli che i Cultisti del Nether chiamavano 'Nephilim', traditi dalle loro stesse creature di fiamma. Anche nella morte conservano un potere magico, e forse persino qualche sapere arcano utile alle magie più avanzate. Forse anche le verruche che crescono dall'angoscia dei dannati custodiscono un frammento del sapere delle loro vittime."
+    }
+  ]
+}

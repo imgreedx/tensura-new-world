@@ -1,0 +1,30 @@
+{
+  "name": "Ripper",
+  "icon": "minecraft:bone",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai imparato a trasformare in fretta i lupi addomesticati dagli Illager in Ripper, grazie alla magia oscura."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_wolf_to_ripper"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Ripper si curano e si riproducono con la carne, proprio come i normali lupi. Crescono anche più in fretta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ripper",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Ripper possono far parte di una $(l:goety:mutations/illager_servants)banda di razziatori$(), ma non possono guidarla."
+    }
+  ]
+}

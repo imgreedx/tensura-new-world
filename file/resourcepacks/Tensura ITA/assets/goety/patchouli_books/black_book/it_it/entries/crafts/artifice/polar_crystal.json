@@ -1,0 +1,22 @@
+{
+  "name": "Polar Crystal",
+  "icon": "goety:polar_crystal",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un Polar Crystal cresce su qualsiasi faccia di un blocco, che sia pavimento, parete o soffitto. Qualunque incantesimo lo colpisca, che sia un dardo, una palla di fuoco o un raggio, lo fa passare dallo stato scuro a quello azzurro luminoso e viceversa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:polar_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mentre brilla, il cristallo trasmette un segnale di redstone pieno al blocco su cui cresce, e quel blocco lo propaga: i meccanismi fino a tre blocchi dal cristallo reagiscono. Colpiscilo di nuovo per spegnerlo. Un raggio conta come un solo colpo finché resta puntato sul cristallo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:polar_crystal": 1
+  }
+}

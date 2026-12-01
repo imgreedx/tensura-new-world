@@ -1,0 +1,26 @@
+{
+  "name": "Esoteric Tesseract",
+  "icon": "goety:esoteric_tesseract",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stufo dei Servi che perdono la strada per raggiungerti, e di dover usare i Focus Call e Troop da lontano, hai desiderato disperatamente di poterti mettere i servi in tasca per scatenarli dove ti pare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dopo innumerevoli giorni di ricerche ed esperimenti, hai creato una strana scatola che esaudisce il tuo desiderio. Colpendo col tasto sinistro uno dei tuoi servi, lo rinchiuderai all'istante. Tenendo premuto il tasto destro li farai uscire lentamente, ma consumerai durabilità; quando si esaurisce la scatola diventa inutilizzabile finché non la ripari sull'incudine con delle Ender Pearl. Può contenere più servi ed è immune al fuoco e alla lava. Se viene distrutta mentre è a terra, libererà tutti i servi al suo interno."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:esoteric_tesseract"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ci sono alcune condizioni per conservare certi tipi di servi. Alcuni occupano più di un posto nel tesseract, in base alla loro stazza (e se hanno i tag corretti). I servi a vita limitata vedranno la loro durata sospesa mentre sono custoditi nel tesseract."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:esoteric_tesseract": 2
+  }
+}

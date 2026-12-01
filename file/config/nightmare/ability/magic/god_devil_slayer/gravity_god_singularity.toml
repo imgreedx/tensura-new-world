@@ -1,0 +1,30 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 14
+#Number of shots in the fan.
+shots = 1
+#The full width of the fan in degrees.
+fanDegrees = 0.0
+#Blocks each shot travels each tick.
+speed = 0.7
+#The farthest each shot flies in blocks.
+range = 30.0
+#How close a shot must pass to an enemy to strike it.
+hitRadius = 0.9
+#Total damage to each enemy struck.
+damage = 280.0
+#Whether a shot passes through the enemies it strikes.
+pierce = false
+#The radius of the blast where a shot ends; 0 for none.
+blastRadius = 5.0
+#Total damage of the blast to every other enemy inside it.
+blastDamage = 110.0
+#The radius a shot drags enemies from in flight; 0 for none.
+pullRadius = 7.0
+#How hard a shot drags enemies each tick.
+pull = 0.08
+#Seconds of this school's affliction on every enemy struck.
+effectSeconds = 4.0

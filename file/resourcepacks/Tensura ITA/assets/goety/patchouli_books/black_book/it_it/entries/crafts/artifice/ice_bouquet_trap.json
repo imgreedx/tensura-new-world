@@ -1,0 +1,17 @@
+{
+  "name": "Ice Flame Trap",
+  "icon": "goety:ice_bouquet_trap",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con l'ectoplasma lasciato dai Wraith riesci a imbrigliare le loro mistiche fiamme fredde in una macchina che brucia qualsiasi creatura vivente ci passi sopra. Bruciando, queste fiamme sembrano prosciugare l'Energia delle anime della creatura, e l'Activated Emerald permette a quell'energia di fluire verso chi ha piazzato il blocco."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ice_bouquet_trap",
+      "text": "La macchina si attiva con un segnale di redstone. Il fuoco non ferisce chi l'ha piazzata."
+    }
+  ]
+}

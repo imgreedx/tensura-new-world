@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 0
+#Magicule cost to cast.
+magiculeCost = 10000.0
+#Cooldown in seconds, counted from the cast.
+cooldown = 20
+#Ticks the shield lasts.
+durationTicks = 120
+#Distance of the shield in front of the caster's eyes in blocks.
+distance = 2.0
+#The radius of the flower shield in blocks.
+radius = 1.8
+#Whether the shield destroys projectiles that fly into it.
+blockProjectiles = true
+#Whether the shield also destroys spell projectiles that fly into it.
+blockSpells = true
+#Share of melee damage from the front the shield absorbs. 0 disables it.
+meleeReduction = 0.5
+#How far in front an attacker must stand for the melee reduction, as the cosine of the angle off the caster's facing.
+frontCosine = 0.2

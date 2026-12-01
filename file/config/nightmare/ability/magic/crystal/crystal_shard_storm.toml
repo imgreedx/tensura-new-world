@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 56000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the storm can be centred, in blocks.
+aimRange = 32.0
+#Radius of the storm in blocks.
+radius = 10.0
+#How long the storm lasts, in ticks.
+durationTicks = 100
+#Ticks between waves of shards. Every enemy inside is struck once per wave.
+hitInterval = 10
+#Earth damage of each shard wave.
+damage = 36.0
+#The most shard hits a single enemy can take from one storm.
+maxHitsPerTarget = 10
+#Radius of the final burst at the centre, in blocks.
+burstRadius = 4.0
+#Earth damage of the final burst.
+burstDamage = 160.0
+#Knockback of the final burst. Entities tagged no_forced_move are never moved.
+burstKnockback = 0.8

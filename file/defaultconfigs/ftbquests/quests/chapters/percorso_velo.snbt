@@ -1,0 +1,92 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_velo"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "veildragons:dragon_saddle"
+	}
+	id: "5A6F120000000000"
+	images: [ ]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70040100000007"]
+			id: "5A6F120000000001"
+			rewards: [{
+				id: "5A6F120000000003"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				id: "5A6F120000000002"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F120000000001"]
+			id: "5A6F120000000004"
+			rewards: [{
+				id: "5A6F120000000006"
+				type: "xp"
+				xp: 8
+			}]
+			tasks: [{
+				id: "5A6F120000000005"
+				item: { count: 1, id: "veildragons:dragon_saddle" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F120000000004"]
+			id: "5A6F120000000007"
+			rewards: [{
+				id: "5A6F120000000009"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5A6F120000000008"
+				item: { count: 1, id: "veildragons:galehook_core" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F120000000007"]
+			id: "5A6F12000000000A"
+			rewards: [{
+				id: "5A6F12000000000C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5A6F12000000000B"
+				type: "checkmark"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F12000000000A"]
+			id: "5A6F12000000000D"
+			rewards: [{
+				id: "5A6F12000000000F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5A6F12000000000E"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+	]
+}

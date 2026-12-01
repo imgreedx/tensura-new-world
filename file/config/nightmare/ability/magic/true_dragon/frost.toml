@@ -1,0 +1,33 @@
+[TrueDragonBlizzard]
+	#The starting radius of True Dragon Blizzard (in blocks).
+	minRadius = 4.0
+	#The max radius of True Dragon Blizzard (in blocks).
+	maxRadius = 32.0
+	#Ticks True Dragon Blizzard takes to reach its max radius and damage.
+	rampTicks = 200
+	#The Cold Damage per second of True Dragon Blizzard at its starting radius.
+	minDamage = 75.0
+	#The Cold Damage per second of True Dragon Blizzard at its max radius.
+	maxDamage = 750.0
+	#The Cost of True Dragon Blizzard.
+	baseCost = 2500.0
+	#Ticks between each payment of True Dragon Blizzard. Each payment doubles the Cost.
+	doublingTicks = 40
+	#The duration of True Dragon Blizzard's Chill (in ticks).
+	chillTicks = 60
+	#The level of True Dragon Blizzard's Chill.
+	chillAmplifier = 1
+	#Ticks True Dragon Blizzard must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+
+[TrueDragonFreezingBreath]
+	#The Cost of True Dragon Freezing Breath.
+	magiculeCost = 3500.0
+	#The Damage of True Dragon Freezing Breath.
+	damage = 350.0
+	#The range of True Dragon Freezing Breath (in blocks).
+	range = 14.0
+	#The width of True Dragon Freezing Breath's cone (in degrees).
+	halfAngleDegrees = 30.0
+	#The duration of True Dragon Freezing Breath's Frost (in ticks).
+	frostTicks = 200

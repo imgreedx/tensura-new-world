@@ -1,0 +1,49 @@
+{
+  "name": "Golem di redstone",
+  "icon": "minecraft:redstone_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Frugando tra antiche architetture ti sei imbattuto in una sorta di progetto per un potente Golem usato nelle guerre di un tempo. Il Golem sembra formidabile, ma per creare una bestia così terribile serve uno stampo di Diamond e Stone Bricks."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_golem",
+      "text": "Clicca con il tasto destro il Redstone Block al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le Stone Bricks possono essere sostituite da blocchi simili, come le Deepslate Bricks. Il Golem che ne risulta è di gran lunga superiore ai Golem di ferro: non solo è più forte, ma con una bacchetta/bastone puoi ordinargli di seguirti, vagare o restare in posizione. Puoi ripararlo cliccandolo con il tasto destro con Redstone Dust o Redstone Block."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:diamond_mold_block",
+      "text": "Diamanti e pietra servono a creare uno stampo potente."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:redstone_golem_skull",
+      "text": "Se il Golem cade in battaglia o viene congedato, lascerà cadere il suo 'teschio'. Con il Teschio puoi far rivivere il Golem a un costo minore. Il Teschio però ricorda il suo creatore e padrone originale, e il Golem rianimato obbedirà soltanto ai suoi comandi."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_golem_revive",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Golem di redstone possono far parte di una $(l:goety:mutations/illager_servants)banda di razziatori$(), ma non possono guidarla."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:redstone_golem_skull": 6
+  }
+}

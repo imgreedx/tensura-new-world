@@ -1,0 +1,46 @@
+#Magicule obtainment cost.
+mpAcquirement = 900000.0
+#Max mastery.
+maxMastery = 3000
+#Parallel mode max clones.
+parallelMaxClones = 3
+#Parallel mode cooldown (Tensura seconds).
+parallelCooldownSeconds = 5
+#Cardinal dash speed (not mastered).
+cardinalDashSpeed = 1.6
+#Cardinal dash speed (mastered).
+cardinalDashSpeedMastered = 2.2
+#Cardinal mode cooldown after release (Tensura seconds).
+cardinalCooldownSeconds = 5
+#Cardinal mastery tick interval while channeling (ticks).
+cardinalMasteryTickInterval = 20
+#Cardinal beam flame damage (not mastered).
+cardinalBeamFlameDamage = 250.0
+#Cardinal beam flame damage (mastered).
+cardinalBeamFlameDamageMastered = 350.0
+#Cardinal beam energy cost per tick pair second value.
+cardinalBeamEnergyCost = 50.0
+#Cardinal beam thickness.
+cardinalBeamThickness = 0.5
+#Cardinal beam duration ticks.
+cardinalBeamDurationTicks = 21
+#Cardinal beam range.
+cardinalBeamRange = 105.0
+#Cardinal beam inaccuracy.
+cardinalBeamInaccuracy = 0.0
+#Cardinal dash bonus flame damage (not mastered).
+cardinalDashFlameDamage = 350.0
+#Cardinal dash bonus flame damage (mastered).
+cardinalDashFlameDamageMastered = 500.0
+#Cardinal dash hitbox inflate radius.
+cardinalDashHitboxRadius = 2.5
+#Movement speed baseline used for cardinal speed scaling.
+cardinalMoveSpeedBaseline = 0.1
+#Cardinal speed scaling bonus per tenth over baseline.
+cardinalSpeedBonusPerTenth = 0.2
+#Raid wins required to evolve Endorse into Raguel.
+evolutionRaidWins = 25
+#Cured zombie villagers required to evolve Endorse into Raguel.
+evolutionCuredZombieVillagers = 1
+#Whether Raguel evolution is allowed.
+enableUltimateEvolution = true

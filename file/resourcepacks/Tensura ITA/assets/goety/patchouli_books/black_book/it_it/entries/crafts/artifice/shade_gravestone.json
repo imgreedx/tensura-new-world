@@ -1,0 +1,71 @@
+{
+  "name": "Shade Gravestone",
+  "icon": "goety:shade_gravestone",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La Shade Stone e il Cursed Metal sono ottimi per incanalare le energie necrotiche. Con un po' di armeggi e il Rotting Focus sei riuscito a creare una lapide speciale che evoca a comando Servi Zombie fedeli."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:shade/shade_gravestone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per richiamare un Servo Zombie, la lapide ha bisogno di un Iron Nugget. Come per lo Spider Nest, cliccandola col tasto destro con una Bacchetta o un Bastone farai in modo che generi un servo solo quando c'è un bersaglio valido nei paraggi. Da accovacciato, invece, sceglierai se il servo comparirà a guardia del blocco o al seguito del proprietario."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In base a ciò che la circonda, proprio come per gli $(l:rituals/dark_altar)Altari$(), il servo può comparire in una variante diversa dal normale Zombie."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Drowned",
+      "text": "Requisiti: $(li)La lapide è sommersa"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Husk",
+      "text": "Requisiti: $(li)La lapide si trova in un deserto $(br)$(l)OPPURE$()$() $(li)15 Sand $(li)1 Block of Gold"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Frozen Zombie",
+      "text": "Requisiti: $(li)La lapide si trova in un bioma innevato $(br)$(l)OPPURE$()$() $(li)20 blocchi di neve qualsiasi $(li)8 blocchi di ghiaccio qualsiasi"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Jungle Zombie",
+      "text": "Requisiti: $(li)La lapide si trova in una giungla $(br)$(l)OPPURE$()$() $(li)20 Vines $(li)8 Leaves"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Frayed",
+      "text": "Requisiti: $(li)La lapide è esposta a un temporale in corso $(br)$(l)OPPURE$()$() $(li)1 Lightning Rod $(li)8 Block of Copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Zombie Vindicator",
+      "text": "Requisiti: $(li)La lapide si trova in una Woodland Mansion $(br)$(l)OPPURE$()$() $(li)15 Dark Oak Log $(li)1 Anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Zombified Piglin",
+      "text": "Requisiti: $(li)La lapide si trova nel Nether $(br)$(l)OPPURE$()$() $(li)25 Netherrack $(li)2 fuochi"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Zombified Piglin Brute",
+      "text": "Requisiti: $(li)La lapide si trova in un Bastion Remnant $(br)$(l)OPPURE$()$() $(li)25 Blackstone qualsiasi $(li)8 Block of Gold $(li)1 Ancient Debris"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Zombie Villager",
+      "text": "Requisiti: $(li)La lapide si trova in un villaggio $(br)$(l)OPPURE$()$() $(li)14 Dirt Path"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shade_gravestone": 1
+  }
+}

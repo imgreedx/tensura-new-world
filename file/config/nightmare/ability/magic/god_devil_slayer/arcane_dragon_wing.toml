@@ -1,0 +1,16 @@
+#Magicule cost to cast.
+magiculeCost = 1600.0
+#Cooldown in seconds.
+cooldown = 6
+#The length of the line in blocks.
+length = 15.0
+#How close to the line an enemy must be to be struck.
+radius = 1.5
+#Ticks the line takes to reach its full length.
+travelTicks = 8
+#Total damage to every enemy on the line.
+damage = 120.0
+#How hard the line throws enemies upward.
+launch = 0.5
+#Seconds of this school's affliction on every enemy struck.
+effectSeconds = 4.0

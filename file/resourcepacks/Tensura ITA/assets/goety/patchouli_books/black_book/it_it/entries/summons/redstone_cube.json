@@ -1,0 +1,20 @@
+{
+  "name": "Cubo di redstone",
+  "icon": "minecraft:redstone_block",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un $(l:crafts/cores)Animation Core$() puoi animare un Block of Redstone trasformandolo in un servo fedele. Il Cubo è immune a fiamme e lava, e prende a testate qualsiasi nemico individui."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_cube",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il cubo ha anche un'altra caratteristica che lo rende utilissimo per scavare. Cliccalo con il tasto destro da accovacciato tenendo un minerale, un metallo o un blocco che si scava con il piccone: lo registrerà e inizierà a brillare di giallo sempre più intensamente man mano che si avvicina a quel blocco. Cliccalo con il tasto destro da accovacciato a mano vuota per cancellare il blocco registrato."
+    }
+  ]
+}

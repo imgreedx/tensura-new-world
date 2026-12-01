@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 75000.0
+#Cooldown in seconds.
+cooldown = 60
+#The length of the flame cone in blocks.
+length = 16.0
+#The full width of the flame cone in degrees.
+coneDegrees = 50.0
+#Ticks the flame blade lasts.
+durationTicks = 20
+#Ticks between two damage pulses.
+pulseTicks = 4
+#Total damage one enemy can take from the whole cast. It is split evenly across the pulses.
+totalDamage = 700.0
+#Seconds every enemy caught in the flames burns.
+burnSeconds = 8.0
+#The push of each pulse.
+knockback = 0.3

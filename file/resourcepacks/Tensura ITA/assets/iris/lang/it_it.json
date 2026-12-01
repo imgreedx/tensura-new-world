@@ -1,0 +1,11 @@
+{
+ "iris.shaders.debug.restartNoDebug": "Il debug degli shader è stato attivato, ma il debug di OpenGL non è supportato su NeoForge.",
+ "iris.load.failure.shader": "Impossibile caricare il pacchetto shader! Segnala l'errore allo sviluppatore dello shader. ",
+ "iris.load.failure.generic": "Iris ha riscontrato un problema durante il caricamento dello shader. Segnalalo agli sviluppatori di Iris. ",
+ "iris.shaders.ssbofailure": "Lo shader richiede una funzione specifica (SSBO) che la tua GPU non supporta, quindi potrebbe non funzionare correttamente.",
+ "iris.keybind.wireframe": "Wireframe (solo giocatore singolo)",
+ "iris.unsupported.pack.macos": "\nmacOS ha problemi noti con molti pacchetti shader.",
+ "options.iris.shadowDistance.sodium_tooltip": "La distanza delle ombre controlla fino a che distanza il terreno può essere disegnato nel passaggio delle ombre. Valori più bassi riducono il terreno disegnato e migliorano i fotogrammi al secondo. Questa opzione non è modificabile con i pacchetti che specificano una distanza delle ombre propria. La distanza effettiva è limitata dall'impostazione Distanza di rendering.",
+ "options.iris.colorSpace": "Spazio colore",
+ "options.iris.colorSpace.sodium_tooltip": "Lo spazio colore in cui convertire lo schermo. Funziona insieme ai pacchetti shader. Se hai dubbi, usa SRGB."
+}

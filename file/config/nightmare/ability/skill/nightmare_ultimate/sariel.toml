@@ -1,0 +1,70 @@
+#Magicule obtainment cost.
+mpAcquirement = 500000.0
+#Reconstruction cooldown after release (Tensura seconds).
+reconstructionCooldownSeconds = 5
+#Reconstruction magicule drain per second while channeling.
+reconstructionMagiculeDrainPerSecond = 10000.0
+#Reconstruction HP/SHP healed per second to owner and subordinates.
+reconstructionHealPerSecond = 50.0
+#Fortitude cooldown after a successful drain (Tensura seconds).
+fortitudeCooldownSeconds = 7
+#Fortitude EP ratio threshold for no-ultimate drain tier.
+fortitudeNoUltimateEpRatio = 0.5
+#Fortitude drain ratio when target has no ultimate and is below threshold.
+fortitudeNoUltimateDrain = 0.99
+#Fortitude EP ratio threshold for tier 1 drain.
+fortitudeTier1EpRatio = 0.3
+#Fortitude tier 1 drain ratio.
+fortitudeTier1Drain = 0.8
+#Fortitude EP ratio threshold for tier 2 drain.
+fortitudeTier2EpRatio = 0.5
+#Fortitude tier 2 drain ratio.
+fortitudeTier2Drain = 0.6
+#Fortitude EP ratio threshold for tier 3 drain.
+fortitudeTier3EpRatio = 0.7
+#Fortitude tier 3 drain ratio.
+fortitudeTier3Drain = 0.4
+#Magic attack cancel EP threshold multiplier while unmastered.
+magicCancelEpThreshold = 0.5
+#Magic attack cancel EP threshold multiplier while mastered.
+magicCancelEpThresholdMastered = 0.75
+#Empower buff duration (ticks).
+empowerDurationTicks = 1200
+#Empower DAMAGE_RESISTANCE amplifier.
+empowerResistanceAmplifier = 1
+#Empower STRENGTHEN amplifier.
+empowerStrengthenAmplifier = 4
+#Empower HAKI_COAT amplifier.
+empowerHakiCoatAmplifier = 0
+#Empower RESISTANCE_DEGRADATION bonus value.
+empowerDegradeBonus = 5.0
+#Empower cooldown (Tensura seconds).
+empowerCooldownSeconds = 10
+#Fortitude particle interval (ticks).
+fortitudeParticleIntervalTicks = 3
+#Fortitude particle count per burst.
+fortitudeParticleCount = 12
+#Fortitude particle X offset spread.
+fortitudeParticleOffsetX = 0.5
+#Fortitude particle Y offset spread.
+fortitudeParticleOffsetY = 0.6
+#Fortitude particle Z offset spread.
+fortitudeParticleOffsetZ = 0.5
+#Fortitude particle speed.
+fortitudeParticleSpeed = 0.02
+#Natural Domain aura regeneration multiplier bonus.
+naturalDomainAuraRegenMultiplier = 4.0
+#Natural Domain spiritual health regeneration multiplier bonus.
+naturalDomainSpiritualRegenMultiplier = 4.0
+#Hope Gift effect duration (ticks).
+hopeGiftDurationTicks = 100
+#Radius used for subordinate effect/heal propagation (blocks).
+subordinateEffectRadius = 64.0
+#Raid wins required to evolve Unyielding into Sariel.
+evolutionRaidWins = 10
+#Named subordinates required to evolve Unyielding into Sariel.
+evolutionNamedSubordinates = 25
+#Mob kills required to evolve Unyielding into Sariel.
+evolutionMobKills = 100
+#Whether Sariel evolution is allowed.
+enableUltimateEvolution = true

@@ -1,0 +1,19 @@
+{
+  "name": "Frost Breath Focus",
+  "icon": "goety:frost_breath_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un alito gelido, le creature davanti a te tremeranno fino alla tomba."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/frost_breath_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() non solo aumenterà il danno, ma il terreno si coprirà di neve e ghiaccio."
+    }
+  ]
+}

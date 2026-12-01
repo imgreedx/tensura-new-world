@@ -1,0 +1,28 @@
+#The Cooldown of Save in seconds.
+saveCooldownSeconds = 5
+#The Cooldown of Load in seconds.
+loadCooldownSeconds = 60
+#The Flame Damage of Slash.
+slashDamage = 100.0
+#The Cooldown of Slash in seconds.
+slashCooldownSeconds = 4
+#The Cost of Slash.
+slashMagiculeCost = 100.0
+#The speed of Slash.
+slashSpeed = 5.0
+#Kills needed to actually die with Determination.
+killsToDie = 5
+#The time kills are counted for after the first refused death in seconds.
+windowSeconds = 120
+#The duration of immortality after reviving in seconds.
+immortalSeconds = 10
+#The duration of the damage boost after reviving in seconds.
+damageBoostSeconds = 4
+#The damage multiplier of the damage boost.
+damageBoostMultiplier = 4.0
+#The duration the killing damage type is resisted in seconds.
+resistSeconds = 120
+#Percent of damage taken from a resisted damage type. 0.1 = 10%
+resistDamageTaken = 0.1
+#Percent of health restored when there is no save. 0.5 = 50%
+noSaveHealthFraction = 0.5

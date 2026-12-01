@@ -1,0 +1,58 @@
+#Magicule cost required to acquire Tsukiyomi.
+mpAcquirement = 600000.0
+#Magicule cost of Instant Kill.
+killMagiculeCost = 30000.0
+#Instant Kill damage (unmastered).
+killDamage = 2500.0
+#Instant Kill damage (mastered).
+killDamageMastered = 5000.0
+#Instant Kill cooldown (ticks).
+killCooldown = 12
+#Instant Kill cooldown when mastered (ticks).
+killCooldownMastered = 6
+#Magicule cost of Ultraspeed Action.
+ultraMagiculeCost = 12000.0
+#Ultraspeed Action range (unmastered).
+ultraDistance = 10.0
+#Ultraspeed Action range (mastered).
+ultraDistanceMastered = 14.0
+#Ultraspeed Action bonus damage (unmastered).
+ultraDamage = 100.0
+#Ultraspeed Action bonus damage (mastered).
+ultraDamageMastered = 370.0
+#Aura cost per tick while Eye of the Moon is toggled.
+eyeAuraCost = 500.0
+#Dodge chance bonus while Eye of the Moon is active.
+eyeDodgeStrength = 0.8
+#Dodge bypass while Eye of the Moon is active.
+eyeDodgeInvulnerability = 0.5
+#Optional concealment level while Eye of the Moon is active.
+eyeConcealmentLevel = 0
+#Maximum range for shadow shift while Eye of the Moon is active.
+eyeRange = 16.0
+#Magicule cost of Assassinate.
+assassinateMagiculeCost = 15000.0
+#Instant Kill uses required to unlock Assassinate.
+assassinateRequiredUses = 500
+#Assassinate damage (unmastered).
+assassinateDamage = 2000.0
+#Assassinate damage (mastered).
+assassinateDamageMastered = 4000.0
+#Damage multiplier when target is in natural light.
+assassinateLightPenalty = 0.5
+#Concealment level while charging Assassinate.
+assassinateConcealmentLevel = 3
+#Ticks required to fully charge Assassinate.
+assassinateChargeTime = 40
+#Shadow Death SHP damage.
+shadowDeathShpDamage = 250.0
+#Shadow Death Darkness damage.
+shadowDeathDarknessDamage = 250.0
+#Shadow Death bind duration .
+shadowDeathDuration = 60
+#Enable evolution from Shadow Striker to Tsukiyomi.
+enableUltimateEvolution = true
+#Mobs slain for Tsukiyomi
+tsukiMobs = 500
+#Health Percentage for Tsukiyomi
+tsukiHealth = 50.0

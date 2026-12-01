@@ -1,0 +1,18 @@
+{
+  "name": "Frost Staff",
+  "icon": "goety:frost_staff",
+  "category": "goety:crafts/staff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il freddo pungente del Frost Staff accresce il potere degli incantesimi del Gelo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:frost_staff"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frost_staff": 1
+  }
+}

@@ -1,0 +1,16 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 75000.0
+#Magicule Cost to upgrade attributes.
+magiculeAttributes = 100.0
+#Magicule Cost to upgrade a skill.
+magiculeCostUpgrade = 2000.0
+#Cooldown for upgrading attributes.
+attributeCooldown = 30
+#Cooldown for upgrading a skill mode.
+upgradeCooldown = 120
+#Multiplier buff applied to base attributes (0.5 is 1.5x base, 1.5 is 2.5x base).
+attributeMultiplier = 0.5
+#List of skills Handler is allowed to upgrade. (is every skill it can by default)
+allowedSkills = ["tensura:cook", "trnightmare:concentrator", "trnightmare:ideal", "trnightmare:avalon", "tensura:gravity_field", "tensura:water_blade", "tensura:hero_haki"]
+#Mastery gained per skill altered.
+masteryGainMultiplier = 2

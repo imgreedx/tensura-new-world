@@ -1,0 +1,27 @@
+{
+  "name": "Bacchetta oscura",
+  "icon": "goety:dark_wand",
+  "category": "goety:intro",
+  "sortnum": 6,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pare che gli esseri magici come gli Evocatori lancino i loro incantesimi con cantilene e gesti delle mani. Sembrano conoscerli a memoria, frutto di lunghi studi e rituali. Per fortuna hai trovato un modo per lanciare incantesimi senza anni di studio: una bacchetta."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_wand",
+      "text": "Grazie ai Magic Fabrics che hai appena scoperto, puoi usare l'Energia delle anime per lanciare incantesimi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La bacchetta però ha bisogno di un $(l:focuses)Focus$() per lanciare un incantesimo. Una volta inserito il Focus, ti basta concentrarti sull'incantesimo e avere abbastanza Energia delle anime. Per inserire un Focus nella bacchetta, premi il tasto Apri slot Focus della bacchetta (predefinito: Z) mentre la impugni e aggiungi il focus dal tuo inventario. Se ne accumuli troppi, potresti dover creare una $(l:crafts/garment/focus_bag)Focus Bag$(). Per iniziare a fabbricare focus, devi prima creare un Empty Focus."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:empty_focus_craft",
+      "recipe2": "goety:empty_focus_craft2"
+    }
+  ]
+}

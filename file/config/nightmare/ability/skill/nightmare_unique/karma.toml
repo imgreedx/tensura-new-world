@@ -1,0 +1,122 @@
+#Magicules needed to acquire Karma.
+magiculeAcquirement = 1.0
+#Good Study: Learning added while you hold Karma.
+learningBonus = 4.0
+#Good Study: Mastery added while you hold Karma.
+masteryBonus = 4.0
+#Mode: cooldown in seconds after swapping between Normal and Bad Time.
+swapCooldownSeconds = 2
+#Bad Time: multiplier on all damage you take (2.0 = double damage).
+badTimeDamageTaken = 2.0
+#Bad Time: melee and projectile auto-dodge chance in percent.
+badTimeDodgeChance = 70.0
+#Bad Time: ticks between eye-glow refreshes sent to nearby players.
+auraRefreshTicks = 20
+#Blaster: reach in blocks used to pick a target and to aim the beam.
+blasterRange = 40.0
+#Blaster: ticks between a blaster appearing and firing.
+blasterChargeTicks = 16
+#Blaster: ticks the beam stays visible.
+blasterBeamTicks = 14
+#Blaster: beam hit radius in blocks.
+blasterBeamRadius = 0.9
+#Blaster: size of each Gaster Blaster skull.
+blasterScale = 1.0
+#Blaster, Normal Mode: Gravity damage of the beam.
+blasterDamage = 25.0
+#Blaster, Normal Mode: cooldown in seconds.
+blasterCooldownSeconds = 4
+#Blaster, Bad Time: Gravity damage of each blaster's beam.
+badTimeBlasterDamage = 25.0
+#Blaster, Bad Time: blasters summoned before mastery bonuses.
+badTimeBlasterBase = 2
+#Blaster, Bad Time: mastery points needed for each extra blaster.
+badTimeMasteryPerBlaster = 100.0
+#Blaster, Bad Time: most blasters summoned at once.
+badTimeBlasterCap = 12
+#Blaster, Bad Time: radius in blocks of the ring of blasters around the target.
+badTimeBlasterRadius = 4.5
+#Blaster, Bad Time: height in blocks of the blasters above the target.
+badTimeBlasterHeight = 5.0
+#Blaster, Bad Time: ticks between each blaster firing in turn.
+badTimeBlasterStagger = 3
+#Blaster, Bad Time: cooldown in seconds.
+badTimeBlasterCooldownSeconds = 12
+#SOUL Attack: reach in blocks used to pick a target.
+boneRange = 32.0
+#SOUL Attack: bone speed in blocks per tick.
+boneSpeed = 1.6
+#SOUL Attack, Normal Mode: spiritual (SHP) damage of the bone.
+boneSpiritualDamage = 50.0
+#SOUL Attack, Normal Mode: Gravity damage of the bone.
+boneGravityDamage = 50.0
+#SOUL Attack, Normal Mode: cooldown in seconds.
+boneCooldownSeconds = 3
+#SOUL Attack, Bad Time: seconds you must hold without being attacked before the barrage fires. Being attacked restarts the count.
+barrageHoldSeconds = 3.0
+#SOUL Attack, Bad Time: radius in blocks in which enemies are targeted by the barrage.
+barrageRadius = 16.0
+#SOUL Attack, Bad Time: bones thrown at each enemy.
+barrageBonesPerEnemy = 4
+#SOUL Attack, Bad Time: most enemies targeted by one barrage.
+barrageMaxEnemies = 16
+#SOUL Attack, Bad Time: spiritual (SHP) damage of each barrage bone.
+barrageSpiritualDamage = 25.0
+#SOUL Attack, Bad Time: Gravity damage of each barrage bone.
+barrageGravityDamage = 25.0
+#SOUL Attack, Bad Time: ticks between the bones thrown at the same enemy.
+barrageBoneStagger = 4
+#SOUL Attack, Bad Time: cooldown in seconds after a barrage fires.
+barrageCooldownSeconds = 20
+#SOUL Attack, Bad Time: cooldown in seconds when the hold is released before the barrage fires.
+barrageCancelCooldownSeconds = 2
+#Slam: reach in blocks used to pick a target.
+slamRange = 24.0
+#Slam: number of slams.
+slamCount = 4
+#Slam: ticks spent lifting the target before each slam.
+slamLiftTicks = 10
+#Slam: most ticks spent driving the target down before the impact is forced.
+slamDropTicks = 6
+#Slam: ticks of rest after each impact.
+slamRestTicks = 4
+#Slam: height in blocks the target is lifted to.
+slamLiftHeight = 5.0
+#Slam: sideways throw in blocks between slams.
+slamThrow = 2.5
+#Slam: downward speed of a slam in blocks per tick.
+slamDropSpeed = 2.6
+#Slam: spiritual (SHP) damage of each slam.
+slamSpiritualDamage = 50.0
+#Slam: Gravity damage of each slam.
+slamGravityDamage = 50.0
+#Slam: bosses are never lifted or thrown; they are pinned in place and still take every slam.
+slamPinsBosses = true
+#Slam: cooldown in seconds.
+slamCooldownSeconds = 30
+#Bad Time survival (evolution): health share you must drop under while hit in Bad Time.
+badTimeSurviveHealthShare = 0.1
+#Bad Time survival (evolution): seconds you must stay alive after that hit.
+badTimeSurviveSeconds = 10
+#Tree, Blaster Choir: extra Bad Time blasters (also raises the cap by the same amount).
+treeBlasterChoirExtra = 2
+#Tree, Big Blaster: size of the Normal Mode blaster.
+treeBigBlasterScale = 1.6
+#Tree, Big Blaster: damage multiplier of the Normal Mode blaster.
+treeBigBlasterDamageMultiplier = 1.5
+#Tree, Bone Rain: extra barrage bones thrown at each enemy.
+treeBoneRainExtra = 2
+#Tree, Quick Draw: seconds the Bad Time barrage needs instead of the normal hold.
+treeQuickDrawHoldSeconds = 2.0
+#Tree, Fifth Slam: extra slams.
+treeFifthSlamExtra = 1
+#Tree, Heavy Slam: damage multiplier of every slam.
+treeHeavySlamDamageMultiplier = 1.5
+#Tree, Heavy Slam: downward speed of a slam in blocks per tick.
+treeHeavySlamDropSpeed = 3.6
+#Tree, Sidestep: Bad Time auto-dodge chance in percent (Karma only).
+treeSidestepDodgeChance = 80.0
+#Tree, Quick Swap: swap cooldown in seconds.
+treeQuickSwapCooldownSeconds = 0
+#Tree, Megalovania: Bad Time damage multiplier on damage you take.
+treeMegalovaniaDamageTaken = 1.5

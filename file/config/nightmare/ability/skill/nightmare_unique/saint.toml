@@ -1,0 +1,30 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 95000.0
+#Percentage of magicules required to generate Spiritron Points.
+spiritronReqPercent = 90.0
+#Number of Spiritrons generated (Unmastered).
+spGenerationDefault = 1
+#Number of Spiritrons generated (Mastered).
+spGenerationMastered = 5
+#Spiritron Points required to purify attacks.
+spPurifyRequirement = 50
+#Amount of Holy Damage dealt by physical attacks (Doubled on mastery).
+purifyDamage = 20.0
+#Amount Holy damage is buffed by Holy Miracle.
+miracleBuff = 25.0
+#Amount Holy damage is buffed by Holy Miracle when mastered.
+miracleBuffMastered = 75.0
+#Amount of damage dealt to user by Holy Miracle.
+miracleDebuff = 50.0
+#Amount of damage dealt to user by Holy Miracle when mastered.
+miracleDebuffMastered = 25.0
+#Spiritron Points required to cast Disintegration.
+spDisintegrationRequirement = 75
+#Magicules required to cast Disintegration.
+mpDisintegrationRequirement = 25000.0
+#Amount of damage dealt by disintegration.
+disintegrationDamage = 150.0
+#Amount of Holy damage dealt by Melt Cut.
+meltDamage = 75.0
+#Cooldown of Melt Cut.
+meltCooldown = 1

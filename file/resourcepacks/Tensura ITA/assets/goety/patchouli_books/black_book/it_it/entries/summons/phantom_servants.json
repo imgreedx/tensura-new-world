@@ -1,0 +1,24 @@
+{
+  "name": "Servi Phantom",
+  "icon": "minecraft:phantom_membrane",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Di solito i Phantom compaiono per dare la caccia a chi non dorme da troppo tempo, eppure hai trovato il modo di vincolare queste creature al tuo servizio."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:phantom_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se li evochi indossando un Necro Cape, il Phantom che ne risulta sarà traslucido e potrà attraversare i blocchi! Puoi richiamare queste creature con un $(l:focuses/necromancy/phantasm_focus)Phantasm Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_phantom_servant_thrall"
+    }
+  ]
+}

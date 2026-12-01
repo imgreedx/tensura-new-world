@@ -1,0 +1,28 @@
+{
+ "stextras:blacksmith": {
+  "activation": "Press",
+  "summary": "Apri ovunque un Banco da fabbro portatile.",
+  "text": "La tua officina viaggia con te.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Effect",
+    "Apre un Banco da fabbro ovunque tu sia"
+   ],
+   [
+    "Cooldown",
+    "60 s (30 s mastered)"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "mastered": "Con padronanza: si può anche attivare per avere Rapidità II mentre lavori, gratis.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify blacksmith_learned/_mastered: la pressione ha aperto tensura:smithing_bench_menu, ricarica 60 (30 con padronanza), una seconda pressione in ricarica non ha fatto nulla; attivazione con padronanza: Rapidità amplificatore 1 (240 tick, rinnovata), nessun MP in 110 tick. BlacksmithSkill.java; stextras intrinsic_config.toml [Blacksmith]"
+ }
+}

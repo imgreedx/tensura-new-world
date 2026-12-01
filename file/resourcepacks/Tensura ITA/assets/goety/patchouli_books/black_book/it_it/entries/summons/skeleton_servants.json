@@ -1,0 +1,95 @@
+{
+  "name": "Servo scheletro",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Scheletri sono un po' più intelligenti e veloci dei loro cugini in putrefazione, ma per il resto restano piuttosto elementari."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le pagine seguenti descrivono le varianti di scheletro che un negromante può evocare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/necromancy/osseous_focus)Osseous Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_skeleton_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi scheletro cercheranno di uccidere chiunque ti ferisca e qualsiasi creatura ostile nei paraggi. Se il loro evocatore indossa un Necro Cape al momento dell'evocazione, le loro frecce attraversano le creature alleate."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stray_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se provi a evocare un Servo scheletro in una tundra gelida a cielo aperto, o con un $(l:crafts/frost_staff)Frost Staff$(), otterrai invece un Servo randagio."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mossy_skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In un bioma di Giungla potresti evocare invece un Servo scheletro muschioso, con probabilità del 100%% se usi un $(l:crafts/staff/wild_staff)Wild Staff$(). Le loro frecce infliggono Veleno, ma se il loro evocatore indossa le $(l:crafts/garment/wild_robe)Wild Robe$(), infliggono Veleno acido."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:sunken_skeleton_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sotto il mare gli Scheletri non solo nuotano, ma impugnano balestre che sparano arpioni, capaci di muoversi nell'acqua meglio delle frecce normali."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:rattled_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "All'aperto durante un temporale potresti evocare invece un Servo sferragliante, con probabilità del 100%% se usi uno $(l:crafts/staff/storm_staff)Storm Staff$(). Le loro frecce infliggono Spasmi, e resistono agli attacchi elettrici e ai fulmini."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_pillager"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se lanci l'incantesimo presso un Avamposto dei Predoni, evocherai un fedele Predone scheletro, con più salute degli Scheletri normali e armato di balestra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi scheletro accettano qualsiasi armatura, ma solo spade e archi, quindi possono combattere a distanza o in mischia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stranamente, l'incantesimo non riesce a richiamare uno Scheletro wither fedele quando viene lanciato in una Fortezza del Nether. Quegli scheletri carbonizzati sembrano custodire un grande potere magico, e una lealtà verso la loro dimora troppo profonda per essere evocati alla leggera..."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "entity": "goety:wither_skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Dopo lunghe ricerche hai trovato il modo di richiamare un antico abitante della Fortezza e di piegarlo alla tua volontà. In mischia infligge Avvizzimento, e se gli dai un arco scocca frecce infuocate."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "recipe": "goety:thrall/summon_wither_skeleton_thrall"
+    }
+  ]
+}

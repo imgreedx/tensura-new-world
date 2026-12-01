@@ -1,0 +1,64 @@
+{
+  "name": "Rituale della divinazione",
+  "icon": "goety:crystal_ball",
+  "category": "goety:rituals",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)1 Crystal Ball di qualsiasi tipo $(li)16 Candle accese $(li)1 Skeleton Skull"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/divination_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La parola 'Negromanzia' indica l'arte di trarre presagi dagli spiriti dei morti. Sfruttando il potere delle anime puoi eseguire rituali che ti rivelano la posizione di certi luoghi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/ancient_city"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/desert_pyramid"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/jungle_temple"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/pillager_outpost"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/stronghold"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/trial_chambers"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/woodland_mansion"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/nether/fortress"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/nether/bastion_remnant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/end/end_city"
+    }
+  ]
+}

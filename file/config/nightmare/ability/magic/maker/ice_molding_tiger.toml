@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 40
+#Ticks the tiger lasts before it shatters.
+lifetimeTicks = 400
+#The tiger's maximum health.
+maxHealth = 60.0
+#The tiger's armor.
+armor = 4.0
+#The tiger's movement speed attribute.
+speed = 0.34
+#The damage of each bite.
+biteDamage = 21.75
+#The damage of a landed pounce.
+pounceDamage = 45.31
+#Least ticks between two pounces.
+pounceIntervalTicks = 80
+#The nearest a target may be for the tiger to pounce, in blocks.
+pounceMinRange = 3.0
+#The farthest a target may be for the tiger to pounce, in blocks.
+pounceMaxRange = 10.0

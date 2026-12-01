@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "tensura:earth_elemental_shard"
+    },
+    "E": {
+      "item": "minecraft:calcite"
+    },
+    "G": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:geomancy_stone"
+  }
+}

@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 4
+#Lances per volley.
+lances = 3
+#Ticks between two lances of a volley. 0 fires them all at once.
+intervalTicks = 3
+#Angle between two neighbouring lances of the fan in degrees.
+fanDegrees = 4.0
+#The damage of each lance.
+damage = 50.63
+#The range of the lances in blocks.
+range = 32.0
+#The flight speed of the lances in blocks per tick.
+speed = 2.0

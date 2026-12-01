@@ -1,0 +1,13 @@
+# Shoulder Surfing Reloaded - impostazioni scelte per il pack Tensura (01/12/2026).
+# Solo le voci cambiate: al primo avvio la mod aggiunge le altre con i valori di base.
+# Telecamera accoppiata: il personaggio guarda sempre dove guarda la telecamera, cosi Better Combat
+# e le abilità di Tensura colpiscono esattamente al centro del mirino.
+
+[camera]
+	decoupled_camera = false
+
+[crosshair]
+	crosshair_type = "DYNAMIC"
+
+	[crosshair.visibility]
+		shoulder_surfing = "ALWAYS"

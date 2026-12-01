@@ -1,0 +1,36 @@
+{
+  "name": "Ominous Decree",
+  "icon": "goety:ominous_decree",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gestire tanti Servi può essere una seccatura, così hai creato uno speciale santuario da muro che ordina ai tuoi Servi di sorvegliare una zona specifica quando ci passano vicino."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_decree"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ci sono vari modi per registrare la posizione e il tipo di servo interessato. Il primo è cliccare col tasto destro da accovacciato, con il decreto in mano, sul blocco verso cui vuoi mandare i tuoi servi, e poi 'colpire' il servo per registrarne il tipo. Il secondo è piazzare il decreto su un muro e cliccarci col tasto destro con una Waystone registrata per la posizione, oppure con un Taglock Kit pieno per registrare l'unico tipo su cui avrà effetto (deve essere un servo). Non ha effetto sui servi $(l:goety:crafts/grimoire_of_grounding)confinati$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cliccando col tasto destro su un decreto piazzato senza accovacciarti, o cliccando col destro in aria tenendolo in mano principale, passerai ciclicamente tra tre modalità. La prima riguarda servi di ogni età, la seconda solo i servi cuccioli, la terza solo quelli adulti, e poi si torna alla prima. Cliccandoci invece col destro con una Bacchetta o un Bastone puoi regolare il raggio d'influenza del decreto, aumentandolo fino a 8 blocchi, o riducendolo fino a 1 se clicchi da accovacciato, in tutte le direzioni. Cliccando col destro da accovacciato senza bacchetta, bastone, Taglock Kit o Waystone vedrai la posizione collegata e il raggio d'influenza del decreto."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_pyre",
+      "text": "Il decreto può registrare la posizione di un'Ominous Pyre, il che apre interazioni speciali con i $(l:goety:mutations/illager_servants)Neollager$(). Se la pira è accesa, i Neollager mandati lì si addestreranno, se possibile. Il decreto distingue anche il tipo di Neollager da mandare ad addestrarsi: se la pira addestra a un ruolo non magico, non ci manderà i Neollager portati per la magia, e se addestra a un ruolo magico non ci manderà quelli senza magia."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:raiding_chest",
+      "text": "Il decreto ha anche altre interazioni speciali con i servi predoni, ma solo se non stanno seguendo un $(l:goety:mutations/illager_servants#captain)capitano$(). Può registrare $(l:goety:mutations/illager_servants#chest)bauli$() e $(l:goety:crafts/artifice/ominous_idol)idoli$() a cui Illager e altri predoni possono legarsi, ma solo se non sono già legati a qualcosa. Quando si legano, i predoni non riceveranno ordini né comandi di sorvegliare la posizione collegata."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_decree": 1
+  }
+}

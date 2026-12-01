@@ -1,0 +1,20 @@
+{
+  "name": "Stormlander",
+  "icon": "goety:stormlander",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/get_stormlander",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lo Stormlander, incantato con il potere della tempesta furiosa, è un tesoro degli Illager."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Svolge le stesse funzioni della sua controparte comune. Il martello si ripara sull'incudine con un $(l:crafts/pale_steel_ingot)Pale Steel Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:stormlander": 1
+  }
+}

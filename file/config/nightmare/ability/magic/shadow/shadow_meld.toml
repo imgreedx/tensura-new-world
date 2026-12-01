@@ -1,0 +1,14 @@
+#Magicules drained per second while melded.
+magiculePerSecond = 80.0
+#Movement speed bonus while melded. 0.5 means +50%.
+speedBonus = 0.5
+#Fraction of incoming magic damage removed while melded. Non-magic damage is ignored entirely.
+magicDamageReduction = 0.6
+#Damage multiplier of the first hit after resurfacing by choice.
+ambushMultiplier = 1.6
+#How long the empowered resurfacing hit stays ready, in ticks.
+ambushTicks = 40
+#Whether light or holy damage forces the caster out of the shadow.
+endOnLight = true
+#Seconds spent melded per mastery point. 0 disables mastery from melding.
+masteryIntervalSeconds = 10

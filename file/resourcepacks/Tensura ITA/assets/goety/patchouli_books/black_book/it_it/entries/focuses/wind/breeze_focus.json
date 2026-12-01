@@ -1,0 +1,23 @@
+{
+  "name": "Breezing Focus",
+  "icon": "goety:breeze_focus",
+  "category": "goety:focuses/wind",
+  "advancement": "minecraft:adventure/minecraft_trials_edition",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Legando le verghe di un Breeze attorno a un nucleo animato ottieni un focus che richiama un $(l:goety:summons/breeze_servants)Breeze Servant$(): una raffica vivente che balza e scivola intorno ai tuoi nemici, bersagliandoli con cariche di vento. La Potenza rafforza ogni Breeze evocato, aggiungendo danni e contraccolpo alle sue cariche di vento per ogni livello."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/breeze_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() evocherai due Breeze alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:breeze_focus": 1
+  }
+}

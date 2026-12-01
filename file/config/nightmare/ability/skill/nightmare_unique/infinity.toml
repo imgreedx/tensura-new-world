@@ -1,0 +1,26 @@
+#EP obtainment cost to acquire Infinity.
+epAcquirement = 150000.0
+#Magic Damage boost % while Infinity is in-slot (reserved / attribute hooks).
+magicDamageBoostPercent = 10.0
+#UUID for Magic Damage boost attribute modifier (TOML has no UUID type; use string).
+magicDamageBoostId = "d1a3e2b1-8f2a-4c9b-9f1a-123456789abc"
+#Range for Absolute Cancel targeting.
+cancelRange = 20.0
+#Radius for AoE Absolute Cancel when shift-used.
+cancelRadius = 12.0
+#Chance to learn magic when exposed to it.
+learnChance = 0.15
+#Chance to learn magic when Infinity is mastered.
+learnChanceMastered = 0.35
+#Range for learning magic from projectiles.
+copyRangeMagic = 20.0
+#Cooldown in ticks after successfully learning magic.
+copyCooldownSuccess = 40
+#Cooldown in ticks after failing to learn magic.
+copyCooldownFail = 20
+#Flat bonus damage when using Tensura magic while toggled.
+tensuraMagicFlatBonus = 20
+#Magicule cost for Absolute Cancel (mode 1); 0 = no cost.
+absoluteCancelMagiculeCost = 0.0
+#Cooldown in ticks for Absolute Cancel after use.
+absoluteCancelCooldownTicks = 0

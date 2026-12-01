@@ -1,0 +1,52 @@
+#Chance a naturally spawned Medium Spirit of Light or Darkness is replaced by its Greater Spirit.
+greaterSpawnChance = 0.01
+#Medium spirits: range in blocks of Solar Beam and Shadow Bind.
+mediumSpecialRange = 16.0
+#Medium spirits: ticks between Solar Beam or Shadow Bind.
+mediumSpecialCooldown = 60
+#Medium spirits: Solar Beam and Shadow Bind damage as a multiple of attack damage.
+mediumSpecialDamage = 1.5
+#Medium Spirit of Darkness: ticks Shadow Bind slows its target.
+shadowBindTicks = 60
+#Greater spirits: range in blocks of their attacks.
+greaterRange = 24.0
+#Greater spirits: ticks between attacks.
+greaterAttackCooldown = 30
+#Greater spirits: basic bolt damage as a multiple of attack damage.
+greaterBoltDamage = 1.0
+#Greater Spirit of Light: Solar Flare damage as a multiple of attack damage.
+solarFlareDamage = 3.0
+#Greater Spirit of Light: Solar Flare radius in blocks.
+solarFlareRadius = 5.0
+#Greater Spirit of Light: damage of each Solar Rain shaft as a multiple of attack damage.
+solarRainDamage = 1.5
+#Greater Spirit of Light: radius in blocks of each Solar Rain shaft.
+solarRainRadius = 2.5
+#Greater Spirit of Darkness: Darkness Cannon damage as a multiple of attack damage.
+darknessCannonDamage = 3.0
+#Greater Spirit of Darkness: damage of each True Darkness pulse as a multiple of attack damage.
+trueDarknessDamage = 0.8
+#Greater Spirit of Darkness: True Darkness radius in blocks.
+trueDarknessRadius = 7.0
+#Greater spirits: ticks between calling two Medium spirits to fight.
+greaterSummonCooldown = 600
+#Greater spirits: ticks a called Medium spirit lasts.
+calledSpiritTicks = 600
+#Summon Medium Spirit of Light or Darkness: magicule cost.
+summonMediumCost = 500.0
+#Summon Medium Spirit of Light or Darkness: magicule upkeep per second.
+summonMediumUpkeep = 50.0
+#Summon Medium Spirit of Light or Darkness: cooldown.
+summonMediumCooldown = 300
+#Summon Greater Spirit of Light or Darkness: magicule cost.
+summonGreaterCost = 3000.0
+#Summon Greater Spirit of Light or Darkness: magicule upkeep per second.
+summonGreaterUpkeep = 300.0
+#Summon Greater Spirit of Light or Darkness: cooldown.
+summonGreaterCooldown = 600
+#Summoned spirits: how long they last.
+summonDuration = 600
+#Summon spells: cast time in ticks.
+summonCastTime = 100
+#Summon spells: cast time in ticks once mastered.
+summonCastTimeMastered = 60

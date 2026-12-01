@@ -1,0 +1,22 @@
+{
+  "name": "Devastatore zombi",
+  "icon": "minecraft:rotten_flesh",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sai cosa c'è di meglio di un normale Devastatore? Uno non morto! Be', più o meno. Come quasi tutti i non morti, il Devastatore zombi brucia alla luce del sole e non sa nuotare. È anche più lento della sua controparte viva, ma ha qualche punto armatura in più. Insomma, la cavalcatura perfetta per un Negromante, o per chi odia il sole e adora i cadaveri in putrefazione."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_zombify_ravager"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_ravager",
+      "scale": 0.5
+    }
+  ]
+}

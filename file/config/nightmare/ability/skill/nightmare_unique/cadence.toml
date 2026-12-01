@@ -1,0 +1,42 @@
+#EP / magicule obtainment cost to acquire Cadence (evolution of Stasis).
+epAcquirement = 170000.0
+#Learning / mastery point cost.
+learningCost = 1000.0
+#Max mastery.
+maxMastery = 1000
+#Fixed State: cooldown in seconds.
+fixedStateCooldownSeconds = 60
+#Fixed State: effect duration (ticks).
+fixedStateDurationTicks = 600
+#Air Wall: magicules drained per second while held.
+airWallMagiculePerSecond = 1000.0
+#Air Wall: horizontal half-size of the wall (blocks).
+airWallHalfSize = 2.5
+#Air Wall: distance in front of the caster (blocks).
+airWallCenterDistance = 2.75
+#Air Wall: thickness along the facing axis (blocks).
+airWallThickness = 0.35
+#Time Control (hold): magicules per second.
+timeControlMagiculePerSecond = 2000.0
+#Half-width (blocks) of Time Control / Time Freeze field around the user (4 => 8 blocks wide).
+timeControlHalfWidth = 4
+#Learn points required for Time Freeze mode.
+learnPointsTimeFreeze = 100.0
+#Learn points required for White Lock mode.
+learnPointsWhiteLock = 250.0
+#Learn points required for Block Acceleration mode.
+learnPointsBlockAccel = 2000.0
+#Cooldown in seconds for Time Freeze.
+timeFreezeCooldownSeconds = 30
+#Duration in ticks for one Time Freeze pulse.
+timeFreezePulseDurationTicks = 60
+#Cooldown in seconds for White Lock.
+whiteLockCooldownSeconds = 45
+#Cooldown in seconds for placing Block Acceleration.
+blockAccelCooldownSeconds = 20
+#Block accel bonus random ticks
+blockAccelBonusRandomTicks = 19
+#Time Control snowflake spawn density (0 disables)
+timeControlSnowflakesPerTick = 8
+#Time Freeze: snowflake spawn density (0 disables)
+timeFreezeSnowflakesPerTick = 12

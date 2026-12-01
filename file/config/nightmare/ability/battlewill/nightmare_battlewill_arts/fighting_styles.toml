@@ -1,0 +1,32 @@
+#Whether Fighting Styles works at all. When false it can't be activated and any active style switches off.
+enabled = false
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura drained per second while a style is active.
+auraCostPerSecond = 400.0
+#Fortress: fraction of damage taken removed.
+fortressDamageReduction = 0.35
+#Fortress: knockback resistance added.
+fortressKnockbackResistance = 1.0
+#Fortress: movement speed change (fraction).
+fortressMoveSpeed = -0.25
+#Fortress: attack speed change (fraction).
+fortressAttackSpeed = -0.15
+#Gale: movement speed change (fraction).
+galeMoveSpeed = 0.35
+#Gale: attack speed change (fraction).
+galeAttackSpeed = 0.25
+#Gale: fraction of damage dealt removed.
+galeDamagePenalty = 0.15
+#Gale: chance to dodge a melee hit.
+galeDodgeChance = 0.1
+#Drunken Fist: chance to dodge a melee hit.
+drunkenDodgeChance = 0.2
+#Drunken Fist: maximum random bonus damage per hit (fraction).
+drunkenMaxBonus = 0.4
+#Drunken Fist: chance per tick of a random sidestep.
+drunkenSidestepChance = 0.015
+#Drunken Fist: sidestep velocity.
+drunkenSidestepVelocity = 0.3
+#Cooldown in seconds after turning a style off.
+cooldownSeconds = 1

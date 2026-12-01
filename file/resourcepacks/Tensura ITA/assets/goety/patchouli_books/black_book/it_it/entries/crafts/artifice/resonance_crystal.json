@@ -1,0 +1,28 @@
+{
+  "name": "Resonance Crystal",
+  "icon": "goety:resonance_crystal",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un blocco mistico che si carica quando viene investito da venti forti, come quelli prodotti dai $(l:goety:crafts/artifice/wind_blower)Wind Blower$(). Il cristallo può immagazzinare $(l:goety:summons/squall_golem)Squall Golem$() se lo usi col tasto sinistro su uno di loro, e li attiva quando riceve energia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:resonance_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Non alimenta solo gli Squall Golem, ma anche altri Resonance Crystal. Cliccando col tasto destro su un cristallo con una $(l:goety:crafts/waystone)Waystone$() che ha registrato la posizione di un altro cristallo, questa verrà memorizzata. La Waystone non viene consumata e puoi memorizzare più posizioni contemporaneamente, purché ogni cristallo si trovi entro 64 blocchi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se ha posizioni memorizzate, cliccando col destro sul cristallo a mano vuota vedrai a quali punti è collegato; da accovacciato, invece, le cancellerai tutte. Anche rompere il cristallo cancella tutte le posizioni registrate. Quando è attivo, emette un segnale di redstone."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:resonance_crystal": 1
+  }
+}

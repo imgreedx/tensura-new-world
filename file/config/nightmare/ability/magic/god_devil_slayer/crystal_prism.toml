@@ -1,0 +1,22 @@
+#Charge time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 14
+#Number of shards in the fan.
+shards = 5
+#The full width of the fan in degrees.
+fanDegrees = 24.0
+#Blocks each shard travels each tick.
+speed = 2.6
+#The farthest each shard flies in blocks.
+range = 40.0
+#How close a shard must pass to an enemy to strike it.
+hitRadius = 0.7
+#Total damage of each shard.
+damage = 90.0
+#Shards that must land on one enemy before crystal encases it.
+encaseShards = 3
+#Ticks an enemy stays encased.
+encaseTicks = 40

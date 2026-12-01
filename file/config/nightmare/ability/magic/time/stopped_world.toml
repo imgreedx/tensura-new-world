@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 180
+#Radius of stopped time around the caster, in blocks.
+radius = 24.0
+#How long time stays stopped, in ticks.
+durationTicks = 60
+#How long a boss stays stopped, in ticks.
+bossFreezeTicks = 20
+#Whether the caster's allies keep moving. False freezes everyone but the caster.
+alliesExempt = false
+#Damage dealt to stopped entities is stored and dealt all at once when time resumes, multiplied by this.
+storedDamageMultiplier = 1.25
+#Whether stopped time ends early when the caster dies or leaves.
+endOnCasterLoss = true

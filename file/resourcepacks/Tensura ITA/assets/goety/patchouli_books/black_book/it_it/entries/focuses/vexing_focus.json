@@ -1,0 +1,18 @@
+{
+  "name": "Vexing Focus",
+  "icon": "goety:vexing_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie al vecchio Bestiario e ad alcuni appunti sugli Allay, hai trovato gli ingredienti necessari per evocare, o creare, i tuoi Vex. Stranamente, il Bestiario parla anche di Demoni e Imp nel Nether. Curioso..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/vexing_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:vexing_focus": 1
+  }
+}

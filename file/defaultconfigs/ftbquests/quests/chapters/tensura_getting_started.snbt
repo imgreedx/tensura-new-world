@@ -1,0 +1,841 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_getting_started"
+	group: "33322506917678CD"
+	icon: {
+		id: "minecraft:gold_ingot"
+	}
+	id: "3023049DF4B56D3D"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "30334862DECFE516"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 34.0d
+			y: 4.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "50BD74DB4BE618A2"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 32.88d
+			y: 6.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "1EEF3F715505ABD9"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 32.88d
+			y: 2.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "minecraft:leather"
+			}
+			id: "2A78726458FB5E69"
+			rewards: [{
+				id: "1A855687987D6B44"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "1B81D4DD36CF0334"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:monster_leather_boots_special_a"
+			}
+			id: "47D703A2EA9F1C27"
+			optional: true
+			rewards: [{
+				id: "7E55D2F7C85191C7"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:light_as_horned_rabbit"
+				criterion: ""
+				icon: {
+					id: "tensura:monster_leather_boots_special_a"
+				}
+				id: "4D865E259562C87D"
+				type: "advancement"
+			}]
+			x: 26.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:hihiirokane_hoe"
+			}
+			id: "2A5665A4FAE613EF"
+			optional: true
+			rewards: [
+				{
+					id: "1B9147A0A8ED4093"
+					type: "xp"
+					xp: 1
+				}
+				{
+					id: "04B703722F585982"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:obtain_hihiirokane_hoe"
+				criterion: ""
+				icon: {
+					id: "tensura:hihiirokane_hoe"
+				}
+				id: "2C5F4888C63C8CD8"
+				type: "advancement"
+			}]
+			x: 30.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5A70000100000002"]
+			icon: {
+				id: "tensura:race_reset_scroll"
+			}
+			id: "32742A3675DF3F8D"
+			rewards: [
+				{
+					id: "2E639BC4F732FE45"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "1A06CE78D8EE3F66"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:reincarnated"
+				criterion: ""
+				icon: {
+					id: "tensura:race_reset_scroll"
+				}
+				id: "62A7DF3F09A45286"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:bronze_coin"
+			}
+			id: "15A16C3CFDC933D2"
+			rewards: [{
+				id: "4439FDB34F1269CA"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura:delightful_trade"
+				criterion: ""
+				icon: {
+					id: "tensura:bronze_coin"
+				}
+				id: "1678397F0016A732"
+				type: "advancement"
+			}]
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15A16C3CFDC933D2"]
+			icon: {
+				id: "tensura:gold_coin"
+			}
+			id: "73B97A58325D19B7"
+			rewards: [{
+				id: "15874E247DF09AB0"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "50814096C324AB35"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:labyrinth_bricks"
+			}
+			id: "7CE94007DC8C7F30"
+			optional: true
+			rewards: [{
+				id: "4052E24F7DE43D18"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:labyrinth"
+				criterion: ""
+				icon: {
+					id: "tensura:labyrinth_bricks"
+				}
+				id: "1056B5724336089F"
+				type: "advancement"
+			}]
+			x: 22.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7CE94007DC8C7F30"]
+			icon: {
+				id: "tensura:labyrinth_stone"
+			}
+			id: "322C48884D1089F7"
+			optional: true
+			rewards: [{
+				id: "608DE58AEC2C3F3A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura:just_a_test"
+				criterion: ""
+				icon: {
+					id: "tensura:labyrinth_stone"
+				}
+				id: "78169F2331C09FF6"
+				type: "advancement"
+			}]
+			x: 22.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["322C48884D1089F7"]
+			icon: {
+				id: "tensura:labyrinth_praying_path"
+			}
+			id: "5E79CA061D0BCE68"
+			rewards: [{
+				id: "40CA6EF27575EEB7"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:elementalist"
+				criterion: ""
+				icon: {
+					id: "tensura:labyrinth_praying_path"
+				}
+				id: "37831B4DCCF352D2"
+				type: "advancement"
+			}]
+			x: 20.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5E79CA061D0BCE68"]
+			icon: {
+				id: "tensura:elemental_essence"
+			}
+			id: "677FFCA79D7421B0"
+			optional: true
+			rewards: [
+				{
+					id: "597E48CA24AC7AFD"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "22CEB9AC96E764F3"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:blessed_one"
+				criterion: ""
+				icon: {
+					id: "tensura:elemental_essence"
+				}
+				id: "23356D1FE9A65934"
+				type: "advancement"
+			}]
+			x: 19.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5E79CA061D0BCE68"]
+			icon: {
+				id: "tensura:element_core_empty"
+			}
+			id: "46FA95D34B2C57E8"
+			optional: true
+			rewards: [
+				{
+					id: "2A5100925F0F7728"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "59AE6F7EF552801E"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:infinity_cores"
+				criterion: ""
+				icon: {
+					id: "tensura:element_core_empty"
+				}
+				id: "27089ACA8E0CECEB"
+				type: "advancement"
+			}]
+			x: 21.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["322C48884D1089F7"]
+			icon: {
+				id: "tensura:pure_magisteel_block"
+			}
+			id: "62AC0AC76BAF4FE8"
+			optional: true
+			rewards: [
+				{
+					id: "07965B472650006E"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "7678FA55BF0378EA"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:spirit_protector"
+				criterion: ""
+				icon: {
+					id: "tensura:pure_magisteel_block"
+				}
+				id: "23ABC30CC2C409CB"
+				type: "advancement"
+			}]
+			x: 23.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:hipokute_seeds"
+			}
+			id: "31D4FCF9E3FACE9C"
+			rewards: [{
+				id: "4718B20F527CE7C6"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura:magic_seedy_place"
+				criterion: ""
+				icon: {
+					id: "tensura:hipokute_seeds"
+				}
+				id: "6186642D25D8C4A2"
+				type: "advancement"
+			}]
+			x: 28.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31D4FCF9E3FACE9C"]
+			icon: {
+				id: "tensura:hipokute_flower"
+			}
+			id: "5D3BBD62D9B89CB1"
+			rewards: [{
+				id: "6030AC5EDC54FBA7"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "55F3FE721B479558"
+				item: { count: 1, id: "tensura:hipokute_flower" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5D3BBD62D9B89CB1"]
+			icon: {
+				id: "tensura:full_potion"
+			}
+			id: "770981633605887F"
+			optional: true
+			rewards: [{
+				id: "49A4A30A0F2A2A5F"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:good_as_new"
+				criterion: ""
+				icon: {
+					id: "tensura:full_potion"
+				}
+				id: "5B196FDCE8F9B895"
+				type: "advancement"
+			}]
+			x: 28.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:character_reset_scroll"
+			}
+			id: "56F801A954F7EE14"
+			optional: true
+			rewards: [
+				{
+					id: "22153A99FBC34892"
+					type: "xp"
+					xp: 1
+				}
+				{
+					id: "1C9944D098E965E4"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:rewind_time"
+				criterion: ""
+				icon: {
+					id: "tensura:character_reset_scroll"
+				}
+				id: "4760D8E53ACC0903"
+				type: "advancement"
+			}]
+			x: 32.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:unicorn_horn"
+			}
+			id: "57B6BF0609598478"
+			optional: true
+			rewards: [{
+				id: "086E5F7110E51F4D"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:unicorn_horn"
+				criterion: ""
+				icon: {
+					id: "tensura:unicorn_horn"
+				}
+				id: "132467E02312DDC0"
+				type: "advancement"
+			}]
+			x: 32.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47D703A2EA9F1C27"]
+			icon: {
+				id: "tensura:horned_rabbit_spawn_egg"
+			}
+			id: "134A687D2C8CE571"
+			rewards: [{
+				id: "38A2744A83695F36"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:horned_rabbit_spawn_egg"
+				}
+				id: "04291EA178B67F03"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:horned_rabbit"
+				type: "observation"
+			}]
+			x: 26.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			id: "1CBAC78451A84A15"
+			rewards: [{
+				id: "038286197FE92F59"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "63ABD4F7A2D2B577"
+				item: { count: 1, id: "tensura:mining_station" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			id: "5409B12277F21EB7"
+			rewards: [{
+				id: "5217C44D52536EEE"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "2CBA1E3E41D545E5"
+				item: { count: 1, id: "tensura:woodcutter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			hide_dependency_lines: true
+			id: "47453A87BA3E1F8D"
+			rewards: [{
+				id: "01ECCB143F8BFF00"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "17FD6CD02206F005"
+				item: { count: 1, id: "tensura:adamantite_ingot" }
+				type: "item"
+			}]
+			x: 32.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			hide_dependency_lines: true
+			id: "51B5ADC7C806C2B4"
+			rewards: [{
+				id: "748F9788DA23F858"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "0D9C22478348F7E7"
+				item: { count: 1, id: "tensura:hihiirokane_ingot" }
+				type: "item"
+			}]
+			x: 35.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "5910CEEA14D69F88"
+			rewards: [{
+				id: "59712466229A8163"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "7EDA2E053025DA27"
+				item: { count: 1, id: "tensura:great_sword_schematic" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "2717352399718B8B"
+			rewards: [{
+				id: "46DE354870F7A0E2"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5F8F8C41C56AD4EE"
+				item: { count: 1, id: "tensura:spear_schematic" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "40C43783E8B8ABDF"
+			rewards: [{
+				id: "19B9E36EA07DED8E"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "14C96A4757AED2EE"
+				item: { count: 1, id: "tensura:long_sword_schematic" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			hide_dependency_lines: true
+			id: "13E0E0A530D9DBA2"
+			rewards: [
+				{
+					id: "47750349C9C320BD"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 2
+					id: "523B1487EFD5FD4C"
+					item: {
+						count: 1
+						id: "minecraft:end_stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00D3007732EB810A"
+				item: { count: 1, id: "tensura:high_quality_magic_crystal" }
+				type: "item"
+			}]
+			x: 35.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "457CFAC364B19E7E"
+			rewards: [{
+				id: "260B164A18D00642"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "56B96F2CED1C9457"
+				item: { count: 1, id: "tensura:magic_staff_schematic" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "733B752586D9DC13"
+			rewards: [{
+				id: "1C2F87CAF4BE6888"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "297589C02092E33F"
+				item: { count: 1, id: "tensura:spear_toro_fin" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["22EC48AF58DB2E10"]
+			id: "46EEC3D2C14E4517"
+			rewards: [{
+				id: "60441F39FE996383"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "3307917056B0557A"
+				item: { count: 1, id: "tensura:shield_schematic" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			hide_dependency_lines: true
+			id: "52EFF967BA0CFF2C"
+			rewards: [{
+				id: "31FDD07D20BB541A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "0294129DEFC1C1D8"
+				item: { count: 1, id: "tensura:webbed_cobblestone" }
+				type: "item"
+			}]
+			x: 35.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1CBAC78451A84A15"]
+			icon: {
+				id: "tensura:mining_station"
+			}
+			id: "62CF6C3BC5AD005C"
+			rewards: [{
+				id: "2C200ED374207BEB"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "118643F7A6E1F187"
+				type: "checkmark"
+			}]
+			x: 13.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5409B12277F21EB7"]
+			icon: {
+				id: "tensura:woodcutter"
+			}
+			id: "032F2970AE50D20D"
+			rewards: [{
+				id: "68FB08366A53B7E3"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "2727A69F95242E2D"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["346D7D42BB1689D4"]
+			id: "0C9E32B5B13A994C"
+			rewards: [{
+				id: "689B258C3E54E8F7"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "054A4761C96AF323"
+				item: { components: { "minecraft:potion_contents": { potion: "tensura:hypnosis" } }, count: 1, id: "minecraft:potion" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:japanese_sword_schematic"
+			}
+			id: "22EC48AF58DB2E10"
+			rewards: [{
+				id: "61DF5E9F5EC6A5DF"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "0E75F918A3E91941"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			id: "346D7D42BB1689D4"
+			rewards: [{
+				id: "73D119277669B4ED"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "06879FBB26A1CCE3"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+	]
+}

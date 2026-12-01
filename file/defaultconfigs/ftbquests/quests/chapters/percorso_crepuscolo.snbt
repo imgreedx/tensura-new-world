@@ -1,0 +1,254 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_crepuscolo"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "twilightforest:magic_map_focus"
+	}
+	id: "5A6F070000000000"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7002010000000B"]
+			id: "5A6F070000000001"
+			rewards: [{
+				id: "5A6F070000000003"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "5A6F070000000002"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F070000000001"]
+			id: "5A6F070000000004"
+			rewards: [{
+				id: "5A6F070000000006"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F070000000005"
+				item: { count: 1, id: "twilightforest:ironwood_ingot" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F070000000004"]
+			id: "5A6F070000000007"
+			rewards: [{
+				id: "5A6F070000000009"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "5A6F070000000008"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F070000000007"]
+			id: "5A6F07000000000A"
+			rewards: [{
+				id: "5A6F07000000000C"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "5A6F07000000000B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F07000000000A"]
+			id: "5A6F07000000000D"
+			rewards: [{
+				id: "5A6F07000000000F"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F07000000000E"
+				item: { count: 1, id: "twilightforest:steeleaf_ingot" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F07000000000D"]
+			id: "5A6F070000000010"
+			rewards: [{
+				id: "5A6F070000000012"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "5A6F070000000011"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F070000000010"]
+			id: "5A6F070000000013"
+			rewards: [{
+				id: "5A6F070000000015"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "5A6F070000000014"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F070000000013"]
+			id: "5A6F070000000016"
+			rewards: [{
+				id: "5A6F070000000018"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F070000000017"
+				item: { count: 1, id: "twilightforest:knightmetal_ingot" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F070000000016"]
+			id: "5A6F070000000019"
+			rewards: [{
+				id: "5A6F07000000001B"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "5A6F07000000001A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F070000000019"]
+			id: "5A6F07000000001C"
+			rewards: [{
+				id: "5A6F07000000001E"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "5A6F07000000001D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F07000000001C"]
+			id: "5A6F07000000001F"
+			rewards: [{
+				id: "5A6F070000000021"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "5A6F070000000020"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F07000000001F"]
+			id: "5A6F070000000022"
+			rewards: [{
+				id: "5A6F070000000024"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "5A6F070000000023"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F070000000022"]
+			id: "5A6F070000000025"
+			rewards: [{
+				id: "5A6F070000000027"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_twilight_forge_twilight_forge"
+				criterion: ""
+				icon: {
+					id: "twilight_forge:twilight_forge"
+				}
+				id: "5A6F070000000026"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5A6F070000000025"]
+			id: "5A6F070000000028"
+			rewards: [{
+				id: "5A6F07000000002A"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F070000000029"
+				item: { count: 1, id: "twilight_forge:zenithium_ingot" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 3.5d
+		}
+	]
+}

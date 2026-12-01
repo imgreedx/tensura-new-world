@@ -1,0 +1,20 @@
+#The damage multiplier while moving.
+movingDamageMultiplier = 2.0
+#The damage taken multiplier while standing still.
+stillDamageTakenMultiplier = 2.0
+#The amount of punches in a barrage.
+barragePunches = 20
+#Ticks between punches of a barrage.
+punchIntervalTicks = 2
+#The SHP Damage of each punch.
+punchSpiritualDamage = 20.0
+#The speed of each punch (blocks per tick).
+punchSpeed = 1.6
+#The range of the barrage in blocks.
+targetRange = 40.0
+#The duration of Spiritual Anti-Heal in ticks.
+antiHealTicks = 200
+#Magicule cost of a barrage.
+barrageMagiculeCost = 400.0
+#The Cooldown of the barrage in seconds.
+barrageCooldownSeconds = 10

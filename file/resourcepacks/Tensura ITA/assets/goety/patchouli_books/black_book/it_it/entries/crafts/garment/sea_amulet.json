@@ -1,0 +1,18 @@
+{
+  "name": "Sea Amulet",
+  "icon": "goety:sea_amulet",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Sea Amulet conferisce a chi lo indossa l'effetto Forza del Conduit ogni volta che si trova sott'acqua, consumando le sue cariche interne. Per caricarlo devi trovarti sott'acqua entro 8 blocchi da un Conduit attivo. L'amuleto fornisce il suo effetto solo se non lo hai già, o quando quello precedente sta per scadere entro 5 secondi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:sea_amulet"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sea_amulet": 1
+  }
+}

@@ -1,0 +1,54 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 950000.0
+#Percentage of magicules required to generate Spiritron Points.
+spiritronReqPercent = 80.0
+#Percentage of magicules paid if reduced.
+reducedMagiculeCost = 80.0
+#Spiritron Points required to reduce magicule costs.
+spReduceRequirement = 150
+#Number of Spiritrons generated (Unmastered).
+spGenerationDefault = 5
+#Number of Spiritrons generated (Mastered).
+spGenerationMastered = 10
+#Spiritron Points required to purify physical attacks.
+spPurifyRequirement = 80
+#Spiritron Points required to purify magic attacks.
+spPurifyRequirementMagic = 200
+#Amount of Holy Damage dealt by physical attacks (1.5x on mastery).
+purifyDamage = 40.0
+#Amount of Holy Damage dealt by spells attacks.
+purifyDamageMagic = 40.0
+#Amount Holy damage is buffed by Holy Miracle.
+miracleBuff = 90.0
+#Amount Holy damage is buffed by Holy Miracle when mastered.
+miracleBuffMastered = 90.0
+#Amount of damage dealt to user by Holy Miracle.
+miracleDebuff = 25.0
+#Amount of damage dealt to user by Holy Miracle when mastered.
+miracleDebuffMastered = 15.0
+#Spiritron Points required to cast Disintegration.
+spDisintegrationRequirement = 75
+#Magicules required to cast Disintegration.
+mpDisintegrationRequirement = 25000.0
+#Amount of damage dealt by disintegration.
+disintegrationDamage = 150.0
+#Amount of damage dealt by disintegration Mastered.
+disintegrationDamageMastered = 200.0
+#Amount of damage dealt nearby disintegration.
+disintegrationArea = 70.0
+#Amount of damage dealt nearby disintegration.
+disintegrationAreaMastered = 50.0
+#Amount of Holy damage dealt by Melt Cut.
+meltDamage = 90.0
+#Cooldown of Melt Cut.
+meltCooldown = 1
+#Max Spiritron points on Acquirement of Metatron.
+spMax = 200
+#Max Spiritron points on mastery of Metatron.
+spMaxMastered = 500
+#Holy Spells required for Metatron.
+metaSpells = 5
+#Raids required for Metatron.
+metaRaids = 7
+#Whether Metatron evolution is allowed.
+enableUltimateEvolution = true

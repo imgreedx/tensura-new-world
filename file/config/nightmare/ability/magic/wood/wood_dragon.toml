@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 25
+#The range a target can be aimed at in blocks.
+aimRange = 32.0
+#Ticks the dragon takes to erupt and strike.
+eruptTicks = 10
+#The earth damage of the impact.
+impactDamage = 217.5
+#The earth damage of each crushing squeeze, once a second.
+crushDamagePerSecond = 108.75
+#Seconds the dragon crushes and holds its target.
+crushSeconds = 4
+#Share of the target's current magicules drained to the caster each second.
+drainFraction = 0.05
+#Whether the coils hold the target in place.
+holdTarget = true

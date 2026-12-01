@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "myths_of_the_sea:bake_kujira_bone"
+    },
+    "S": {
+      "item": "tensura:silver_ingot"
+    },
+    "C": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "pattern": [
+    "# #",
+    "#S#",
+    "#C#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "myths_of_the_sea:bake_kujira_chestplate"
+  }
+}

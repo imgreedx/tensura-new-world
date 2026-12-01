@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 25
+#How far away the zone can be centred, in blocks.
+aimRange = 24.0
+#Radius of the zone in blocks.
+radius = 8.0
+#How long the zone lasts, in ticks.
+durationTicks = 160
+#How high enemies float above the ground, in blocks.
+hoverHeight = 2.0
+#Fraction of horizontal speed enemies keep each tick while floating. Lower means more helpless.
+horizontalDamping = 0.15
+#Weakness amplifier for enemies inside. 0 means Weakness I.
+weaknessAmplifier = 0
+#Jump Boost amplifier for allies inside. 2 means Jump Boost III.
+allyJumpAmplifier = 2
+#Ticks allies stay immune to fall damage after leaving the zone.
+allyFallImmunityTicks = 60
+#How many ticks a single boss can be floated by one zone.
+bossAffectTicks = 60

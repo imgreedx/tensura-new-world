@@ -1,0 +1,76 @@
+#Max health.
+health = 24000.0
+#Max spiritual health.
+spiritualHealth = 34000.0
+#Health he regenerates every second (doubled when he has not been hurt for 5 seconds).
+regenPerSecond = 30.0
+#Whether he spawns naturally in Tensura's Hell.
+hellSpawn = true
+#Chance (0..1) a natural spawn attempt in Hell that picked him goes through. Lower is rarer.
+hellSpawnChance = 0.01
+#Natural spawns fail if another Zeldris is within this many blocks. 0 turns the check off.
+spawnSpacing = 256
+#Share of max health at which Hellblaze, the second stage, begins.
+hellblazeStageHealth = 0.66
+#Share of max health at which God, the third stage, begins.
+godStageHealth = 0.33
+#Hellblaze stage: multiplier on all his damage.
+hellblazeDamageMultiplier = 1.15
+#God stage: multiplier on all his damage.
+godDamageMultiplier = 1.3
+#God stage: multiplier on his movement speed.
+godSpeedMultiplier = 1.25
+#God stage: multiplier on his technique cooldowns.
+godCooldownMultiplier = 0.7
+#God stage: multiplier on damage he takes.
+godDamageTaken = 0.8
+#God stage: further multiplier on damage from magic that is not mystic. 0 nullifies it completely.
+godMagicDamageTaken = 0.25
+#Damage of the burst that ends each stage change.
+ascendDamage = 400.0
+#Radius of the burst that ends each stage change, in blocks.
+ascendRadius = 8.0
+#Whether he keeps the Domain of Piety open, shutting down Ultimate Skills around him.
+domain = true
+#Ticks between uses of Proclaim.
+proclaimCooldown = 900
+#Damage of a single sword slash.
+slashDamage = 600.0
+#Ticks between single slashes.
+slashCooldown = 20
+#Reach of his sword, in blocks.
+slashReach = 3.4
+#Damage of each of the three cuts of his cross-cut.
+crossDamage = 350.0
+#Ticks between cross-cuts.
+crossCooldown = 100
+#Damage of his dashing lunge.
+lungeDamage = 500.0
+#Ticks between lunges.
+lungeCooldown = 80
+#Hellblaze: damage of the black flame wave, to everything along it.
+hellblazeDamage = 800.0
+#Hellblaze: ticks between flame waves.
+hellblazeCooldown = 160
+#Hellblaze: length of the flame wave, in blocks.
+hellblazeLength = 16.0
+#Hellblaze: ticks of Black Burn from his flames, and from his sword in the later stages.
+blackBurnTicks = 100
+#Ominous Nebula: damage of each pulse of the vortex.
+nebulaPulseDamage = 120.0
+#Ominous Nebula: damage of the burst at its end.
+nebulaBurstDamage = 900.0
+#Ominous Nebula: radius of the pull, in blocks.
+nebulaRadius = 14.0
+#Ominous Nebula: radius of the burst at its end, in blocks.
+nebulaBurstRadius = 6.0
+#Ominous Nebula: how hard it pulls, in blocks per tick.
+nebulaPull = 0.14
+#Ominous Nebula: ticks between uses.
+nebulaCooldown = 400
+#Dies Irae: damage at the centre of the blow (it falls off to half at its edge).
+diesIraeDamage = 1800.0
+#Dies Irae: radius of the blow, in blocks.
+diesIraeRadius = 9.0
+#Dies Irae: ticks between uses.
+diesIraeCooldown = 600

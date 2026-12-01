@@ -1,0 +1,688 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lezioni_grande_saggio"
+	group: "5A6E0000000000FF"
+	icon: {
+		id: "minecraft:enchanted_book"
+	}
+	id: "5A6E000000000000"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70000100000001"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "5A6E000000000001"
+			rewards: [{
+				id: "5A6E000000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000002"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5A6E000000000004"
+			rewards: [{
+				id: "5A6E000000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000005"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A6E000000000004"]
+			id: "5A6E000000000007"
+			rewards: [{
+				id: "5A6E000000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000008"
+				type: "checkmark"
+			}]
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "tensura:low_quality_magic_crystal"
+			}
+			id: "5A6E00000000000A"
+			rewards: [{
+				id: "5A6E00000000000C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E00000000000B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A6E00000000000A"]
+			id: "5A6E00000000000D"
+			rewards: [{
+				id: "5A6E00000000000F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/eat_tensura_low_potion"
+				criterion: ""
+				icon: {
+					id: "tensura:low_potion"
+				}
+				id: "5A6E00000000000E"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "5A6E000000000010"
+			rewards: [{
+				id: "5A6E000000000012"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000011"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "5A6E000000000013"
+			rewards: [{
+				id: "5A6E000000000015"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000014"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "tensura:kiln"
+			}
+			id: "5A6E000000000016"
+			rewards: [{
+				id: "5A6E000000000018"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6E000000000017"
+				item: { count: 1, id: "tensura:magic_ore_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A6E000000000016"]
+			id: "5A6E000000000019"
+			rewards: [{
+				id: "5A6E00000000001B"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_tensura_kiln"
+				criterion: ""
+				icon: {
+					id: "tensura:kiln"
+				}
+				id: "5A6E00000000001A"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A6E000000000019"]
+			id: "5A6E00000000001C"
+			rewards: [{
+				id: "5A6E00000000001E"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E00000000001D"
+				item: { count: 1, id: "tensura:silver_ingot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "tensura:smithing_bench"
+			}
+			id: "5A6E00000000001F"
+			rewards: [{
+				id: "5A6E000000000021"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000020"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A6E00000000001F"]
+			id: "5A6E000000000022"
+			rewards: [{
+				id: "5A6E000000000024"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_tensura_smithing_bench"
+				criterion: ""
+				icon: {
+					id: "tensura:smithing_bench"
+				}
+				id: "5A6E000000000023"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+			}
+			id: "5A6E000000000025"
+			rewards: [{
+				id: "5A6E000000000027"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000026"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A6E000000000025"]
+			id: "5A6E000000000028"
+			rewards: [{
+				id: "5A6E00000000002A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000029"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A6E000000000028"]
+			id: "5A6E00000000002B"
+			rewards: [{
+				id: "5A6E00000000002D"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_ars_nouveau_scribes_table"
+				criterion: ""
+				icon: {
+					id: "ars_nouveau:scribes_table"
+				}
+				id: "5A6E00000000002C"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 5
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:copper_spell_book"
+			}
+			id: "5A6E00000000002E"
+			rewards: [{
+				id: "5A6E000000000030"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E00000000002F"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 5, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:copper_spell_book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5A6E00000000002E"]
+			id: "5A6E000000000031"
+			rewards: [{
+				id: "5A6E000000000033"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000032"
+				item: { count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5A6E000000000031"]
+			id: "5A6E000000000034"
+			rewards: [{
+				id: "5A6E000000000036"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_irons_spellbooks_inscription_table"
+				criterion: ""
+				icon: {
+					id: "irons_spellbooks:inscription_table"
+				}
+				id: "5A6E000000000035"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "5A6E000000000037"
+			rewards: [{
+				id: "5A6E000000000039"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/use_occultism_chalk_white"
+				criterion: ""
+				icon: {
+					id: "occultism:chalk_white"
+				}
+				id: "5A6E000000000038"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5A6E000000000037"]
+			id: "5A6E00000000003A"
+			rewards: [{
+				id: "5A6E00000000003C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_occultism_golden_sacrificial_bowl"
+				criterion: ""
+				icon: {
+					id: "occultism:golden_sacrificial_bowl"
+				}
+				id: "5A6E00000000003B"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "5A6E00000000003D"
+			rewards: [{
+				id: "5A6E00000000003F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6E00000000003E"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5A6E00000000003D"]
+			id: "5A6E000000000040"
+			rewards: [{
+				id: "5A6E000000000042"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_water_wheel"
+				criterion: ""
+				icon: {
+					id: "create:water_wheel"
+				}
+				id: "5A6E000000000041"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5A6E000000000040"]
+			id: "5A6E000000000043"
+			rewards: [{
+				id: "5A6E000000000045"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_mechanical_press"
+				criterion: ""
+				icon: {
+					id: "create:mechanical_press"
+				}
+				id: "5A6E000000000044"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "5A6E000000000046"
+			rewards: [{
+				id: "5A6E000000000048"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_mekanism_metallurgic_infuser"
+				criterion: ""
+				icon: {
+					id: "mekanism:metallurgic_infuser"
+				}
+				id: "5A6E000000000047"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["5A6E000000000046"]
+			id: "5A6E000000000049"
+			rewards: [{
+				id: "5A6E00000000004B"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_mekanism_enrichment_chamber"
+				criterion: ""
+				icon: {
+					id: "mekanism:enrichment_chamber"
+				}
+				id: "5A6E00000000004A"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 16.5d
+		}
+		{
+			dependencies: ["5A6E000000000049"]
+			id: "5A6E00000000004C"
+			rewards: [{
+				id: "5A6E00000000004E"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E00000000004D"
+				item: { count: 1, id: "mekanism:ingot_osmium" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "5A6E00000000004F"
+			rewards: [{
+				id: "5A6E000000000051"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_cutting_board"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cutting_board"
+				}
+				id: "5A6E000000000050"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5A6E00000000004F"]
+			id: "5A6E000000000052"
+			rewards: [{
+				id: "5A6E000000000054"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_farmersdelight_cooking_pot"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cooking_pot"
+				}
+				id: "5A6E000000000053"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5A6E000000000052"]
+			id: "5A6E000000000055"
+			rewards: [{
+				id: "5A6E000000000057"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_flavored_oven"
+				criterion: ""
+				icon: {
+					id: "flavored:oven"
+				}
+				id: "5A6E000000000056"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "5A6E000000000058"
+			rewards: [{
+				id: "5A6E00000000005A"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000059"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5A6E000000000058"]
+			id: "5A6E00000000005B"
+			rewards: [{
+				id: "5A6E00000000005D"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_waystones_waystone"
+				criterion: ""
+				icon: {
+					id: "waystones:waystone"
+				}
+				id: "5A6E00000000005C"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "5A6E00000000005E"
+			rewards: [{
+				id: "5A6E000000000060"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "5A6E00000000005F"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5A6E00000000005E"]
+			id: "5A6E000000000061"
+			rewards: [{
+				id: "5A6E000000000063"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "5A6E000000000062"
+				type: "dimension"
+			}]
+			x: 1.75d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "5A6E000000000064"
+			rewards: [{
+				id: "5A6E000000000066"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6E000000000065"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["5A6E000000000001"]
+			icon: {
+				id: "projecte:philosophers_stone"
+			}
+			id: "5A6E000000000067"
+			rewards: [{
+				id: "5A6E000000000069"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6E000000000068"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 24.0d
+		}
+	]
+}

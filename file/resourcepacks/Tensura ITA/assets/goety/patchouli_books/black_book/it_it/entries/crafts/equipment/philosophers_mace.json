@@ -1,0 +1,23 @@
+{
+  "name": "Philosopher's Mace",
+  "icon": "goety:philosophers_mace",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La Philosopher's Mace è l'arma-attrezzo definitiva: non solo riduce i nemici in pezzi, ma scava anche i blocchi come un piccone o una pala. I bersagli colpiti dalla mazza ricevono l'effetto Gold Touch, che fa loro rilasciare Gold Nugget alla morte."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:philosophers_mace"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Netherite usata per forgiarla rende la mazza resistente al fuoco e le impedisce di essere distrutta nel fuoco o nella lava."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:philosophers_mace": 1
+  }
+}

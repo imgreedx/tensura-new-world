@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 14
+#Magicule cost to cast.
+magiculeCost = 15000.0
+#Cooldown in seconds.
+cooldown = 16
+#The farthest point it can be placed in blocks; 0 centers it on the caster.
+range = 24.0
+#The radius in blocks.
+radius = 6.0
+#Ticks it lasts.
+durationTicks = 80
+#Number of damage pulses while it lasts.
+pulses = 4
+#Total damage to every enemy caught, spread over the pulses.
+damage = 240.0
+#How hard it drags enemies toward its center each tick.
+pull = 0.09
+#Share of max health restored to the caster and allies each pulse (0.02 = 2%).
+healShare = 0.0
+#Seconds of this school's affliction from each pulse.
+effectSeconds = 2.0

@@ -1,0 +1,32 @@
+#EP / magicule obtainment cost.
+epAcquirement = 120000.0
+#Learning / mastery point cost.
+learningCost = 1500.0
+#Max mastery.
+maxMastery = 1000
+#Learning By Death: max bonus stacks (+1 learning & mastery gain each).
+learningByDeathMaxStacks = 20
+#Learning By Death: cooldown between stack gains (ticks).
+learningByDeathCooldownTicks = 1200
+#Witch's Curse: max stacks without mastery.
+curseMaxStacks = 5
+#Witch's Curse: max stacks when mastered.
+curseMaxStacksMastered = 10
+#Witch's Curse: stacks added when the user is killed.
+curseStacksPerKill = 1
+#Witch's Curse: effect duration (ticks).
+curseDurationTicks = 6000
+#Witch's Curse: chance on hit when mastered.
+curseOnHitChance = 0.1
+#Witch's Wrath: targeting range.
+wrathRange = 12.0
+#Witch's Wrath: corrosion + spiritual damage per stack.
+wrathDamage = 10.0
+#Witch's Wrath: damage per stack when mastered.
+wrathDamageMastered = 25.0
+#Deadly Ramble: radius in blocks.
+rambleRadius = 30.0
+#Deadly Ramble: fraction of max SHP drained from others per second.
+rambleOthersShpFraction = 0.2
+#Deadly Ramble: fraction of max SHP drained from self per second.
+rambleSelfShpFraction = 0.15

@@ -1,0 +1,23 @@
+{
+  "name": "Manieri oscuri",
+  "icon": "minecraft:dark_oak_log",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Illager sono piuttosto progressisti rispetto ai loro pacifici cugini. Alcuni hanno costruito dei manieri lontano dalle loro Magioni, per studiare il mondo e i suoi misteri."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/dark_manor.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/dark_manor"
+    }
+  ]
+}

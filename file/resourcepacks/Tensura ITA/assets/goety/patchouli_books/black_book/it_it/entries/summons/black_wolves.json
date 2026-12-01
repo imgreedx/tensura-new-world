@@ -1,0 +1,84 @@
+{
+  "name": "Lupi neri",
+  "icon": "minecraft:bone",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Li credevano creature da favola, ma questi presagi di morte sono più che reali, e fedeli a chi li evoca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare un lupo nero fedele con un $(l:focuses/wild/hunting_focus)Hunting Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_black_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:black_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clicca con il tasto destro su un Lupo nero fedele tenendo della carne per curarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Evocando i Lupi neri in certi modi puoi ottenere varianti della bestia o persino altri tipi di segugi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una versione non morta dei lupi comuni; a differenza loro, però, questi lupi possono lanciare un ululato che aumenta i danni dei loro alleati scheletro. A differenza delle altre due varianti, non diventano invisibili mentre braccano la preda. Si evocano lanciando l'$(l:focuses/wild/hunting_focus)incantesimo Caccia$() con un $(l:crafts/staff/necro_staff)Necro Staff$(), oppure con un altro rituale."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_skeleton_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:winter_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi canidi dal manto bianco sono il terrore di chi vive nelle terre fredde, con le loro zanne di ghiaccio e la resistenza al gelo. Si evocano lanciando l'$(l:focuses/wild/hunting_focus)incantesimo Caccia$() con un $(l:crafts/staff/frost_staff)Frost Staff$(), nei biomi innevati oppure con un altro rituale."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_winter_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stormhound",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Da sempre si narra di segugi demoniaci che compaiono al rombo del tuono: ora le loro fauci di fulmine sono ai tuoi ordini. Si evocano lanciando l'$(l:focuses/wild/hunting_focus)incantesimo Caccia$() con uno $(l:crafts/staff/frost_staff)Storm Staff$(), all'aperto durante un temporale oppure con un altro rituale."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_stormhound_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:hellhound",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito storie e leggende di segugi che trascinano i dannati tra le fiamme del Nether: forse è ora di metterli al guinzaglio. Si evocano lanciando l'$(l:focuses/wild/hunting_focus)incantesimo Caccia$() con un $(l:crafts/staff/nether_staff)Nether Staff$(), nei biomi del Nether oppure con un altro rituale."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_hellhound_thrall"
+    }
+  ]
+}

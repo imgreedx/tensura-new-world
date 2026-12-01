@@ -1,0 +1,116 @@
+{
+  "name": "Cacciatori Illager",
+  "icon": "minecraft:crossbow",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_hunting_illagers",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dopo aver ucciso un bel po' di Illager venuti a farti fuori per aver rubato il loro sapere, sei riuscito a documentare quelli che non avevi mai incontrato prima."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La maggior parte di questi Illager sembra dare la caccia solo a chi ha scoperto o rubato i loro segreti: non stazionano nelle Magioni del bosco né negli Avamposti, e sembrano partecipare alle Incursioni solo se chi li ha scoperti si trova in quel villaggio. Di certo questa razza di Illager ha un rango abbastanza alto da portarsi dietro persino i Devastatori."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:envioker"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Evocatore potente e colto che sembra usare uno strano Ruby Shard sulla testa per potenziare le sue magie. Il suo Totem gli è stato donato o è stato sottratto ad altri."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:tormentor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sembrano il frutto di un esperimento tra un Vessatore e un Vendicatore: questi esseri restano invisibili finché non si lanciano alla carica sul bersaglio."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:sorcerer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Adepti delle arti oscure a tutto tondo, questi maghi non sono specializzati in un solo elemento come gli altri incantatori illager, e questo li rende più imprevedibili. Gli stregoni più esperti tendono a impreziosire le vesti con materiali pregiati."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:piker",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Più forti dei comuni Predoni, meno dei Vendicatori ma con una portata maggiore: questi disciplinati fanti potrebbero essersi ispirati ai rotoli del deserto."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ripper",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lupi e cani addomesticati e allevati dagli Illager per braccare le prede o sbranare i nemici prima dell'arrivo delle truppe. Ne esistono di varie taglie con statistiche diverse, e di rado nelle vicinanze compaiono rinforzi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:trampler",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Violente cavalcature degli Illager, che si dice siano ricavate dai più deboli della loro specie o create per punizione: caricano i bersagli con o senza cavaliere."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crusher"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fabbri e guerrieri, questi Illager forgiano di solito al riparo da occhi indiscreti, oppure vengono inviati in certe zone. Si dice che alcuni dei loro martelli siano fatti per assorbire e controllare il fulmine stesso."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:storm_caster"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alcuni credono che un tempo fossero Geomanti o Evocavento che decisero di sfruttare il potere del fulmine stesso. Cercano il santuario più alto per depredarne i segreti."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cryologer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Parenti degli Iceologer, questi piagnoni hanno più assi nella manica dei loro cugini dall'unico incantesimo. Gli Illager credono che piangano per l'ammirazione verso il freddo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:preacher"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come gli Incantatori, i Predicatori sono un raro tipo di Illager che sostiene i compagni invece di combattere a viso aperto. Seguono e curano qualsiasi razziatore ferito nei paraggi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:conquillager",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aristocratici consumati dalle malattie, che diffondono tra gli stranieri pestilenze capaci di cancellare intere civiltà. Per fortuna preferiscono tirare da lontano piuttosto che sporcarsi le mani in un barbaro corpo a corpo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:inquillager"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Illager inaspettato, addestrato ad attaccare chi usa la magia, dato che è immune ai suoi incantesimi. Brandisce spade fiammeggianti e lancia Pozioni di danno."
+    }
+  ]
+}

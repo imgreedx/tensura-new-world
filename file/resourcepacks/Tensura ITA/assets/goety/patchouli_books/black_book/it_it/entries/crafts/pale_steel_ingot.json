@@ -1,0 +1,20 @@
+{
+  "name": "Pale Steel Ingot",
+  "icon": "goety:pale_steel_ingot",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il metallo degli spallacci e delle cinture dei Pillager, e delle armature dei Ravager, ti ha sempre confuso. È argento? Platino? Ferro di un colore strano? Diamante sbiadito? Dopo qualche prova e un po' di 'trattative' hai scoperto che, in un certo senso, è tutte queste cose."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alcuni pezzi sono d'argento, altri di platino, altri semplice ferro colorato e così via. A te sembrano uguali e, in certi casi, si comportano allo stesso modo. Hai deciso di ricreare il tipo più comune di metallo degli Illager, dato che argento e platino potrebbero non essere disponibili, o essere troppo preziosi, per scopi oscuri."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:pale_steel_ingot",
+      "recipe2": "goety:pale_steel_block"
+    }
+  ]
+}

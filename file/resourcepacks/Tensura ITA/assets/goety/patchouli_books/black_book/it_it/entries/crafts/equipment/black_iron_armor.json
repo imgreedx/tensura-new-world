@@ -1,0 +1,37 @@
+{
+  "name": "Black Iron Armor",
+  "icon": "goety:black_iron_chestplate",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Cursed Metal Ingot sembrano avere le stesse proprietà dei normali Iron Ingot, quindi forgiarci un'armatura sarebbe superfluo. Con qualche ritocco, però, puoi usarli per potenziare la normale Iron Armor in qualcosa di migliore."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Non solo garantisce robustezza, ma ogni pezzo attenua in parte i danni magici, da fuoco e da esplosione. Ogni pezzo riduce inoltre il consumo di Energia delle anime, che sia per lanciare incantesimi, curare i servi o riparare certi oggetti. Purtroppo non vale per le creazioni e i rituali. Indossandola, le tue evocazioni ti forniranno Energia delle anime quando uccidono un mob."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:black_iron_helmet": 2,
+    "goety:black_iron_chestplate": 3,
+    "goety:black_iron_leggings": 4,
+    "goety:black_iron_boots": 5
+  }
+}

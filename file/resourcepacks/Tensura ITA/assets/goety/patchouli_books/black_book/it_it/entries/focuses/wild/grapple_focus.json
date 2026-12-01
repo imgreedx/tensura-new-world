@@ -1,0 +1,22 @@
+{
+  "name": "Grapple Focus",
+  "icon": "goety:grapple_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo focus ti permette di sparare un rampino fatto di rampicanti e spine che si aggrappa a qualsiasi superficie solida su cui atterra, trascinandoti con sé."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/grapple_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() il rampino arriverà più lontano e, mentre ci sei agganciato, non subirai danni da caduta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grapple_focus": 1
+  }
+}

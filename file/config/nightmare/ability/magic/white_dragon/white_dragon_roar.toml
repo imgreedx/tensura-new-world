@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 14000.0
+#Cooldown in seconds.
+cooldown = 10
+#The length of the beam in blocks.
+range = 25.0
+#The radius of the beam in blocks.
+beamRadius = 1.0
+#The damage to each enemy on the line.
+damage = 240.0
+#The damage to each enemy on the line when mastered.
+masteredDamage = 360.0
+#Damage multiplier against undead, demons and majin. Those hits deal holy damage.
+darkMultiplier = 1.5

@@ -1,0 +1,44 @@
+#Cast time in seconds for non-daemons.
+castTime = 14
+#Cast time in seconds for non-daemons with mastery.
+castTimeMastered = 7
+#Cast time in seconds for non-daemons with chant annulment.
+castTimeAnnuled = 7
+#Cast time in seconds for non-daemons with both mastery and annulment.
+castTimeBoth = 4
+#Cast time in seconds for daemon lords.
+daemonCastTime = 10
+#Cast time in seconds for daemon lords with mastery.
+daemonCastTimeMastered = 5
+#Cast time in seconds for daemon lords with chant annulment.
+daemonCastTimeAnnuled = 5
+#Cast time in seconds for daemon lords with both mastery and annulment.
+daemonCastTimeBoth = 2
+#Magicule cost to cast per charge level.
+magiculeCost = 20000.0
+#The nuclear damage of the death ray.
+nuclearDamage = 1500.0
+#The range of the death ray in blocks.
+rayRange = 96.0
+#The width of the death ray in blocks.
+rayBaseWidth = 1.0
+#The extra width of the death ray per charge level.
+rayWidthPerLevel = 0.35
+#Ticks the Abyss Core takes to compress.
+compressTicks = 8
+#The duration of the death ray in ticks.
+rayTicks = 30
+#Ticks held per charge level.
+chargeTicksPerLevel = 40
+#Maximum charge levels.
+maxChargeLevels = 8
+#The barrier bypass level of the death ray.
+barrierBypass = 6.0
+#Whether the death ray hits allies.
+hitsAllies = true
+#Cooldown in seconds.
+cooldown = 30
+#Whether the death ray ignores death prevention.
+bypassDeathPrevention = true
+#The chance a killed creature is reborn as a Majin. 0.01 = 1%
+survivalChance = 0.01

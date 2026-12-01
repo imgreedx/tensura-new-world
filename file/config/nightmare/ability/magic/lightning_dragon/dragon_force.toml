@@ -1,0 +1,14 @@
+#Magicules spent to awaken Dragon Force.
+activationCost = 30000.0
+#Magicules drained per second while Dragon Force is awake.
+magiculePerSecond = 250.0
+#Damage multiplier for Lightning Dragon Slayer spells while Dragon Force is awake.
+damageMultiplier = 1.4
+#Movement speed bonus while Dragon Force is awake. 0.2 is +20%.
+speedBonus = 0.2
+#Extra blocks every lightning jump reaches while Dragon Force is awake.
+chainRangeBonus = 4.0
+#Extra enemies the lightning jumps to while Dragon Force is awake.
+chainTargetBonus = 1
+#Seconds awake between two mastery points.
+masteryIntervalSeconds = 30

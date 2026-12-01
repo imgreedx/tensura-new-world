@@ -1,0 +1,16 @@
+#Skill ids that can use Food Chain.
+allowedSkillIds = ["tensura:starved", "tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth"]
+#Skill ids that can transfer resistance skills through Food Chain.
+resistanceAllowedIds = ["tensura:starved", "tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth"]
+#Skill ids that can transfer extra skills through Food Chain.
+extraAllowedIds = ["tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth"]
+#Skill ids that can transfer common skills through Food Chain.
+commonAllowdIds = ["tensura:starved", "tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth"]
+#Skill ids that can transfer intrinsic skills through Food Chain.
+intrinsicAllowedIds = ["tensura:starved", "tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth"]
+#Skill ids that can transfer unique skills through Food Chain.
+uniqueAllowedIds = []
+#Skill ids that can transfer ultimate skills through Food Chain.
+ultimateAllowedIds = []
+#Skill ids that are banned from being transferred through Food Chain.
+blacklistedIds = ["tensura:starved", "tensura:gourmet", "tensura:gluttony", "trnightmare:beelzebub", "trnightmare:beelzebuth", "trnightmare:witches_envy", "trnightmare:time_traveler", "trnightmare:yog_sothoth", "trnightmare:yog-sotohort", "trnightmare:conceptual_existence", "trnightmare:manas_host", "trnightmare:rebirth", "trnightmare:mimicry", "trnightmare:food_chain", "trnightmare:ultimate_arroganz", "trnightmare:skill_storage", "nightmareutils:sentient", "trnightmare:alteration", "nightmareutils:sentientdisintegrate", "nightmareutils:charm_test", "nightmareutils:possession_test", "nightmareutils:possession_copy_test", "nightmareutils:block_place_test", "nightmareutils:block_break_test", "nightmareutils:particle_shape_test", "nightmareutils:mimicry_test", "nightmareutils:programmable_menu_test", "nightmareutils:spectator_test"]

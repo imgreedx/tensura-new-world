@@ -1,0 +1,33 @@
+mpAcquirement = 95000.0
+#Mastered skills required for the alternate Sloth path to obtain Designer.
+slothMasteredSkillsRequired = 100
+#Minutes spent standing still on a bed for the alternate Sloth path to obtain Designer.
+slothBedMinutesRequired = 60
+byDesignLearningBonus = 6.0
+copyRange = 12.0
+copyChance = 35.0
+copyChanceMastered = 65.0
+copyCooldown = 60
+recycleBonusChance = 0.05
+recycleBonusChanceMastered = 0.1
+recycleBonusMpFraction = 0.1
+recycleBonusMpFractionMastered = 0.2
+#Magicule Furnace: fraction of max MP restored per second (normal / mastered).
+furnaceRestorePercent = 0.03
+furnaceRestorePercentMastered = 0.05
+#Magicule Furnace: max MP the furnace can charge to, as a multiple of the user's max MP (2.25 = 225%).
+furnaceMaxMpPercent = 2.25
+#Apocrypha: fraction of max MP drained every 2 seconds (normal / mastered).
+apocryphaDrainPercent = 0.08
+apocryphaDrainPercentMastered = 0.06
+#Apocrypha: flat attack damage bonus (normal / mastered).
+apocryphaAtkBonus = 10.0
+apocryphaAtkBonusMastered = 30.0
+#Apocrypha: flat armor bonus (normal / mastered).
+apocryphaArmorBonus = 15.0
+apocryphaArmorBonusMastered = 30.0
+#Divine Darkness: Holy + Darkness damage per second (normal / mastered).
+divineDarknessDamage = 50.0
+divineDarknessDamageMastered = 100.0
+#Divine Darkness: fraction of max MP drained per second.
+divineDarknessMpCostPercent = 0.035

@@ -1,0 +1,34 @@
+{
+  "name": "Snap Fungus",
+  "icon": "goety:snap_warts",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai scoperto un nuovo tipo di fungo, chiamato Snap Fungus, che cresce solo su gambi o ife Crimson o Warped. È una palla piena di tossine che non puoi fare a meno di lanciare in aria. Quando colpisce qualcosa esplode, con la possibilità di lasciarsi dietro una piccola nube velenosa. Curiosamente, l'esplosione non colpisce né chi lo lancia né i suoi servi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:snap_warts"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:snap_fungus",
+      "text": "A quanto pare puoi lanciarne solo una grossa quantità alla volta. Da un lato ne scagli parecchi insieme, dall'altro non puoi lanciarne altri per un paio di secondi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:blast_fungus",
+      "text": "Hai anche trovato il modo di renderli più potenti combinandone 4 con una Ghast Tear. Le esplosioni di questi funghi hanno un raggio maggiore, ma non lasciano più nubi velenose."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:berserk_fungus",
+      "text": "Mettendo gli Snap Fungus con un Lily of the Valley in un Brewing Stand sei riuscito a creare il Berserk Fungus. A differenza degli altri due, si lancia come le palle di neve e le uova, e conferisce a chi viene colpito Forza, Velocità e, purtroppo per esseri come te, Nausea."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:snap_fungus": 2,
+    "goety:berserk_fungus": 4
+  }
+}

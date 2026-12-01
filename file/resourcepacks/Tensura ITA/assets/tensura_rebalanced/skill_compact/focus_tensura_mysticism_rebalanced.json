@@ -1,0 +1,64 @@
+{
+ "mysticism:phaser": {
+  "overview": [
+   "Scaglia gli oggetti custoditi attraverso i portali e viaggia con Kamui. Attivala per pensare più in fretta e percepire le presenze.",
+   "Senza padronanza, gli attacchi in arrivo attivano la smaterializzazione automatica quando è pronta. Con padronanza puoi controllarla e smaterializzarti a mano."
+  ],
+  "modes": {
+   "eject": {
+    "text": [
+     "Eject: accovacciati e premi per caricare oggetti. Tieni premuto per caricare i portali, poi rilascia per lanciarne il contenuto.",
+     "Prima della padronanza, le armi da lancio supportate infliggono {calc:compact.phaser.weapon_normal} danni base; frecce e consumabili usano i propri effetti."
+    ],
+    "mastery": [
+     "Le armi lanciate infliggono {calc:compact.phaser.weapon_delta} danni base in più ({calc:compact.phaser.weapon_mastered} in totale). La carica del portale richiede {calc:compact.reduction:mysticism_unique.Phaser.ejectChargeTicks~mysticism_unique.Phaser.ejectChargeTicksMastered|sec} in meno e si completa in {cfg:mysticism_unique.Phaser.ejectChargeTicksMastered|sec}."
+    ]
+   },
+   "authority of the gods": {
+    "text": [
+     "Authority of the Gods: accovacciati e tieni premuto, poi rilascia a carica completa per entrare o uscire da Kamui.",
+     "Senza padronanza, la carica del teletrasporto è di {calc:compact.phaser.warp_normal|sec} alla tua taglia."
+    ],
+    "mastery": [
+     "Alla tua taglia la carica del teletrasporto dura {calc:compact.phaser.warp_reduction|sec} in meno e si completa in {calc:compact.phaser.warp_mastered|sec}."
+    ]
+   },
+   "intangibility": {
+    "text": [
+     "Intangibility: richiede padronanza. Premi per attraversare per un attimo gli attacchi in arrivo, quando vuoi."
+    ],
+    "mastery": [
+     "Sblocca la smaterializzazione manuale per {cfg:mysticism_unique.Phaser.intangibilityDuration|sec}."
+    ]
+   },
+   "intangibility toggle": {
+    "text": [
+     "Intangibility: l'attivazione richiede la padronanza. Premi per attivare o disattivare lo sfasamento difensivo automatico."
+    ],
+    "mastery": [
+     "Sblocca il controllo sulla smaterializzazione automatica; prima della padronanza questa difesa scatta da sola quando è pronta."
+    ]
+   }
+  }
+ },
+ "mysticism:victorious_harbinger": {
+  "overview": [
+   "Intimidisci i nemici e riprenditi prima dagli effetti dannosi. Attivarla aggiunge il 10% della tua velocità d'attacco base."
+  ],
+  "mastery": [
+   "Con la padronanza entrambe le modalità mantengono la stessa potenza e gli stessi costi."
+  ],
+  "modes": {
+   "might": {
+    "text": [
+     "Might: tieni premuto per proiettare attorno a te un campo di paura; rilascia per smettere. Costa {cfg:mysticism_unique.VictoriousHarbinger.mightCost} MP base al secondo finché tieni premuto, con una ricarica di {cfg:mysticism_unique.VictoriousHarbinger.mightCooldown} secondi dopo il rilascio."
+    ]
+   },
+   "tenacious resolve": {
+    "text": [
+     "Tenacious Resolve: premi per accorciare del 25% gli effetti dannosi attivi e ridurli di {cfg:mysticism_unique.VictoriousHarbinger.effectLevel} livello, senza togliere il loro ultimo livello. Ricarica: 60 secondi."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+#Highest max health a form may add.
+maxHealthBonus = 120.0
+#Highest attack damage a form may add.
+attackBonus = 30.0
+#Highest armor a form may add.
+armorBonus = 16.0
+#Highest armor toughness a form may add.
+toughnessBonus = 8.0
+#Lowest movement speed change, as a fraction of base speed.
+speedBonusMin = -0.15
+#Highest movement speed change, as a fraction of base speed.
+speedBonusMax = 0.45
+#Mob movement speed treated as equal to a player's own speed.
+referenceMobSpeed = 0.25
+#Highest knockback resistance a form may add.
+knockbackBonus = 0.8

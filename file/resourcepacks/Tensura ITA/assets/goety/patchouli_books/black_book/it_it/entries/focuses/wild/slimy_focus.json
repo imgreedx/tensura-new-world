@@ -1,0 +1,22 @@
+{
+  "name": "Slimy Focus",
+  "icon": "goety:slimy_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fa comparire intorno a te dei fedeli $(l:summons/slime_servants)Slime Servant$() pronti a eseguire i tuoi ordini."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/slimy_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() evocherai più Slime Servant. Con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() evocherai i Tropical Slime, con il $(l:crafts/staff/nether_staff)Nether Staff$() i Magma Cube e con il $(l:crafts/staff/necro_staff)Necro Staff$() i Crypt Slime."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:slimy_focus": 1
+  }
+}

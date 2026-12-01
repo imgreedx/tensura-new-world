@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 1000.0
+#Cooldown in seconds.
+cooldown = 25
+#How long the acceleration lasts, in ticks.
+durationTicks = 200
+#Movement speed bonus as a fraction of base speed. 0.4 means +40%.
+movementSpeedBonus = 0.4
+#Attack speed bonus as a fraction of base attack speed. 0.4 means +40%.
+attackSpeedBonus = 0.4
+#Extra cooldown seconds removed from the caster's spells per real second while active. 0.5 means spell cooldowns tick 50% faster.
+spellCooldownRateBonus = 0.5

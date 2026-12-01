@@ -1,0 +1,22 @@
+{
+  "name": "Blasting Focus",
+  "icon": "goety:blasting_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nonostante il nome, questo focus non fa esplodere niente. Evoca però $(l:summons/enderling_servants#blastling)creature che sparano raffiche di melma dal colpo devastante$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blasting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() evocherai più Blastling alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blasting_focus": 1
+  }
+}

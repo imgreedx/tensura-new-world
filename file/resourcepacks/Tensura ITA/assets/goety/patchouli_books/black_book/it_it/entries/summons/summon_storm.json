@@ -1,0 +1,15 @@
+{
+  "name": "Evocare la tempesta",
+  "icon": "minecraft:netherrack",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un rituale semplice ma potente che scatena un temporale. Utile a chi preferisce nascondersi dal sole."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:summon_storm"
+    }
+  ]
+}

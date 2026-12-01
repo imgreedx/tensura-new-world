@@ -1,0 +1,48 @@
+#Magicule cost to enter any of the newer hybrid modes (Ash, Ironwood, Nature Ruin, Bloom, Abyss, Meteor Iron, Solar Flare, Miasma).
+magiculeCost = 40000.0
+#Seconds a hybrid mode lasts when cast.
+durationSeconds = 30
+#Seconds a hybrid mode lasts when entered by eating the partner element (crouch while it hits you).
+eatenDurationSeconds = 20
+#Cooldown in seconds. It starts when the mode ends.
+cooldown = 120
+#Damage multiplier for spells of either school while the mode is active.
+damageMultiplier = 1.15
+#Seconds of each mode's affliction on every hit.
+effectSeconds = 3.0
+#Combined Roar: total damage to every enemy in the cone.
+roarDamage = 900.0
+#Combined Roar: the length of the cone in blocks.
+roarLength = 16.0
+#Combined Roar: the half angle of the cone in degrees.
+roarConeDegrees = 26.0
+#Combined Roar: seconds before it can be used again while the mode lasts.
+roarCooldownSeconds = 10
+#Ironwood: share of incoming damage removed.
+ironwoodReduction = 0.3
+#Ironwood: share of movement speed lost.
+ironwoodSlow = 0.1
+#Nature Ruin: share of each hit returned to the caster as health.
+ruinDrainShare = 0.05
+#Nature Ruin: damage each second to every enemy in the aura.
+decayDamage = 20.0
+#Radius of the Nature Ruin, Miasma and Bloom auras, in blocks.
+auraRadius = 5.0
+#Bloom: share of each hit healed to the caster and nearby allies.
+bloomHitHealShare = 0.06
+#Bloom: share of max health healed to the caster and nearby allies each second.
+bloomAuraHealShare = 0.01
+#Bloom: share of max health the Combined Roar heals each ally it washes over.
+bloomRoarHealShare = 0.15
+#Abyss: radius in blocks of the constant drag toward the caster.
+abyssRadius = 8.0
+#Abyss: how hard enemies are dragged each tick.
+abyssPull = 0.05
+#Meteor Iron: chance for a hit to call down an iron meteor on the target.
+meteorChance = 0.25
+#Meteor Iron: damage of each meteor.
+meteorDamage = 140.0
+#Meteor Iron: radius of each meteor in blocks.
+meteorRadius = 3.0
+#Solar Flare: share of a hit dealt again as light to targets immune to fire.
+solarImmuneShare = 0.3

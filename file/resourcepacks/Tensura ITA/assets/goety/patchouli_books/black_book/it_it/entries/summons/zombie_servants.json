@@ -1,0 +1,107 @@
+{
+  "name": "Servo zombi",
+  "icon": "minecraft:zombie_head",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Zombi sono i non morti più comuni a strisciare fuori dalle tenebre, e non sorprende che evocarli e controllarli, con un incantesimo o un rituale, non sia poi così difficile."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le pagine seguenti descrivono le varianti di zombi che un negromante può evocare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/necromancy/rotting_focus)Rotting Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_zombie_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi zombi hanno compiti semplici: uccidere chiunque ti ferisca e qualsiasi creatura ostile, e seguirti un po' come i lupi addomesticati, solo più alti e più puzzolenti. "
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:husk_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi zombi possono essere evocati o convertiti in varie varianti. Lanciando il Rotting Focus in un Deserto a cielo aperto evocherai un Servo zombi del deserto."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:drowned_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se provi a evocare uno Zombi sott'acqua, otterrai invece un Servo annegato. I Servi annegati accettano i Tridenti e attaccano come un normale Annegato."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_villager_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un semplice Villico zombi, solo più fedele e meno curabile. Evocando uno zombi in un Villaggio otterrai un Servo villico zombi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:frozen_zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Evocando uno Zombi in un ambiente freddo e innevato, o con un $(l:crafts/staff/frost_staff)Frost Staff$(), richiamerai un Servo zombi congelato. I Servi zombi congelati rallentano i bersagli con i pugni o con le palle di neve che lanciano. Come i Randagi, non subiscono danni dal congelamento."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:jungle_zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In un bioma di Giungla potresti evocare invece un Servo zombi della giungla, con probabilità del 100%% se usi un $(l:crafts/staff/wild_staff)Wild Staff$(). I loro attacchi infliggono Veleno, ma se il loro evocatore indossa le $(l:crafts/garment/wild_robe)Wild Robe$(), infliggono Veleno acido."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:frayed_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "All'aperto durante un temporale c'è il 50%% di probabilità di evocare un Servo logoro invece di un normale Zombi, il 100%% se usi uno $(l:crafts/staff/storm_staff)Storm Staff$(). Infliggono Spasmi quando attaccano e subiscono il 50%% di danni in meno da attacchi elettrici e fulmini."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_vindicator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Evocando uno zombi nelle magioni degli Illager, richiamerai invece dei fedeli Vendicatori zombi. Pare che molti Vendicatori siano sepolti nelle loro dimore, con l'ascia ancora stretta in pugno."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zpiglin_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Nether è così pieno di Piglin zombificati che non sorprende che lanciando l'incantesimo in quel regno abominevole se ne richiami uno fedele a te. È resistente al fuoco e spaventa i Piglin come tutti i suoi simili."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zpiglin_brute_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I bruti guardiani dei bastioni lasciano di rado la loro dimora, se mai la lasciano, e quasi tutti hanno il corpo ustionato dalla lava che li circonda. Ciononostante, c'è comunque la possibilità di evocarne una versione zombificata lanciando l'incantesimo nelle loro roccaforti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi zombi di ogni variante accettano qualsiasi armatura, ma solo spade o asce."
+    }
+  ]
+}

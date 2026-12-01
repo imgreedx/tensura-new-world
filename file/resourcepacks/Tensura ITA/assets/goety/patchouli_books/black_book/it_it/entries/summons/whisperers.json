@@ -1,0 +1,30 @@
+{
+  "name": "Sussurratori",
+  "icon": "minecraft:vine",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nonostante il nome, i Sussurratori sono creature strane e chiassose che fanno spuntare rampicanti a crescita rapida per sbarrare la strada al bersaglio, evocano due Rampicanti dagli aculei velenosi e avvolgono le gambe del bersaglio con radici."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:whisperer",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/wild/whispering_focus)Whispering Focus$(), oppure cliccando con il tasto destro le Jungle Leaves al centro di questa struttura con un Animation Core per ottenerne uno senza limiti di durata."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:whisperer",
+      "text": "Clicca con il tasto destro il Moss Block con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare la creatura cliccandola con il tasto destro con della Bone Meal."
+    }
+  ]
+}

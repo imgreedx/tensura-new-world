@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 0
+#Magicule cost to cast.
+magiculeCost = 10000.0
+#Cooldown in seconds once the blade fades.
+cooldown = 20
+#Seconds the blade lasts.
+durationSeconds = 15
+#Extra empty-hand melee reach in blocks.
+extraReach = 2.0
+#Empty-hand melee damage multiplier.
+damageMultiplier = 1.4
+#Empty-hand melee damage multiplier when mastered.
+masteredDamageMultiplier = 1.6
+#Share of each blade hit that passes straight through Multilayer Barriers. 1 lets the whole hit through.
+barrierBypass = 1.0

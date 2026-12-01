@@ -1,0 +1,27 @@
+{
+  "name": "Sculk Grower",
+  "icon": "goety:sculk_grower",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Visto come lo Sculk cresce usando l'Energia delle anime, ti chiedi se non si possa sfruttare per far crescere i raccolti invece di sé stesso. Ecco a te il Sculk Grower."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:sculk_grower"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Sculk Grower richiede una $(l:intro/cursed_cage)Cursed Cage$() sopra di sé, proprio come il Sculk Converter. A differenza del Converter, però, resta attivo con un segnale di redstone costante e assorbe l'Energia delle anime in blocco anziché sottrarla poco a poco. Quando assorbe una dose di Energia delle anime ottiene delle 'Cariche', che usa per accelerare la crescita delle colture circostanti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Di norma il Sculk Grower fa crescere colture a caso in un'area di 8 x 4 x 8 blocchi intorno a sé, ma può essere incantato con Radius (anche se, a differenza del Sculk Devourer, Radius qui si somma invece di moltiplicare). Senza redstone, il Grower continuerà comunque a far crescere colture finché non esaurisce le Cariche. Se intorno non ci sono colture (o la config Continuous Growth è disattivata), le sue Cariche si esauriranno da sole."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sculk_grower": 1
+  }
+}

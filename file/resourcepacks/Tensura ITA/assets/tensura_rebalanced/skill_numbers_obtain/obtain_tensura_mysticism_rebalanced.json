@@ -1,0 +1,209 @@
+{
+ "routes": [
+  {
+   "id": "elementale Flame di mysticism",
+   "grants": [
+    "tensura:flame_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Flame Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Earth di mysticism",
+   "grants": [
+    "tensura:earth_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Earth Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Wind di mysticism",
+   "grants": [
+    "tensura:wind_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Wind Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Water di mysticism",
+   "grants": [
+    "tensura:water_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Water Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Space di mysticism",
+   "grants": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Space Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Darkness di mysticism",
+   "grants": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Darkness Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "elementale Light di mysticism",
+   "grants": [
+    "tensura:light_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "essere un Light Elemental ({name:mysticism:lesser_elemental} ne estrae 1 su 7)",
+   "needs": [
+    "race:mysticism:lesser_elemental"
+   ]
+  },
+  {
+   "id": "mysticism malleable",
+   "grants": [
+    "tensura:flame_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "l'abilità unica {name:mysticism:malleable}",
+   "needs": [
+    "skill:mysticism:malleable"
+   ]
+  }
+ ],
+ "raceEdges": [
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:ant",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:beetle",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:centipede",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:mantis",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:scorpion",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:insect",
+   "to": "mysticism:wasp",
+   "kind": "fate"
+  },
+  {
+   "from": "mysticism:lesser_angel",
+   "to": "mysticism:fallen_lesser_angel",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:lesser_angel",
+   "to": "mysticism:phantom",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:cherub",
+   "to": "mysticism:fallen_cherub",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:cherub",
+   "to": "mysticism:staff_officer",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:fallen_lesser_angel",
+   "to": "mysticism:lesser_fallen",
+   "kind": "item"
+  },
+  {
+   "from": "mysticism:greater_angel",
+   "to": "mysticism:fallen_greater_angel",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:greater_angel",
+   "to": "mysticism:field_officer",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:greater_angel",
+   "to": "mysticism:tengu",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:arch_angel",
+   "to": "mysticism:fallen_arch_angel",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:arch_angel",
+   "to": "mysticism:general",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:arch_angel",
+   "to": "mysticism:tengu",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:fallen_cherub",
+   "to": "mysticism:fallen_lord",
+   "kind": "item"
+  },
+  {
+   "from": "mysticism:fallen_greater_angel",
+   "to": "mysticism:greater_fallen",
+   "kind": "item"
+  },
+  {
+   "from": "mysticism:seraph",
+   "to": "mysticism:fallen_seraph",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:seraph",
+   "to": "mysticism:mystic_angel",
+   "kind": "event"
+  },
+  {
+   "from": "mysticism:fallen_arch_angel",
+   "to": "mysticism:arch_fallen",
+   "kind": "item"
+  },
+  {
+   "from": "mysticism:fallen_seraph",
+   "to": "mysticism:fallen",
+   "kind": "item"
+  }
+ ]
+}

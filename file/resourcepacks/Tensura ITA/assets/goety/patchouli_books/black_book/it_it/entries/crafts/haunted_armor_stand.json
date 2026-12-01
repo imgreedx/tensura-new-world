@@ -1,0 +1,30 @@
+{
+  "name": "Haunted Armor Stand",
+  "icon": "goety:haunted_armor_stand",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Haunted Armor Stand sono un po' diversi dai normali portarmature: a differenza di questi ultimi hanno le braccia, così puoi fargli reggere armi o oggetti. Essendo fatti di Haunted Plank, sono immuni al fuoco."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:haunted/haunted_armor_stand"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:animation_core",
+      "title": "Haunted Armor",
+      "text": "Ciò che rende davvero speciale questo supporto è che, se è completamente rivestito d'armatura, cliccandoci col tasto destro con un Animation Core lo trasformerai in una fedele Haunted Armor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le Haunted Armor si curano cliccandoci col tasto destro con dell'Ectoplasm."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:haunted_armor_stand": 1
+  }
+}

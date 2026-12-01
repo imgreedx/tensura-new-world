@@ -1,0 +1,23 @@
+{
+  "name": "Cripte",
+  "icon": "goety:crypt_stone_chiseled",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito parlare di antiche cripte scavate sotto terra, che deformano il paesaggio sopra le loro strutture empie. Si dice che custodiscano grandi tesori, segreti proibiti... e mostri orribili."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/crypt.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/crypt"
+    }
+  ]
+}

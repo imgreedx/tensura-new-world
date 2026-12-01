@@ -1,0 +1,14 @@
+#Whether Iron Dragon, Gold Devil and Ice Devil Slayers burn their element from the inventory to strengthen their spells.
+enabled = true
+#Whether the school's Appetite must be learned and switched on for its spells to burn fuel; switching the Appetite off keeps your materials safe.
+needsAppetite = true
+#Ticks one piece of fuel keeps a spell strengthened, counted from its first hit.
+windowTicks = 60
+#Damage bonus from a small piece of fuel such as a nugget or snowball (0.15 = +15%).
+smallBonus = 0.15
+#Damage bonus from a medium piece of fuel such as an ingot or ice.
+mediumBonus = 0.3
+#Damage bonus from a large piece of fuel such as a block or packed ice.
+largeBonus = 0.5
+#Whether the cheapest fuel is burned first; false burns the richest first.
+cheapestFirst = true

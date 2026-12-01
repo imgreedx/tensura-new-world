@@ -1,0 +1,32 @@
+#Magicules spent to obtain the Commandment of Love.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Love naturally.
+tenCommandmentOnly = true
+#Domain of Love: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Love: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Hatred: share of outgoing damage removed per stack (0.12 = 12%).
+hatredPerStack = 0.12
+#Hatred: most stacks one person can carry. Reaching it also locks them out of damaging the user.
+hatredMaxStacks = 5
+#Hatred: seconds each stack lasts; gaining a stack refreshes all of them.
+hatredSeconds = 30
+#Hatred: seconds someone at max stacks cannot directly damage the user.
+lockoutSeconds = 30
+#Domain of Love: seconds a fight between the user and someone is remembered, for deciding who struck first.
+engagementSeconds = 30
+#Domain of Love: minimum ticks between two Hatred stacks from the same attacker, so multi-hit attacks don't max it at once.
+stackIntervalTicks = 10
+#Embrace of Love: magicule cost.
+embraceCost = 50000.0
+#Embrace of Love: cooldown in seconds.
+embraceCooldown = 60
+#Embrace of Love: radius in blocks.
+embraceRadius = 16.0
+#Embrace of Love: damage reduction per enemy caught (0.05 = 5%).
+embraceReductionPerTarget = 0.05
+#Embrace of Love: highest damage reduction it can give (0.3 = 30%).
+embraceMaxReduction = 0.3
+#Embrace of Love: seconds the damage reduction lasts.
+embraceSeconds = 15

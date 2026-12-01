@@ -1,0 +1,25 @@
+{
+  "name": "Servo Blackguard",
+  "icon": "goety:blackguard_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ispirandoti alle antiche avanguardie, hai creato una variante di zombi che punta sull'intimidazione e sulla forza bruta anziché sulla finezza. Con la loro pesante armatura a piastre e una mazza chiodata, questi orrori non morti barattano la velocità con la forza e la potenza."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:blackguard_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se restano senza scudo, cliccali con il tasto destro tenendo un Iron Ingot quando non stanno attaccando per restituirglielo.$(br)Puoi richiamare queste creature con un $(l:focuses/necromancy/blackguard_focus)Blackguard Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_blackguard_thrall"
+    }
+  ]
+}

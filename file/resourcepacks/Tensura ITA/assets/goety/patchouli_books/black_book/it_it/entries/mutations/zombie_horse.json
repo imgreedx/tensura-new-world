@@ -1,0 +1,20 @@
+{
+  "name": "Cavallo zombi",
+  "icon": "minecraft:zombie_horse_spawn_egg",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un destriero marcio per uno stregone marcio: questi cavalli non morti sono molto più docili e veloci di qualsiasi Zombi tu conosca."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_zombify_horse"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:zombie_horse",
+      "scale": 0.75
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+#Charge time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 14
+#Blocks the maw travels each tick.
+speed = 0.7
+#The farthest the maw drifts in blocks.
+range = 30.0
+#How close the maw must pass to an enemy to swallow it.
+hitRadius = 1.6
+#The radius the maw drags enemies from in blocks.
+pullRadius = 7.0
+#How hard the maw drags enemies each tick.
+pull = 0.08
+#Total damage to the enemy swallowed.
+damage = 280.0
+#The radius of the final burst in blocks.
+blastRadius = 5.0
+#Total damage of the final burst to every other enemy inside it.
+blastDamage = 110.0

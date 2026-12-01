@@ -1,0 +1,325 @@
+[bronzewood]
+	#Defense of the boots. Higher is better.
+	# Default: 3
+	# Range: 0 ~ 30
+	boots = 3
+	#Defense of the leggings. Higher is better.
+	# Default: 5
+	# Range: 0 ~ 30
+	leggings = 5
+	#Defense of the chestplate. Higher is better.
+	# Default: 7
+	# Range: 0 ~ 30
+	chestplate = 7
+	#Defense of the helmet. Higher is better.
+	# Default: 2
+	# Range: 0 ~ 30
+	helmet = 2
+	#Armor toughness of the full set.
+	# Default: 0.5
+	# Range: 0.0 ~ 20.0
+	toughness = 0.5
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.0
+	#Enchantability of the armor pieces.
+	# Default: 16
+	# Range: 0 ~ 30
+	armorEnchantability = 16
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 24
+	# Range: 1 ~ 200
+	durabilityMultiplier = 24
+
+	[bronzewood.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 700
+		# Range: 1 ~ 100000
+		uses = 700
+		#Mining speed of the alloy tools.
+		# Default: 7.0
+		# Range: 0.1 ~ 50.0
+		speed = 7.0
+		#Attack damage bonus of the alloy weapons.
+		# Default: 2.5
+		# Range: 0.0 ~ 100.0
+		attackBonus = 2.5
+		#Enchantability of the alloy tools.
+		# Default: 22
+		# Range: 0 ~ 30
+		enchantability = 22
+
+[bonus]
+	#Enable or disable the full-set bonus of bronzewood.
+	bronzewood = true
+	#Enable or disable the full-set bonus of leafsteel.
+	leafsteel = true
+	#Enable or disable the full-set bonus of emberknight.
+	emberknight = true
+	#Enable or disable the full-set bonus of frostsilver.
+	frostsilver = true
+	#Enable or disable the full-set bonus of twilight_alloy.
+	twilight_alloy = true
+	#Enable or disable the full-set bonus of zenithium. This is also the master switch for inheriting the five alloy bonuses while wearing a full Zenithium set.
+	zenithium = true
+
+[leafsteel]
+	#Defense of the boots. Higher is better.
+	# Default: 3
+	# Range: 0 ~ 30
+	boots = 3
+	#Defense of the leggings. Higher is better.
+	# Default: 6
+	# Range: 0 ~ 30
+	leggings = 6
+	#Defense of the chestplate. Higher is better.
+	# Default: 8
+	# Range: 0 ~ 30
+	chestplate = 8
+	#Defense of the helmet. Higher is better.
+	# Default: 3
+	# Range: 0 ~ 30
+	helmet = 3
+	#Armor toughness of the full set.
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	toughness = 1.0
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.0
+	#Enchantability of the armor pieces.
+	# Default: 22
+	# Range: 0 ~ 30
+	armorEnchantability = 22
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 27
+	# Range: 1 ~ 200
+	durabilityMultiplier = 27
+
+	[leafsteel.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 650
+		# Range: 1 ~ 100000
+		uses = 650
+		#Mining speed of the alloy tools.
+		# Default: 8.5
+		# Range: 0.1 ~ 50.0
+		speed = 8.5
+		#Attack damage bonus of the alloy weapons.
+		# Default: 3.5
+		# Range: 0.0 ~ 100.0
+		attackBonus = 3.5
+		#Enchantability of the alloy tools.
+		# Default: 22
+		# Range: 0 ~ 30
+		enchantability = 22
+
+[emberknight]
+	#Defense of the boots. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	boots = 4
+	#Defense of the leggings. Higher is better.
+	# Default: 7
+	# Range: 0 ~ 30
+	leggings = 7
+	#Defense of the chestplate. Higher is better.
+	# Default: 9
+	# Range: 0 ~ 30
+	chestplate = 9
+	#Defense of the helmet. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	helmet = 4
+	#Armor toughness of the full set.
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	toughness = 2.5
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.05000000074505806
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.05000000074505806
+	#Enchantability of the armor pieces.
+	# Default: 12
+	# Range: 0 ~ 30
+	armorEnchantability = 12
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 36
+	# Range: 1 ~ 200
+	durabilityMultiplier = 36
+
+	[emberknight.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 1500
+		# Range: 1 ~ 100000
+		uses = 1500
+		#Mining speed of the alloy tools.
+		# Default: 9.5
+		# Range: 0.1 ~ 50.0
+		speed = 9.5
+		#Attack damage bonus of the alloy weapons.
+		# Default: 4.5
+		# Range: 0.0 ~ 100.0
+		attackBonus = 4.5
+		#Enchantability of the alloy tools.
+		# Default: 12
+		# Range: 0 ~ 30
+		enchantability = 12
+
+[frostsilver]
+	#Defense of the boots. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	boots = 4
+	#Defense of the leggings. Higher is better.
+	# Default: 7
+	# Range: 0 ~ 30
+	leggings = 7
+	#Defense of the chestplate. Higher is better.
+	# Default: 8
+	# Range: 0 ~ 30
+	chestplate = 8
+	#Defense of the helmet. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	helmet = 4
+	#Armor toughness of the full set.
+	# Default: 3.5
+	# Range: 0.0 ~ 20.0
+	toughness = 3.5
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.10000000149011612
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.10000000149011612
+	#Enchantability of the armor pieces.
+	# Default: 18
+	# Range: 0 ~ 30
+	armorEnchantability = 18
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 40
+	# Range: 1 ~ 200
+	durabilityMultiplier = 40
+
+	[frostsilver.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 1800
+		# Range: 1 ~ 100000
+		uses = 1800
+		#Mining speed of the alloy tools.
+		# Default: 9.5
+		# Range: 0.1 ~ 50.0
+		speed = 9.5
+		#Attack damage bonus of the alloy weapons.
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 4.0
+		#Enchantability of the alloy tools.
+		# Default: 18
+		# Range: 0 ~ 30
+		enchantability = 18
+
+[twilight_alloy]
+	#Defense of the boots. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	boots = 4
+	#Defense of the leggings. Higher is better.
+	# Default: 8
+	# Range: 0 ~ 30
+	leggings = 8
+	#Defense of the chestplate. Higher is better.
+	# Default: 10
+	# Range: 0 ~ 30
+	chestplate = 10
+	#Defense of the helmet. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	helmet = 4
+	#Armor toughness of the full set.
+	# Default: 4.5
+	# Range: 0.0 ~ 20.0
+	toughness = 4.5
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.15000000596046448
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.15000000596046448
+	#Enchantability of the armor pieces.
+	# Default: 20
+	# Range: 0 ~ 30
+	armorEnchantability = 20
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 48
+	# Range: 1 ~ 200
+	durabilityMultiplier = 48
+
+	[twilight_alloy.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 2500
+		# Range: 1 ~ 100000
+		uses = 2500
+		#Mining speed of the alloy tools.
+		# Default: 10.5
+		# Range: 0.1 ~ 50.0
+		speed = 10.5
+		#Attack damage bonus of the alloy weapons.
+		# Default: 5.5
+		# Range: 0.0 ~ 100.0
+		attackBonus = 5.5
+		#Enchantability of the alloy tools.
+		# Default: 20
+		# Range: 0 ~ 30
+		enchantability = 20
+
+[zenithium]
+	#Defense of the boots. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	boots = 4
+	#Defense of the leggings. Higher is better.
+	# Default: 8
+	# Range: 0 ~ 30
+	leggings = 8
+	#Defense of the chestplate. Higher is better.
+	# Default: 10
+	# Range: 0 ~ 30
+	chestplate = 10
+	#Defense of the helmet. Higher is better.
+	# Default: 4
+	# Range: 0 ~ 30
+	helmet = 4
+	#Armor toughness of the full set.
+	# Default: 5.0
+	# Range: 0.0 ~ 20.0
+	toughness = 5.0
+	#Knockback resistance of the full set. 0 = none, 1 = full.
+	# Default: 0.17499999701976776
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.17499999701976776
+	#Enchantability of the armor pieces.
+	# Default: 25
+	# Range: 0 ~ 30
+	armorEnchantability = 25
+	#Armor piece durability = vanilla slot base * this multiplier.
+	# Default: 55
+	# Range: 1 ~ 200
+	durabilityMultiplier = 55
+
+	[zenithium.tools]
+		#Durability (uses) of the alloy tools.
+		# Default: 3200
+		# Range: 1 ~ 100000
+		uses = 3200
+		#Mining speed of the alloy tools.
+		# Default: 12.0
+		# Range: 0.1 ~ 50.0
+		speed = 12.0
+		#Attack damage bonus of the alloy weapons.
+		# Default: 7.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 7.0
+		#Enchantability of the alloy tools.
+		# Default: 25
+		# Range: 0 ~ 30
+		enchantability = 25

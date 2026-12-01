@@ -1,0 +1,32 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 75000.0
+#Magicule Cost to Divergent Fist or Cursed Energy reinforcement.
+magiculeCostFist = 100.0
+#Magicule Cost to activate Simple Domain.
+magiculeCostSimple = 2000.0
+#Damage multiplier dealt by divergent unmastered.
+divergentDamage = 1.5
+#Damage dealt by reinforcement mastered.
+reinforcementDamage = 2.0
+#Cooldown for activating Divergent Fist minus one.
+divergentCooldown = 2
+#Cooldown for activating Reinforcement minus one.
+reinforcementCooldown = 0
+#How long simple domain lasts in seconds.
+simpleDuration = 30
+#How long simple domain lasts in seconds with mastery.
+simpleDurationMastered = 60
+#Cooldown for Simple Domain.
+simpleCooldown = 120
+#Chance out of 100 for a physical attack to trigger a black flash without mastery.
+flashChance = 1
+#Chance out of 100 for a physical attack to trigger a black flash with mastery.
+flashChanceMastered = 5
+#How much having Zone effect increases chances out of 100.
+flashZoneChance = 20
+#List of effects User is immune to.
+effectImmunities = ["tensura:black_burn", "tensura:spatial_blockade", "tensura:soul_drain"]
+#Percentage of magical and spiritual damage resisted when in simple domain.
+simpleResistance = 50.0
+#Damage multiplier on an attack with black flash.
+flashMultiplier = 2.5

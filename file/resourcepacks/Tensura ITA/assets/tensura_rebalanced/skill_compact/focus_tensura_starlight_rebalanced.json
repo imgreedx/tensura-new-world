@@ -1,0 +1,36 @@
+{
+ "trstarlight:vestiges_of_eidolons": {
+  "overview": [
+   "Mentre è attiva, rigeneri salute ed energia, affini i sensi e rafforzi gli attacchi di luce e oscurità. La padronanza migliora la rigenerazione e i bonus ai danni."
+  ],
+  "mastery": [],
+  "modes": {
+   "solar echo": {
+    "text": [
+     "Solar Echo: investi i nemici davanti a te con luce e fuoco, oscurandone la vista, indebolendone le difese e zittendoli.",
+     "Prima della padronanza infligge {calc:compact.vestiges.solar_normal} danni da luce base e {calc:compact.vestiges.solar_normal} danni da fuoco base."
+    ],
+    "mastery": [
+     "Aggiunge {calc:compact.vestiges.solar_delta} danni base a ogni elemento, portando Luce e Fuoco a {calc:compact.vestiges.solar_mastered} ciascuno."
+    ]
+   },
+   "judgement of past": {
+    "text": [
+     "Judgement of Past: prima della padronanza, colpisce i nemici davanti a te con {cfg:starlight_aspect.VestigesOfEidolons.judgementFirstDamageUnmastered} danni oscuri base, poi con {cfg:starlight_aspect.VestigesOfEidolons.judgementSecondDamageUnmastered} danni da luce base un secondo dopo."
+    ],
+    "mastery": [
+     "Aggiunge {calc:compact.vestiges.first_delta} danni oscuri e {calc:compact.vestiges.second_delta} danni da luce, portando i due colpi base a {cfg:starlight_aspect.VestigesOfEidolons.judgementFirstDamageMastered} e {cfg:starlight_aspect.VestigesOfEidolons.judgementSecondDamageMastered}."
+    ]
+   },
+   "death bypass": {
+    "text": [
+     "Death Bypass: mentre è attiva, quando è pronta sopravvivi in automatico a un colpo mortale, elimini tutti gli effetti di stato e torni al tuo punto di rinascita.",
+     "Ti riporta a {calc:compact.vestiges.death_health} HP. Di nuovo pronta tra {calc:compact.vestiges.death_cooldown_current|duration}."
+    ],
+    "mastery": [
+     "Accorcia la ricarica di {calc:compact.vestiges.death_cooldown_reduction|duration}, fino a {cfg:starlight_aspect.VestigesOfEidolons.deathBypassCooldownMastered|duration}. La salute restituita non cambia."
+    ]
+   }
+  }
+ }
+}

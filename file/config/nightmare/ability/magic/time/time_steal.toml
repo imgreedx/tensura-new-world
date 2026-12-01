@@ -1,0 +1,22 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 800.0
+#Cooldown in seconds.
+cooldown = 3
+#How far away the target can be, in blocks.
+range = 16.0
+#Damage dealt by the touch.
+damage = 25.31
+#Slowness amplifier on the target. 1 means Slowness II.
+slownessAmplifier = 1
+#How long the slowness lasts, in ticks.
+slownessTicks = 60
+#Seconds added to the caster's Time Reserve by the touch.
+reserveSeconds = 5.0
+#Seconds added to the Time Reserve by each melee hit the caster lands while Time Steal is learned. 0 disables.
+meleeReserveSeconds = 1.0
+#Least ticks between two melee Reserve gains.
+meleeIntervalTicks = 10
+#Reserve gains from bosses are multiplied by this.
+bossMultiplier = 2.0

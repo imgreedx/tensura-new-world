@@ -1,0 +1,8 @@
+#Most enemies one Constellation can join together, the first one included.
+constellationStars = 7
+#How far the Constellation reaches from one star to the next, in blocks.
+constellationLinkRange = 10.0
+#Extra damage on every star for each other star in the Constellation (0.12 = +12% per star).
+constellationLinkBonus = 0.12
+#Ticks between one star going off and the next.
+constellationStagger = 2

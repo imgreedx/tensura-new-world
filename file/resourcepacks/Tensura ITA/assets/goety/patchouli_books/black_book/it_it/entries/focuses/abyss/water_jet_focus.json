@@ -1,0 +1,19 @@
+{
+  "name": "Water Jet Focus",
+  "icon": "goety:water_jet_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus spara un getto d'acqua ad alta pressione che travolge qualsiasi nemico, soprattutto quelli che temono l'acqua. Può anche spegnere gli incendi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/water_jet_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() il getto applicherà l'effetto Sapped."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+#Magicule cost to acquire Abaddon, King of Destruction.
+mpAcquirement = 750000.0
+#Mob kills required (minecraft:global mob_kills stat).
+mobKillsRequired = 1500
+#Human kills required (Tensura existence human kill counter).
+humanKillsRequired = 250
+#Max nihility granted while Nihility Supply is active.
+maxNihility = 25000.0
+#Nihility overload threshold (void damage per second above this).
+nihilityOverloadThreshold = 10000.0
+#Void damage per second while above overload threshold.
+nihilityVoidPerSecond = 50.0
+#Spatial damage dealt required per 1 nihility generated.
+nihilityPerSpatialDamage = 10.0
+#Limit Breaker MP/AP regen multiplier.
+limitBreakerMpRegenMulti = 30.0
+limitBreakerApRegenMulti = 30.0
+#Limit Breaker max MP cap as multiplier of base max (2.5 = 250%).
+limitBreakerMpCapMultiplier = 2.5
+#Start MP overflow generation when current MP >= this fraction of max.
+limitBreakerOverflowThreshold = 0.99
+#MP overflow per skill-second while above threshold (fraction of max).
+limitBreakerOverflowRatePerSecond = 0.03
+#Rapture nihility drain per skill-second.
+raptureNihilityDrainPerSecond = 100.0
+#Rapture duration before backlash (skill-seconds).
+raptureDurationSeconds = 120
+#Whole-skill cooldown after rapture backlash (skill-seconds).
+raptureSkillCooldownSeconds = 600
+#Dragon-style debuff duration after rapture (skill-seconds).
+raptureDebuffDurationSeconds = 1800
+#Rapture aura radius for judgment-style debuffs on nearby foes.
+raptureAuraRadius = 8.0
+#Whether Abaddon can be obtained naturally
+enableUltimateEvolution = true

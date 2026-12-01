@@ -1,0 +1,19 @@
+{
+  "name": "Varianti di zombi",
+  "icon": "minecraft:rotten_flesh",
+  "category": "goety:world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ultimamente sono stati avvistati altri tipi di zombi, alcuni dei quali compaiono solo in certe zone o in certe condizioni."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:frayed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi cadaveri bruciati sembrano i resti di chi è stato colpito da un fulmine, e i loro attacchi lasciano le vittime scosse dagli Spasmi. Sembrano comparire solo durante i temporali a cielo aperto, oppure quando uno Zombi viene colpito da un fulmine. Subiscono anche la metà dei danni dagli attacchi elettrici e dai fulmini."
+    }
+  ]
+}

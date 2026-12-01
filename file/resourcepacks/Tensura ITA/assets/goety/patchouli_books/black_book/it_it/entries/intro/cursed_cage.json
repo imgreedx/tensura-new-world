@@ -1,0 +1,23 @@
+{
+  "name": "Varie",
+  "icon": "goety:cursed_cage",
+  "category": "goety:intro",
+  "sortnum": 7,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Addentrandoti nelle arti oscure incontrerai ogni sorta di congegno magico che ha bisogno di Energia delle anime per funzionare. La Cursed Cage serve a convogliare l'Energia delle anime verso questi dispositivi, a patto che al suo interno ci sia un Totem o qualcosa di collegato a una riserva di Energia delle anime."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_cage"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Soul Eater",
+      "text": "Hai scoperto anche un nuovo incantesimo: Soul Eater. Qualsiasi arma o strumento che lo porta aumenta l'Energia delle anime che ottieni quando uccidi una creatura con esso."
+    }
+  ]
+}

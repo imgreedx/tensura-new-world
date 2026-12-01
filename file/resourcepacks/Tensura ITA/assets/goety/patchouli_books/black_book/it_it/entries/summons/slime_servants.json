@@ -1,0 +1,41 @@
+{
+  "name": "Servo slime",
+  "icon": "minecraft:slime_block",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un $(l:crafts/cores)Animation Core$() su un Slime Block, o lanciando l'incantesimo Viscido, puoi evocare un Servo slime fedele. Una Slimeball lo cura, mentre un Slime Block non solo lo cura, ma lo fa anche crescere fino a una certa dimensione."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:slime_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se lo Slime Block è circondato dall'acqua, lo slime che ne nasce ha un'aria a dir poco tropicale: dentro di lui nuotano dei pesci, e si muove nell'acqua molto meglio delle altre varianti. Quando viene ucciso, le creature vicine ottengono ossigeno, con raggio e quantità che dipendono dalla sua dimensione."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:tropical_slime_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gli slime non sono gli unici che puoi animare come servi fedeli. Usando un animation core su un magma block lo trasformerai in un fedele servo Cubo di magma. Al posto dello Slime Block, per curarlo si usa la Magma Cream e per farlo crescere i Magma Block."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:magma_cube_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/find_crypt",
+      "text": "Usando un $(l:crafts/cores)Animation Core$() su un Slime Block, o lanciando l'incantesimo Viscido all'interno di una Cripta, evocherai un fedele Slime delle cripte ectoplasmatico."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/find_crypt",
+      "entity": "goety:crypt_slime_servant"
+    }
+  ]
+}

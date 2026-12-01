@@ -1,0 +1,23 @@
+{
+  "name": "Baracche appestate",
+  "icon": "goety:rotten_log",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ti sono giunte voci di vecchie baracche in rovina. A quanto pare vi abitano streghe antiche e potenti, che in quelle tane decrepite studiano e distillano ogni sorta di magia oscura. Eppure, quando trovi una di queste baracche, non c'è traccia di streghe antiche, solo una curiosa sfera di cristallo... e ti chiedi cosa succederebbe se la usassi..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/blighted_shack.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/blighted_shack"
+    }
+  ]
+}

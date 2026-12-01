@@ -1,0 +1,192 @@
+{
+ "mortal_cultivation:great_sage": {
+  "wiki": "hide",
+  "scales": "none",
+  "summary": "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
+  "text": [
+   "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
+   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
+   "Defy: entra in uno stato difensivo temporaneo che ti protegge dagli attacchi.",
+   "Cloud Walker: diventi invisibile e ti muovi rapidamente, ma i tuoi attacchi sono molto indeboliti.",
+   "Primal Fury: entra nella tua forma di combattimento potenziata e impugna il Ruyi Jingu Bang.",
+   "White Lie: travestiti o nasconditi alla vista; usala di nuovo per togliere il travestimento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
+   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
+   "Defy: entra in uno stato difensivo temporaneo che ti protegge dagli attacchi.",
+   "Cloud Walker: diventi invisibile e ti muovi rapidamente, ma i tuoi attacchi sono molto indeboliti.",
+   "Primal Fury: entra nella tua forma di combattimento potenziata e impugna il Ruyi Jingu Bang.",
+   "White Lie: travestiti o nasconditi alla vista; usala di nuovo per togliere il travestimento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:alchemist_fire": {
+  "wiki": "replace",
+  "scales": "ep",
+  "summary": "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
+  "text": [
+   "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
+   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
+   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": true
+ },
+ "mortal_cultivation:alchemy_prodigy": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
+  "text": [
+   "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
+   "Con padronanza: raddoppia il raggio di ricerca da 5 a 10 blocchi."
+  ],
+  "block": [
+   "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
+   "Con padronanza: raddoppia il raggio di ricerca da 5 a 10 blocchi."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:cultivating_the_mystic_dao": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
+  "text": [
+   "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
+   "Con padronanza: sblocca l'attivazione della coltivazione e il suo allenamento continuo; l'allenamento procede mentre è padroneggiata e attiva."
+  ],
+  "block": [
+   "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
+   "Con padronanza: sblocca l'attivazione della coltivazione e il suo allenamento continuo; l'allenamento procede mentre è padroneggiata e attiva."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:early_cultivation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
+  "text": [
+   "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:hundred_ghosts_surge": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
+  "text": [
+   "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
+   "Summon Mode: evoca lo stendardo delle anime.",
+   "Soul Collection Mode: raccogli anime dal tuo stendardo e aggiungile al tuo potere animico custodito.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
+   "Summon Mode: evoca lo stendardo delle anime.",
+   "Soul Collection Mode: raccogli anime dal tuo stendardo e aggiungile al tuo potere animico custodito.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:mischief": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Evoca un doppio combattente e nasconditi.",
+  "text": [
+   "Evoca un doppio combattente e nasconditi.",
+   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
+   "White Lie: nascondi corpo e presenza con invisibilità e occultamento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Evoca un doppio combattente e nasconditi.",
+   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
+   "White Lie: nascondi corpo e presenza con invisibilità e occultamento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:myriad_swords_return": {
+  "wiki": "replace",
+  "scales": "ep",
+  "summary": "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
+  "text": [
+   "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
+   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
+   "Con padronanza: dimezza il pagamento base in MP dell'azione da 2,000 a 1,000."
+  ],
+  "block": [
+   "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
+   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
+   "Con padronanza: dimezza il pagamento base in MP dell'azione da 2,000 a 1,000."
+  ],
+  "custom_cost": true
+ },
+ "mortal_cultivation:qi_flight": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Controlla l'energia spirituale interiore per volare liberamente.",
+  "text": [
+   "Controlla l'energia spirituale interiore per volare liberamente.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Controlla l'energia spirituale interiore per volare liberamente.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:size_transformation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Cambia la taglia del tuo corpo in base alla situazione.",
+  "text": [
+   "Cambia la taglia del tuo corpo in base alla situazione.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Cambia la taglia del tuo corpo in base alla situazione.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:sword_flight": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ti permette di viaggiare comandando una spada volante.",
+  "text": [
+   "Ti permette di viaggiare comandando una spada volante.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Ti permette di viaggiare comandando una spada volante.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "mortal_cultivation:talisman_master": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Apri il laboratorio dei talismani per crearne di nuovi.",
+  "text": [
+   "Apri il laboratorio dei talismani per crearne di nuovi.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Apri il laboratorio dei talismani per crearne di nuovi.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ }
+}

@@ -1,0 +1,26 @@
+#Magicules spent to obtain the Commandment of Reticence.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Reticence naturally.
+tenCommandmentOnly = true
+#Domain of Reticence: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Reticence: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Domain of Reticence: whether the user's own skill use inside their Domain counts too.
+affectsUser = true
+#Domain of Reticence: whether creative-mode players are spared.
+sparesCreative = true
+#Domain of Reticence: skills or spells used within the window that trigger the seal.
+usesAllowed = 3
+#Domain of Reticence: length of the window in seconds.
+windowSeconds = 5
+#Domain of Reticence: seconds of Anti Skill and Anti Magic inflicted.
+sealSeconds = 5
+#Absolute Silence: magicule cost.
+silenceCost = 80000.0
+#Absolute Silence: cooldown in seconds.
+silenceCooldown = 90
+#Absolute Silence: radius of the field in blocks.
+silenceRadius = 16.0
+#Absolute Silence: seconds the field lasts.
+silenceSeconds = 8

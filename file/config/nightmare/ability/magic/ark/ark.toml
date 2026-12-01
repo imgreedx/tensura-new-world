@@ -1,0 +1,20 @@
+#Ark: magicule cost.
+markMagiculeCost = 1500.0
+#Ark: Holy Power (spiritron) cost.
+markSpiritronCost = 10
+#Ark: chant time in ticks.
+markCastTicks = 20
+#Ark: range in blocks.
+markRange = 16.0
+#Ark: ticks the mark lasts before fading if it is never detonated.
+markLifeTicks = 600
+#Ark: explosion radius in blocks.
+markRadius = 3.0
+#Ark: Holy damage of the explosion.
+markDamage = 80.0
+#Ark: Holy damage of the explosion once mastered.
+markDamageMastered = 120.0
+#Ark: ticks the marked target cannot attack after the explosion (0 to disable).
+markDisarmTicks = 0
+#Ark: cooldown in seconds after the explosion.
+markCooldown = 2

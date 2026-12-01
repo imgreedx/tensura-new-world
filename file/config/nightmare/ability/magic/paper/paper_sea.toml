@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost.
+magiculeCost = 70000.0
+#Cooldown in seconds.
+cooldown = 90
+#How far away the sea can be aimed, in blocks.
+aimRange = 40.0
+#Radius of the field of explosive tags in blocks.
+radius = 12.0
+#Ticks after the cast before the first wave detonates.
+armTicks = 40
+#Number of detonation waves.
+waves = 3
+#Ticks between waves.
+waveInterval = 12
+#Damage of each wave to every enemy inside the field. No blocks are ever damaged.
+damage = 300.0
+#How far above and below the aimed ground the field reaches, in blocks.
+height = 6.0
+#Knockback of each wave. Entities tagged no_forced_move are never moved.
+knockback = 0.5

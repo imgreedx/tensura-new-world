@@ -1,0 +1,38 @@
+#Max health.
+maxHealth = 10000.0
+#Armor.
+armor = 60.0
+#Length in blocks, nose to tail tip, when it spawns.
+spawnLength = 40.0
+#Length in blocks it stops growing at (its full size).
+fullLength = 100.0
+#Whether it keeps growing while it has a living target.
+growInCombat = false
+#Ticks between magicule absorptions (20 ticks = 1 second).
+absorbInterval = 100
+#Magicules it drains from the area around it per absorption (0 = it never drains the area).
+absorbPerPulse = 500.0
+#Magicules it must absorb to grow one block longer.
+magiculesPerBlock = 10000.0
+#Blocks of length it grows per minute on its own, on top of what it absorbs (0 = only absorbed magicules make it grow).
+baseGrowthPerMinute = 0.1
+#Whether it lands and rests now and then while it has no target.
+perches = true
+#Damage of each breath pulse (a pulse every 4 ticks while it blows).
+breathDamage = 95.0
+#Damage of each of the three wingbeats of the wing gust (the last deals 1.5x).
+gustDamage = 110.0
+#Damage of the flying dive when it slams into the ground.
+diveDamage = 300.0
+#Damage of each claw swipe in the three-swipe combo (the last deals 1.6x).
+clawDamage = 140.0
+#Damage of the crystal tail sweep.
+tailDamage = 200.0
+#Damage of the roar's shockwave.
+roarDamage = 150.0
+#Damage of the burst when it throws its wings open after shrouding itself.
+shroudDamage = 300.0
+#Share of incoming damage it blocks while its wings are closed around it (0 to 1).
+shroudGuard = 0.6
+#Ticks of Anti Skill its tail sweep, roar and wing burst inflict (20 ticks = 1 second).
+antiSkillTicks = 100

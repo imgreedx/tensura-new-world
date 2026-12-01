@@ -1,0 +1,20 @@
+{
+  "name": "Folletti",
+  "icon": "minecraft:glass",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito storie di luci che danzano nelle paludi e negli acquitrini, attirando i viandanti verso la morte. All'inizio pensavi che si limitassero a far girare in tondo le vittime finché non crollavano di stanchezza e morivano di fame. A quanto pare, invece di lasciarle morire di fame, le fulminano e basta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:sprite",
+      "scale": 0.75
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_sprite_thrall"
+    }
+  ]
+}

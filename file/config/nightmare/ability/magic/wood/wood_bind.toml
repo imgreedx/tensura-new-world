@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 1200.0
+#Cooldown in seconds.
+cooldown = 8
+#The range a target can be aimed at in blocks.
+aimRange = 24.0
+#Ticks the target is rooted in place.
+bindTicks = 60
+#Ticks the target is rooted in place while standing on grass or dirt.
+groundBindTicks = 80
+#The longest any Wood Magic bind holds a boss, in ticks.
+bossBindTicks = 20
+#Whether fire damage burns the roots away early.
+breakOnFire = true

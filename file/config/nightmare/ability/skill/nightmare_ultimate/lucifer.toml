@@ -1,0 +1,32 @@
+#The Cost for the Ultimate Skill: Lucifer.
+mpAcquirement = 1700000.0
+#The skill copy chance when attacked (Arroganz). Matches Tensura Pride defaults.
+copyChance = 20.0
+#The skill copy chance when attacked with mastery.
+copyChanceMastered = 100.0
+#Mastery gained per magicule cost of a successfully copied ability.
+copyMastery = 4.0E-4
+#Multiplier of mastery gained per magicule cost of a failed copy attempt.
+copyMasteryFail = 4.0E-5
+#Cooldown in seconds per mastery gained from a successful copy.
+copyCooldown = 45.0
+#Cooldown in seconds per mastery gained from a failed copy.
+copyCooldownFail = 4.5
+#Cooldown ticks applied to Ocular Analysis (mode 1) after attempts. Arroganz uses copyCooldown * mastery on slot 0.
+ocularAnalysisCooldown = 0.0
+#Number of mastered skills required for Lucifer evolution.
+LuciferMastered = 100
+#HP percentage threshold for Lucifer evolution.
+LuciferHPPercentage = 0.4
+#Whether Lucifer evolution is allowed. If false, Pride cannot evolve into Lucifer.
+enableUltimateEvolution = true
+#This is the range of the projectile copying of Lucifer.
+copyRanged = 25.0
+#This is the range of the normal copying of Lucifer.
+copyRange = 5.0
+#Whether Lucifer and Ultimate Arroganz may toggle copied subskills on or off.
+enableCopiedSkillToggles = true
+#Maximum copied subskills Lucifer or Ultimate Arroganz may have toggled on at once. 0 or less means unlimited.
+maxCopiedSkillToggles = 0
+#Copied skill IDs Lucifer or Ultimate Arroganz may not toggle on. Format: modid:skill_name
+copiedSkillToggleBlacklist = []

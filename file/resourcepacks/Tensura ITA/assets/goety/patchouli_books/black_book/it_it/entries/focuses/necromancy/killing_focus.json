@@ -1,0 +1,19 @@
+{
+  "name": "Killing Focus",
+  "icon": "goety:killing_focus",
+  "category": "goety:focuses/necromancy",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo infligge danni pari alla salute attuale del bersaglio, ma ne infligge anche il 125%% a chi lo lancia. Se chi lo lancia ha abbastanza salute per sopravvivere, il bersaglio subirà il danno pieno; altrimenti l'incantesimo infliggerà a entrambi tutto il danno possibile senza uccidere chi l'ha lanciato."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/killing_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:killing_focus": 1
+  }
+}

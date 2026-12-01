@@ -1,0 +1,24 @@
+{
+  "name": "Rituale della forgia",
+  "icon": "minecraft:anvil",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)1 Cauldron pieno di lava $(li)2 Furnace o Blast Furnace $(li)1 Anvil"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/forge_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Costruire una forgia attorno al Dark Altar ti permette di creare certi oggetti e di potenziare il tuo arsenale magico."
+    }
+  ]
+}

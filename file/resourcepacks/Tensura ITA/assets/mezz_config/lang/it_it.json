@@ -1,0 +1,20 @@
+{
+ "mezz_config.config.name": "Nome: %s",
+ "mezz_config.config.description": "Descrizione: %s",
+ "mezz_config.config.valueValues": "Valori validi: %s",
+ "mezz_config.config.defaultValue": "Valore predefinito: %s",
+ "mezz_config.config.requiresWorldRestart": "Ha effetto solo dopo aver riavviato il mondo.",
+ "mezz_config.config.requiresGameRestart": "Ha effetto solo dopo aver riavviato il gioco.",
+ "mezz_config.config.fileWatcher": "Monitoraggio dei file",
+ "mezz_config.config.fileWatcher.description": "Gestisce il monitoraggio automatico dei file di configurazione e i tempi di ricaricamento.",
+ "mezz_config.config.fileWatcher.enabled": "Monitoraggio automatico dei file",
+ "mezz_config.config.fileWatcher.enabled.description": "Controlla automaticamente i file di configurazione e li ricarica quando vengono modificati fuori dal gioco.",
+ "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds": "Attesa dopo le modifiche",
+ "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds.description": "Millisecondi di attesa dopo l'ultimo evento del filesystem prima di ricaricare i file di configurazione modificati.",
+ "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds": "Intervallo per cartelle mancanti",
+ "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds.description": "Millisecondi tra un tentativo e l'altro di monitorare cartelle di configurazione che non esistono ancora.",
+ "mezz_config.config.logging": "Log",
+ "mezz_config.config.logging.description": "Gestisce i log diagnostici facoltativi di MezzConfig.",
+ "mezz_config.config.logging.logUntranslatedKeys": "Registra chiavi non tradotte",
+ "mezz_config.config.logging.logUntranslatedKeys.description": "Registra nel log le chiavi di traduzione di categorie e valori che mancano nella lingua attiva. Attivo di default negli ambienti di sviluppo."
+}

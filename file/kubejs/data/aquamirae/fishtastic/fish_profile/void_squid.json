@@ -1,0 +1,41 @@
+{
+  "base_weight": 1,
+  "size": {
+    "mean": 40.0,
+    "std_dev": 10.0
+  },
+  "zones": [
+    "deep_ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_snowy",
+      "multiplier": 1.5,
+      "tier": "secondary"
+    },
+    {
+      "biome": "#minecraft:is_deep_ocean",
+      "multiplier": 1.6
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "moon_weights": [
+    {
+      "phase": "new_moon",
+      "multiplier": 2.0
+    }
+  ],
+  "temperament": "fishtastic:ghost"
+}

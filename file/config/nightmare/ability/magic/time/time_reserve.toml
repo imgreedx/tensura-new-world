@@ -1,0 +1,12 @@
+#Most seconds the Reserve can hold while Time Reserve is learned.
+maxSeconds = 60.0
+#Most seconds the Reserve can hold without Time Reserve learned.
+maxSecondsUnlearned = 20.0
+#Seconds lost per decay step while out of combat. 0 disables decay.
+decaySeconds = 1.0
+#Seconds between decay steps.
+decayIntervalSeconds = 10
+#Seconds without dealing or taking damage before the caster counts as out of combat.
+outOfCombatSeconds = 10
+#Whether the caster sees a Reserve clock on the HUD while they hold Reserve and a Julius spell is in their ability bar.
+showHud = true

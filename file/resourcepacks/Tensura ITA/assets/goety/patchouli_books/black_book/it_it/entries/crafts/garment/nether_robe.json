@@ -1,0 +1,30 @@
+{
+  "name": "Nether Robe",
+  "icon": "goety:nether_robe",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie alla tua crescente conoscenza del Nether, sei riuscito a creare una veste che infonde in chi la indossa le sue fiamme. Resisterai agli attacchi di fuoco e ti spegnerai più in fretta. Le vesti rendono inoltre meno costosi gli incantesimi del Nether, e i servi del Nether si rigenerano usando l'Energia delle anime del loro evocatore."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nether_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nether_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Nether Crown dimezza il tempo di lancio degli incantesimi del Nether e impedisce ai servi evocati dal Nether di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:nether_robe": 1,
+    "goety:nether_robe_warped": 1,
+    "goety:nether_crown": 2
+  }
+}

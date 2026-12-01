@@ -1,0 +1,15 @@
+{
+  "name": "Apparition Door",
+  "icon": "goety:apparition_door",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Apparition Door è un congegno che diventa intangibile quando viene cliccato col tasto destro o attivato con la redstone. La porta fa lo stesso anche con le altre porte adiacenti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:apparition_door"
+    }
+  ]
+}

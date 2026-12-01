@@ -1,0 +1,20 @@
+#Magic spells a player must master to awaken the Spellcraft skill.
+spellsToUnlock = 25
+#Spell Points a player starts with.
+startingPoints = 3
+#Mastery any spell must gain to earn one Spell Point.
+masteryPerPoint = 200.0
+#Spell Points earned when a custom spell is mastered.
+masteredSpellPoints = 3
+#Casts a custom spell needs to be mastered.
+castsToMaster = 40
+#Spell Points earned for each new discovery.
+discoveryPoints = 1
+#Affinity gained per landed cast, before the spell's level and Path scale it.
+affinityPerCast = 1.0
+#Kills a mastered spell needs to awaken. Felling a boss awakens it at once.
+awakenKills = 25
+#Spell Tree nodes a player must learn before choosing a Path.
+pathNodes = 12
+#Share of spent Spell Points returned by Unbinding.
+unbindRefund = 0.75

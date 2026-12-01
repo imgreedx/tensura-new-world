@@ -1,0 +1,30 @@
+#Magicule cost to enter Lightning Flame Dragon Mode.
+magiculeCost = 40000.0
+#Seconds the mode lasts when cast.
+durationSeconds = 30
+#Seconds the mode lasts when entered by eating lightning.
+eatenDurationSeconds = 20
+#Cooldown in seconds. It starts when the mode ends.
+cooldown = 120
+#Damage multiplier for Fire and Lightning Dragon Slayer spells while the mode is active.
+damageMultiplier = 1.15
+#Share of each Fire Dragon hit that arcs on as lightning damage while the mode is active.
+arcShare = 0.35
+#How far the lightning arc can jump, in blocks.
+arcRange = 6.0
+#When no other enemy is in range, the arc strikes the same target again.
+arcFallbackToTarget = true
+#Seconds every target struck by a Lightning Dragon spell burns while the mode is active.
+igniteSeconds = 4.0
+#Lightning Flame Dragon's Roar: the reach of the beam in blocks.
+roarRange = 30.0
+#Lightning Flame Dragon's Roar: the radius of the beam in blocks.
+roarRadius = 2.0
+#Lightning Flame Dragon's Roar: total damage per enemy, dealt as a fire hit and then a lightning hit of equal size.
+roarDamage = 1100.0
+#Lightning Flame Dragon's Roar: ticks between the fire hit and the lightning hit.
+roarSecondHitDelay = 4
+#Lightning Flame Dragon's Roar: seconds every enemy struck burns.
+roarBurnSeconds = 6.0
+#Lightning Flame Dragon's Roar: the push along the beam. Entities tagged no_forced_move are never moved, bosses are pushed less.
+roarKnockback = 1.2

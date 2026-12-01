@@ -1,0 +1,20 @@
+{
+ "tr_unique_monsters:appraisal_eye": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rivela le presenze vicine e analizza i bersagli a distanza.",
+  "text": [
+   "Rivela le presenze vicine e analizza i bersagli a distanza.",
+   "Scan: attiva la visuale di scansione per rivelare e valutare i bersagli vicini.",
+   "Remote Analysis: applica l'analisi a distanza al bersaglio che stai mirando.",
+   "Con padronanza: la ricarica al rilascio di Scan passa da {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldownMastered} s. La ricarica al rilascio di Remote View passa da {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldownMastered} s."
+  ],
+  "block": [
+   "Rivela le presenze vicine e analizza i bersagli a distanza.",
+   "Scan: attiva la visuale di scansione per rivelare e valutare i bersagli vicini.",
+   "Remote Analysis: applica l'analisi a distanza al bersaglio che stai mirando.",
+   "Con padronanza: la ricarica al rilascio di Scan passa da {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldownMastered} s. La ricarica al rilascio di Remote View passa da {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldownMastered} s."
+  ],
+  "custom_cost": false
+ }
+}

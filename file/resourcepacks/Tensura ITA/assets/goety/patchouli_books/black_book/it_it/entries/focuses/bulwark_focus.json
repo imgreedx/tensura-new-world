@@ -1,0 +1,18 @@
+{
+  "name": "Bulwark Focus",
+  "icon": "goety:bulwark_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "All'inizio il focus evoca quattro scudi magici che ti orbitano intorno; ognuno assorbe un attacco prima di infrangersi, respingendo l'aggressore. Dopo un po' gli scudi svaniscono."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/bulwark_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:bulwark_focus": 1
+  }
+}

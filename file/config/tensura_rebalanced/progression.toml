@@ -1,0 +1,57 @@
+[kill_ep]
+	#Normal kill reward and its party share only. 2 turns the default combined 3% aura/magicule gain into 6%, before diminishing returns. Does not multiply predation or addon bonuses. Native Magicule/Aura Gain attributes still apply; Cultivator Rebalanced adds its scoped personal normal-kill bonus.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	baseKillMultiplier = 2.0
+
+[resistance_learning]
+	#Minimum ticks between successful damage-learning increments, per player and resistance. Limits regeneration and rapid multi-hit farming without changing mitigation.
+	# Default: 20
+	# Range: 1 ~ 12000
+	intervalTicks = 20
+	#Maximum mastery points per interval, after learning bonuses. Existing earned progress is preserved. Damage requirements and tier totals remain native.
+	# Default: 1.0
+	# Range: 0.01 ~ 1000.0
+	maxPointsPerInterval = 1.0
+
+[warden_spawning]
+	#One live Warden per horizontal radius, plus a cooldown around each Warden death. Saved across restarts; loaded existing Wardens are preserved.
+	enabled = true
+	# Default: 1000
+	# Range: 1 ~ 30000000
+	radiusBlocks = 1000
+	#Server game ticks after a death; 6000 ticks is five minutes at 20 TPS.
+	# Default: 6000
+	# Range: 0 ~ 720000
+	deathCooldownTicks = 6000
+
+#BP4-15. With learningPointRequirement = 0 in config/tensura/ability/ability_config.toml,
+#a newly acquired skill, battlewill or magic starts at mastery 0 and is usable at once.
+#Characters created BEFORE that change still hold skills at a negative mastery, which means
+#they are stuck in a learning state that nothing fills any more for non-resistances.
+#This pass runs ONCE per character, on login, and sets every held skill, battlewill and magic
+#that is not a Resistance and whose mastery is below zero to 0.
+#It does NOT charge the acquisition cost those skills never paid: they are grandfathered.
+[learning_migration]
+	#Master switch. Turning this off leaves old characters mid-learning for ever.
+	enabled = true
+	#Send the player one chat line saying how many skills were unlocked. The count is logged either way.
+	announceInChat = true
+	#Keep Resistances and Nullifications on their damage bar, whatever grants them.
+	#Character creation already does this by itself (ReincarnationMenu branches to the per-tier
+	#value for a ResistSkill), but the OTHER grant routes do not: ascension's race lines hand out
+	#Resistances through TensuraRace.gainIntrinsicLearnable, which goes through the shared
+	#getAcquirementMastery and would therefore hand you a finished Nullification the moment you
+	#evolve. With this on, a Resistance ALWAYS starts at minus its own tier requirement
+	#(350 / 500 / 700 from resistance_config.toml), no matter which mod granted it.
+	#Turn it off only if you want option (b) from the design doc - every resistance active at once.
+	resistancesKeepDamageBar = true
+
+#BP4-25. mysticism charges Soul Energy for UNIQUE skills only - Ultimates are explicitly
+#excluded - and the budget is announced once at character creation and never mentioned again.
+#This adds a Skill Numbers line to every Unique showing what you hold, what your maximum is,
+#and what this particular skill would cost. Read-only: it changes no number in the game.
+#Needs mysticism installed; with the mod absent the line simply does not appear.
+[soul_energy_line]
+	#Master switch for the Soul Energy line on Unique skills.
+	enabled = true

@@ -1,0 +1,20 @@
+{
+  "name": "Fire Spawn Cage",
+  "icon": "goety:flame_capture",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A meno di costruirsi la base attorno a un Monster Spawner, fare avanti e indietro può diventare estenuante. Peccato non si possa semplicemente raccogliere quel congegno arcano e portarselo dietro ovunque. A meno che..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:flame_capture",
+      "text": "La gabbia può catturare il nucleo fiammeggiante dello Spawner, rompendo il blocco nel processo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una volta catturato il nucleo, cliccando col tasto destro su una $(l:intro/cursed_cage)Cursed Cage$() vuota la trasformerai in una copia dello Spawner originale, rendendo più comodi l'Infusione maledetta e le farm di mob! L'oggetto, però, verrà distrutto nel farlo."
+    }
+  ]
+}

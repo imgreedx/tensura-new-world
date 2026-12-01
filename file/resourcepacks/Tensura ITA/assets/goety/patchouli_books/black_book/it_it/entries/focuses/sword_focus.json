@@ -1,0 +1,18 @@
+{
+  "name": "Magic Sword Focus",
+  "icon": "goety:sword_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Proprio come l'Envioker e il Vizier, puoi scagliare una copia della tua spada nel punto in cui guardi. Per lanciare questo incantesimo devi avere una spada nella mano principale o in quella secondaria, e ogni lancio ne consuma la durabilità. Il Focus può essere incantato con Velocità, che aumenta la rapidità della spada volante."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/sword_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sword_focus": 1
+  }
+}

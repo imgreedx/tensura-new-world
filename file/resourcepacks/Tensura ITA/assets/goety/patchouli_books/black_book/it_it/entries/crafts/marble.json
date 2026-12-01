@@ -1,0 +1,53 @@
+{
+  "name": "Blocchi di Marble e varianti",
+  "icon": "goety:marble",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Marble è un blocco dall'aspetto raffinato che si trova sulle vette più alte del mondo. Purtroppo quelle vette sono ben oltre la tua portata, ma con l'Energia delle anime, l'Infusione maledetta e la Calcite puoi procurarti questi splendidi blocchi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:marble/marble_craft",
+      "recipe2": "goety:marble/slate_marble"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gli Indented Gold Block, pur meno scintillanti di un Block of Gold pieno, restano simboli di sfarzo e ricchezza assoluti. Uno strano materiale da costruzione per quello che, a quanto ti risulta, era un antico santuario."
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "goety:indented_gold/indented_gold"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si dice che i blocchi di Highrock siano la roccia che forma le vette più alte del mondo. Da quel che hai sentito, sembrano una variante dell'Andesite, e la versione levigata viene usata nelle forge più elevate."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:highrock/highrock"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Anche le Cragrock formerebbero le vette del mondo, e lassù vengono usate per i muri dei villaggi e per la pavimentazione."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:crag/cragrocks"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le Siltstone sono blocchi strani, dall'aspetto più vario di qualsiasi altro. Possono essere caotiche e mescolarsi a Marble e Jade, ma servono anche a creare diversi blocchi decorativi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:silt/siltstone_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:rusty_iron_grate",
+      "recipe2": "goety:rusty_iron_bars"
+    }
+  ]
+}

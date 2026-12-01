@@ -1,0 +1,14 @@
+#Whether Ice Devil's Appetite works.
+enabled = true
+#Magicules restored by eating ice.
+magiculePerIce = 600.0
+#Magicules restored by eating packed ice.
+magiculePerPackedIce = 1200.0
+#Magicules restored by eating blue ice.
+magiculePerBlueIce = 2400.0
+#Magicules restored by eating a snowball.
+magiculePerSnowball = 150.0
+#Ticks before the next bite.
+cooldownTicks = 20
+#Whether an Ice Devil Slayer with the Appetite is immune to cold and freezing.
+coldImmunity = true

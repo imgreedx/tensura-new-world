@@ -1,0 +1,57 @@
+{
+  "name": "Shade Ossuary",
+  "icon": "goety:shade_ossuary",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ossa e teschi, com'era prevedibile, incanalano bene le energie necrotiche insieme alla Shade Stone. Con l'Osseous Focus hai creato un ossario capace di evocare a comando Servi Scheletro fedeli."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:shade/shade_ossuary"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per richiamare un Servo Scheletro, l'ossario ha bisogno di una Bone Meal. Come per lo Spider Nest, cliccandolo col tasto destro con una Bacchetta o un Bastone farai in modo che generi un servo solo quando c'è un bersaglio valido nei paraggi. Da accovacciato, invece, sceglierai se il servo comparirà a guardia del blocco o al seguito del proprietario."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In base a ciò che lo circonda, proprio come per gli $(l:rituals/dark_altar)Altari$(), il servo può comparire in una variante diversa dal normale Scheletro."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Sunken Skeleton",
+      "text": "Requisiti: $(li)L'ossario è sommerso"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Stray",
+      "text": "Requisiti: $(li)L'ossario si trova in un bioma innevato $(br)$(l)OPPURE$()$() $(li)20 blocchi di neve qualsiasi $(li)8 blocchi di ghiaccio qualsiasi"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Mossy Skeleton",
+      "text": "Requisiti: $(li)L'ossario si trova in una giungla $(br)$(l)OPPURE$()$() $(li)20 Vines $(li)8 Leaves"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Rattled",
+      "text": "Requisiti: $(li)L'ossario è esposto a un temporale in corso $(br)$(l)OPPURE$()$() $(li)1 Lightning Rod $(li)8 Block of Copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Skeleton Pillager",
+      "text": "Requisiti: $(li)L'ossario si trova in un Pillager Outpost $(br)$(l)OPPURE$()$() $(li)15 Dark Oak Log $(li)4 Carved Pumpkin o Target"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "title": "Servi Wither Skeleton",
+      "text": "Requisiti: $(li)L'ossario si trova in una Nether Fortress $(br)$(l)OPPURE$()$() $(li)32 Nether Brick qualsiasi $(li)8 Nether Wart"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shade_ossuary": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Smack Stone Focus",
+  "icon": "goety:smack_stone_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai presente il detto \"prendere due piccioni con una fava\"? Queste pietre sono troppo fragili per colpire più di un bersaglio, ma non solo rendono difficile saltare o volare a chi viene colpito: gli infliggono anche più danni se non è a terra."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/smack_stone_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() scaglierai tre pietre anziché una."
+    }
+  ]
+}

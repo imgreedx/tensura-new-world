@@ -1,0 +1,73 @@
+[DarkLightning]
+	#The Cost of the Lightning Beam.
+	beamCost = 500.0
+	#The Cost of the Lightning Smite.
+	smiteCost = 900.0
+	#The Lightning Damage of the Beam.
+	beamDamage = 150.0
+	#The Lightning Damage of each Smite.
+	smiteDamage = 450.0
+	#The range of the Lightning Beam (in blocks).
+	beamRange = 32.0
+	#The hit radius of the Lightning Beam (in blocks).
+	beamHitRadius = 1.2
+	#The range of the Lightning Smite (in blocks).
+	smiteRange = 48.0
+	#The radius of the Lightning Smite (in blocks).
+	smiteRadius = 3.5
+	#The extra Smites called down when mastered.
+	masteredExtraSmites = 2
+	#Ticks between each extra Smite.
+	smiteStaggerTicks = 6
+
+[DestructionStorm]
+	#The Cost of raising the Storm.
+	castCost = 45000.0
+	#The Cost of the Storm per second.
+	upkeepPerSecond = 5000.0
+	#The radius of the Storm (in blocks).
+	baseRadius = 24.0
+	#The radius multiplier of the Storm when mastered.
+	masteredRadiusMultiplier = 2.0
+	#Ticks the Storm takes to reach its full radius.
+	formTicks = 30
+	#The Wind Damage per second of the Storm against weaker targets.
+	weakWindDamage = 500.0
+	#The Lightning Damage per second of the Storm against weaker targets.
+	weakLightningDamage = 300.0
+	#The Wind Damage per second of the Storm.
+	strongWindDamage = 300.0
+	#The Lightning Damage per second of the Storm.
+	strongLightningDamage = 150.0
+	#EP threshold for weaker targets of the Storm (targetEP < ownerEP * threshold).
+	weakRatio = 0.5
+	#EP threshold for targets the Storm kills outright (targetEP < ownerEP * threshold).
+	executeRatio = 0.3
+	#Ticks the Storm must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+
+[RuinTempest]
+	#The Cost of raising the Storm.
+	castCost = 145000.0
+	#The Cost of the Storm per second.
+	upkeepPerSecond = 35000.0
+	#The radius of the Storm (in blocks).
+	baseRadius = 36.0
+	#The radius multiplier of the Storm when mastered.
+	masteredRadiusMultiplier = 2.0
+	#Ticks the Storm takes to reach its full radius.
+	formTicks = 30
+	#The Wind Damage per second of the Storm against weaker targets.
+	weakWindDamage = 750.0
+	#The Lightning Damage per second of the Storm against weaker targets.
+	weakLightningDamage = 400.0
+	#The Wind Damage per second of the Storm.
+	strongWindDamage = 500.0
+	#The Lightning Damage per second of the Storm.
+	strongLightningDamage = 450.0
+	#EP threshold for weaker targets of the Storm (targetEP < ownerEP * threshold).
+	weakRatio = 0.5
+	#EP threshold for targets the Storm kills outright (targetEP < ownerEP * threshold).
+	executeRatio = 0.3
+	#Ticks the Storm must be held to gain a mastery point.
+	masteryIntervalTicks = 100

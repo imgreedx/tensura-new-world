@@ -1,0 +1,38 @@
+#Effects this skill grants immunity to while toggled. Use <namespace:path> IDs.
+immuneEffectIds = ["tensura:infinite_inprisonment", "tensura:spatial_blockade"]
+#Effects Defense Domination ignores while toggled: the Anti Magic Area and Magic Jamming effects.
+antiMagicEffectIds = ["tensura:anti_magic", "tensura:magic_interference"]
+#Magicule cost, per effect level, to strip a status effect in Law Control.
+effectRemoveMagicule = 500.0
+#Magicule cost to strip one harmful attribute modifier in Law Control.
+modifierRemoveMagicule = 1500.0
+#Magicule cost to start researching one of your skills in Law Control.
+researchMagicule = 25000.0
+#Ticks a research takes for Common, Intrinsic, Resistance and Extra skills.
+researchTicks = 600
+#Ticks a research takes for Unique skills.
+researchTicksUnique = 1200
+#Ticks a research takes for Ultimate skills.
+researchTicksUltimate = 2400
+#Ticks after a skill hit during which an effect from the same attacker is counted as that skill's effect.
+effectAttributionTicks = 3
+#Seconds a Law Emulation lasts.
+emulationSeconds = 60
+#Seconds a Law Emulation lasts once Law Domination is mastered.
+emulationSecondsMastered = 180
+#Cooldown in seconds on Law Emulation after starting one.
+emulationCooldown = 60
+#Magicule cost to start emulating a Common, Intrinsic, Resistance or Extra skill.
+emulationMagicule = 5000.0
+#Magicule cost to start emulating a Unique skill.
+emulationMagiculeUnique = 25000.0
+#Magicule cost to start emulating an Ultimate skill.
+emulationMagiculeUltimate = 150000.0
+#Magicules drained each second while emulating a Common, Intrinsic, Resistance or Extra skill.
+emulationDrain = 100.0
+#Magicules drained each second while emulating a Unique skill.
+emulationDrainUnique = 500.0
+#Magicules drained each second while emulating an Ultimate skill.
+emulationDrainUltimate = 2500.0
+#Skills Law Emulation can never copy or imitate. Use <namespace:path> IDs, or <namespace:*> for a whole mod.
+emulationBlacklist = ["trnightmare:stasis", "trnightmare:cadence", "trnightmare:gabriel", "trnightmare:deal_maker", "trnightmare:pazuzu", "trnightmare:love", "trnightmare:faith", "trnightmare:purity", "trnightmare:reticence", "trnightmare:repose", "trnightmare:selflessness", "trnightmare:piety", "trnightmare:truth", "trnightmare:pacifism", "trnightmare:patience", "mysticism:stagnator"]

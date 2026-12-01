@@ -1,0 +1,127 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_tesori"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "apotheosis:gem"
+	}
+	id: "5A6F0A0000000000"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7001010000000B"]
+			id: "5A6F0A0000000001"
+			rewards: [{
+				id: "5A6F0A0000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F0A0000000002"
+				item: { count: 1, id: "apotheosis:gem" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0A0000000001"]
+			id: "5A6F0A0000000004"
+			rewards: [{
+				id: "5A6F0A0000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_apotheosis_salvaging_table"
+				criterion: ""
+				icon: {
+					id: "apotheosis:salvaging_table"
+				}
+				id: "5A6F0A0000000005"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0A0000000004"]
+			id: "5A6F0A0000000007"
+			rewards: [{
+				id: "5A6F0A0000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_apotheosis_reforging_table"
+				criterion: ""
+				icon: {
+					id: "apotheosis:reforging_table"
+				}
+				id: "5A6F0A0000000008"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0A0000000007"]
+			id: "5A6F0A000000000A"
+			rewards: [{
+				id: "5A6F0A000000000C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_apotheosis_gem_cutting_table"
+				criterion: ""
+				icon: {
+					id: "apotheosis:gem_cutting_table"
+				}
+				id: "5A6F0A000000000B"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0A000000000A"]
+			id: "5A6F0A000000000D"
+			rewards: [{
+				id: "5A6F0A000000000F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F0A000000000E"
+				item: { count: 1, id: "artifacts:everlasting_beef" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F0A000000000D"]
+			id: "5A6F0A0000000010"
+			rewards: [{
+				id: "5A6F0A0000000012"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_relics_researching_table"
+				criterion: ""
+				icon: {
+					id: "relics:researching_table"
+				}
+				id: "5A6F0A0000000011"
+				type: "advancement"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,350 @@
+{
+ "blensura:blinding_glamour": {
+  "overview": [
+   "Applica Cecità I per 8 s ai nemici in un riquadro di 5 blocchi attorno a te. Non infligge danni diretti.",
+   "Costa 8,000 MP una sola volta a rilascio completato. Salmodia base: 3 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "L'espansione arriva a 7.5 blocchi e i nemici colpiti ricevono anche Lentezza I per 5 s.",
+   "La salmodia base diventa 1.5 s prima dei modificatori di velocità. Il prezzo in MP resta 8,000."
+  ],
+  "modes": {}
+ },
+ "blensura:false_death": {
+  "overview": [
+   "Prepara una finta morte: un colpo idoneo che ti lascerebbe al 30% degli HP massimi o meno tenta di annullare il colpo e lasciare un'esca per la fuga. In questa versione la risposta preparata dura circa 16 minuti e 40 secondi, perché il contatore avanza con gli aggiornamenti periodici delle abilità. Non può intercettare i colpi che ignorano l'invulnerabilità. Ricarica: 120 s.",
+   "Costa 90.000 MP una volta, a rilascio completato. Formula base: 6 s prima dei modificatori di velocità di formula; nessun costo continuo."
+  ],
+  "mastery": [
+   "Escape Falsifier I e Presence Concealment II durano 25 s invece di 15 s, e la fuga concede anche Velocità II per 5 s. Il timer della risposta preparata non cambia.",
+   "La recitazione base diventa 3 s prima dei modificatori di velocità. Il prezzo resta 90,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:false_reading": {
+  "overview": [
+   "Falsifica il tuo profilo di valutazione: gli analisti più deboli vedranno le informazioni che scegli tu."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "toggle false reading": {
+    "text": [
+     "Attiva o disattiva il tuo falso profilo di valutazione."
+    ],
+    "mastery": []
+   },
+   "edit profile": {
+    "text": [
+     "Apri l'editor per cambiare le informazioni mostrate dal tuo falso profilo."
+    ],
+    "mastery": []
+   },
+   "": {
+    "text": [
+     "Questo slot senza nome non ha azioni. Seleziona una modalità con nome per usare l'abilità."
+    ]
+   },
+   "clear profile": {
+    "text": [
+     "Cancella il falso profilo salvato."
+    ]
+   }
+  }
+ },
+ "blensura:false_sound": {
+  "overview": [
+   "Crea un diversivo 12 blocchi più avanti, che attira i mob entro 12 blocchi da esso a indagare. Non infligge danni diretti.",
+   "Costa 5.000 MP una sola volta a rilascio completato. Canto base: 2 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "Anche i nemici entro 6 blocchi dal diversivo ricevono Confusione I per 4 s.",
+   "La recitazione base scende a 1 s prima dei modificatori di velocità di recitazione. Il prezzo resta 5.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:false_step": {
+  "overview": [
+   "Ottieni Velocità I e Fate Change I per 10 s e crea due immagini residue che durano 2 s. Le immagini extra sono gestite dall'aggiornamento periodico dell'abilità, quindi non sono garantite ogni 0,5 s. Non infligge danni diretti.",
+   "Costa 4,000 MP una volta, a rilascio completato. Canto base: 1.5 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "Speed e Fate Change passano al livello II. Le due immagini residue iniziali durano 3 s; il potenziamento dura sempre 10 s.",
+   "Il canto base diventa di 0.75 s prima dei modificatori di velocità del canto. Il costo resta 4,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:false_wound": {
+  "overview": [
+   "Colpisci un bersaglio entro 16 blocchi con 40 danni mentali base, o 80 se ha già Follia. Infliggi anche Fragilità I per 15 s.",
+   "Costa 22.000 MP una sola volta, a rilascio completato. Recitazione base: 5.5 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Applica anche Lentezza I per 15 s. I danni diretti restano 40, o 80 contro un bersaglio già impazzito.",
+   "La recitazione base scende a 2,75 s prima dei modificatori di velocità di recitazione. Il prezzo resta 22.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:forced_charm": {
+  "overview": [
+   "Prova a costringere una creatura idonea al tuo servizio. Questa abilità è disattivata in questo pack."
+  ],
+  "mastery": [
+   "Abbassa gli EP richiesti a chi la lancia da 75 a 50 volte gli EP del bersaglio. È un controllo di rapporto, non un bonus ai danni."
+  ],
+  "modes": {}
+ },
+ "blensura:grand_illusion": {
+  "overview": [
+   "I nemici in un'espansione di 20 blocchi ricevono Movement Interference II, Sfortuna III, Affaticamento I e Nausea I per 45 s. Tu e gli alleati ottenete Presence Concealment I per 45 s. Non infligge danni diretti. Ricarica: 180 s.",
+   "Costa 150.000 MP una volta, a rilascio completato. Canto base: 13 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "L'espansione arriva a 30 blocchi e Confusione sale al livello II. Gli altri livelli d'effetto e tutte le durate restano invariati.",
+   "Il canto base diventa di 6.5 s prima dei modificatori di velocità del canto. Il costo resta 150,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:hallucination": {
+  "overview": [
+   "Un bersaglio entro 16 blocchi riceve Follia I, Confusione I e Sfortuna II per 15 s. Non c'è un colpo separato a danno diretto.",
+   "Costa 15,000 MP una volta, a rilascio completato. Recitazione base: 4.5 s prima dei modificatori di velocità; nessun pagamento continuo."
+  ],
+  "mastery": [
+   "Follia e Confusione salgono al livello II e Sfortuna al livello III, tutte per 25 s. Follia II può danneggiare gli HP spirituali tramite l'effetto di stato.",
+   "La formula base diventa 2,25 s prima dei modificatori di velocità di formula. Il costo resta 15.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:illusionary_terrain": {
+  "overview": [
+   "I nemici in un'area estesa di 10 blocchi ricevono Movement Interference I, Sfortuna II e Affaticamento I per 30 s. È un'interferenza al movimento, non Confusione; non c'è un colpo a danno diretto.",
+   "Costa 25,000 MP una volta, a rilascio completato. Canto base: 6 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "L'espansione arriva a 15 blocchi. Movement Interference diventa di livello II e Sfortuna di livello III; tutti e tre gli effetti durano 45 s.",
+   "La recitazione base scende a 3 s prima dei modificatori di velocità di recitazione. Il prezzo resta 25.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:magic_overclock": {
+  "overview": [
+   "Apri l'editor di regolazione per scegliere un fattore di overclock per ogni incantesimo appreso idoneo. Il fattore scelto moltiplica il costo in MP dell'incantesimo. Senza padronanza, i fattori 2/3/4/5 danno danni x1,5/x2/x2,5/x3."
+  ],
+  "mastery": [
+   "I danni ricevono l'intero moltiplicatore scelto invece del bonus normale ridotto: fattore 5 significa 5x costo in MP e 5x danni invece di 3x danni. Sblocca anche il fattore 10, con 10x costo in MP e 10x danni."
+  ],
+  "modes": {}
+ },
+ "blensura:mind_fog": {
+  "overview": [
+   "I nemici entro un'area estesa di 12.5 blocchi ricevono Cecità I, Fatica da scavo II e Sfortuna II per 30 s. Non infligge danni diretti.",
+   "Costa 45,000 MP una sola volta a rilascio completato. Formula base: 8 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Applica anche Confusione I per gli stessi 30 s.",
+   "Il canto base diventa di 4 s prima dei modificatori di velocità del canto. Il costo resta 45,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:mirage": {
+  "overview": [
+   "Ottieni Invisibilità I per 20 s. Attaccare interrompe l'invisibilità e Presence Concealment. Non infligge danni diretti.",
+   "Costa 2.000 MP una sola volta, a rilascio completato. Recitazione base: 1 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Ottieni anche Presence Concealment I per 23 s.",
+   "Il canto base diventa 0.5 s prima dei modificatori di velocità di canto. Il costo resta 2.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:mirror_veil": {
+  "overview": [
+   "Prepara una carica di intercettazione e ottieni Fate Change I per 30 s. Intercettare un colpo consuma una carica e tenta una fuga teletrasportandoti di 5 blocchi. In questa versione il timer della carica dura circa 50 minuti, perché avanza solo con gli aggiornamenti periodici dell'abilità. Ricarica: 30 s.",
+   "Costa 20,000 MP una sola volta a rilascio completato. Salmodia base: 5 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Prepara due cariche invece di una e ottieni Fate Change II per 30 s. Durata del timer di carica e distanza del teletrasporto restano invariate.",
+   "La formula base diventa 2,5 s prima dei modificatori di velocità di formula. Il costo resta 20.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:nightmare_vision": {
+  "overview": [
+   "Un bersaglio entro 18 blocchi subisce Fear III, Slowness II e Weakness II per 20 s. Il colpo infligge anche 150 danni mentali base se il bersaglio ha già Insanity o Blindness.",
+   "Costa 70,000 MP una sola volta a rilascio completato. Formula base: 10 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Infligge anche Paura I per 8 s ai nemici in un'area estesa di 8 blocchi attorno al bersaglio. I 150 danni diretti condizionali non cambiano.",
+   "La formula base diventa 5 s prima dei modificatori di velocità di formula. Il costo resta 70.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:perfect_disguise": {
+  "overview": [
+   "Ottieni Invisibilità I, Presence Concealment II e Falsifier I per 300 s. Attaccare interrompe invisibilità e occultamento. Non infligge danni diretti.",
+   "Costa 80.000 MP una sola volta a rilascio completato. Canto base: 9 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "Presence Concealment passa al livello III e Falsifier al livello II. La durata resta 300 s.",
+   "Il canto base diventa di 4.5 s prima dei modificatori di velocità di canto. Il prezzo in MP resta 80,000."
+  ],
+  "modes": {}
+ },
+ "blensura:phantom_army": {
+  "overview": [
+   "Crea cinque esche che non attaccano per 6 s, attirando i mob ostili entro 14 blocchi. Fino a cinque nemici vicini subiscono ciascuno 25 danni mentali base e Paura I per 5 s.",
+   "Costa 40.000 MP una sola volta, a rilascio completato. Recitazione base: 8 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "Crea dieci esche per 11 s. Fino a dieci nemici subiscono ciascuno 40 danni mentali base e Paura I per 10 s.",
+   "Il canto base diventa di 4 s prima dei modificatori di velocità di canto. Il prezzo in MP resta 40,000."
+  ],
+  "modes": {}
+ },
+ "blensura:phantom_image": {
+  "overview": [
+   "Crea un'esca che non attacca per 15 s, attirando i mob ostili entro 10 blocchi. Ottieni Occultamento della presenza I per 30 s e Invisibilità I per 3 s. Non infligge danni diretti.",
+   "Costa 6,000 MP una sola volta a rilascio completato. Salmodia base: 2.5 s prima dei modificatori di velocità; nessun costo continuo."
+  ],
+  "mastery": [
+   "L'esca dura 30 s e attira entro 16 blocchi. L'occultamento sale al livello III e l'invisibilità dura 5 s.",
+   "La formula base scende a 1.25 s prima dei modificatori di velocità. Il costo resta 6,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:phantom_pain": {
+  "overview": [
+   "Colpisci un bersaglio entro 16 blocchi con 50 danni mentali base e infliggi Weakness I per 10 s.",
+   "Costa 18.000 MP una volta, a rilascio completato. Canto base: 5 s prima dei modificatori di velocità di canto; nessun costo continuo."
+  ],
+  "mastery": [
+   "Il colpo diventa 80 danni mentali base più Debolezza II per gli stessi 10 s.",
+   "La salmodia base diventa 2.5 s prima dei modificatori di velocità. Il prezzo in MP resta 18,000."
+  ],
+  "modes": {}
+ },
+ "blensura:reality_mirage": {
+  "overview": [
+   "Richiede un bersaglio entro 18 blocchi con almeno due tra Insanity, Fear, Blindness, Confusion o Movement Interference. Tenta due colpi separati da 250 danni mentali base e 150 danni magici base, poi infligge Fear IV e Fragility II per 30 s e Paralysis I per 10 s. L'immunità ai colpi può impedire che i due danni si sommino.",
+   "Costa 350.000 MP una volta, al rilascio completato. Recitazione base: 18 s prima dei modificatori di velocità di recitazione; nessun pagamento continuo."
+  ],
+  "mastery": [
+   "Il colpo mentale diventa 400 e Paura sale al livello V. Il colpo magico separato resta 150; la durata degli effetti non cambia.",
+   "La recitazione base diventa 9 s prima dei modificatori di velocità. Il prezzo resta 350,000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:reflection_trap": {
+  "overview": [
+   "Colpisci un bersaglio entro 16 blocchi con 60 danni mentali base e infliggi Interferenza al movimento III e Confusione II per 5 s.",
+   "Costa 55,000 MP una volta, a rilascio completato. Recitazione base: 9 s prima dei modificatori di velocità; nessun pagamento continuo."
+  ],
+  "mastery": [
+   "Il colpo diventa di 100 danni mentali base ed entrambi gli effetti durano 8 s.",
+   "Il canto base diventa 4.5 s prima dei modificatori di velocità di canto. Il costo resta 55.000 MP."
+  ],
+  "modes": {}
+ },
+ "blensura:residual_slice": {
+  "overview": [
+   "Crea fendenti di spada invisibili sospesi a mezz'aria.",
+   "Ogni fendente accumulato registra il tuo Danno d'attacco al momento della creazione, con un minimo di 1. Un fendente attivato tenta quel valore come colpo fisico; non ha un valore di danni fisso separato."
+  ],
+  "mastery": [
+   "Raddoppia le fette accumulabili, da 5 a 10, e la loro durata, da 30 a 60 secondi."
+  ],
+  "modes": {}
+ },
+ "blensura:subordinate_management": {
+  "overview": [
+   "Consulta i tuoi seguaci e invita i giocatori in un legame permanente, che devono accettare."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "": {
+    "text": [
+     "Questo slot senza nome non ha azioni. Scegli una modalità con nome per gestire i tuoi sottoposti."
+    ]
+   },
+   "review subordinates": {
+    "text": [
+     "Apri l'elenco dei sottoposti per controllarli o congedarli."
+    ]
+   },
+   "invite player": {
+    "text": [
+     "Invita il giocatore inquadrato in un legame consensuale da sottoposto."
+    ]
+   }
+  }
+ },
+ "blensura:subspace": {
+  "overview": [
+   "Apri un regno tascabile privato, conserva oggetti ed espelli i visitatori dalla tua isola."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "spatial storage": {
+    "text": [
+     "Apri il tuo deposito tascabile per depositare o recuperare oggetti."
+    ],
+    "mastery": []
+   },
+   "open portal": {
+    "text": [
+     "Apri un portale verso la tua isola Subspace personale. Da dentro, apri un portale di ritorno per uscire."
+    ],
+    "mastery": []
+   },
+   "single remove": {
+    "text": [
+     "Espelli il giocatore che stai mirando dalla tua isola di Subspace, rimandandolo alla sua destinazione salvata."
+    ],
+    "mastery": []
+   },
+   "remove all": {
+    "text": [
+     "Espelli tutti i giocatori dalla tua isola Subspace e rimandali alle destinazioni salvate."
+    ],
+    "mastery": []
+   },
+   "": {
+    "text": [
+     "Questo slot senza nome non ha azioni. Seleziona una modalità con nome per usare Subspace."
+    ]
+   }
+  }
+ },
+ "blensura:summon_angel": {
+  "overview": [
+   "Richiama un giocatore Angelo idoneo e non vincolato che si trova nell'Elemental Realm. Il giocatore deve accettare perché il rituale d'arrivo si completi. La padronanza aggiunge una modalità per scegliere quale giocatore chiamare. Evoca un giocatore e non infligge danni diretti."
+  ],
+  "mastery": [
+   "Sblocca la modalità mirata Angel Player Summoning, così puoi scegliere il giocatore da chiamare invece di usare la richiesta non mirata. Eredita la ricarica padroneggiata dell'evocazione dei Demoni di {cfg:summoning.SummonDaemon.cooldownMastered|duration}. L'evocazione non infligge un colpo a danno diretto fisso."
+  ],
+  "modes": {
+   "summon angel": {
+    "text": [
+     "Completa il lancio di evocazione per inviare richieste ai giocatori Angel idonei e senza legami nell'Elemental Realm. Ogni giocatore ha 30 s per accettare o rifiutare. Una richiesta accettata addebita MP pari agli EP massimi del giocatore per {cfg:summoning.SummonDaemon.costMultiplier}, poi avvia il rituale d'arrivo. Servono Mysticism e il suo Elemental Realm."
+    ],
+    "mastery": [
+     "La richiesta normale resta disponibile. La padronanza sblocca anche Targeted Angel Summoning."
+    ]
+   },
+   "targeted angel summoning": {
+    "text": [
+     "Richiede padronanza. Completa il lancio per aprire la lista dei giocatori Angelo idonei, poi scegli quello da chiamare dal Regno Elementale. Il giocatore deve comunque accettare entro 30 s. All'accettazione si pagano MP pari agli EP massimi del giocatore per {cfg:summoning.SummonDaemon.costMultiplier} e parte il rituale d'arrivo. Questa azione non infligge danni diretti."
+    ],
+    "mastery": [
+     "Sblocca questa richiesta mirata. Non salta l'accettazione del giocatore selezionato né i controlli di idoneità."
+    ]
+   }
+  }
+ }
+}

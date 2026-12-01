@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 49000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the field can be centred, in blocks.
+aimRange = 28.0
+#Radius of the field in blocks.
+radius = 12.0
+#How long the field lasts, in ticks.
+durationTicks = 240
+#Total damage per second to every enemy inside.
+damagePerSecond = 24.0
+#Slowness amplifier for enemies inside. 2 means Slowness III.
+slownessAmplifier = 2
+#Strength of the slippery shove enemies get on the foam. Entities tagged no_forced_move are never moved.
+slideStrength = 0.32
+#Ticks between slippery shoves.
+slideInterval = 5
+#Speed amplifier for allies inside. 0 means Speed I.
+allySpeedAmplifier = 0
+#Whether allies inside get Dolphin's Grace.
+allyDolphinsGrace = true

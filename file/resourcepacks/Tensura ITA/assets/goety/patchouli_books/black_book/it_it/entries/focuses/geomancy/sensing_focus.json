@@ -1,0 +1,19 @@
+{
+  "name": "Sensing Focus",
+  "icon": "goety:sensing_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus ti conferisce Tremor Sense, che fa apparire luminosa ai tuoi occhi qualsiasi creatura si trovi a terra. L'effetto funziona solo se anche tu hai i piedi sul terreno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/sensing_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'incantamento Potenza aumenta il livello dell'effetto Tremor Sense, raddoppiandone il raggio a ogni livello."
+    }
+  ]
+}

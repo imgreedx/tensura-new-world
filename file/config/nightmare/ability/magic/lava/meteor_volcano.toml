@@ -1,0 +1,28 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 52500.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the barrage can be centred, in blocks.
+aimRange = 32.0
+#Radius of the area the fists rain onto, in blocks.
+radius = 12.0
+#Number of magma fists in the barrage.
+fistCount = 24
+#Ticks the fists spend erupting skyward before the first one falls.
+riseTicks = 20
+#Ticks over which all fists land.
+rainTicks = 60
+#Ticks each fist takes to fall from the sky.
+fallTicks = 12
+#Total damage of each fist impact.
+damage = 64.0
+#Radius of each fist impact, in blocks.
+impactRadius = 2.5
+#Most fist impacts that can damage the same enemy in one cast.
+maxHitsPerTarget = 6
+#Seconds an enemy hit by a fist burns.
+burnSeconds = 3.0
+#Share of fists aimed at enemies in the area instead of random spots. 0 to 1.
+seekShare = 0.4

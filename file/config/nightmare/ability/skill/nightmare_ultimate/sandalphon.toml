@@ -1,0 +1,48 @@
+#Magicule cost to acquire Sandalphon, Lord of Judgment.
+mpAcquirement = 500000.0
+#Raid wins required for Judgment acquisition.
+raidWinsRequired = 15
+#Mastered skills required for Judgment acquisition.
+masteredSkillsRequired = 25
+#Silent Movement toggle: presence concealment amplifier (level = value - 1).
+concealmentLevel = 5
+#Existence Concealment attack damage bonus while active.
+concealAttackBonus = 8.0
+#Remove in-slot cooldown (skill seconds).
+removeCooldown = 5
+#Dispel in-slot cooldown (skill seconds).
+dispelCooldown = 3
+#Eraser in-slot cooldown (skill seconds).
+eraserCooldown = 2
+#Necrosis in-slot cooldown (skill seconds).
+necrosisCooldown = 30
+#Necrosis duration (skill seconds).
+necrosisDuration = 25
+#Judgement combo cooldown (skill seconds).
+judgementCooldown = 1440
+#Judgement Necrosis duration (skill seconds).
+judgementNecrosisDuration = 60
+#Eraser instant-kill EP ratio vs user (normal).
+eraserKillEpRatio = 0.15
+#Eraser: fraction of target max magicule drained per hit (non-ultimate targets).
+eraserMpDrainRatio = 0.05
+#Eraser: fraction of target max magicule drained vs ultimate holders.
+eraserMpDrainUltRatio = 0.025
+#Judgement Eraser instant-kill EP ratio vs user.
+judgementEraserKillEpRatio = 0.5
+#Judgement Eraser bonus EP drain fraction of target current EP.
+judgementEraserBonusEpRatio = 0.35
+#Judgement bonus damage per barrier point destroyed.
+judgementBarrierDamagePerPoint = 5.0
+#Sure Hit dash range.
+sureHitDashRange = 16.0
+#Sure Hit damage multiplier (attack damage).
+sureHitDamageMultiplier = 5.0
+#Sure Hit cooldown (skill seconds).
+sureHitCooldown = 5
+#Learning points required for Sure Hit of Assassination (mode learning).
+learnPointsSureHit = 500.0
+#Effect IDs purged by Remove barrier break and Dispel (namespace:path).
+conditionPurgeIds = ["tensura:multilayer_barrier", "tensura:haki_coat", "tensura:strengthen", "minecraft:resistance", "minecraft:absorption"]
+#Whether Sandalphon can be obtained naturally
+enableUltimateEvolution = true

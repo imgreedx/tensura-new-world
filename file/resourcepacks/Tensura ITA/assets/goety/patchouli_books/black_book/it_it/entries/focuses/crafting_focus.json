@@ -1,0 +1,15 @@
+{
+  "name": "Crafting Focus",
+  "icon": "goety:crafting_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A volte ci si dimentica il banco da lavoro, o non c'è modo di piazzarlo: averne uno sempre a portata di mano rende il crafting molto più comodo!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/crafting_focus"
+    }
+  ]
+}

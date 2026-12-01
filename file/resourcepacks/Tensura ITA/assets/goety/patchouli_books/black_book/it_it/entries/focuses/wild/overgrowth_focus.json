@@ -1,0 +1,22 @@
+{
+  "name": "Overgrowth Focus",
+  "icon": "goety:overgrowth_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con l'Energia delle anime fai spuntare possenti rampicanti immobili che sbarrano la strada ai tuoi bersagli oppure, se sei accovacciato, un possente rampicante fiorito che spara aculei velenosi. Se lo lanci accovacciato mentre fissi un bersaglio, il rampicante velenoso spunterà invece accanto a te."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/overgrowth_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se lanci l'incantesimo sott'acqua, al posto dei rampicanti evocherai possenti alghe kelp immobili. Cambia solo l'aspetto e il fatto di dover stare sott'acqua, anche se gli aculei del kelp velenoso non risentono dell'acqua. Indossando una $(l:crafts/garment/wild_robe)Wild Robe$() potrai attraversare rampicanti e kelp."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:overgrowth_focus": 1
+  }
+}

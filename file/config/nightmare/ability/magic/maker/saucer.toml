@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 3000.0
+#Cooldown in seconds.
+cooldown = 6
+#The damage of the saucer to each enemy, once on the way out and once on the way back.
+damage = 60.0
+#How far the saucer flies before it turns back, in blocks.
+range = 20.0
+#The flight speed of the saucer in blocks per tick.
+speed = 1.1
+#How close an enemy must pass to the saucer to be cut, in blocks.
+radius = 1.2

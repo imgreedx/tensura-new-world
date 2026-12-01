@@ -1,0 +1,28 @@
+{
+  "name": "Servo mietitore",
+  "icon": "goety:reaper_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/kill_a_reaper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi spettri vengono richiamati e piegati alla tua volontà al punto che le loro falci non feriscono né te né i tuoi alleati."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reaper_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/necromancy/reaping_focus)Reaping Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_reaper_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare i Mietitori cliccandoli con il tasto destro tenendo dell'Ectoplasm."
+    }
+  ]
+}

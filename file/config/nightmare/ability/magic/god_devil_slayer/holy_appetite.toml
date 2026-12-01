@@ -1,0 +1,12 @@
+#Whether Holy Devil's Appetite works.
+enabled = true
+#Magicules restored by eating Holy Essence.
+magiculePerEssence = 3000.0
+#Magicules restored by eating a golden apple.
+magiculePerGoldenApple = 1200.0
+#Magicules restored by eating an enchanted golden apple.
+magiculePerEnchantedApple = 4800.0
+#Ticks before the next bite.
+cooldownTicks = 20
+#Whether a Holy Devil Slayer with the Appetite is immune to holy damage and the Holy Damage effect.
+holyImmunity = true

@@ -1,0 +1,99 @@
+[StardustProduction]
+	#The Magicule Cost of one Stardust.
+	magiculePerStardust = 1000.0
+	#The Stardust made per tick by Stardust Production.
+	stardustPerTick = 1
+	#The Stardust made per tick by Stardust Production when mastered.
+	stardustPerTickMastered = 2
+	#Ticks Stardust Production must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+	#The max speed multiplier of Stardust Production.
+	maxAmplify = 5
+	#The max speed multiplier of Stardust Production when mastered.
+	maxAmplifyMastered = 10
+	#The Satanael output needed for Stardust Production to run on its own (in percent).
+	reactorOutputRequired = 100
+
+[InvisibleBarrier]
+	#The Stardust Cost of blocking a hit with Invisible Barrier.
+	blockCost = 250
+	#The Stardust Cost of blocking an Ultimate Skill with Invisible Barrier.
+	ultimateBlockCost = 500
+	#Ticks Invisible Barrier must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+	#The range Invisible Barrier pushes entities away from (in blocks).
+	contactMargin = 0.6
+	#The push strength of Invisible Barrier.
+	repelForce = 0.35
+
+[DragoNova]
+	#The Stardust Cost of Drago Nova per second.
+	stardustPerSecond = 100
+	#Ticks Drago Nova must be held per charge tier.
+	tierIntervalTicks = 10
+	#The Stardust needed for each charge tier of Drago Nova.
+	tierStardust = [100, 250, 450, 750, 1250, 2000, 3000, 4500, 6750, 10000, 15000, 22500, 33750, 50500, 75750, 113000, 186500, 280000, 420000, 630000, 945000, 1000000]
+	#The base Damage of Drago Nova.
+	baseDamage = 100.0
+	#The Damage of Drago Nova per charge tier.
+	damagePerTier = 100.0
+	#The Damage Drago Nova deals to the user per charge.
+	selfDamagePerCharge = 100.0
+	#The amount of damage pulses of Drago Nova.
+	pulses = 4
+	#The range of Drago Nova (in blocks).
+	range = 96.0
+	#The width of Drago Nova before the first tier (in blocks).
+	baseWidth = 1.0
+	#The charge needed for the first width tier of Drago Nova (0-1).
+	tier1Charge = 0.3
+	#The width of Drago Nova at the first tier (in blocks).
+	tier1Width = 3.0
+	#The charge needed for the second width tier of Drago Nova (0-1).
+	tier2Charge = 0.6
+	#The width of Drago Nova at the second tier (in blocks).
+	tier2Width = 6.0
+	#The charge needed for the third width tier of Drago Nova (0-1).
+	tier3Charge = 0.9
+	#The width of Drago Nova at the third tier (in blocks).
+	tier3Width = 9.0
+	#The length Drago Nova takes to widen to its full width (in blocks).
+	coneLength = 12.0
+	#The Cooldown of Drago Nova (in seconds).
+	cooldown = 45
+	#The size of the crater at the end of Drago Nova.
+	craterScale = 1.8
+	#The thickness of the melted rim of Drago Nova (in blocks).
+	griefRimThickness = 1.3
+	#The max blocks Drago Nova and Drago Buster change per tick.
+	griefBlocksPerTick = 2048
+	#The max blocks per tick that show the break effect for Drago Nova and Drago Buster.
+	griefBreakEffectsPerTick = 96
+	#The chance a stone block on the rim of Drago Nova or Drago Buster melts into lava.
+	griefMeltChance = 0.2
+	#The chance a stone block on the rim of Drago Nova or Drago Buster turns into magma.
+	griefScorchChance = 0.35
+
+[DragoBuster]
+	#The amount of blasts of Drago Buster per charge tier.
+	blastsPerTier = 14
+	#The max charge tiers of Drago Buster.
+	maxTiers = 4
+	#The Stardust Cost of the first tier of Drago Buster.
+	baseTierCost = 30
+	#Ticks Drago Buster must be held per charge tier.
+	tierIntervalTicks = 20
+	#The Damage of each blast of Drago Buster.
+	damagePerBlast = 300.0
+	#The width of Drago Buster at the lowest charge.
+	minWidth = 0.4
+	#The width of Drago Buster at full charge.
+	maxWidth = 1.8
+	#The impact radius of Drago Buster at the lowest charge (in blocks).
+	minImpactRadius = 0.75
+	#The impact radius of Drago Buster at full charge (in blocks).
+	maxImpactRadius = 2.5
+	#The range of Drago Buster (in blocks).
+	range = 48.0
+	#The Cooldown of Drago Buster (in seconds).
+	cooldown = 12

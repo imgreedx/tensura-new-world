@@ -1,0 +1,17 @@
+{
+  "name": "Teletrasportarsi con i rituali",
+  "icon": "goety:waystone",
+  "category": "goety:rituals",
+  "sortnum": 2,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con le $(l:crafts/waystone)Waystone$() puoi teletrasportarti in altri luoghi tramite i Rituali, purché si trovino nella stessa dimensione. "
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:teleport_ritual"
+    }
+  ]
+}

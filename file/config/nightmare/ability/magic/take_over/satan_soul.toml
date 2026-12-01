@@ -1,0 +1,10 @@
+#Chance (0-1) of absorbing the soul of a matching mob you kill.
+absorbChance = 0.1
+#Souls this tier can hold. A new soul replaces the oldest unlocked one.
+capacity = 4
+#Share (0-1) of the soul's base attributes added on top of your own while transformed.
+statShare = 0.8
+#Magicules to take a form, before the soul's strength multiplier.
+activationCost = 4000.0
+#Magicules drained every second while transformed, before the soul's strength multiplier.
+drainPerSecond = 150.0

@@ -1,0 +1,10 @@
+#Magicule obtainment cost.
+mpAcquirement = 75000.0
+#Learn progress required before disguise is available.
+learnRequired = 100
+#Maximum target EP ratio allowed for player disguises (target EP must be <= user EP * ratio).
+epGateRatio = 0.5
+#When learning via Mimicry pulses, block learning if the target's EP is greater than the user's EP by this fraction (e.g., 0.3 = 30% higher -> block).
+mimicryEpMaxDifference = 0.3
+#Allow Mimicry learning pulses to include Unique and Ultimate skills when true. Default false for balance.
+mimicryAllowUniqueAndUltimate = false

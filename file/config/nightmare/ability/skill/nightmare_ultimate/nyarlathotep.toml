@@ -1,0 +1,48 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 1550000.0
+#Level of Analytical Appraisal.
+appraisalLevel = 30
+#Level of Analytical Appraisal when Mastered.
+appraisalLevelMastered = 60
+#Critical Attack chance.
+critChance = 50.0
+#Dodge ignoring chance.
+dodgeChanceIgnore = 70.0
+#Dodge chance.
+dodgeChance = 80.0
+#Projectile dodge chance.
+dodgeChanceProjectile = 50.0
+#List of blocks highlighted by Pursuit of Surprise.
+surpriseBlocks = ["minecraft:tnt", "minecraft:tnt_minecart", "minecraft:end_crystal", "minecraft:trapped_chest", "minecraft:powdered_snow", "minecraft:sculk_sensor"]
+#List of blocks highlighted by Pursuit of Treasure.
+treasureBlocks = ["tensura:charybdis_core", "minecraft:chest", "minecraft:barrel", "minecraft:dragon_egg", "minecraft:ancient_debris", "tensura:magic_ore"]
+#Level of Luck from Probability Manipulation.
+luckLevel = 10
+#Damage Multiplier for critical hits.
+critMultiplier = 5
+#The level of Presence Sense when activated.
+presenceSense = 5.0
+#The bonus Presence Sense Radius when activated.
+presenceRadius = 50.0
+#Learning point boost
+learningPoint = 30
+#Mastery point gain
+masteryPoint = 30
+#damage buff for elements from Nyarlathotep.
+damageMultiplier = 4.0
+#EP threshold ratio for barrier shatter immunity.
+barrierEPThreshold = 1.5
+#Multi-Dimensional Barrier non-mastered
+barrierNormal = 4.0
+#Multi-Dimensional Barrier mastered
+barrierMastered = 6.0
+#Cooldown for summoning a parallel Existence.
+cloneCooldown = 30
+#Chance to counter attack (Default: 30%)
+counterChance = 0.3
+#Whether Nyarlathotep evolution is allowed.
+enableUltimateEvolution = true
+#Full investigations required for Nyarlathotep
+nyarlaFulls = 30
+#The Existence value required for Nyarlathotep.
+nyarlaExistence = 3.0E7

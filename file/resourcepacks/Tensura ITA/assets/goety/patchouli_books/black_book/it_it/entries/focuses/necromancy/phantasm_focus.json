@@ -1,0 +1,22 @@
+{
+  "name": "Phantasm Focus",
+  "icon": "goety:phantasm_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Phantom sono creature davvero bizzarre: vagano tra la realtà e l'irrealtà e si mostrano solo a chi non dorme da tempo. Con questo focus puoi evocarli e piegarli alla tua volontà."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/phantasm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più Phantom alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:phantasm_focus": 1
+  }
+}

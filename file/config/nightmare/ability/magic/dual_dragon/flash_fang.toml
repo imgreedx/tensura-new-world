@@ -1,0 +1,24 @@
+#Seconds within which a White Dragon's Roar and a Shadow Dragon's Roar must strike the same target to start a Unison Raid.
+unisonWindowSeconds = 2.0
+#Cooldown in seconds shared by a pair of players after their Unison Raid.
+unisonCooldown = 90
+#Ticks the converging beams take before the target is struck.
+beamTicks = 12
+#Total damage of the beams on the target, half holy light and half darkness.
+beamDamage = 1500.0
+#Radius of the blast at the target in blocks.
+blastRadius = 6.0
+#Total damage of the blast, half holy light and half darkness.
+blastDamage = 400.0
+#The push of the blast. Entities tagged no_forced_move are never moved, bosses are pushed less.
+blastKnockback = 1.0
+#Solo cast: magicule cost.
+magiculeCost = 60000.0
+#Solo cast: chant time in ticks.
+castTicks = 40
+#Solo cast: cooldown in seconds.
+cooldown = 120
+#Solo cast: reach of the beam in blocks.
+soloRange = 28.0
+#Solo cast: share of the two player damage.
+soloDamageShare = 0.7

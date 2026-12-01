@@ -1,0 +1,16 @@
+#Ultimate (or skill) resource ids that enable learning Spacetime Domination when possessed. Empty = unobtainable. Designer fill-in, e.g. trnightmare:example_spacetime_ultimate
+compatibleUltimateSkillIds = ["nightmareutils:sentient", "trnightmare:azathoth", "trnightmare:azazel", "trnightmare:nodens", "trnightmare:samael", "trnightmare:yog-sotohort"]
+#Time Stop radius in blocks (centered on caster).
+timeStopRadiusBlocks = 32.0
+#Time Stop duration in ticks when unmastered (9s = 180).
+timeStopDurationTicks = 180
+#Time Stop duration in ticks when mastered (11s = 220).
+timeStopDurationTicksMastered = 840
+#Magicule cost per Time Stop use.
+timeStopMagiculeCost = 250000.0
+#Learn points required for Time Stop mode.
+timeStopLearnPoints = 100.0
+#Time Stop cooldown in seconds.
+timeStopCooldownSeconds = 120
+#Snowflake particles per tick while Time Stop is active.
+timeStopSnowflakesPerTick = 16

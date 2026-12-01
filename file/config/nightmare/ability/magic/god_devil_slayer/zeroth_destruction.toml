@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the explosion can be aimed at in blocks.
+range = 32.0
+#The radius of the explosion in blocks.
+radius = 9.0
+#Ticks the ice gathers before it bursts.
+delayTicks = 15
+#Total damage to every enemy inside the explosion.
+damage = 800.0
+#Ticks every enemy caught stays frozen.
+freezeTicks = 60

@@ -1,0 +1,28 @@
+{
+  "base_weight": 4,
+  "size": {
+    "mean": 90.0,
+    "std_dev": 20.0
+  },
+  "zones": [
+    "ocean",
+    "deep_ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "multiplier": 2.0
+    },
+    {
+      "biome": "#c:is_cold",
+      "multiplier": 1.5,
+      "tier": "secondary"
+    }
+  ],
+  "temperament": "fishtastic:ambusher"
+}

@@ -1,0 +1,43 @@
+enableUltimateEvolution = true
+mpAcquirement = 900000.0
+mobKillsRequired = 1500
+lethalDoseFullRequired = 25
+maxNihility = 25000.0
+nihilityPerLethalDosePercent = 1.0
+nihilisticNihilityDrain = 3.5
+nihilisticNihilityDrainMastered = 2.0
+nihilisticTargetDoseBonus = 5.0
+nihilisticBurstSpiritual = 200.0
+nihilisticBurstNihilityFraction = 0.1
+nihilityPerSpatialDamage = 20.0
+barrierHealthMultiplier = 4.0
+barrierHealthMultiplierMastered = 6.0
+deathWorldDurationTicks = 1200
+deathWorldSpiritualPerSecond = 25.0
+deathWorldNihilityVoidFraction = 0.05
+#The Cost of each injection of Limit End.
+limitEndInjectCost = 20000.0
+#The range of Limit End's injection in blocks.
+limitEndInjectRange = 6.0
+#Ticks between each injection of Limit End.
+limitEndInjectInterval = 10
+#The max Black Flame Cores of Limit End on one target.
+limitEndMaxCores = 16
+#The grown cores needed for Limit End to bloom.
+limitEndCoresToBloom = 8
+#The growth per second of each core of Limit End.
+limitEndGrowthPerSecond = 0.08
+#The extra growth per second of Limit End per 1,000,000 target magicules.
+limitEndGrowthPerMillionMp = 0.12
+#Percent of the target's magicules each core of Limit End absorbs per second.
+limitEndDrainPerCore = 0.005
+#Ticks before an unbloomed Limit End fades.
+limitEndDecayTicks = 6000
+#The detonation range of Limit End in blocks.
+limitEndDetonateRange = 64.0
+#The detonation damage of Limit End as a multiple of max health.
+limitEndMaxHealthMultiplier = 3.0
+#The flat detonation damage of Limit End.
+limitEndFlatDamage = 2000.0
+#The Cooldown of Limit End in seconds.
+limitEndCooldown = 30

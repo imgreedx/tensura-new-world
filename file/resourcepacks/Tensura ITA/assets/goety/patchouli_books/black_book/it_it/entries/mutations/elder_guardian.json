@@ -1,0 +1,24 @@
+{
+  "name": "Guardiano anziano",
+  "icon": "minecraft:tide_armor_trim_smithing_template",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Guardiani sono creature strane, forse una sorta di golem di carne, un po' come i Creeper e gli Shulker. A differenza di quei due, però (probabilmente), possono invecchiare e diventare esemplari più forti in età molto avanzata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_guardian_to_elder_guardian"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con la mistica Aging Cream puoi far invecchiare un Guardiano fino a trasformarlo in un Guardiano anziano: diventa più grande e più forte, e acquisisce la capacità magica di infliggere Affaticamento III alle entità vicine non alleate, un po' come fai tu."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:elder_guardian_servant",
+      "scale": 0.5
+    }
+  ]
+}

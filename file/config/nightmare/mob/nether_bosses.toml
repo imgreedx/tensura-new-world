@@ -1,0 +1,92 @@
+#Cinder Ferryman max health.
+ferrymanHealth = 15000.0
+#Cinder Ferryman max spiritual health.
+ferrymanSpiritualHealth = 16500.0
+#Cinder Ferryman attack damage; every move scales from it.
+ferrymanAttack = 230.0
+#Cinder Ferryman armour.
+ferrymanArmor = 85.0
+#Health fraction (0..1) at which his boat becomes a burning hull.
+ferrymanHullHealth = 0.5
+#Radius (blocks) of the middle of the soul-fire river ring, measured from where he was placed.
+ferrymanRiverRadius = 9.0
+#Width (blocks) of the soul-fire river.
+ferrymanRiverWidth = 4.5
+#Sideways drag (blocks per tick) the river current puts on anything standing in it.
+ferrymanCurrent = 0.09
+#Fraction of his attack dealt every half second to anything standing in the river.
+ferrymanRiverDamage = 0.1
+#Sporeking Mycelor max health.
+mycelorHealth = 16000.0
+#Sporeking Mycelor max spiritual health.
+mycelorSpiritualHealth = 17000.0
+#Sporeking Mycelor attack damage; every move scales from it.
+mycelorAttack = 240.0
+#Sporeking Mycelor armour.
+mycelorArmor = 88.0
+#Health fraction (0..1) at which he comes into full bloom.
+mycelorBloomHealth = 0.5
+#Spore clones alive at once before full bloom.
+mycelorClones = 2
+#Spore clones alive at once in full bloom.
+mycelorBloomClones = 4
+#Max health of a spore clone.
+mycelorCloneHealth = 300.0
+#Fraction of the Sporeking's damage a spore clone deals when it mimics him.
+mycelorCloneDamage = 0.3
+#Ticks a spore clone lasts before it crumbles.
+mycelorCloneTicks = 600
+#Radius (blocks) of the spore fog in full bloom, measured from where he was placed.
+mycelorFogRadius = 22.0
+#How far from where he was placed (in blocks) the Sporeking roams.
+mycelorArena = 20.0
+#Magma Abbot max health.
+abbotHealth = 17000.0
+#Magma Abbot max spiritual health.
+abbotSpiritualHealth = 18000.0
+#Magma Abbot attack damage; every move scales from it.
+abbotAttack = 260.0
+#Magma Abbot armour.
+abbotArmor = 90.0
+#Health fraction (0..1) at which he jams every gate open.
+abbotJamHealth = 0.5
+#Distance (blocks) from where he was placed to each of his four sluice gates.
+abbotGateRadius = 13.0
+#Ticks a sluice gate warns before it opens.
+abbotGateWarning = 40
+#Ticks a flood from one opened gate lasts.
+abbotFloodTicks = 100
+#Width (blocks) of the lava sheet one gate floods.
+abbotFloodWidth = 7.0
+#Fraction of his attack dealt every half second by flood or risen lava.
+abbotLavaDamage = 0.3
+#Safe raised platforms that rise when he jams the gates.
+abbotPlatforms = 8
+#Distance (blocks) from the arena centre to the ring of raised platforms.
+abbotPlatformRadius = 7.0
+#Ignatia max health.
+ignatiaHealth = 24000.0
+#Ignatia max spiritual health.
+ignatiaSpiritualHealth = 30000.0
+#Ignatia attack damage; every move scales from it.
+ignatiaAttack = 450.0
+#Ignatia armour.
+ignatiaArmor = 95.0
+#Health fraction (0..1) in each phase at which she moves to the next.
+ignatiaPhaseHealth = 0.5
+#Most Tensura Salamanders guarding her throne at once.
+ignatiaGuards = 4
+#Radius (blocks) of the lava lake in her last phase, measured from her throne.
+ignatiaLakeRadius = 14.0
+#Islands in each ring that rise from the lava lake in her last phase.
+ignatiaIslands = 9
+#Distance (blocks) from the throne to the inner ring of islands.
+ignatiaIslandRadius = 6.5
+#Whether a second ring of islands rises 4.5 blocks beyond the first.
+ignatiaOuterIslands = true
+#Most islands sunk at the same time; at least half always stay up.
+ignatiaMaxSunk = 2
+#Fraction of her attack dealt every half second by contact with the lava lake.
+ignatiaLavaDamage = 0.15
+#Size multiplier of her molten giant form.
+ignatiaGiantScale = 2.6

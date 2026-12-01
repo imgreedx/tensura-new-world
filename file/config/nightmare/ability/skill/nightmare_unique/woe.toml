@@ -1,0 +1,200 @@
+#Magicules needed to acquire Woe.
+magiculeAcquirement = 50000.0
+#If true, Woe's fields also affect the user's allies and subordinates.
+affectAllies = false
+#Width of the Velocity Degradation field in blocks.
+fieldSize = 32.0
+#Width of the Velocity Degradation field in blocks once Woe is mastered.
+masteredFieldSize = 48.0
+#Speed kept by anything moving faster than the user inside the field.
+slowFactor = 0.5
+#Speed in blocks per second above which the stronger cut applies.
+burstSpeed = 12.0
+#Speed kept by anything moving faster than burstSpeed inside the field.
+burstFactor = 0.25
+#Ticks between velocity cuts on the same fast-moving creature.
+burstCutCooldownTicks = 10
+#Percent of max MP added to Woe's store per second while Disruptive Rest is held.
+restFillPercentPerSecond = 1.0
+#Share of max MP Woe can store.
+restCapShare = 0.5
+#Once the user's MP falls to this share of max MP, the store is drawn out.
+restReleaseShare = 0.5
+#Width of the field in blocks where Disruptive Rest nullifies teleportation and spatial abilities.
+restFieldSize = 32.0
+#Width of the Disruptive Rest field in blocks once Woe is mastered.
+masteredRestFieldSize = 48.0
+#Seconds Disruptive Rest must be held to earn a mastery point.
+restMasterySeconds = 10
+#Percent of max MP burned per second while Titanomachia is active.
+titanUpkeepPercentPerSecond = 2.5
+#Scale added while Titanomachia is active. Titanification adds 2.
+titanScale = 2.0
+#Attack damage added while Titanomachia is active.
+titanAttack = 40.0
+#Armor added while Titanomachia is active.
+titanArmor = 20.0
+#Step height added while Titanomachia is active.
+titanStepHeight = 1.0
+#Width in blocks of the shockwave a Titanomachia melee hit releases around its target.
+shockwaveSize = 5.0
+#Share of the hit's damage dealt to everything else caught in the shockwave.
+shockwaveShare = 1.0
+#Damage reduction against attacks that use MP while Titanomachia is active.
+mpAttackReduction = 0.3
+#Damage reduction against attacks that use MP while Titanomachia is active and Woe is mastered.
+masteredMpAttackReduction = 0.6
+#Percent of max health dealt as spiritual damage per second to anyone casting magic near a Titanomachia user.
+magicBacklashPercent = 2.5
+#Radius in blocks around a Titanomachia user where casting magic causes backlash.
+magicBacklashRadius = 16.0
+#Allow Woe to reveal itself as Melancholy once its requirements are met.
+enableEvolution = true
+#Evolution: times Disruptive Rest must fill Woe's store to the cap.
+evolutionFullStores = 10
+#Evolution: share of max health the user must fall below, with a mastered Woe in a skill slot, for Melancholy to reveal itself.
+evolutionHealthShare = 0.1
+#If true, Melancholy binds its Ego to the user.
+grantEgo = true
+
+[melancholy]
+	#Magicules needed to acquire Melancholy directly.
+	magiculeAcquirement = 100000.0
+	#Width of the Velocity Degradation field in blocks.
+	fieldSize = 48.0
+	#Width of the Velocity Degradation field in blocks once Melancholy is mastered.
+	masteredFieldSize = 64.0
+	#Speed kept by anything moving faster than the user inside the field.
+	slowFactor = 0.25
+	#Speed kept by anything moving faster than burstSpeed inside the field.
+	burstFactor = 0.125
+	#Percent of max MP added to the store per second while Disruptive Rest is held.
+	restFillPercentPerSecond = 2.0
+	#Share of max MP Melancholy can store.
+	restCapShare = 0.75
+	#Width of the Disruptive Rest field in blocks.
+	restFieldSize = 48.0
+	#Width of the Disruptive Rest field in blocks once Melancholy is mastered.
+	masteredRestFieldSize = 64.0
+	#Percent of max health restored per second while Disruptive Rest is held.
+	restRegenPercentPerSecond = 1.0
+	#Attack damage added while Titanomachia is active.
+	titanAttack = 60.0
+	#Armor added while Titanomachia is active.
+	titanArmor = 30.0
+	#Width in blocks of the Titanomachia shockwave.
+	shockwaveSize = 7.0
+	#Damage reduction against attacks that use MP while Titanomachia is active.
+	mpAttackReduction = 0.4
+	#Damage reduction against attacks that use MP while Titanomachia is active and Melancholy is mastered.
+	masteredMpAttackReduction = 0.7
+	#Attack damage gained per Grief stack. A stack is gained each time the user is hurt during Titanomachia.
+	griefAttackPerStack = 4.0
+	#Most Grief stacks that can be held at once.
+	griefMaxStacks = 10
+	#Magicules spent to lay Heavy Heart on a target.
+	heavyHeartCost = 2000.0
+	#Reach of Heavy Heart in blocks.
+	heavyHeartRange = 24.0
+	#Seconds Heavy Heart lasts.
+	heavyHeartSeconds = 10
+	#Seconds Heavy Heart lasts once Melancholy is mastered.
+	masteredHeavyHeartSeconds = 15
+	#Seconds between Heavy Heart switching the target's toggled skills off. Ultimate skills are never affected.
+	heavyHeartToggleIntervalSeconds = 3
+	#Once mastered, seconds at the start of Heavy Heart during which the target cannot activate Unique skills.
+	heavyHeartUniqueLockSeconds = 5
+	#Cooldown of Heavy Heart in seconds.
+	heavyHeartCooldownSeconds = 30
+
+[qeteb]
+	#Magicules needed to acquire Qeteb, Lord of Melancholy directly.
+	magiculeAcquirement = 400000.0
+	#Allow Melancholy to evolve into Qeteb, Lord of Melancholy once its requirements are met.
+	enableEvolution = true
+	#Evolution: the user must be a True Demon Lord or True Hero.
+	evolutionNeedsAwakening = true
+	#Evolution: the user must first slay a foe of at least their own EP while it suffers Heavy Heart.
+	evolutionNeedsBitterKill = true
+	#Evolution: once ready, the evolution waits for the next in-game noon. Ignored while the daylight cycle is off.
+	evolutionAtNoon = true
+	#Width of the Noonday Stillness field in blocks.
+	fieldSize = 64.0
+	#Width of the Noonday Stillness field in blocks once Qeteb is mastered.
+	masteredFieldSize = 96.0
+	#Nothing in the field moves faster than the user, but creatures keep at least this share of their speed.
+	minSpeedFactor = 0.1
+	#Ticks a creature moving faster than burstSpeed is stopped dead for.
+	stopTicks = 10
+	#Percent of max MP added to the store per second while Eternal Rest is held.
+	restFillPercentPerSecond = 3.0
+	#Share of max MP Qeteb can store.
+	restCapShare = 1.0
+	#Width of the Eternal Rest field in blocks.
+	restFieldSize = 64.0
+	#Width of the Eternal Rest field in blocks once Qeteb is mastered.
+	masteredRestFieldSize = 96.0
+	#Percent of max health restored per second while Eternal Rest is held.
+	restRegenPercentPerSecond = 2.0
+	#Attack damage added while Titanomachia is active.
+	titanAttack = 100.0
+	#Armor added while Titanomachia is active.
+	titanArmor = 50.0
+	#Width in blocks of the Titanomachia shockwave.
+	shockwaveSize = 9.0
+	#Damage reduction against attacks that use MP while Titanomachia is active.
+	mpAttackReduction = 0.5
+	#Damage reduction against attacks that use MP while Titanomachia is active and Qeteb is mastered.
+	masteredMpAttackReduction = 0.8
+	#Percent of max health dealt as spiritual damage per second to anyone casting magic or MP-costing skills nearby.
+	backlashPercent = 5.0
+	#Most Grief stacks that can be held at once.
+	griefMaxStacks = 20
+	#Bitter Destruction: share of the target's current MP drained into the store by the hit that spends a full Grief.
+	bitterDrainShare = 0.1
+	#Bitter Destruction: spiritual damage dealt by that hit, as a share of the target's max health.
+	bitterSpiritualShare = 0.1
+	#The Sun Stands Still: share of max MP that must be stored before it can be used.
+	sunMinStoredShare = 0.1
+	#The Sun Stands Still: freeze length in seconds with a barely filled store.
+	sunMinSeconds = 3.0
+	#The Sun Stands Still: freeze length in seconds with a full store. Ultimate users are frozen for half as long.
+	sunMaxSeconds = 5.0
+	#The Sun Stands Still: spiritual damage dealt when the freeze ends, per magicule spent.
+	sunDamagePerMagicule = 0.005
+	#The Sun Stands Still: cooldown in seconds.
+	sunCooldownSeconds = 300
+	#Melancholia: seconds between survivals of a lethal hit.
+	melancholiaCooldownSeconds = 600
+	#Melancholia: seconds the empowered state lasts after surviving.
+	melancholiaSeconds = 30
+	#Melancholia: field size multiplier while empowered.
+	melancholiaFieldMultiplier = 2.0
+	#Melancholia: share of each melee hit dealt again as spiritual damage while empowered.
+	melancholiaSpiritualShare = 0.5
+
+[ego]
+	#Can the Ego of Melancholy be bound
+	enablePersonality = true
+	#Can this Ego possess the user
+	enablePossession = false
+	#Can this Ego act on its own
+	enableIndependence = false
+	#Final Threshold of Social points for this Personality
+	finalThreshold = 500
+	#The Third Threshold of Social points for this Personality
+	thirdThreshold = 225
+	#The Second Threshold of Social points for this Personality
+	secondThreshold = 125
+	#The First Threshold of Social points for this Personality
+	firstThreshold = 50
+	#The Maximum animosity that can be derived from the Personality
+	maxAnimosity = 500
+	#The Maximum admiration that can be derived from the Personality
+	maxAdmiration = 500
+	#The rate animosity is gained compared to normal
+	animosityGain = 1
+	#The rate admiration is gained compared to normal
+	admirationGain = 1
+	#Unused: the Ego of Melancholy is always bound once it awakens
+	egoChance = 1.0

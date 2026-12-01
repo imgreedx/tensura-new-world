@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "E": {
+      "item": "minecraft:lightning_rod"
+    },
+    "G": {
+      "item": "tensura:low_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:lightning_stone"
+  }
+}

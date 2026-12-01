@@ -1,0 +1,30 @@
+{
+ "tensura_kumodesu:spider_movement": {
+  "activation": "Toggle",
+  "summary": "Visione notturna, e le ragnatele non ti rallentano più.",
+  "text": "Muoviti come un ragno nel buio.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Effect",
+    "Visione notturna permanente"
+   ],
+   [
+    "Webs",
+    "Ragnatele e altri blocchi di tela non ti rallentano"
+   ]
+  ],
+  "warn": [
+   "Non ti fa arrampicare sui muri, qualunque cosa dica il testo della mod."
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify spider_movement_on/_off: durata di Visione notturna -1; makeStuckInBlock(ragnatela) -> (0,0,0) attiva contro (0.25,0.05,0.25) disattiva (#tensura:web_blocks; un cespuglio di bacche rallenta comunque); onClimbable false contro un muro di pietra. SpiderMovementSkill.java + kumodesu PlayerMixin.makeStuckInBlock (nessun codice di arrampicata nella mod)"
+ }
+}

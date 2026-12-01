@@ -1,0 +1,34 @@
+{
+  "base_weight": 2,
+  "size": {
+    "mean": 90.0,
+    "std_dev": 20.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    },
+    {
+      "biome": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_swamp",
+      "multiplier": 2.0
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:ambusher"
+}

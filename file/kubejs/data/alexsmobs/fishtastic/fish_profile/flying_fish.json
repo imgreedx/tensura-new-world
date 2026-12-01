@@ -1,0 +1,27 @@
+{
+  "base_weight": 6,
+  "size": {
+    "mean": 30.0,
+    "std_dev": 6.0
+  },
+  "zones": [
+    "ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:warm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean"
+      ],
+      "multiplier": 2.0
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "day",
+      "multiplier": 1.3
+    }
+  ],
+  "temperament": "fishtastic:erratic"
+}

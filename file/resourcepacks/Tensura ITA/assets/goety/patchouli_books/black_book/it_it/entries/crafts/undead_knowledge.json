@@ -1,0 +1,24 @@
+{
+  "name": "Strana pergamena",
+  "icon": "goety:forbidden_piece",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/gain_fragment",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli echi dei morti e i pensieri residui nel Nether potrebbero celare qualche segreto su un potere oscuro. Con il potere degli Echo Shard e un po' di Necrurgia, riesci a creare un frammento di un potere oscuro e sinistro."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:forbidden_piece"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:forbidden_fragment"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:forbidden_piece": 1
+  }
+}

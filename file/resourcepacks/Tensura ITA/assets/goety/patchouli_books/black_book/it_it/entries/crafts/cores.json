@@ -1,0 +1,40 @@
+{
+  "name": "Nuclei magici",
+  "icon": "goety:empty_focus",
+  "category": "goety:crafts",
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I nuclei magici servono a creare ogni genere di incantesimo ed equipaggiamento, e si ottengono tramite rituali di vario tipo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:empty_focus",
+      "title": "Empty Focus",
+      "text": "L'$(l:intro/magical_components)Empty Focus$() è il nucleo di tutti i Focus magici."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:animation_core"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:hunger_core"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wind_core"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:mystic_core"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:animation_core": 2,
+    "goety:hunger_core": 3,
+    "goety:wind_core": 4,
+    "goety:mystic_core": 5
+  }
+}

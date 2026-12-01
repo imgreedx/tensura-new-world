@@ -1,0 +1,27 @@
+{
+  "name": "Sealer",
+  "icon": "goety:sealer",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_animation_core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Sealer tiene chiuso un baule o una $(l:world/crypts)Apparition Door$() per tutto il tempo che gli viene ordinato. Lega una $(l:crafts/waystone)Waystone$() al baule o alla porta e inseriscila nel Sealer usandola sul blocco; a mano vuota la riprendi. Il blocco legato deve trovarsi nella stessa dimensione ed entro 32 blocchi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:sealer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Finché il Sealer riceve un segnale di redstone, il blocco legato resta sigillato: il baule non si apre e l'Apparition Door non può svanire, né a mano né con la redstone. Sigillare una Apparition Door sigilla tutte le porte collegate. Il blocco sigillato porta lo stesso sigillo luminoso dei bauli dello Skull Lord. Togli il segnale e il sigillo si scioglie. Un blocco sigillato non può essere scavato, fatto esplodere o distrutto con gli incantesimi. Un Sealer in funzione si illumina, mostra la Waystone che gira al suo interno e, finché è attivo, nulla tranne gli strumenti della creativa può romperlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Sealer piazzato da un giocatore richiede una $(l:intro/cursed_cage)Cursed Cage$() piena subito sotto e consuma un'unità di Energia delle anime al minuto mentre è attivo; quando la gabbia si svuota, il sigillo cade. I Sealer che trovi nelle rovine funzionano da soli."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sealer": 1
+  }
+}

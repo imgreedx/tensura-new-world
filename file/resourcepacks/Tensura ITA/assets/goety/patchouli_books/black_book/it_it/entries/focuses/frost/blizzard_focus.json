@@ -1,0 +1,22 @@
+{
+  "name": "Blizzard Focus",
+  "icon": "goety:blizzard_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Infondendo l'Arrow Rain Focus con il potere del gelo, invece delle frecce farai piovere spuntoni di ghiaccio."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blizzard_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() pioveranno invece lance di ghiaccio, versioni più grandi e perforanti degli spuntoni."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blizzard_focus": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Trampler",
+  "icon": "minecraft:saddle",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sembra che tu abbia trovato il modo di creare una violenta cavalcatura simile a un cavallo partendo dagli Illager anziché dai Villici."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_pillager_to_trampler"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come per i cammelli, tenendo premuto il salto caricherai il loro scatto, così potrai lanciarti di persona contro i nemici."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:trampler_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Trampler possono far parte di una $(l:goety:mutations/illager_servants)banda di razziatori$(), ma non possono guidarla."
+    }
+  ]
+}

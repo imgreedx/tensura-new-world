@@ -1,0 +1,38 @@
+#Share of incoming magic the Arcane Dragon's Appetite eats before it lands (0.35 = 35%).
+eatShare = 0.35
+#Magicules restored per point of magic damage eaten.
+magiculePerEaten = 2.0
+#Most charges that eaten magic can store.
+maxCharges = 5
+#Ticks before eaten magic can store another charge.
+chargeCooldownTicks = 10
+#Extra damage on the Roar for each charge it spends (0.15 = +15% per charge).
+roarChargeBonus = 0.15
+#Extra damage on the Requiem for each charge it spends (0.2 = +20% per charge).
+requiemChargeBonus = 0.2
+#Extra Arcane Dragon Force damage for each other Dragon Slayer element known or element of magic eaten (0.08 = +8% each).
+forceElementBonus = 0.08
+#Most elements counted toward Arcane Dragon Force.
+forceMaxElements = 8
+#Seconds an eaten element keeps counting toward Arcane Dragon Force.
+forceMemorySeconds = 300
+#Multiplier on how long the last eaten element's affliction lasts when the Fist, Wing Attack or Claw lands.
+afflictionScale = 1.0
+#Share of damage from dragons and Dragon Slayer magic that an Arcane Dragon Slayer shrugs off (0.5 = 50%).
+dominionReduction = 0.5
+#Extra damage an Arcane Dragon Slayer deals to dragons and Dragon Slayers (0.5 = +50%).
+dominionBonus = 0.5
+#Ravines of Time: pulses an enemy must stand in the zone, slowed, before time stops for it.
+ravinesFreezePulses = 3
+#Ravines of Time: ticks an enemy stays frozen in time once it stops.
+ravinesFreezeTicks = 60
+#Ravines of Time: level of the slow on enemies before they freeze (0 = level I).
+ravinesSlowLevel = 2
+#Stopped Requiem: ticks every enemy the Requiem hits stays frozen in time.
+requiemFreezeTicks = 40
+#Stopped Requiem: multiplier on the damage an enemy banks while frozen when time resumes (1.5 = +50%).
+requiemFrozenDamage = 1.5
+#Time Devour: magicules restored each second a time stop or freeze is eaten.
+timeDevourMagicules = 4000.0
+#Rewind: seconds back in time the Rewind returns you to.
+rewindSeconds = 5

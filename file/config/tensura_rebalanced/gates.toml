@@ -1,0 +1,261 @@
+#Reincarnation pool filter. Removes ids from the unique-skill roll after every addon has
+#injected into it, so removals stick even for mods that re-merge their ids every boot
+#(trnightmare, blensura) or append by mixin (ascension).
+#ALWAYS remove from the pool here BEFORE adding an id to config/skill_blacklist.json:
+#blacklisting a skill that is still in the pool leaves that character with no unique at all.
+[pool_filter]
+	#Master switch for both lists below.
+	enabled = true
+	#Unique-skill ids removed from the character-creation roll and the second-skill roll.
+	#Namespaced ids, e.g. "trnightmare:witches_envy". They stay obtainable by other routes
+	#(skill books, Creator, casino) unless also blacklisted.
+	blockedUniqueSkills = ["trnightmare:imitator"]
+	#Race ids removed from the reincarnation race pools. Empty by default.
+	#This is the only lever that can remove a race whose mod re-injects it every boot -
+	#e.g. "tensuramoreoverlord:undead", which is NOT filtered by default.
+	blockedRaces = []
+
+#X1 - Sloth's Deep/Fallen Hypnosis lethal tier (Drowsiness amplifier 4+).
+[drowsiness]
+	enabled = true
+	#Lethal-tier tick damage as a fraction of the victim's MAX health, replacing 100% of
+	#current health.
+	#THIS IS PER APPLICATION, NOT PER SECOND. Two multipliers sit between the two:
+	#  - the tick fires every 5 ticks, so 4 applications per second;
+	#  - Drowsiness' own onBeingDamaged adds +20% damage taken per effect level, which is
+	#    x2.0 at amplifier 4.
+	#So the rate a player actually experiences is roughly  fraction x 4 x 2.0  of max health
+	#per second, i.e. eight times this number. The default 0.0125 is therefore ~10% of max
+	#health per second, which is the reaction window the balance review asked for.
+	#To pick a value: maxHealthFraction = (max HP fraction you want per second) / 8.
+	# Default: 0.0125
+	# Range: 0.0 ~ 1.0
+	maxHealthFraction = 0.0125
+	#Skip the lethal tick entirely when the victim's max EP exceeds the caster's.
+	requireWeakerTarget = true
+
+#X2 - Healer's Virus (Infection amplifier 4+).
+[infection]
+	enabled = true
+	#Top-tier tick damage as a fraction of max health, replacing 100%. Fires every 60 ticks.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	maxHealthFraction = 0.1
+	#Stop the escalation ladder at this amplifier. Stock Infection keeps re-escalating for ever;
+	#capping it also lets the effect expire instead of refreshing itself.
+	# Default: 4
+	# Range: 1 ~ 10
+	maxAmplifier = 4
+
+#X3 - Infinity Prison's Imprison and the prisoner's disabled resistances.
+[infinity_prison]
+	enabled = true
+	#Refuse to imprison when the target's max EP exceeds yours times this. 1.0 = 'no stronger than you'.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	maxTargetEpRatio = 1.0
+	#Stop Infinite Imprisonment from switching off the prisoner's Resistance and Nullification skills.
+	keepPrisonerResistances = true
+
+#X4 - Greed's Death Wish.
+[greed]
+	enabled = true
+	#Execute only when the target's max EP is at most yours times this.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	maxTargetEpRatio = 1.0
+	#Damage dealt as a fraction of max health when the gate fails (stock is 10.0).
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	fallbackMaxHealthFraction = 0.5
+
+#X5 - Reaper's Infinite Eater. Stock already requires target current EP <= yours.
+[reaper]
+	enabled = true
+	#Execute only when the target's max EP is at most yours times this.
+	# Default: 0.25
+	# Range: 0.0 ~ 100.0
+	maxTargetEpRatio = 0.25
+	#Damage dealt as a fraction of max health when the gate fails, for the same cost.
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	fallbackMaxHealthFraction = 0.35
+
+#X6 - Envy's Absorb. Stock sets a cooldown only when the roll succeeds (30s / 10s mastered),
+#so a 70-90% failure chance costs nothing and can be retried instantly.
+[envy]
+	enabled = true
+	#Absorb cooldown in seconds (stock 30).
+	# Default: 300
+	# Range: 0 ~ 3600
+	absorbCooldown = 300
+	#Absorb cooldown in seconds when mastered (stock 10).
+	# Default: 120
+	# Range: 0 ~ 3600
+	absorbCooldownMastered = 120
+	#Apply the cooldown on a failed roll as well.
+	cooldownOnFailure = true
+
+#X7 - Bewilder's charm, which unlike Commander's Thought Domination has no EP gate.
+[bewilder]
+	enabled = true
+	#Charm only targets whose max EP is at most yours times this. Commander uses 0.5.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	maxTargetEpRatio = 0.5
+
+#X8 - the Walther P99. Stock removes the cooldown entirely once Sniper is mastered.
+[sniper]
+	enabled = true
+	#Minimum uninterrupted item-use ticks before releasing a skill-created pistol can fire.
+	#30 ticks is 1.5 seconds. Applies to physical and magic shots, mastered or not; enchantments cannot shorten it.
+	# Default: 30
+	# Range: 1 ~ 1200
+	windupTicks = 30
+	#Fraction of the unmastered cooldown a mastered Sniper keeps. 0.0 restores stock behaviour
+	#(no cooldown at all once mastered). The retained ticks are rounded normally, then
+	#shotCooldownMultiplier is applied and rounded up.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	masteredCooldownFraction = 0.35
+	#Multiplier on configured physical and magic pistol damage, mastered or not.
+	#Applies at firing time, including existing weapons/configs. Does not affect grenades or ordinary ammunition.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	damageMultiplier = 0.5
+	#Multiplier on unmastered and retained mastered pistol cooldown ticks; rounded up.
+	#1.25 makes each firing delay 25% longer before tick rounding.
+	# Default: 1.25
+	# Range: 1.0 ~ 10.0
+	shotCooldownMultiplier = 1.25
+
+#X9 - Merciless. Stock evaluates its whole radius every tick but only charges once per 20.
+[merciless]
+	enabled = true
+	#Run the area sweep once every N held ticks. 20 matches when it is paid for.
+	# Default: 20
+	# Range: 1 ~ 100
+	tickInterval = 20
+
+#P2-100 / R4 - clamp the attack-speed bonus a race grants. The bonus is ADD_VALUE on the
+#vanilla 4.0, so tennogamenolife's +4.0 means 8 swings a second. Covers every race in the
+#pack, including the 30 tennogamenolife races that have no config file at all.
+[race_attack_speed]
+	enabled = true
+	#Clamp the bonus into [-maxBonus, +maxBonus].
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	maxBonus = 1.0
+
+#BP4-14 / BP4-23 - superseded skills. A skill whose successor you hold cannot be activated or
+#switched on; pressing it activates the highest successor you hold instead, and its menu entry
+#reads "Superseded by X" and is greyed. Nothing is ever forgotten: lose the successor and the
+#predecessor works again.
+#The pairs live in assets/tensura_rebalanced/supersedes.json inside the jar. The two lists below
+#are the operator's override of that file and are read on every config load.
+[supersedes]
+	#Master switch for the whole feature, description included.
+	enabled = true
+	#Refuse to switch a superseded skill ON from the skill menu (Seam B). Switching one OFF is
+	#always allowed. Set false to keep the label and the press redirect but leave toggles alone -
+	#worth knowing if a successor in your mapping does not carry the predecessor's passives.
+	blockToggle = true
+	#Send the one-off "X is superseded by Y" chat line the first time each redirect happens.
+	chatLine = true
+	#Keep a superseded skill climbing mastery. A redirected press activates the successor, so the
+	#predecessor would otherwise never gain another mastery point - and Haki's onSkillMastered is
+	#what grants Mortal Fear, so that route would quietly close. With this on, whatever mastery the
+	#successor earns from a redirected activation is mirrored onto the predecessor through Tensura's
+	#own addMasteryPoint, so SKILL_MASTERY fires and onSkillMastered still runs.
+	masterPredecessorOnRedirect = true
+	#Extra pairs, as "predecessor>successor", e.g. "tensura:strength>mysticism:mithril_strength".
+	#The successor is appended to the predecessor's list, so it becomes the highest tier.
+	#Ids no loaded mod registers are skipped with a log line.
+	additional = []
+	#Pairs or whole entries to drop from the shipped file. "tensura:sniper" unmarks that skill
+	#entirely; "tensura:haki>tensura:hero_haki" drops only that one successor.
+	removed = []
+
+#BP4-20 - Mithril Strength has no cooldown of any kind: MithrilStrengthSkill sets none, and its
+#config class has no cooldown key to set, so the shipped mysticism extra_config.toml cannot add
+#one. This gives it Steel Strength's shape instead: cooldown = this value + buff duration / 20,
+#i.e. the buff plus a short gap, which is 63 s unmastered and 123 s mastered on stock numbers.
+[mithril_strength]
+	#Give Mithril Strength a cooldown. False restores stock (none at all).
+	enabled = true
+	#The gap on top of the buff duration, in seconds. Steel Strength uses 3.
+	# Default: 3
+	# Range: 0 ~ 3600
+	cooldownSeconds = 3
+
+#BP4-3 - Spearhead and Chosen One take skills from a dead subordinate.
+#Stock, both take EVERY qualifying skill on the corpse, Uniques included, at 100%, with no
+#cap, no cooldown and no cost - while Predator, Gluttony and Beelzebuth were priced down to
+#'15% chance of ONE skill, never a Unique'. These keys close that gap. They apply to both
+#skills; only chosenOneFallenRange is Chosen One's alone.
+#A refused skill stays with the subordinate: nothing is granted and nothing is forgotten.
+[subordinate_plunder]
+	#Master switch. false restores stock Spearhead and Chosen One exactly.
+	enabled = true
+	#Percent chance that one qualifying NON-Unique skill on the corpse is taken. Rolled per skill.
+	#15.0 matches Gluttony's predationSkillChance and elitetensura Beelzebuth's after 1.2.0.
+	#With four skills on the corpse and the default cap of 1, that is a ~48% chance of taking
+	#something. 100.0 restores the stock certainty; 0.0 stops the theft without disabling the
+	#battlewill and mastery-credit fixes.
+	# Default: 15.0
+	# Range: 0.0 ~ 100.0
+	skillChance = 15.0
+	#Most skills one subordinate death can yield, counted across BOTH skills - a player holding
+	#Spearhead and Chosen One at once still gets this many in total, not twice it.
+	#1 matches predationSkillNumber for Predator, Gluttony and Beelzebuth.
+	# Default: 1
+	# Range: 0 ~ 64
+	maxSkillsPerDeath = 1
+	#Percent chance for a UNIQUE skill, rolled separately from skillChance. 0.0 refuses Uniques
+	#outright, which is what Predator and Gluttony do in code (PredatorMistProjectile:188) and
+	#what leaves these two consistent with the rest of the predation family. Raise it if you want
+	#the wandering-otherworlder route to a second Unique kept alive: the eight otherworlders are
+	#the only realistic donors, so even 15.0 stays a slow, deliberate route rather than a faucet.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	uniqueSkillChance = 0.0
+	#Blocks between owner and corpse beyond which Chosen One takes nothing. Spearhead has this
+	#gate in the base mod at fallenRange = 20.0 and Chosen One has none at all, so a subordinate
+	#dying anywhere in the same dimension pays out. 20.0 makes the pair consistent.
+	#Set to a negative number to restore 'anywhere in the level'. Does not touch Spearhead, whose
+	#own [Spearhead] fallenRange in tensura's unique_config.toml still governs it.
+	# Default: 20.0
+	# Range: -1.0 ~ 1024.0
+	chosenOneFallenRange = 20.0
+	#Whether a battlewill may be taken. Spearhead already cannot (its canCollect requires
+	##tensura:skills, which battlewills are not in) and Predator explicitly refuses them
+	#(PredatorMistProjectile:167-168); Chosen One takes them only because its inlined filter never
+	#tests that tag. false restores parity.
+	takeBattlewills = false
+	#Fix SpearheadSkill.java:160, which hands addMasteryPoint the dead subordinate instead of the
+	#owner, so a successful theft has never advanced the thief's Spearhead mastery.
+	#Chosen One awards no mastery on this path at all and is unaffected.
+	fixMasteryCredit = true
+
+#BP4-4 - mysticism Stagnator's Stagnate Aura, the pack's only free area time stop.
+#The stock target sweep filters on 'alive' and 'not allied' and nothing else: no EP gate, no
+#boss check. Inside the radius mobs get setNoAi(true) and players are teleported back to a
+#recorded position every tick, which defeats knockback, falling and blink escapes. mysticism
+#exposes no key that could gate any of that, which is why this is Java.
+#The cooldowns, the radius and the costs are NOT here - they are mysticism's own keys in
+#config/mysticism/ability/skill/unique_config.toml, [Stagnator].
+[stagnator]
+	#Master switch for every Stagnator change in this file.
+	enabled = true
+	#Freeze only entities whose max EP is at most yours times this. 1.0 = 'nothing stronger than
+	#you'. Entities above the line are skipped silently and take neither Stagnate nor Silence;
+	#everyone else in the radius is still caught. Bubble Majin's Candy Beam is the model for the
+	#shape, though it compares current EP - this uses max EP, like the Infinity Prison, Greed,
+	#Reaper and Bewilder gates above, so the whole file answers one question the same way.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	maxTargetEpRatio = 1.0
+	#Exempt anything in the #c:bosses entity tag, plus the Ender Dragon and the Wither, whatever
+	#their EP. A 4-block hard lock at 36-53% uptime otherwise trivialises every boss in the pack
+	#that has to close distance.
+	exemptBosses = true

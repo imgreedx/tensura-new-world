@@ -1,0 +1,20 @@
+{
+  "name": "Monstrous Core",
+  "icon": "goety:monstrous_core",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai inciso sul blocco parole d'obbedienza e rune complesse, perché faccia da cervello e da fonte d'energia per quella che presto sarà un'arma di distruzione di massa. Però, per prendere davvero vita, ha bisogno di un'enorme quantità di potere magico."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:monstrous_core"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:monstrous_core": 1
+  }
+}

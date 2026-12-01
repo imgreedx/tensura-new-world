@@ -1,0 +1,19 @@
+{
+  "name": "Quaking Focus",
+  "icon": "goety:quaking_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Chi lancia l'incantesimo scatena delle scosse davanti a sé, che feriscono le creature non alleate e le scagliano in aria. Se lo lanci da accovacciato, le scosse si propagheranno invece tutto intorno a te."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/quaking_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() le scosse si apriranno a ventaglio e disattiveranno anche gli scudi. Lanciarlo da accovacciato ne aumenta il raggio."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+#Magicule cost of each swap. Storing gear into a loadout while sneaking is free.
+magiculeCost = 200.0
+#Cooldown in seconds after a swap, applied to all three loadouts.
+cooldown = 1
+#If true, a creative-mode player may swap cursed-of-binding armour out of its slot, matching vanilla.
+creativeIgnoresBinding = true

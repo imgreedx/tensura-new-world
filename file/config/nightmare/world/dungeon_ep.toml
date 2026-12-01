@@ -1,0 +1,22 @@
+#Whether the dungeon EP rewards below are active inside dungeon tower dimensions.
+enabled = true
+#EP split by damage dealt among everyone who fought a first-theme guardian (floors 1-5) when it dies.
+firstGuardianBonus = 150000.0
+#EP split by damage dealt among everyone who fought a second-theme guardian (floors 6-10) when it dies.
+secondGuardianBonus = 500000.0
+#EP split by damage dealt among everyone who fought a third-theme guardian (floors 11-15) when it dies.
+thirdGuardianBonus = 1000000.0
+#EP split by damage dealt among everyone who fought a dungeon's final boss when it dies.
+finalBossBonus = 2000000.0
+#EP split by damage dealt for any other tagged boss that dies inside a dungeon.
+otherBossBonus = 150000.0
+#Extra EP, as a fraction of the killer's normal Tensura gain, shared equally among the other players near a regular dungeon kill.
+partyShare = 0.5
+#Radius in blocks for party sharing.
+partyRadius = 32.0
+#Fraction of a normal kill's EP that boss minions give inside dungeons. Tensura gives summoned mobs 0.
+minionFraction = 0.25
+#Per boss fight, the most minion EP one player can earn, as a fraction of that boss's bonus above.
+minionCapFraction = 0.25
+#Minions only give EP while a tagged boss is alive within this many blocks.
+minionBossRadius = 64.0

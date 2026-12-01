@@ -1,0 +1,14 @@
+#Magicules drained every second while the armor is on. The armor drops when the caster runs dry.
+magiculePerSecond = 60.0
+#Total damage dealt back to anyone who strikes the caster in melee.
+retaliationDamage = 21.75
+#Seconds a melee attacker burns.
+retaliationBurnSeconds = 3.0
+#Extra lava hit added to the caster's melee hits, as a share of the hit. 0.3 means +30%.
+meleeBonus = 0.3
+#Seconds a target struck by the caster in melee burns.
+meleeBurnSeconds = 4.0
+#Whether the caster takes no fire or lava damage while the armor is on.
+fireImmunity = true
+#Seconds of wearing the armor per mastery point. 0 disables mastery from wearing it.
+masteryIntervalSeconds = 30

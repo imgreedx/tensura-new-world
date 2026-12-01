@@ -1,0 +1,16 @@
+#Magicule obtainment cost.
+mpAcquirement = 1200000.0
+#Shub mastery rewarded when destroying a common skill memory.
+destroyMasteryCommon = 25
+#Shub mastery rewarded when destroying a unique skill memory.
+destroyMasteryUnique = 300
+#Shub mastery rewarded when destroying an ultimate skill memory.
+destroyMasteryUltimate = 1000
+#Creation count required before duplication unlocks.
+duplicateThreshold = 1
+#Creation cooldown for unique/ultimate copies (Tensura seconds).
+creationCooldownHighSeconds = 600
+#Creation cooldown for common skill copies (Tensura seconds).
+creationCooldownLowSeconds = 2
+#Whether Shub evolution is allowed.
+enableUltimateEvolution = true

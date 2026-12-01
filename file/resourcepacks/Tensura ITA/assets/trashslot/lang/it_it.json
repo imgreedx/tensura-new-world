@@ -1,0 +1,22 @@
+{
+ "key.trashslot.toggle_lock": "Blocca/sblocca TrashSlot",
+ "key.trashslot.delete_all": "Elimina tutti gli oggetti dello stesso tipo",
+ "trashslot.configuration.instantDeletion": "Eliminazione immediata",
+ "trashslot.configuration.instantDeletion.tooltip": "Lo slot del cestino elimina subito gli oggetti, come in modalità creativa.",
+ "trashslot.configuration.enableDeleteKeysInCreative": "Tasti di eliminazione in creativa",
+ "trashslot.configuration.enableDeleteKeysInCreative.tooltip": "Imposta su true se vuoi che i tasti di eliminazione funzionino anche in creativa. Nota: in creativa gli oggetti vengono eliminati per sempre, a prescindere dall'opzione instantDeletion!",
+ "trashslot.configuration.enableHints": "Attiva suggerimenti",
+ "trashslot.configuration.enableHints.tooltip": "TrashSlot mostra un suggerimento la prima volta che disattivi lo slot del cestino o quando puoi attivarlo in una schermata supportata. Imposta su false per disattivarlo.",
+ "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible": "Elimina anche con TrashSlot nascosto",
+ "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible.tooltip": "Sconsigliato: permette di usare i tasti di eliminazione anche quando lo slot del cestino è nascosto.",
+ "trashslot.configuration.deletionDenyList": "Oggetti non eliminabili",
+ "trashslot.configuration.deletionDenyList.tooltip": "Lista degli oggetti che non si possono eliminare, separati da virgole nel formato \"modid:nome\".",
+ "trashslot.hint.toggleOn": "Premi %s per attivare lo slot del cestino in questa schermata!",
+ "trashslot.hint.toggledOff": "Hai disattivato lo slot del cestino! Premi %s per riattivarlo.",
+ "trashslot.hint.deletedWhileHidden": "Oggetto gettato!",
+ "trashslot.hint.deletionDenied": "Questo oggetto non si può gettare!",
+ "trashslot.hint.locked": "Slot del cestino bloccato. Premi %s per sbloccarlo.",
+ "trashslot.hint.unlocked": "Slot del cestino sbloccato. Premi %s per bloccarlo.",
+ "tooltip.trashslot.destroy_item": "Distruggi oggetto",
+ "tooltip.trashslot.trash_item": "Getta oggetto"
+}

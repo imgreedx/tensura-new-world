@@ -1,0 +1,28 @@
+{
+  "name": "Grimoire of Goodwill",
+  "icon": "goety:grimoire_of_goodwill",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A volte i tuoi servi possono ostacolare i tuoi piani, attaccando creature che non dovrebbero e costringendoti magari a urlargli di smetterla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il grimorio può registrare più esseri, dai Pillager fino a esseri come te! Puoi anche impedire ai servi di attaccare un'intera specie: colpendo un essere da accovacciato ne registrerai la specie. Per esempio, colpendo un Pillager col grimorio da accovacciato, i tuoi servi smetteranno di attaccare tutti i Pillager, anche se ti stanno crivellando di frecce."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:grimoire_of_goodwill",
+      "text": "Cliccando col tasto destro in aria vedrai con chi sei in buoni rapporti. Clicca col destro da accovacciato per vedere le specie."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se invece ti prende la voglia di vendetta e vuoi cancellare la benevolenza, basta cliccare col destro sull'essere in questione, o da accovacciato se riguarda l'intera specie, e la voce verrà cancellata dal grimorio. Finché non lo colpirai di nuovo col tasto sinistro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aggiungere benevolenza verso un essere o una specie registrati nel Grimoire of Grudges cancellerà il rancore."
+    }
+  ]
+}

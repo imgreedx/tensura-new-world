@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 8000.0
+#Cooldown in seconds, started when the rain is called.
+cooldown = 10
+#Radius of the rain around the caster, in blocks.
+radius = 10.0
+#How far below the caster's feet the rain still reaches, in blocks.
+depth = 4.0
+#How far above the caster's feet the rain still reaches, in blocks.
+height = 10.0
+#How long the rain lasts, in ticks.
+durationTicks = 600
+#Ticks between damage pulses.
+pulseTicks = 10
+#Damage per pulse for each point of weight.
+damagePerWeight = 15.0
+#Highest weight the slider can reach.
+maxWeight = 5
+#Magicules drained every second for each point of weight. The rain stops when the caster runs dry.
+upkeepPerWeight = 400.0

@@ -1,0 +1,64 @@
+#Magicule cost to acquire Uriel Lord of Vow.
+mpAcquirement = 1750000.0
+#Absolute Guard MP cost per 1 blocked damage.
+guardMpPerDamage = 15.0
+#Attackers with EP >= owner EP * this can bypass Absolute Guard.
+guardBypassEpRatio = 0.8
+#Imprison MP cost.
+imprisonCost = 50000.0
+#Imprison range.
+imprisonRange = 16.0
+#Imprison duration in seconds.
+imprisonDuration = 600
+#Imprison duration in seconds when mastered.
+imprisonDurationMastered = 1200
+#Imprison cooldown in seconds.
+imprisonCooldown = 15
+#Imprison miss cooldown in seconds.
+imprisonMissCooldown = 15
+#Imprison miss cooldown in seconds when mastered.
+imprisonMissCooldownMastered = 10
+#Magicules drained from imprisoned targets every 10 ticks.
+imprisonDrainPerPulse = 500.0
+#Absolute End MP cost.
+absoluteEndCost = 50000.0
+#Absolute End damage.
+absoluteEndDamage = 350.0
+#Absolute End damage when mastered.
+absoluteEndDamageMastered = 450.0
+#Absolute End cutter size.
+absoluteEndSize = 8.0
+#Absolute End cutter size when mastered.
+absoluteEndSizeMastered = 12.0
+#Absolute End cooldown in seconds.
+absoluteEndCooldown = 3
+#Nova Break MP cost.
+novaBreakCost = 175000.0
+#Nova Break space damage.
+novaBreakSpaceDamage = 200.0
+#Nova Break holy damage.
+novaBreakHolyDamage = 200.0
+#Nova Break severance damage.
+novaBreakSeveranceDamage = 200.0
+#Nova Break range.
+novaBreakRange = 16.0
+#Nova Break ground break length.
+novaBreakLength = 20
+#Nova Break half-width for the ground slash.
+novaBreakHalfWidth = 1
+#Nova Break cooldown in seconds.
+novaBreakCooldown = 20
+#Imaginary Space slot count (27 = one chest page).
+imaginarySpaceSlots = 108
+#Imaginary Space max stack size.
+imaginarySpaceStack = 999
+#Radius to scan loaded subordinates.
+believerRange = 128.0
+#Maximum bonus cap for Believer system (+Learning and +Mastery per subordinate).
+believerMaxBonus = 12
+#Raids to obtain Uriel.
+urielRaidCount = 25
+#Subs to obtain Uriel.
+urielSubCount = 50
+#Whether Uriel evolution is allowed.
+enableUltimateEvolution = true

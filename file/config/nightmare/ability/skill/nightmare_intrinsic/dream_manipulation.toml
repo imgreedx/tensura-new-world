@@ -1,0 +1,30 @@
+#Magicule cost while channeling.
+magiculeCost = 5000.0
+#Particle burst every N held ticks (server).
+particleIntervalTicks = 10
+#Particles per burst.
+particleCount = 8
+#Mastery point every N held ticks (after first tick).
+masteryIntervalTicks = 100
+#Heal / MP-AP regen / drowsiness stack tick interval.
+channelTickInterval = 20
+#Flat HP heal each channel tick.
+hpHealFlat = 10.0
+#Extra HP heal as fraction of max health when mastered (each channel tick).
+hpHealMaxHealthFractionMastered = 0.01
+#Flat SHP heal each channel tick.
+shpHealFlat = 10.0
+#Extra SHP heal as fraction of max SHP when mastered (each channel tick).
+shpHealMaxFractionMastered = 0.01
+#Regen rate passed to mpRegen / apRegen helpers.
+mpApRegenRate = 20.0
+#Drowsiness application radius when not mastered.
+debuffRadiusNormal = 5.0
+#Drowsiness application radius when mastered.
+debuffRadiusMastered = 10.0
+#Initial drowsiness duration (ticks) when not mastered.
+drowsinessDurationTicksNormal = 200
+#Initial drowsiness duration (ticks) when mastered.
+drowsinessDurationTicksMastered = 400
+#Ticks added to existing drowsiness each channel tick.
+drowsinessExtendTicks = 20

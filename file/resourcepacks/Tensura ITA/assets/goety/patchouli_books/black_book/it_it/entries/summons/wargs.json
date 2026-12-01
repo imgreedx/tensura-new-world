@@ -1,0 +1,54 @@
+{
+  "name": "Warg",
+  "icon": "goety:warg_spawn_egg",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Warg sono grandi segugi da guerra nati da Lupi neri esperti. Sono più forti e più resistenti, non arretrano ai contraccolpi, scavalcano gli ostacoli con un balzo e non si fanno male nelle cadute brevi. Come i loro parenti più piccoli, restano fedeli al loro padrone e si curano con la carne."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:warg",
+      "scale": 0.7
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per crearne uno, tieni almeno quattro lupi di tua proprietà entro otto blocchi da un $(l:goety:crafts/artifice/howling_totem)Howling Totem$(). Collega una Waystone al Totem e usala su un lupo idoneo: diventerà un Warg della razza corrispondente. I Lupi neri e i loro simili conservano la propria natura, un normale lupo addomesticato dà origine alla razza grigia, mentre i Segugi infernali non possono essere cresciuti in questo modo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ogni Totem può creare un solo Warg, e normalmente un padrone non può comandarne più di tre. Rompere il Totem non libera lo slot del Warg finché quel Warg è in vita. Un Warg resta legato al suo Totem originale e può godere della sua protezione."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Warg di tua proprietà accetta una Saddle e si può cavalcare: con i salti caricati porta segugio e cavaliere a grandi distanze. Può anche tenere in bocca una spada qualsiasi, che sostituisce il morso con una rotazione ad ampio raggio e un fendente verticale in affondo. Usa la mano vuota per riprenderti la spada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Warg usano finimenti da armatura propri, più grandi. Le ricette, insieme alle armature per gli altri servi canini, si trovano nella $(l:goety:crafts/artifice/howling_totem#canine_armor)voce dell'Howling Totem$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cerberus",
+      "text": "$(l)Il Cerbero$()$(br)I Segugi infernali non possono diventare Warg, perché il fuoco che hanno dentro risponde a una fame più antica. Riuniscine tre, e sarà quella fame a pensarci da sé, fondendo tre bestie in un unico segugio a tre teste degli inferi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cerberus",
+      "scale": 0.4
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Riunisci tre Segugi infernali di tua proprietà entro otto blocchi dal tuo $(l:goety:crafts/artifice/howling_totem)Howling Totem$(), poi offri un Netherite Ingot a uno di loro. Quel segugio diventerà il Cerbero; gli altri due vengono assorbiti in lui e non lasciano altro che fumo. Anche il lingotto si consuma con loro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Cerbero è molto più massiccio di qualsiasi Warg, è immune al fuoco ed è considerato una creatura del Nether: un padrone che indossa le $(l:goety:crafts/garment/nether_robe)Nether Robe$() lo curerà come qualsiasi altro servo del Nether. Ogni Totem può crearne uno solo, e normalmente un padrone può averne uno soltanto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le sue tre bocche sono sempre piene di fuoco, quindi non porterà mai una spada. Oltre al morso ardente, sputa fiamme come il focus $(l:goety:focuses/nether/fire_breath_focus)Soffio di fuoco$(): ogni testa sputa lungo la propria linea per diversi secondi, prima che la bestia debba riprendere fiato. Indossa gli stessi finimenti di un Warg."
+    }
+  ]
+}

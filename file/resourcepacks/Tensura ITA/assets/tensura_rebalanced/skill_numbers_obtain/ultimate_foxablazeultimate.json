@@ -1,0 +1,96 @@
+{
+ "ultimateRoutes": {
+  "foxablazeultimate:azathoth": [
+   "Impostazione del pack: questa abilità suprema non si può sbloccare in sopravvivenza. Duplicato ritirato nella blacklist globale delle abilità.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "foxablazeultimate:beelzebuth": [
+   "Impostazione del pack: questa abilità suprema non si può sbloccare in sopravvivenza. Duplicato ritirato nella blacklist globale delle abilità.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "foxablazeultimate:ciel": [
+   "Possiedi Fox Raphael permanente e padroneggiata (requireMasteredRaphael=true di base); Vero Eroe OPPURE Vero Signore dei Demoni.",
+   "Integra almeno 5 Charybdis Cores e raffina almeno 64 oggetti tramite i sistemi nativi registrati di Raphael.",
+   "Da vivo, scendi STRETTAMENTE sotto il 25% degli HP massimi e resta in combattimento registrato entro il timeout predefinito di 200 tick. Questo sblocca l'assegnazione del nome e tenta il risveglio.",
+   "La famiglia di possesso Raphael/Ciel deve essere libera o già tua. La migrazione sostituisce Raphael, trasferisce magazzino, preimpostazioni e blocchi, e lega Ciel all'anima senza costo in MP.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): foxablazeultimate:raphael.",
+   "Fonte per foxablazeultimate:raphael: segui il percorso di sblocco completo di foxablazeultimate:raphael in questa tabella."
+  ],
+  "foxablazeultimate:fortuna": [
+   "Padroneggia Mathematician e Usurper permanenti; Vero Eroe OPPURE Vero Signore dei Demoni.",
+   "Possiedi almeno 500,000 MP attuali di base e uno slot libero (o già tuo) per un'abilità davvero unica.",
+   "Se l'assegnazione nativa come dono riesce, consuma Mathematician e Usurper, poi scala il pagamento dell'evoluzione di 500.000 MP attuali; non è una perdita di MP massimi.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:mathematician, tensura:usurper.",
+   "Fonte di tensura:mathematician: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:usurper: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:hell_sniper": [
+   "Padroneggia Sniper permanente; Vero Eroe OPPURE Vero Signore dei Demoni.",
+   "Di base devi avere almeno 3.000.000 MP attuali e almeno 3.000.000 MP massimi BASE; la capacità base sopra il minimo dell'attributo deve coprire anche il costo di 1.000.000 di capacità.",
+   "Quando vale l'unicità assoluta, il possesso deve essere libero o tuo. Se l'assegnazione nativa come dono riesce, riduce IN MODO PERMANENTE di 1.000.000 gli MP massimi base, abbassa gli MP attuali alla nuova capacità e mantiene Sniper.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:sniper.",
+   "Fonte di tensura:sniper: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:mammon": [
+   "Padroneggia Greed permanente; Vero Eroe OPPURE Vero Signore dei Demoni.",
+   "Gli MP massimi base oltre il minimo dell'attributo devono coprire il costo di capacità predefinito di 1,000,000.",
+   "L'assegnazione nativa senza costo in MP riduce IN MODO PERMANENTE di 1.000.000 gli MP massimi base e abbassa gli MP attuali alla nuova capacità. Greed resta.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:greed.",
+   "Life Steal rispetta le regole del pack sulle zone protette: SpawnInner.disableHostileActions di Elite Tensura blocca il risucchio di energia quando chi lancia O il bersaglio è nel cuboide protetto dello spawn; fuori da lì la stessa azione nativa funziona a entrambe le padronanze.",
+   "Fonte di tensura:greed: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:raphael": [
+   "Padroneggia Great Sage e Degenerate permanenti; non devi possedere già né Fox Raphael né Ciel.",
+   "Di base fusionRequireSpecialRace richiede Uovo dell'Eroe, Vero Eroe, Seme del Signore dei Demoni O Vero Signore dei Demoni; è un controllo sul risveglio, non su una razza specifica.",
+   "La famiglia di possesso mondiale Raphael/Ciel deve essere libera o già tua; i flag di recupero per proprietari inattivi devono consentire una nuova rivendicazione.",
+   "La cerimonia nativa automatica attende i ritardi di dichiarazione e fusione (di base 40+30 tick), poi consuma Great Sage e Degenerate e concede un'istanza senza costo in MP.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:great_sage, tensura:degenerate.",
+   "Fonte di tensura:great_sage: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte per tensura:degenerate: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:satanael": [
+   "Padroneggia Wrath. Un mob a cui hai dato un nome permanente deve essere ucciso da un'altra entità (non da te); l'evento nativo registra la perdita senza richiedere che tu sia vicino.",
+   "Possiedi almeno 25,000 punti anima al controllo di ottenimento predefinito; è una soglia, non una detrazione effettiva.",
+   "Lo slot di possesso dell'abilità deve essere libero o già tuo; lo stato di recupero per inattività deve consentire una nuova acquisizione.",
+   "Se l'assegnazione nativa riesce, consuma Wrath, concede come dono un'istanza senza costo in MP e ne rivendica il possesso. Questo gestore non controlla in più Vero Eroe o Vero Signore dei Demoni.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:wrath.",
+   "Fonte di tensura:wrath: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:shub_niggurath": [
+   "Vero Signore dei Demoni; Fox Raphael O Ciel permanente padroneggiata, Uriel permanente padroneggiata ed Elite Beelzebuth permanente padroneggiata.",
+   "L'attuale MixinShubRetainedPrerequisite del pack sostituisce di proposito il prerequisito ritirato Fox Beelzebuth con elitetensura:beelzebuth, ottenibile, sia nella selezione sia nell'esecuzione.",
+   "Di base: almeno 20 abilità padroneggiate con padronanza non negativa, almeno 2.000.000 EP massimi e almeno 1.000.000 MP attuali.",
+   "Seleziona l'evoluzione Shub in Synthesise di Raphael/Ciel; lo slot di possesso deve essere libero o tuo. Se l'assegnazione nativa come dono riesce, consuma 1.000.000 MP attuali e mantiene le Ultimate prerequisito.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): foxablazeultimate:raphael, foxablazeultimate:uriel, elitetensura:beelzebuth.",
+   "Fonte per foxablazeultimate:raphael: segui il percorso di sblocco completo di foxablazeultimate:raphael in questa tabella.",
+   "Fonte per foxablazeultimate:uriel: segui il percorso di sblocco completo di foxablazeultimate:uriel in questa tabella.",
+   "Fonte per elitetensura:beelzebuth: segui il percorso di sblocco completo di elitetensura:beelzebuth in questa tabella."
+  ],
+  "foxablazeultimate:uriel": [
+   "Possiedi Fox Raphael e padroneggia Infinity Prison; per questa evoluzione Raphael non deve per forza essere padroneggiata.",
+   "Seleziona la sottomodalità di evoluzione 1 di Raphael Synthesise e attivala; l'interfaccia nativa verifica i prerequisiti prima dell'evoluzione.",
+   "Se l'apprendimento nativo riesce, ottieni Uriel senza costo in MP, consumi Infinity Prison, mantieni Raphael e la selezione di Synthesise si azzera.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): foxablazeultimate:raphael, tensura:infinity_prison.",
+   "Fonte per foxablazeultimate:raphael: segui il percorso di sblocco completo di foxablazeultimate:raphael in questa tabella.",
+   "Fonte di tensura:infinity_prison: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "foxablazeultimate:veldora": [
+   "Uccidi l'Ender Dragon e abbi il progresso vanilla end/kill_dragon o un flag nativo di uccisione equivalente.",
+   "Almeno 400,000 EP attuali e 400,000 MP attuali al controllo di ottenimento ogni 20 tick.",
+   "Padroneggia un'abilità posseduta il cui percorso di registro contiene wind E manipulation o domination (per esempio Wind Manipulation).",
+   "Quando vale la regola di unicità assoluta, Veldora non deve appartenere a nessuno o deve essere già tuo; i personaggi recuperati per inattività devono rispettare la nuova regola sulle uccisioni.",
+   "Il gestore crea una normale istanza a padronanza 0 e chiama SkillHelper.learnSkill nativo, quindi valgono ancora il normale pagamento in MP per l'acquisizione e i blocchi globali all'apprendimento.",
+   "ID esatti delle abilità richieste (possesso e padronanza sono indicati nel percorso): tensura:wind_manipulation.",
+   "Prezzo nativo di sblocco permanente: 400.000 MP massimi base moltiplicati per mpSkillCost/100. Riduce in modo permanente la capacità BASE di MP massimi e scala la stessa quantità dagli MP attuali; gli MP massimi devono essere strettamente superiori al prezzo scalato. Le istanze in apprendimento con padronanza negativa rimandano questo addebito allo sblocco a padronanza 0.",
+   "Fonte di tensura:wind_manipulation: evolvi la razza iniziale Flugel in Higher Flugel; HigherFlugelRace.getIntrinsicSkills include Wind Manipulation. Riferimenti esatti ai prerequisiti: race:tennogamenolife:flugel.",
+   "Fonte per race:tennogamenolife:flugel: razza iniziale selezionabile con un personaggio nuovo."
+  ],
+  "foxablazeultimate:velgrynd": [
+   "Impostazione del pack: questa abilità suprema non si può sbloccare in sopravvivenza. Duplicato ritirato nella blacklist globale delle abilità.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "foxablazeultimate:samael": [
+   "Padroneggia tensura:poison e tensura:merciless permanenti e non come sotto-istanze, poi accumula il pagamento in MP attuali configurato (di base 700.000). Il controllo automatico di acquisizione gira una volta al secondo e spende gli MP attuali dopo l'assegnazione, mantenendo entrambi i prerequisiti e la capacità permanente di MP/AP. La regola del server sul possesso unico può impedire a un altro giocatore di ottenerla."
+  ]
+ }
+}

@@ -1,0 +1,647 @@
+{
+  "_nota": "Mentori: personaggi di Tensura che danno missioni secondarie legate alle mod, spiegando come funzionano. tipo: consegna (oggetto o #tag) o uccidi (creatura, oppure 'esemplare' per gli esemplari unici). Gobta (iniziale) compare vicino al giocatore la prima volta; gli altri, uno per villaggio. Ricompense: oggetti, ep (EP massimi), xp. entita: il modello del personaggio (se la mod manca diventa un contadino). solo_villaggio_goblin: il mentore vive solo nei villaggi goblin (Rigurd). struttura: tag di strutture in cui il mentore vive sempre; arriva_atto: atto da cui raggiunge il giocatore; indica: luoghi indicati in un atto ({distanza}, {direzione}).",
+  "mentori": {
+    "gobta": {
+      "nome": "Gobta",
+      "titolo": "Guida dei primi passi",
+      "entita": "tensura:goblin",
+      "iniziale": true,
+      "saluto": "Ehi! Sei uno spirito? No? Meno male, gli spiriti mi fanno paura. Io sono Gobta. Il mio villaggio è nei guai e mi farebbe comodo qualcuno forte come te.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "#minecraft:logs",
+          "nome_oggetto": "tronchi (qualunque legno)",
+          "quanti": 16,
+          "testo": "Prima di tutto ti serve un riparo. Portami 16 tronchi, va bene qualunque legno.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:bread",
+                "quanti": 8
+              }
+            ],
+            "xp": 5
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "minecraft:zombie",
+          "quanti": 5,
+          "testo": "Di notte escono gli zombie. Ogni creatura che sconfiggi ti dà EP, l'energia della tua esistenza: più EP hai, più diventi forte e più forti sono i sottoposti che riesci a far evolvere. Sconfiggine cinque.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 2
+              }
+            ],
+            "ep": 300,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "tensura:magic_ore_shard",
+          "quanti": 4,
+          "testo": "Nelle grotte c'è il minerale magico, pieno di magicule. Portami quattro frammenti: servono quasi per tutto, dagli attrezzi alle armi di Tensura.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              }
+            ],
+            "ep": 500,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "esemplare",
+          "quanti": 1,
+          "testo": "Hai visto i mostri col nome dorato? Sono esemplari unici: più forti, ma danno tantissimi EP. Sconfiggine uno. E se dai un nome a una creatura, i cristalli magici che ti ho dato la fanno crescere: usali col clic destro.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 2000,
+            "xp": 20
+          }
+        }
+      ]
+    },
+    "kaijin": {
+      "nome": "Kaijin",
+      "titolo": "Fabbro dei nani",
+      "entita": "tensura:dwarf",
+      "saluto": "Kaijin, fabbro. Un goblin ti ha mandato fin qui? Allora hai bisogno di qualcuno che sappia forgiare. Portami argento e ti insegno il magiacciaio. Poi parliamo di Create.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "create:andesite_alloy",
+          "quanti": 16,
+          "testo": "Tutto parte dalla Andesite Alloy: andesite e pepite di ferro o di zinco nel banco da lavoro. Portamene 16.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "create:water_wheel",
+          "quanti": 1,
+          "testo": "Ora serve la forza. Una Water Wheel in un corso d'acqua dà rotazione a tutto quello che colleghi con alberi e ruote dentate. Costruiscine una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "create:mechanical_press",
+          "quanti": 1,
+          "testo": "La Mechanical Press schiaccia i lingotti in lamiere: sotto c'è un nastro o un piano, sopra la pressa che gira. Fammene vedere una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 500,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "create:brass_ingot",
+          "quanti": 8,
+          "testo": "L'ottone apre le macchine serie: rame e zinco nel miscelatore, scaldati da un Blaze Burner. Otto lingotti e ti considero un collega.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              }
+            ],
+            "ep": 1500,
+            "xp": 25
+          }
+        }
+      ],
+      "struttura": "tensura_voci:villaggi_nani"
+    },
+    "vesta": {
+      "nome": "Vesta",
+      "titolo": "Alchimista (Mekanism)",
+      "entita": "dwarfs_tyranny:dwarf_jeweler",
+      "saluto": "Sono Vesta. A Dwargon facevo pozioni, qui faccio leghe con Mekanism: stessa scienza, macchine più grandi.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "mekanism:ingot_osmium",
+          "quanti": 16,
+          "testo": "L'osmio è la base di Mekanism: lo trovi in profondità, fondilo come il ferro. Portami 16 lingotti.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "mekanism:metallurgic_infuser",
+          "quanti": 1,
+          "testo": "Il Metallurgic Infuser unisce materiali: ferro e carbone diventano acciaio, e da lì nascono i circuiti. Costruiscine uno.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "mekanism:enrichment_chamber",
+          "quanti": 1,
+          "testo": "Con la Enrichment Chamber ogni minerale rende il doppio, anche il mythril dei nani e la giada di Goety. Fammene vedere una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 500,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "mekanism:ingot_steel",
+          "quanti": 16,
+          "testo": "Ultima prova: 16 lingotti d'acciaio. Ricorda che il Combiner trasforma il mythril dei nani in mithril di Tensura con un frammento magico.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              }
+            ],
+            "ep": 1500,
+            "xp": 25
+          }
+        }
+      ]
+    },
+    "shuna": {
+      "nome": "Shuna",
+      "titolo": "Sacerdotessa (Ars Nouveau)",
+      "entita": "trnightmare:kijin",
+      "saluto": "Sono Shuna. Il nostro villaggio è bruciato e mio fratello Benimaru vuole vendetta. Abbiamo sentito che qui nella foresta qualcuno protegge i deboli. Possiamo restare? In cambio ti insegno la magia di Ars Nouveau.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "ars_nouveau:source_gem",
+          "quanti": 8,
+          "testo": "La Source Gem nasce dall'ametista immersa nella Imbuement Chamber piena di Source. Portamene otto.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "ars_nouveau:imbuement_chamber",
+          "quanti": 1,
+          "testo": "Ti serve una Imbuement Chamber tutta tua: è il cuore del laboratorio, intorno ci metti i piedistalli. Costruiscine una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "ars_nouveau:magebloom_fiber",
+          "quanti": 8,
+          "testo": "Il Magebloom cresce dai suoi semi e dà fibre per le vesti da mago, che aumentano il mana. Portami otto fibre.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 600,
+            "xp": 15
+          }
+        }
+      ],
+      "arriva_atto": 3,
+      "indica": [
+        {
+          "atto": 3,
+          "struttura": "tensura_boss_structure:shizhu_school",
+          "luogo": "Scuola di Shizu",
+          "frase": "La scuola della donna di fuoco è a circa {distanza} blocchi verso {direzione}. Stai attento, ti prego. Eccola:"
+        }
+      ]
+    },
+    "gabil": {
+      "nome": "Gabil",
+      "titolo": "Capo dei lucertoloidi",
+      "entita": "tensura:lizardman",
+      "saluto": "Gabil, il grande Gabil! Gli orchi stanno mangiando le paludi e il mio popolo non può reggere da solo. Dicono che qui ci sia una nazione che aiuta i mostri. Combattiamo insieme!",
+      "missioni": [
+        {
+          "tipo": "uccidi",
+          "creatura": "minecraft:skeleton",
+          "quanti": 10,
+          "testo": "Gli scheletri colpiscono da lontano: avvicinati dietro gli alberi. Abbattine dieci.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:arrow",
+                "quanti": 32
+              }
+            ],
+            "ep": 300,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "minecraft:spider",
+          "quanti": 10,
+          "testo": "I ragni, se dai loro un nome, possono diventare Black Spider e poi Knight Spider. Prima però impara a batterli: dieci ragni.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 4
+              }
+            ],
+            "ep": 500,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "tensura:monster_leather_d",
+          "quanti": 4,
+          "testo": "Il cuoio dei mostri di Tensura serve per armature leggere, e vale come cuoio in ogni ricetta. Portamene quattro pezzi.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 800,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "esemplare",
+          "quanti": 3,
+          "testo": "Ora la vera caccia: tre esemplari unici. Nella Notte della Calamità ne nascono molti di più, approfittane.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              }
+            ],
+            "ep": 3000,
+            "xp": 30
+          }
+        }
+      ],
+      "arriva_atto": 5,
+      "indica": [
+        {
+          "atto": 5,
+          "struttura": "tensura_voci:villaggi_orchi",
+          "luogo": "Villaggio degli orchi",
+          "frase": "Il villaggio degli orchi è a circa {distanza} blocchi verso {direzione}. Il loro capo è lì. Eccolo:"
+        }
+      ]
+    },
+    "rigurd": {
+      "nome": "Rigurd",
+      "titolo": "Capovillaggio dei goblin",
+      "entita": "tensura:goblin",
+      "saluto": "Benvenuto, viaggiatore. Sono Rigurd, il capo di questo villaggio. Gobta mi ha parlato di te. Siamo pochi e affamati, ma con un po' di cucina buona torna anche il coraggio.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "farmersdelight:cabbage",
+          "quanti": 16,
+          "testo": "Il cavolo cresce dai suoi semi, che trovi raccogliendo le piante selvatiche. Portamene 16.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 3
+              }
+            ],
+            "xp": 5
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "farmersdelight:cooking_pot",
+          "quanti": 1,
+          "testo": "La Cooking Pot va messa sopra un fuoco o un fornello: lì cucini zuppe e piatti che saziano a lungo. Costruiscine una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 2
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "farmersdelight:vegetable_soup",
+          "quanti": 4,
+          "testo": "Ora cucina: quattro zuppe di verdure, per la guardia del villaggio.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 400,
+            "xp": 10
+          }
+        }
+      ],
+      "struttura": "tensura_voci:villaggi_goblin",
+      "indica": [
+        {
+          "atto": 2,
+          "struttura": "tensura_voci:villaggi_nani",
+          "luogo": "Città dei nani",
+          "frase": "I nani vivono tra le montagne, a circa {distanza} blocchi verso {direzione}. Cerca Kaijin, il fabbro. Ecco dove:"
+        }
+      ]
+    },
+    "kurobe": {
+      "nome": "Kurobe",
+      "titolo": "Forgiatore dei kijin",
+      "entita": "trnightmare:kijin",
+      "saluto": "Kurobe. Forgio armi per chi le sa usare, e le migliori nascono dal minerale magico.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "tensura:magic_ore",
+          "quanti": 8,
+          "testo": "Il minerale magico si trova dove le magicule sono dense, nelle grotte profonde. Portami otto blocchi interi: usa il Silk Touch.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "tensura:low_magisteel_ingot",
+          "quanti": 8,
+          "testo": "Il Magisteel nasce dal ferro unito ai frammenti magici. Più è puro, più l'arma cresce con te. Portami otto lingotti.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              }
+            ],
+            "ep": 800,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "dwarfs_tyranny:mythril_ingot",
+          "quanti": 4,
+          "testo": "I nani di Dwarf's Tyranny lavorano il mythril. Nel miscelatore di Create, con un frammento magico, diventa mithril di Tensura. Portami quattro lingotti di mythril.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              }
+            ],
+            "ep": 1500,
+            "xp": 25
+          }
+        }
+      ]
+    },
+    "souei": {
+      "nome": "Souei",
+      "titolo": "Esploratore ombra",
+      "entita": "trnightmare:kijin",
+      "saluto": "Souei. Conosco ogni sentiero. Viaggiare bene vuol dire viaggiare preparato.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "naturescompass:naturescompass",
+          "quanti": 1,
+          "testo": "La Nature's Compass ti porta al bioma che cerchi: utile per le creature che vivono solo lì. Procuratene una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "explorerscompass:explorerscompass",
+          "quanti": 1,
+          "testo": "La Explorer's Compass trova le strutture: fortezze, templi, città dei nani. Fammene vedere una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "waystones:waystone",
+          "quanti": 1,
+          "testo": "Ultima lezione: la Waystone. Mettine una a casa e una in ogni villaggio, e ti sposterai in un attimo. Costruiscine una.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 10
+              }
+            ],
+            "ep": 800,
+            "xp": 15
+          }
+        }
+      ]
+    },
+    "elmesia": {
+      "nome": "Elmesia",
+      "titolo": "Maga elfica (Iron's Spells)",
+      "entita": "ars_elemental:air_mage",
+      "saluto": "Elmesia, dal regno degli elfi. Gli incantesimi di Iron's Spells si scrivono nei libri: ti mostro come.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "irons_spellbooks:arcane_essence",
+          "quanti": 8,
+          "testo": "L'Arcane Essence nasce dal lapislazzuli trattato con la magia, o dai nemici incantatori. Portamene otto.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "irons_spellbooks:inscription_table",
+          "quanti": 1,
+          "testo": "Sull'Inscription Table metti il libro e le pergamene: così l'incantesimo entra nel libro. Costruiscine uno.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "irons_spellbooks:magic_cloth",
+          "quanti": 4,
+          "testo": "La Magic Cloth serve per le vesti da mago, che aumentano il mana. Portami quattro stoffe.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 600,
+            "xp": 15
+          }
+        }
+      ]
+    },
+    "ultima": {
+      "nome": "Ultima",
+      "titolo": "Strega oscura (Goety)",
+      "entita": "minecraft:witch",
+      "saluto": "Mi chiamo Ultima. La magia nera di Goety evoca servitori dai morti: pericolosa, ma potente.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "goety:dark_fabric",
+          "quanti": 8,
+          "testo": "Il Dark Fabric è la base delle vesti e delle borse di Goety. Portamene otto pezzi.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "goety:empty_focus",
+          "quanti": 1,
+          "testo": "Ogni incantesimo di Goety vive in un focus, che inserisci nella bacchetta. Portami un Empty Focus.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "goety:cursed_ingot",
+          "quanti": 4,
+          "testo": "Con quattro Cursed Ingot sarai pronto per i servitori più forti. Portameli.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              }
+            ],
+            "ep": 1000,
+            "xp": 20
+          }
+        }
+      ]
+    }
+  }
+}

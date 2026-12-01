@@ -1,0 +1,8 @@
+#Spell Weave: magicule cost of the weave itself (Spellbook spells from outside Merlin still pay their own cost).
+weaveMagiculeCost = 10000.0
+#Spell Weave: power of each woven spell (0.7 = 70%).
+weavePower = 0.7
+#Spell Weave: ticks during which damage from a woven Spellbook spell is scaled by the weave power.
+weaveWindowTicks = 100
+#Spell Weave: cooldown in seconds.
+weaveCooldown = 15

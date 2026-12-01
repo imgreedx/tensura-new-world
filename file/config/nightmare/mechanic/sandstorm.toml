@@ -1,0 +1,23 @@
+[Weather]
+	#Whether sandstorms happen at all. They blow only in biomes tagged trnightmare:sandstorm_biomes (deserts and badlands).
+	enabled = true
+	#Shortest calm between two sandstorms, in ticks (24000 = one day).
+	minClearTicks = 24000
+	#Longest calm between two sandstorms, in ticks.
+	maxClearTicks = 72000
+	#Shortest sandstorm, in ticks.
+	minStormTicks = 3600
+	#Longest sandstorm, in ticks.
+	maxStormTicks = 12000
+	#Whether the storm only counts under open sky; caves and roofs shelter you from it.
+	needsOpenSky = true
+	#How far you can see inside a sandstorm, in blocks.
+	viewDistance = 22.0
+
+[SandMagic]
+	#Damage multiplier for Sand Devil Slayer magic and Sand Make and Sand Molding spells cast inside a sandstorm.
+	damageMultiplier = 1.35
+	#Whether sand magic cast inside a sandstorm pierces earth resistance and Earth Attack Nullification.
+	bypassEarthNullification = true
+	#The resistance bypass level sand magic gets in a sandstorm (2 pierces nullification).
+	bypassLevel = 2.0

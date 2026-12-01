@@ -1,0 +1,30 @@
+{
+  "base_weight": 2,
+  "size": {
+    "mean": 18.0,
+    "std_dev": 4.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_swamp",
+      "multiplier": 2.0
+    }
+  ],
+  "weather_weights": [
+    {
+      "weather": "rain",
+      "multiplier": 1.4
+    }
+  ],
+  "temperament": "fishtastic:docile"
+}

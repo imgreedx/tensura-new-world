@@ -1,0 +1,21 @@
+{
+  "name": "Stregoni",
+  "icon": "goety:snap_fungus",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_warlock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cugini delle Streghe, gli Stregoni sono creature ostili che attaccano evocando Wartling contro i nemici. Se il bersaglio si avvicina troppo, lanciano in aria una manciata di Snap Fungi che potrebbero colpirlo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:warlock",
+      "text": "Come le loro cugine Streghe, resistono alla magia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se un Villico si trova sotto un blocco di Crying Obsidian, c'è la possibilità che si trasformi in uno Stregone."
+    }
+  ]
+}

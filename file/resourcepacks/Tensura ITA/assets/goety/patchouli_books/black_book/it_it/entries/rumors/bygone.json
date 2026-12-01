@@ -1,0 +1,17 @@
+{
+  "name": "Resti avvizziti",
+  "icon": "minecraft:nether_bricks",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Circolano molte teorie sugli abitanti delle $(l)fortezze$() del Nether e sulle loro presunte doti magiche. Purtroppo, ogni testo che custodiva quei segreti è avvizzito come gli abitanti stessi."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_bygone_scroll",
+      "text": "Eppure, forse qualcuno di quegli antichi abitanti conserva quel sapere con più cura degli altri. Chissà, magari suonare un $(l)corno speciale$() potrebbe richiamarne uno."
+    }
+  ]
+}

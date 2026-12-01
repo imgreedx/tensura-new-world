@@ -1,0 +1,60 @@
+#Magicule cost required to acquire Satanael
+mpAcquirement = 1500000.0
+#Stampede: minimum Rampage level required to prevent death
+stampedeMinLevel = 15
+#Stampede: Rampage levels consumed when death is prevented
+stampedeCost = 15
+#Stampede: chance of losing control and entering Berserk Takeover
+stampedeTakeoverChance = 0.25
+#Stampede: duration of Berserk Takeover in ticks
+stampedeTakeoverDuration = 600
+#Stampede: whether Berserk Takeover allows friendly fire
+stampedeFriendlyFire = true
+#Anger Point: chance to gain Rampage when taking damage
+angerPointChance = 0.15
+#Anger Point: maximum Rampage level this passive can grant
+angerPointMaxRampage = 10
+#Reactor: MP gain per activation (base)
+reactorMpGainBase = 0.04
+#Reactor: MP gain per activation (mastery)
+reactorMpGainMastery = 0.06
+#Reactor: chance to add Rampage per activation
+reactorRampageChance = 0.05
+#Reactor: chance to add Rampage when MP exceeds natural maximum
+reactorOverflowChance = 0.1
+#Reactor: Rampage duration added per activation (base)
+reactorDurationBase = 1200
+#Reactor: Rampage duration added per activation (mastery)
+reactorDurationMastery = 2400
+#Output Control: percent changed per scroll step
+outputStepPercent = 10
+#Output Control: threshold below which Rampage is replaced with Reactor effect
+outputThreshold = 90
+#Reactor Effect: armor bonus per Rampage level
+reactorArmor = 3.0
+#Reactor Effect: attack damage bonus per Rampage level
+reactorAttack = 15.0
+#Reactor Effect: attack speed bonus per Rampage level
+reactorAttackSpeed = 0.01
+#Reactor Effect: movement speed bonus per Rampage level
+reactorSpeed = 0.005
+#Reactor Effect: swim speed bonus per Rampage level
+reactorSwimSpeed = 0.005
+#Reactor Effect: knockback resistance per Rampage level
+reactorKnockbackResist = 0.05
+#Maximum Rampage level Satanael can reach without mastery
+maxRampage = 20
+#Maximum Rampage level Satanael can reach with mastery
+maxRampageMastery = 30
+#Duration (in ticks) of Rampage when first applied by Anger Point.
+angerPointDuration = 200
+#Cooldown (in seconds) before Stampede can trigger again.
+stampedeCooldown = 300
+#Whether Satanael evolution is allowed. If false, Wrath cannot evolve into Satanael.
+enableUltimateEvolution = true
+#Wrath → Satanael: required Rampage level
+SatanaelHeroCount = 20
+#Wrath → Satanael: HP percent threshold (e.g., 40 = below 40%)
+satanaelHP = 40.0
+#Wrath → Satanael: required mob kills
+satanaelMobKills = 500

@@ -1,0 +1,17 @@
+{
+  "name": "Il martello che chiama la tempesta",
+  "icon": "minecraft:iron_ingot",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Corrono voci di un martello potentissimo, capolavoro dell'artigianato $(l)Illager$(), che racchiude in sé le tempeste stesse."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/get_stormlander",
+      "text": "Si dice che alcuni $(l)Illager armati di martello$() ne portino uno, o forse una replica, che rivela il suo potere solo quando viene colpito da un $(l)fulmine$()."
+    }
+  ]
+}

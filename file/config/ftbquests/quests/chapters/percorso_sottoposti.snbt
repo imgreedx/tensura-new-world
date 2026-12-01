@@ -1,0 +1,136 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_sottoposti"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "tensura:high_quality_magic_crystal"
+	}
+	id: "5A6F100000000000"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70010100000008"]
+			id: "5A6F100000000001"
+			rewards: [{
+				id: "5A6F100000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F100000000002"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F100000000001"]
+			id: "5A6F100000000004"
+			rewards: [{
+				id: "5A6F100000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F100000000005"
+				type: "checkmark"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F100000000004"]
+			id: "5A6F100000000007"
+			rewards: [{
+				id: "5A6F100000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F100000000008"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F100000000007"]
+			id: "5A6F10000000000A"
+			rewards: [{
+				id: "5A6F10000000000C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F10000000000B"
+				item: { count: 1, id: "tensura:low_quality_magic_crystal" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F10000000000A"]
+			id: "5A6F10000000000D"
+			rewards: [{
+				id: "5A6F10000000000F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F10000000000E"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F10000000000D"]
+			id: "5A6F100000000010"
+			rewards: [{
+				id: "5A6F100000000012"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F100000000011"
+				type: "checkmark"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F100000000010"]
+			id: "5A6F100000000013"
+			rewards: [{
+				id: "5A6F100000000015"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F100000000014"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F100000000013"]
+			id: "5A6F100000000016"
+			rewards: [{
+				id: "5A6F100000000018"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F100000000017"
+				type: "checkmark"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+	]
+}

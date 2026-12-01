@@ -1,0 +1,22 @@
+{
+  "name": "Hail Focus",
+  "icon": "goety:hail_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evoca una nube di neve alta sopra un blocco o una creatura bersaglio, da cui cadrà una neve gelida che infligge piccoli danni e applica Freezing per 5 secondi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/hail_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() la nube di grandine seguirà un bersaglio valido."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hail_focus": 1
+  }
+}

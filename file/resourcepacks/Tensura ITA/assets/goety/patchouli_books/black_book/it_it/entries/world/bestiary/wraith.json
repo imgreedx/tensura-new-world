@@ -1,0 +1,46 @@
+{
+  "name": "Spettri",
+  "icon": "goety:ectoplasm",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ombre misteriose che evocano fiamme sotto i piedi del bersaglio, fiamme che invece di scottare gelano l'anima. Sanno anche teletrasportarsi, ma lo fanno solo se il bersaglio è vicino."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wraith",
+      "text": "Nonostante i loro poteri infuocati, non sono immuni al fuoco."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ectoplasm",
+      "title": "Ectoplasm",
+      "text": "Gli Spettri possono lasciar cadere un Ectoplasm, utile per creare artefatti e incantesimi necroturgici."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "entity": "goety:muck_wraith"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "text": "Una variante dello spettro che, invece di evocare fiamme gelide, fa calare sui nemici nubi di gas acido."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "entity": "goety:border_wraith"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "text": "Una variante dello spettro: questi fantasmi non sanno teletrasportarsi ed evocano meno Mazzi di ghiaccio dei loro cugini. In compenso possono soffiare le loro fiamme gelide sul bersaglio, se questi si avvicina troppo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ectoplasm": 2
+  }
+}

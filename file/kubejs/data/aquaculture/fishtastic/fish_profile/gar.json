@@ -1,0 +1,28 @@
+{
+  "base_weight": 6,
+  "size": {
+    "mean": 70.0,
+    "std_dev": 15.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    },
+    {
+      "biome": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_swamp",
+      "multiplier": 2.0
+    }
+  ],
+  "temperament": "fishtastic:aggressive"
+}

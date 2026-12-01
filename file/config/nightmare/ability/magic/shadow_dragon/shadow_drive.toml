@@ -1,0 +1,14 @@
+#Magicules spent to turn the drive on.
+activationCost = 5000.0
+#Magicules drained per second while the drive is on.
+magiculePerSecond = 100.0
+#Chance to dodge a hit that is not magic, from 0 to 1.
+physicalDodgeChance = 0.4
+#Chance to dodge a magic hit, from 0 to 1.
+magicDodgeChance = 0.2
+#Movement speed bonus, 0.25 is +25%.
+speedBonus = 0.25
+#Cost multiplier for both the activation and the drain while Dragon Force is on.
+dragonForceCostMultiplier = 0.5
+#Seconds of use between two mastery points.
+masteryIntervalSeconds = 30

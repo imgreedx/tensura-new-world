@@ -1,0 +1,27 @@
+{
+  "base_weight": 6,
+  "size": {
+    "mean": 50.0,
+    "std_dev": 10.0
+  },
+  "zones": [
+    "ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "multiplier": 2.0
+    },
+    {
+      "biome": "#c:is_cold",
+      "multiplier": 1.5,
+      "tier": "secondary"
+    }
+  ],
+  "temperament": "fishtastic:docile"
+}

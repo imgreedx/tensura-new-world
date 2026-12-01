@@ -1,0 +1,55 @@
+{
+  "name": "Prigionieri",
+  "icon": "goety:ominous_shackles",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Non è proprio una mutazione, a meno di considerare tale l'essere catturati e messi in catene."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:prisoner"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Prigionieri che seguono delle creature si comportano come qualsiasi altro servo, ma quando seguono direttamente te (lo capisci perché sono incatenati a te) ti vengono dietro come se fossero legati a un guinzaglio. In modalità 'Guardia' i Prigionieri non vagano per la zona come gli altri servi: restano fermi, anche se possono comunque muoversi per interagire con certi oggetti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per liberare un Prigioniero, cliccalo con il tasto destro da accovacciato. I Prigionieri possono anche liberarsi da soli se subiscono abbastanza danni lontano dal loro carceriere o padrone."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:iron_pickaxe",
+      "anchor": "mining",
+      "title": "Miniere di prigionieri",
+      "text": "Clicca con il tasto destro un Prigioniero tenendo un piccone di qualsiasi tipo per metterlo in Modalità Scavo. Per iniziare a scavare deve trovarsi vicino a dei minerali e non essere in modalità Seguire."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Prigionieri raccolgono i minerali di tanto in tanto, ma smettono di scavare quando il piccone si consuma, quando hanno fame o quando l'inventario è pieno. Consegnano il materiale estratto a un Illager oppure, se sono legati a una cassa, lo ripongono lì. Se li clicchi con il tasto destro a mano vuota mentre scavano, si gireranno verso di te, e quella sarà la direzione in cui scaveranno quando riprenderanno. Cliccali con il tasto destro con un Stick per fargli lasciar cadere il piccone."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:cooked_beef",
+      "title": "Fame",
+      "text": "Scavando i Prigionieri si affamano, e smettono di scavare quando iniziano a morire di fame."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per nutrirli, dagli il cibo direttamente o mettilo nella cassa a cui sono legati. Curiosamente, anche i tuoi servi Illager sfameranno i prigionieri se hanno cibo in eccesso."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chest",
+      "title": "Interazione con le casse",
+      "text": "Clicca con il tasto destro un Prigioniero con una Waystone che porta a una Cassa non bloccata: la registrerà come contenitore valido in cui depositare ciò che raccoglie. Se nella cassa a cui è legato ci sono dei picconi e nei paraggi c'è un Servo o il suo Padrone, ne prenderà uno se ha le mani libere."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:raiding_chest",
+      "text": "Un Prigioniero può registrare anche una seconda cassa oltre a quella normale. Quando è registrato a questa, cercherà di depositarvi il bottino a preferenza dell'altra cassa, e non prenderà oggetti da essa."
+    }
+  ]
+}

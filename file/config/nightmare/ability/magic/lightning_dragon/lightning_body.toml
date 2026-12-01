@@ -1,0 +1,14 @@
+#Magicule cost to cast.
+magiculeCost = 9000.0
+#Cooldown in seconds.
+cooldown = 8
+#The longest dash in blocks. The dash stops before walls.
+distance = 20.0
+#Ticks the dash takes.
+travelTicks = 4
+#Extra reach around the caster that counts as a hit, in blocks.
+hitRadius = 1.2
+#Total damage to every enemy on the path.
+damage = 90.0
+#Ticks after the dash during which the caster takes no fall damage.
+noFallTicks = 40

@@ -1,0 +1,23 @@
+{
+  "name": "Cimiteri",
+  "icon": "goety:shade_stone_polished",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sparsi per il mondo, sono stati avvistati cimiteri infestati che si dice siano maledetti dalla magia oscura, e c'è chi giura di aver sentito ringhiare nei dintorni. Forse in qualche tomba si nasconde un tesoro..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/graveyard.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/graveyard"
+    }
+  ]
+}

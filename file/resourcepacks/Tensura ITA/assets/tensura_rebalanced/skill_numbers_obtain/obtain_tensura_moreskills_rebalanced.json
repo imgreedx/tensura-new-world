@@ -1,0 +1,351 @@
+{
+ "routes": [
+  {
+   "id": "tensuramoreskills satella",
+   "grants": [
+    "tensura:physical_attack_nullification",
+    "tensura:darkness_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità unica {name:tensuramoreskills:satella}",
+   "needs": [
+    "skill:tensuramoreskills:satella"
+   ]
+  },
+  {
+   "id": "tensuramoreskills witch of envy satella",
+   "grants": [
+    "tensura:abnormal_condition_nullification",
+    "tensura:darkness_attack_nullification",
+    "tensura:pain_nullification",
+    "tensura:physical_attack_nullification",
+    "tensura:spatial_attack_nullification",
+    "tensura:cold_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:holy_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:paralysis_resistance",
+    "tensura:poison_resistance",
+    "tensura:wind_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:witch_of_envy_satella}",
+   "needs": [
+    "skill:tensuramoreskills:witch_of_envy_satella"
+   ],
+   "flags": [
+    "maxesHeldCopy"
+   ],
+   "hardcoded": "su una copia che possiedi già chiama solo setMastery(max) (WitchOfEnvySatellaSkill.java:428-433): nessun UNLOCK_SKILL, quindi la conversione dopo il risveglio (BP4-1) non vede mai una Resistenza completata in quel modo (verificatore X12)"
+  },
+  {
+   "id": "tensuramoreskills witch of envy satella padroneggiata",
+   "grants": [
+    "tensura:spiritual_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:witch_of_envy_satella}, una volta padroneggiata",
+   "needs": [
+    "skill:tensuramoreskills:witch_of_envy_satella"
+   ]
+  },
+  {
+   "id": "tensuramoreskills ronova learnSpiritualNullification",
+   "grants": [
+    "tensura:spiritual_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:ronova}",
+   "needs": [
+    "skill:tensuramoreskills:ronova",
+    "ncfg:tensuramoreskills.GRAND.ronova.learnSpiritualNullification"
+   ]
+  },
+  {
+   "id": "tensuramoreskills ronova learnAbnormalNullification",
+   "grants": [
+    "tensura:abnormal_condition_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:ronova}",
+   "needs": [
+    "skill:tensuramoreskills:ronova",
+    "ncfg:tensuramoreskills.GRAND.ronova.learnAbnormalNullification"
+   ]
+  },
+  {
+   "id": "tensuramoreskills ronova learnSpatialNullification",
+   "grants": [
+    "tensura:spatial_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:ronova}",
+   "needs": [
+    "skill:tensuramoreskills:ronova",
+    "ncfg:tensuramoreskills.GRAND.ronova.learnSpatialNullification"
+   ]
+  },
+  {
+   "id": "tensuramoreskills ronova learnGravityNullification",
+   "grants": [
+    "tensura:gravity_attack_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:ronova}",
+   "needs": [
+    "skill:tensuramoreskills:ronova",
+    "ncfg:tensuramoreskills.GRAND.ronova.learnGravityNullification"
+   ]
+  },
+  {
+   "id": "tensuramoreskills elfaria",
+   "grants": [
+    "tensura:magic_nullification",
+    "tensura:water_attack_nullification",
+    "tensura:cold_nullification",
+    "tensura:thermal_fluctuation_nullification",
+    "tensura:spiritual_attack_nullification",
+    "tensura:abnormal_condition_nullification"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:elfaria_the_hallowed_icemaiden}",
+   "needs": [
+    "skill:tensuramoreskills:elfaria_the_hallowed_icemaiden",
+    "inList:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.grantedSkillIds"
+   ]
+  },
+  {
+   "id": "tensuramoreskills albis vina",
+   "grants": [
+    "tensura:cold_resistance",
+    "tensura:water_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "l'abilità unica {name:tensuramoreskills:albis_vina}",
+   "needs": [
+    "skill:tensuramoreskills:albis_vina",
+    "inList:tensuramoreskills.GRAND.albisVina.grantedSkillIds"
+   ]
+  },
+  {
+   "id": "tensuramoreskills elfaria albis vina",
+   "grants": [
+    "tensura:cold_resistance",
+    "tensura:water_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "l'abilità suprema {name:tensuramoreskills:elfaria_the_hallowed_icemaiden} (tramite {name:tensuramoreskills:albis_vina})",
+   "needs": [
+    "skill:tensuramoreskills:elfaria_the_hallowed_icemaiden",
+    "skill:tensuramoreskills:albis_vina",
+    "listHas:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.grantedSkillIds=tensuramoreskills:albis_vina",
+    "inList:tensuramoreskills.GRAND.albisVina.grantedSkillIds"
+   ]
+  },
+  {
+   "id": "tensuramoreskills mahoraga cold_nullification",
+   "grants": [
+    "tensura:cold_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco di freddo o gelo, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (il congelamento conta come fisico).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga corrosion_nullification",
+   "grants": [
+    "tensura:corrosion_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco corrosivo o acido, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (Wither conta come fisico).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga darkness_attack_nullification",
+   "grants": [
+    "tensura:darkness_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco oscuro, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga earth_attack_nullification",
+   "grants": [
+    "tensura:earth_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco di terra, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga electricity_nullification",
+   "grants": [
+    "tensura:electricity_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco elettrico, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (i fulmini contano come luce).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga flame_attack_nullification",
+   "grants": [
+    "tensura:flame_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco di fuoco o fiamma, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (la lava conta come fisico).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga gravity_attack_nullification",
+   "grants": [
+    "tensura:gravity_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco gravitazionale, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga holy_attack_nullification",
+   "grants": [
+    "tensura:holy_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco sacro, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (contano anche gli incantesimi sacri di Iron's Spellbooks).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga light_attack_nullification",
+   "grants": [
+    "tensura:light_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco di luce, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (contano anche i fulmini e gli incantesimi del fulmine di Iron's Spellbooks).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga magic_nullification",
+   "grants": [
+    "tensura:magic_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco magico, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (contano anche quasi tutti gli incantesimi di Iron's Spellbooks, ma quelli del fulmine e sacri contano come luce e sacro).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga physical_attack_nullification",
+   "grants": [
+    "tensura:physical_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco senza elemento, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (contano mischia, frecce, cadute, lava, congelamento e Wither).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga pierce_nullification",
+   "grants": [
+    "tensura:pierce_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco perforante, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (frecce e tridenti contano come fisici).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga poison_nullification",
+   "grants": [
+    "tensura:poison_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco velenoso, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga spatial_attack_nullification",
+   "grants": [
+    "tensura:spatial_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco spaziale, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata (i colpi di Severance non contano).",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga spiritual_attack_nullification",
+   "grants": [
+    "tensura:spiritual_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco spirituale, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga water_attack_nullification",
+   "grants": [
+    "tensura:water_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco d'acqua, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  },
+  {
+   "id": "tensuramoreskills mahoraga wind_attack_nullification",
+   "grants": [
+    "tensura:wind_attack_nullification"
+   ],
+   "kind": "line",
+   "text": "La Ultimate {name:tensuramoreskills:divine_general_mahoraga} (se attiva) te la dà dopo che sopravvivi a {calc:obtain.mahoraga_hits|int} colpi dello stesso attacco da vento, al costo di {calc:obtain.cost_nullification|int} magicule massimi, disattivata.",
+   "needs": [
+    "skill:tensuramoreskills:divine_general_mahoraga"
+   ],
+   "hardcoded": "categoria = prima parola corrispondente nel nome del danno (DivineGeneralMahoragaSkill.java:786-826), contata per nome del danno, solo mentre Mahoraga è attiva e solo per colpi inferiori alla salute attuale (:260-290); nessun tag NoMagiculeCost, quindi si paga il prezzo del Nullification; learnIfMissing = una nuova istanza, disattivata (ricerca V3-V6)"
+  }
+ ]
+}

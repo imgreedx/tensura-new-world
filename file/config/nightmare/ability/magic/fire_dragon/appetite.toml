@@ -1,0 +1,10 @@
+#Whether a caster who knows Fire Dragon's Appetite can eat fire to restore magicules.
+enabled = true
+#Magicules restored by eating one fire charge, blaze powder or magma cream.
+magiculePerItem = 2000.0
+#Ticks between two bites.
+cooldownTicks = 20
+#Magicules restored per second while standing in fire or lava.
+magiculePerSecondInFire = 200.0
+#Whether a caster who knows Fire Dragon's Appetite takes no fire damage, including the fire share of split magic.
+fireImmunity = true

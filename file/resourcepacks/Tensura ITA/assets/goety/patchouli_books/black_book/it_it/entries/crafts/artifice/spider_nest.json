@@ -1,0 +1,36 @@
+{
+  "name": "Spider Nest",
+  "icon": "goety:spider_nest",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Circondando un pezzo di carne cruda con un mucchio di Spider Egg puoi creare uno Spider Nest. Cliccandoci col tasto destro con della carne, o rifornendolo con una tramoggia, produrrà un $(l:summons/spider_servants)Servo Ragno$() fedele. In base a ciò che lo circonda, proprio come per gli $(l:rituals/dark_altar)Altari$(), il servo può comparire in una variante diversa dal normale ragno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:spider_nest",
+      "text": "Cliccando col tasto destro sul nido con una Bacchetta o un Bastone farai in modo che generi un servo solo quando c'è un bersaglio valido nei paraggi. Da accovacciato, invece, sceglierai se il servo comparirà a guardia del blocco o al seguito del proprietario."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Cave Spider",
+      "text": "Requisiti: $(li)Il nido si trova in una Mineshaft $(br)$(l)OPPURE$()$() $(li)8 Podzol $(li)8 funghi di qualsiasi tipo $(li)8 Stone"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Web Spider",
+      "text": "Requisiti: $(li)16 Leaves $(li)8 Cobweb"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Icy Spider",
+      "text": "Requisiti: $(li)Il nido si trova in un bioma innevato $(br)$(l)OPPURE$()$() $(li)16 blocchi di ghiaccio di qualsiasi tipo $(li)8 Snow Block $(li)4 $(l:goety:crafts/artifice/freezing_lamp)Freezing Lamp$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Bone Spider",
+      "text": "Requisiti: $(li)Il nido si trova in una Cripta $(br)$(l)OPPURE$()$() $(li)16 Bone Block $(li)4 Skull Pile"
+    }
+  ]
+}

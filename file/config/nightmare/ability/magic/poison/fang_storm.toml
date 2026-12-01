@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 75000.0
+#Cooldown in seconds.
+cooldown = 60
+#The radius the typhoon spirals out to in blocks.
+radius = 9.0
+#Ticks the typhoon lasts.
+durationTicks = 40
+#Ticks between two damage pulses.
+pulseTicks = 5
+#Total damage one enemy can take from the whole cast.
+totalDamage = 700.0
+#Damage multiplier when the spell is mastered.
+masteredDamageMultiplier = 1.5
+#How far above and below the caster the typhoon reaches in blocks.
+height = 3.0
+#The swirling push of each pulse. Bosses take a third.
+knockback = 0.25

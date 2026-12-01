@@ -1,0 +1,23 @@
+{
+  "name": "Ominous Charm",
+  "icon": "goety:ominous_charm",
+  "category": "goety:crafts/garment",
+  "advancement": "minecraft:adventure/voluntary_exile",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Uccidendo un Capitano di pattuglia ti becchi sempre la maledizione di Cattivo presagio, che a volte torna utile, ma sa anche essere fastidiosa e dannosa. Dopo qualche ricerca hai ideato un amuleto che assorbe la maledizione lanciata dal capitano morente, risparmiandoti l'effetto, anche quando l'amuleto ha raggiunto il livello 5, il suo massimo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Non solo: se hai già addosso Cattivo presagio, cliccando col tasto destro con l'amuleto, o premendo il tasto Attiva Curio se lo indossi, lo assorbirai. Se invece vuoi farti affliggere dal Cattivo presagio custodito nell'amuleto, basta cliccare col destro con esso, o premere il tasto Attiva Curio se lo indossi, quando non hai l'effetto attivo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_charm"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_charm": 1
+  }
+}

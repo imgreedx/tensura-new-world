@@ -1,0 +1,18 @@
+{
+  "name": "Banish Focus",
+  "icon": "goety:banish_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un incantesimo che richiede di fare clic destro direttamente su un bersaglio vivente, che verrà poi teletrasportato lontano da te. Perfetto per sbarazzarti di certi nemici o di qualche seccatura!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/banish_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:banish_focus": 1
+  }
+}

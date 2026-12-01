@@ -1,0 +1,14 @@
+#EP required to learn Aura Armor. (unused)
+epAcquirement = 500000.0
+#Aura point cost used while learning Aura Armor.
+learningAuraCost = 10000.0
+#Aura step size used for scaling.
+auraStep = 50000.0
+#Maximum aura value counted for scaling.
+maxAuraCounted = 500000.0
+#Attack damage gained per step.
+attackBonusPerStep = 1.0
+#Armor gained per step.
+armorBonusPerStep = 4.0
+#Cooldown in seconds after toggling.
+cooldownSeconds = 5

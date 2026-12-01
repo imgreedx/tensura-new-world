@@ -1,0 +1,20 @@
+{
+  "name": "Wind Blast Focus",
+  "icon": "goety:wind_blast_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Wind Blast Focus ti permette di evocare una raffica di vento davanti a te, che respinge le creature nella tua linea di vista. Purtroppo la raffica non infligge danni, ma puoi far volare le creature giù dai dirupi da una distanza, bisogna ammetterlo, piuttosto ridotta!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/wind_blast_focus",
+      "text": "Lanciata con bastoni diversi, la raffica di vento può conferire effetti aggiuntivi ai bersagli."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() il contraccolpo aumenta."
+    }
+  ]
+}

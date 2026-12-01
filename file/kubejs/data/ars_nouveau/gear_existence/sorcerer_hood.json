@@ -1,0 +1,127 @@
+{
+  "type": "ars_nouveau:sorcerer_hood",
+  "epGain": 0.02,
+  "minEP": 10000,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "tensura:max_magicule",
+          "amount": 500,
+          "slot": "head"
+        },
+        {
+          "type": "tensura:magicule_regeneration_multiplier",
+          "amount": 0.03,
+          "slot": "head"
+        },
+        {
+          "type": "irons_spellbooks:spell_power",
+          "amount": 0.03,
+          "slot": "head"
+        },
+        {
+          "type": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "amount": 0.5,
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "head"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "tensura:max_magicule",
+          "amount": 1500,
+          "slot": "head"
+        },
+        {
+          "type": "tensura:magicule_regeneration_multiplier",
+          "amount": 0.05,
+          "slot": "head"
+        },
+        {
+          "type": "irons_spellbooks:spell_power",
+          "amount": 0.04,
+          "slot": "head"
+        },
+        {
+          "type": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "amount": 1,
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "head"
+        }
+      ]
+    },
+    {
+      "EP": 225000,
+      "attributes": [
+        {
+          "type": "tensura:max_magicule",
+          "amount": 4000,
+          "slot": "head"
+        },
+        {
+          "type": "tensura:magicule_regeneration_multiplier",
+          "amount": 0.08,
+          "slot": "head"
+        },
+        {
+          "type": "irons_spellbooks:spell_power",
+          "amount": 0.06,
+          "slot": "head"
+        },
+        {
+          "type": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "amount": 1.5,
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "head"
+        }
+      ]
+    },
+    {
+      "EP": 750000,
+      "attributes": [
+        {
+          "type": "tensura:max_magicule",
+          "amount": 10000,
+          "slot": "head"
+        },
+        {
+          "type": "tensura:magicule_regeneration_multiplier",
+          "amount": 0.12,
+          "slot": "head"
+        },
+        {
+          "type": "irons_spellbooks:spell_power",
+          "amount": 0.1,
+          "slot": "head"
+        },
+        {
+          "type": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "amount": 2.5,
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "head"
+        }
+      ]
+    }
+  ]
+}

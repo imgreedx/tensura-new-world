@@ -1,0 +1,40 @@
+#The Cost for the Ultimate Skill: Tantalus.
+mpAcquirement = 600000.0
+#The EP requirement to qualify for Evil King Tantalus.
+epAcquirement = 2000000.0
+#Evil Charisma radius.
+evilCharismaRadius = 20.0
+#Soul Crushing Haki radius.
+soulCrushingRadius = 30.0
+#Soul Crushing Haki magicule cost per second.
+soulCrushingMagiculeCost = 50.0
+#Soul Crushing Haki duration when the target has resistance.
+soulCrushingResistedDuration = 120
+#Soul Crushing Haki base duration in ticks.
+soulCrushingDuration = 2400
+#Soul Crushing Haki EP immunity ratio.
+soulCrushingImmunityRatio = 0.75
+#Soul Crushing Haki damage per 20% EP difference.
+soulCrushingDamagePerStep = 100.0
+#Soul Destruction radius.
+soulDestructionRadius = 32.0
+#Soul Destruction soul gain divisor.
+soulDestructionSoulDivisor = 1000.0
+#Soul Destruction soul threshold for skill absorption.
+soulCopyThreshold = 25000
+#Tainted Growth EP gain bonus when mastered.
+taintedGrowthGainMastered = 9.0
+#Tainted Growth EP gain bonus while unmastered.
+taintedGrowthGain = 5.0
+#Villain's Intimidation critical chance bonus.
+villainCritChance = 100.0
+#Villain's Intimidation critical damage bonus.
+villainCritDamageBonus = 1.0
+#Villain's Intimidation dodge negate bonus.
+villainDodgeNegateChance = 10.0
+#Physical attacks deal spiritual damage per soul point.
+physicalSoulDamagePerSoul = 0.01
+#Physical soul damage cap.
+physicalSoulDamageCap = 250.0
+#Whether Tantalus evolution is allowed.
+enableUltimateEvolution = true

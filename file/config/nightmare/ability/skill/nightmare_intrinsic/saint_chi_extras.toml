@@ -1,0 +1,24 @@
+#Flat aura added per tick (scaled by mastered 2x on regen line).
+auraTickBase = 5.0
+#Multiplier on aura for passive regen component.
+auraPassiveRegenFraction = 0.01
+#Master doubles passive regen.
+masterDoublesPassiveRegen = true
+#SHP heal from aura fraction press when not mastered.
+pressShpFromAuraNormal = 0.02
+#SHP heal from aura fraction when mastered.
+pressShpFromAuraMastered = 0.03
+#HP heal from aura fraction when not mastered.
+pressHpFromAuraNormal = 0.01
+#HP heal from aura fraction when mastered.
+pressHpFromAuraMastered = 0.02
+#Ally radius for press heal.
+pressAllyRadius = 10.0
+#Cooldown ticks when not mastered.
+pressCooldownNormal = 80
+#Cooldown ticks when mastered.
+pressCooldownMastered = 40
+#Mastery tick interval while toggled.
+masteryTickInterval = 6
+#Aura spent on each press heal.
+pressAuraCost = 1000.0

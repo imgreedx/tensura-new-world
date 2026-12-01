@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost to cast.
+magiculeCost = 150000.0
+#Cooldown in seconds.
+cooldown = 120
+#How far the target can be, in blocks.
+range = 48.0
+#Ticks the light takes to converge.
+convergeTicks = 30
+#Damage to the target.
+damage = 9000.0
+#Radius of the burst around the target, in blocks.
+splashRadius = 4.0
+#Share of the damage dealt to others caught in the burst, 0 to 1.
+splashShare = 0.25

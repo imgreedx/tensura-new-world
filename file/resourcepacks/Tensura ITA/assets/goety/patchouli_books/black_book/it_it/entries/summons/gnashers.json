@@ -1,0 +1,28 @@
+{
+  "name": "Gnasher",
+  "icon": "minecraft:cod",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli squali non sono feroci come molti credono, e attaccano le persone di rado. Questi demoni degli abissi sono tutta un'altra storia: fanno a brandelli i nemici con i loro denti affilati. Sono anche un'ottima cavalcatura subacquea, senza bisogno di sella."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare un gnasher fedele con un $(l:focuses/wild/mauling_focus)Mauling Focus$() sott'acqua o con un $(l:crafts/staff/abyss_staff)Abyss Staff$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_gnasher_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:gnasher",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clicca con il tasto destro su un Gnasher fedele tenendo del pesce per curarlo. Se il Gnasher è stato evocato con un rituale, può riprodursi con un altro Gnasher evocato allo stesso modo: cliccali con il tasto destro da accovacciato tenendo della carne."
+    }
+  ]
+}

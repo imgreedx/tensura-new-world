@@ -1,0 +1,28 @@
+{
+  "base_weight": 15,
+  "size": {
+    "mean": 20.0,
+    "std_dev": 4.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#c:is_dry",
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_hot",
+      "multiplier": 1.3,
+      "tier": "secondary"
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:skittish"
+}

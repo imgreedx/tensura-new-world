@@ -1,0 +1,22 @@
+{
+  "name": "Geo Staff",
+  "icon": "goety:geo_staff",
+  "category": "goety:crafts/staff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Geomancer si accontentano di semplici bastoni di legno per alimentare la loro geomanzia, ma tu sai di poter fare di meglio con le ametiste che hai in giro."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:geo_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Geo Staff potenzia diversi incantesimi di Geomanzia, dandoti un controllo ancora maggiore sulla terra stessa!"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:geo_staff": 1
+  }
+}

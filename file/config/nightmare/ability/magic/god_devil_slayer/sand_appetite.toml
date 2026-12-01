@@ -1,0 +1,14 @@
+#Whether this Appetite works.
+enabled = true
+#Magicules restored by a small meal of this element.
+magiculeSmall = 300.0
+#Magicules restored by a medium meal of this element.
+magiculeMedium = 1200.0
+#Magicules restored by a large meal of this element.
+magiculeLarge = 3600.0
+#Magicules restored every second while its surroundings feed it, where that applies.
+magiculePerSecond = 60.0
+#Ticks before the next bite.
+cooldownTicks = 20
+#Whether the Appetite makes its owner immune to its own element and that element's affliction.
+immunity = true

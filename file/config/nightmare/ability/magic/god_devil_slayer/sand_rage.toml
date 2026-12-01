@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 12
+#Magicule cost to cast.
+magiculeCost = 13000.0
+#Cooldown in seconds.
+cooldown = 10
+#The length of the cone in blocks.
+length = 13.0
+#The full width of the cone in degrees.
+coneDegrees = 44.0
+#Number of damage pulses.
+pulses = 4
+#Ticks between two pulses.
+pulseTicks = 5
+#Total damage of each pulse.
+pulseDamage = 58.0
+#Each pulse drags enemies toward the caster; negative pushes them away.
+pull = -0.15
+#Seconds of this school's affliction from each pulse.
+effectSeconds = 3.0

@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 20
+#The range to the aimed point in blocks.
+aimRange = 40.0
+#The radius of the area the swords fall on in blocks.
+radius = 8.0
+#Swords that fall.
+swords = 20
+#Ticks over which the swords fall.
+durationTicks = 60
+#Ticks a sword takes to fall.
+fallTicks = 8
+#The damage of each sword.
+damage = 45.31
+#The radius each sword strikes on landing in blocks.
+impactRadius = 1.6
+#The most sword hits one enemy can take per cast.
+maxHitsPerTarget = 6

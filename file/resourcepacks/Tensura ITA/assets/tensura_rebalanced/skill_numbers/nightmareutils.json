@@ -1,0 +1,232 @@
+{
+ "nightmareutils:block_break_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Rompi blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+  "text": [
+   "Rompi blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.square: rompi blocchi a forma di quadrato davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.circle: rompe i blocchi a cerchio davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.cube: rompi blocchi a forma di cubo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.rectangle: distrugge i blocchi davanti a te a forma di rettangolo.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.spiderweb: rompe blocchi a forma di ragnatela davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.slash: rompe i blocchi davanti a te a forma di fendente.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.ring: rompe i blocchi ad anello davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.diamond: rompe i blocchi davanti a te a forma di rombo.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.hollow_sphere: rompi blocchi a sfera cava davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.star: rompi blocchi a forma di stella davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.lemniscate: rompi blocchi a forma di lemniscata davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.wave: rompe i blocchi a onda davanti a te.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Rompi blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.square: rompi blocchi a forma di quadrato davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.circle: rompe i blocchi a cerchio davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.cube: rompi blocchi a forma di cubo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.rectangle: distrugge i blocchi davanti a te a forma di rettangolo.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.spiderweb: rompe blocchi a forma di ragnatela davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.slash: rompe i blocchi davanti a te a forma di fendente.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.ring: rompe i blocchi ad anello davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.diamond: rompe i blocchi davanti a te a forma di rombo.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.hollow_sphere: rompi blocchi a sfera cava davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.star: rompi blocchi a forma di stella davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.lemniscate: rompi blocchi a forma di lemniscata davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_break.wave: rompe i blocchi a onda davanti a te.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:block_place_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Piazza blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+  "text": [
+   "Piazza blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.square: piazza blocchi a forma di quadrato davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.circle: piazza blocchi in cerchio davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.cube: piazza blocchi a forma di cubo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.rectangle: piazza blocchi a rettangolo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.spiderweb: piazza blocchi a forma di ragnatela davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.slash: piazza blocchi a forma di fendente davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.schematic: piazza il progetto di casa salvato.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.ring: piazza blocchi ad anello davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.diamond: piazza blocchi a rombo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.sphere: piazza blocchi a forma di sfera davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.star: piazza blocchi a forma di stella davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.lemniscate: piazza blocchi a forma di lemniscata davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.wave: piazza blocchi a onda davanti a te.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Piazza blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.square: piazza blocchi a forma di quadrato davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.circle: piazza blocchi in cerchio davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.cube: piazza blocchi a forma di cubo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.rectangle: piazza blocchi a rettangolo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.spiderweb: piazza blocchi a forma di ragnatela davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.slash: piazza blocchi a forma di fendente davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.schematic: piazza il progetto di casa salvato.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.ring: piazza blocchi ad anello davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.diamond: piazza blocchi a rombo davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.sphere: piazza blocchi a forma di sfera davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.star: piazza blocchi a forma di stella davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.lemniscate: piazza blocchi a forma di lemniscata davanti a te.",
+   "nightmareutils.skill.mode.nightmareutils.block_place.wave: piazza blocchi a onda davanti a te.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:charm_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Questa abilità di prova non ha un'azione di fascino implementata in questa versione. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+  "text": [
+   "Questa abilità di prova non ha un'azione di fascino implementata in questa versione. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Questa abilità di prova non ha un'azione di fascino implementata in questa versione. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:mimicry_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Analizza e imita creature, razze o aspetti dei giocatori. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+  "text": [
+   "Analizza e imita creature, razze o aspetti dei giocatori. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.entity: scegli una forma di creatura analizzata da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.race: scegli una forma razziale disponibile da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.player: scegli l'aspetto di un giocatore da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.analysis: analizza il bersaglio vivente che stai guardando.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Analizza e imita creature, razze o aspetti dei giocatori. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.entity: scegli una forma di creatura analizzata da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.race: scegli una forma razziale disponibile da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.player: scegli l'aspetto di un giocatore da imitare.",
+   "nightmareutils.skill.mode.nightmareutils.mimicry.mode.analysis: analizza il bersaglio vivente che stai guardando.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:particle_shape_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Disegna una forma a scelta con particelle di fiamma. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+  "text": [
+   "Disegna una forma a scelta con particelle di fiamma. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+   "nightmareutils.skill.mode.nightmareutils.particle.dynamic_ring: disegna particelle di fiamma ad anello dinamico.",
+   "nightmareutils.skill.mode.nightmareutils.particle.square: disegna particelle di fiamma a forma di quadrato.",
+   "nightmareutils.skill.mode.nightmareutils.particle.slash: disegna particelle di fiamma a forma di fendente.",
+   "nightmareutils.skill.mode.nightmareutils.particle.spiral: disegna particelle di fiamma a spirale.",
+   "nightmareutils.skill.mode.nightmareutils.particle.ring: disegna particelle di fiamma ad anello.",
+   "nightmareutils.skill.mode.nightmareutils.particle.rose: disegna particelle di fiamma a forma di rosa.",
+   "nightmareutils.skill.mode.nightmareutils.particle.double_helix: disegna particelle di fiamma a doppia elica.",
+   "nightmareutils.skill.mode.nightmareutils.particle.lissajous: disegna particelle di fiamma secondo una curva di Lissajous.",
+   "nightmareutils.skill.mode.nightmareutils.particle.torus_knot: disegna particelle di fiamma a nodo toroidale.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Disegna una forma a scelta con particelle di fiamma. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+   "nightmareutils.skill.mode.nightmareutils.particle.dynamic_ring: disegna particelle di fiamma ad anello dinamico.",
+   "nightmareutils.skill.mode.nightmareutils.particle.square: disegna particelle di fiamma a forma di quadrato.",
+   "nightmareutils.skill.mode.nightmareutils.particle.slash: disegna particelle di fiamma a forma di fendente.",
+   "nightmareutils.skill.mode.nightmareutils.particle.spiral: disegna particelle di fiamma a spirale.",
+   "nightmareutils.skill.mode.nightmareutils.particle.ring: disegna particelle di fiamma ad anello.",
+   "nightmareutils.skill.mode.nightmareutils.particle.rose: disegna particelle di fiamma a forma di rosa.",
+   "nightmareutils.skill.mode.nightmareutils.particle.double_helix: disegna particelle di fiamma a doppia elica.",
+   "nightmareutils.skill.mode.nightmareutils.particle.lissajous: disegna particelle di fiamma secondo una curva di Lissajous.",
+   "nightmareutils.skill.mode.nightmareutils.particle.torus_knot: disegna particelle di fiamma a nodo toroidale.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:possession_copy_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Tenta una possessione copiando i tratti fisici e le abilità idonee. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+  "text": [
+   "Tenta una possessione copiando i tratti fisici e le abilità idonee. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Tenta una possessione copiando i tratti fisici e le abilità idonee. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:possession_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Prova a possedere il bersaglio vivente che stai mirando. Funziona solo se il server ha attivato le abilità di test con la regola di gioco.",
+  "text": [
+   "Prova a possedere il bersaglio vivente che stai mirando. Funziona solo se il server ha attivato le abilità di test con la regola di gioco.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Prova a possedere il bersaglio vivente che stai mirando. Funziona solo se il server ha attivato le abilità di test con la regola di gioco.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:programmable_menu_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Apri il menu programmabile per il bersaglio selezionato. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+  "text": [
+   "Apri il menu programmabile per il bersaglio selezionato. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Apri il menu programmabile per il bersaglio selezionato. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:sentient": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Dai a un mob il sistema di abilità Sentient usato dal comportamento dei boss del pack.",
+  "text": [
+   "Dai a un mob il sistema di abilità Sentient usato dal comportamento dei boss del pack.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Dai a un mob il sistema di abilità Sentient usato dal comportamento dei boss del pack.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:sentientdisintegrate": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Usa l'abilità Disintegration del boss senziente.",
+  "text": [
+   "Usa l'abilità Disintegration del boss senziente.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Usa l'abilità Disintegration del boss senziente.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "nightmareutils:spectator_test": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Entra in modalità Spettatore o segui la creatura che stai mirando; usala di nuovo per tornare in Sopravvivenza. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+  "text": [
+   "Entra in modalità Spettatore o segui la creatura che stai mirando; usala di nuovo per tornare in Sopravvivenza. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Entra in modalità Spettatore o segui la creatura che stai mirando; usala di nuovo per tornare in Sopravvivenza. Funziona solo se il server abilita le abilità di test con la regola di gioco.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ }
+}

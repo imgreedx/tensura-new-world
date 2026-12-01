@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 40000.0
+#Cooldown in seconds.
+cooldown = 60
+#Radius of the zone, in blocks.
+radius = 12.0
+#How long the zone lasts, in ticks.
+durationTicks = 400
+#Damage per second to the living inside.
+damagePerSecond = 40.0
+#Magicules drained per second from the living inside.
+magiculeDrainPerSecond = 500.0
+#Speed effect level given to your undead inside, 0 is level I.
+undeadSpeedLevel = 2
+#Strength effect level given to your undead inside, 0 is level I.
+undeadStrengthLevel = 1

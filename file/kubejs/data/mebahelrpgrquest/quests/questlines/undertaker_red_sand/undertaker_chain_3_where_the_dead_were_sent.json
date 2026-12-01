@@ -1,0 +1,321 @@
+{
+  "title": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.title",
+    "fallback": "Where the Dead Were Sent"
+  },
+  "summary": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.summary",
+    "fallback": "Cross the ruined portal with Amar, follow the plague dead into the Nether, and search a fossil field for the last proof that Amar was ever meant to have a grave."
+  },
+  "flow": {
+    "next": "mebahelrpgrquest:undertaker_chain_4_not_currently_available"
+  },
+  "required_completed_quests": [
+    "mebahelrpgrquest:undertaker_chain_2_the_grave_he_cannot_fill"
+  ],
+  "required_traits": [
+    "amar_disposal_record_found"
+  ],
+  "sequential_objectives": true,
+  "offer_intro_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_intro_line",
+    "fallback": "Amar examines the ruined portal as though it were a badly maintained cemetery gate."
+  },
+  "offer_dialogue_steps": [
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.0.choice",
+        "fallback": "Still want to go through?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.0.line",
+        "fallback": "No. Want has very little to do with funerary work."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.1.choice",
+        "fallback": "What are we looking for?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.1.line",
+        "fallback": "A marked token, most likely iron or brass. Undertakers tied them to unclaimed bodies when names could not be trusted to paper."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.2.choice",
+        "fallback": "What if there is nothing left?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.2.line",
+        "fallback": "Then I will have travelled to the Nether to confirm that my paperwork was destroyed. It would not be my worst professional day."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.3.choice",
+        "fallback": "Stay close."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.offer_dialogue_steps.3.line",
+        "fallback": "I intend to. You are, at present, my only living witness."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "id": "enter_the_nether_with_amar",
+      "type": "enter_nether",
+      "stage": 0,
+      "auto_advance": true
+    },
+    {
+      "id": "escort_amar_to_the_fossil_field",
+      "type": "escort_entity",
+      "structure": "minecraft:nether_fossil",
+      "search_radius": 6000,
+      "completion_range": 64,
+      "stage": 1,
+      "auto_advance": true,
+      "completion_dialogue_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.1.completion_dialogue_line",
+        "fallback": "Bones. Too many to count, which has never stopped anyone from making me try."
+      }
+    },
+    {
+      "id": "read_the_disposal_roll",
+      "type": "read_book",
+      "item": "minecraft:written_book",
+      "amount": 1,
+      "structure": "minecraft:nether_fossil",
+      "search_radius": 6000,
+      "stage": 2,
+      "auto_advance": true,
+      "spawn_in_chest": true,
+      "container": "minecraft:chest",
+      "quest_item_name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_item_name",
+        "fallback": "Red Sand Disposal Roll"
+      },
+      "quest_item_tag": "amar_disposal_roll",
+      "quest_book": {
+        "title": {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.title",
+          "fallback": "Red Sand Disposal Roll"
+        },
+        "author": {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.author",
+          "fallback": "Qasra Disposal Crew"
+        },
+        "pages": [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.0",
+            "fallback": "WESTERN GATE DISPOSAL ROLL\n\nBatch 14. Twenty-three bodies. Fourteen marked."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.1",
+            "fallback": "Batch 15. Thirty-one bodies. Nine marked. Gate unstable. Two wrappings lost to fire."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.2",
+            "fallback": "Batch 16. Amar ibn Sahl. Undertaker. Guild token attached at left wrist. Diamond shovel left with body by order of foreman."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.3",
+            "fallback": "Foreman objected to retaining the shovel. Crew refused to remove it."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.4",
+            "fallback": "Reason recorded: 'He buried our families.'"
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.5",
+            "fallback": "Body passed through alone after the final cart."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.6",
+            "fallback": "No retrieval authorized."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.objectives.2.quest_book.pages.7",
+            "fallback": "No further batches recorded."
+          }
+        ]
+      }
+    },
+    {
+      "id": "drive_off_the_bone_collectors",
+      "type": "kill_entity",
+      "entity": "minecraft:wither_skeleton",
+      "amount": 3,
+      "stage": 3,
+      "from_threats": true,
+      "auto_advance": true
+    },
+    {
+      "id": "leave_the_nether_with_amar",
+      "type": "leave_nether",
+      "stage": 4,
+      "auto_advance": true
+    },
+    {
+      "id": "escort_amar_back_to_the_desert",
+      "type": "escort_entity",
+      "structure": "minecraft:desert_pyramid",
+      "search_radius": 7000,
+      "completion_range": 72,
+      "stage": 5,
+      "auto_advance": true
+    },
+    {
+      "id": "speak_to_amar_after_the_search",
+      "type": "return_to_quest_giver",
+      "stage": 6
+    }
+  ],
+  "threats": [
+    {
+      "entity": "minecraft:wither_skeleton",
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.threats.0.name",
+        "fallback": "Bone Collector"
+      },
+      "stage": 3,
+      "spawn_origin": "quest_target",
+      "spawn_min_radius": 7,
+      "spawn_max_radius": 14,
+      "spare": false,
+      "glow": false,
+      "max_health": 75.0,
+      "equipment": {
+        "mainhand": "minecraft:stone_sword"
+      },
+      "target_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.threats.0.target_line",
+        "fallback": "The dead here have had enough hands laid on them."
+      }
+    },
+    {
+      "entity": "minecraft:wither_skeleton",
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.threats.1.name",
+        "fallback": "Bone Collector"
+      },
+      "stage": 3,
+      "spawn_origin": "quest_target",
+      "spawn_min_radius": 8,
+      "spawn_max_radius": 16,
+      "spare": false,
+      "glow": false,
+      "max_health": 75.0,
+      "equipment": {
+        "mainhand": "minecraft:stone_sword"
+      }
+    },
+    {
+      "entity": "minecraft:wither_skeleton",
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.threats.2.name",
+        "fallback": "Keeper of the Pit"
+      },
+      "stage": 3,
+      "spawn_origin": "quest_target",
+      "spawn_min_radius": 10,
+      "spawn_max_radius": 18,
+      "spare": false,
+      "glow": false,
+      "max_health": 110.0,
+      "equipment": {
+        "mainhand": {
+          "item": "minecraft:iron_sword",
+          "count": 1,
+          "enchantments": [
+            {
+              "id": "minecraft:unbreaking",
+              "level": 2
+            }
+          ]
+        }
+      },
+      "target_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.threats.2.target_line",
+        "fallback": "Another name for the pile."
+      }
+    }
+  ],
+  "return_dialogue_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_line",
+    "fallback": "I found my entry. I found the place. I even found men who remembered enough to leave me my shovel. I did not find what I came for."
+  },
+  "return_dialogue_steps": [
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.0.choice",
+        "fallback": "Your body is standing here."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.0.line",
+        "fallback": "Yes. That observation has become increasingly difficult to ignore."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.1.choice",
+        "fallback": "Then what were you looking for?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.1.line",
+        "fallback": "Proof that someone had noticed I was gone."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.2.choice",
+        "fallback": "The crew did."
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.2.line",
+        "fallback": "They left the shovel. I thought that was carelessness. It appears I have been insulting dead men for a century."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.3.choice",
+        "fallback": "You still want the grave?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.3.line",
+        "fallback": "Yes. But I no longer think it is meant to hold me."
+      }
+    },
+    {
+      "choice": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.4.choice",
+        "fallback": "Then what is it for?"
+      },
+      "line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.return_dialogue_steps.4.line",
+        "fallback": "To mark the fact that Amar the Undertaker died. What happens to Amar afterward may be a separate administrative matter."
+      }
+    }
+  ],
+  "reward_dialogue_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.reward_dialogue_line",
+    "fallback": "Take nothing from that place. The dead there have been handled enough."
+  },
+  "already_completed_line": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_3_where_the_dead_were_sent.already_completed_line",
+    "fallback": "The Nether kept the bones. I kept the name. I consider that an acceptable division."
+  },
+  "rewards": {
+    "xp": 75,
+    "items": {
+      "minecraft:gold_ingot": 4
+    }
+  },
+  "traits_on_complete": [
+    "amar_found_his_record",
+    "amar_accepts_his_death"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "tr_unique_monsters:appraisal_eye": {
+  "overview": [
+   "Rivela le presenze vicine e analizza i bersagli a distanza."
+  ],
+  "mastery": [
+   "La ricarica al rilascio di Scan passa da {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.scanReleaseCooldownMastered} s. La ricarica al rilascio di Remote View passa da {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldown} s a {cfg:uniquemonsters_extra.AppraisalEye.remoteReleaseCooldownMastered} s."
+  ],
+  "modes": {
+   "scan": {
+    "text": [
+     "Attiva la visuale di scansione per rivelare e valutare i bersagli vicini."
+    ],
+    "mastery": []
+   },
+   "remote analysis": {
+    "text": [
+     "Applica l'analisi a distanza al bersaglio che stai mirando."
+    ],
+    "mastery": []
+   }
+  }
+ }
+}

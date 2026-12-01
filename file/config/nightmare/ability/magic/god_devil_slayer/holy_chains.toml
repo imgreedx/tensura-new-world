@@ -1,0 +1,14 @@
+#Magicule cost to cast.
+magiculeCost = 1400.0
+#Cooldown in seconds.
+cooldown = 5
+#The reach of the chains in blocks.
+range = 18.0
+#Total damage to the bound enemy.
+damage = 90.0
+#How hard the chains drag the enemy toward the caster.
+pull = 0.9
+#Ticks the enemy stays bound.
+bindTicks = 40
+#Amplifier of Movement Interference while bound; each level slows by a further 10%.
+slowLevel = 4

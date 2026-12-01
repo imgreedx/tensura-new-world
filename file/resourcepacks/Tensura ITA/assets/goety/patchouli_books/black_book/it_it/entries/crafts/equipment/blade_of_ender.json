@@ -1,0 +1,32 @@
+{
+  "name": "Blade of Ender",
+  "icon": "goety:blade_of_ender",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ispirandoti al tuo nemico, hai forgiato una lama sfruttando i poteri del vuoto e vi hai aggiunto un po' di Dark Alloy, così che possa ripararsi da sola con l'Energia delle anime."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:blade_of_ender"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La lama ti permette di scattare in una direzione cliccando col tasto destro mentre corri, o di balzare all'indietro cliccando col destro senza correre, ma così facendo andrà in ricarica. Infligge Void Touched ed è tanto affilata da scagliare una lama di vento intrisa di vuoto quando colpisci a piena potenza, se non è in ricarica."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si ripara sull'incudine con i Netherite Ingot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(o)Mentre forgiavi questa lama, le energie ti hanno mostrato visioni di quello che sembra il passato: persone intente a creare alcuni artefatti, uno dei quali pareva una spada, un altro una sfera. Vedi la spada usata molte volte, da molti portatori... finché tanto valeva che si impugnasse da sola. Vedi qualcuno, o qualcosa, rinchiudere la sfera dentro un cristallo... e trasformarsi in qualcos'altro.$()"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blade_of_ender": 1
+  }
+}

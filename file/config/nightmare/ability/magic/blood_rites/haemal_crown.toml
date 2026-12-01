@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 60
+#Magicule cost to put on the crown.
+magiculeCost = 52500.0
+#Cooldown in seconds.
+cooldown = 180
+#How long the crown lasts, in ticks.
+durationTicks = 400
+#Magicules of spell cost converted into 1 health while crowned.
+magiculePerHealth = 1000.0
+#Minimum health a crowned spell costs.
+minimumHealthCost = 1.0
+#Damage multiplier for spells paid in health and for every blood-school spell while crowned.
+damageMultiplier = 1.5

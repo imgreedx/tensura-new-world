@@ -1,0 +1,32 @@
+{
+  "name": "Negromante annegato",
+  "icon": "goety:abyss_staff",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai scoperto una variante più potente dei normali Negromanti: conserva ancora la propria carne ed esercita un grande potere sull'oceano, scagliando raffiche di proiettili di vapore e facendo piovere tridenti tutt'intorno. Il rituale non si esegue su uno Scheletro, ma su un Annegato."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_drowned_to_drowned_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come i normali Negromanti, puoi insegnargli a evocare qualcosa di più dei soli Annegati. Cliccandolo con il tasto destro con certi Focus di Negromanzia potrà evocare altri tipi di servi. Se lo clicchi con il tasto destro a mano vuota, il Negromante evocherà Servi non morti per te. Si cura allo stesso modo dei normali Servi annegati."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:drowned_necromancer_servant"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_jar[minecraft:custom_data={Drowned:1b}]",
+      "text": "Se un Negromante annegato cade e tu hai con te un $(l:crafts/empty_soul_jar)Empty Soul Jar$(), la sua anima lo riempirà. Usa poi il vaso con il tasto destro su un Annegato e il Negromante tornerà in vita, prendendo quel corpo come nuovo involucro."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_jar[minecraft:custom_data={Drowned:1b}]": 4
+  }
+}

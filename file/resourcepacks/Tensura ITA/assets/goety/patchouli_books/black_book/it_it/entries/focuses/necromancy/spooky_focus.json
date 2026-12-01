@@ -1,0 +1,22 @@
+{
+  "name": "Spooky Focus",
+  "icon": "goety:spooky_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Wraith non sono certo i non morti più comuni: hanno cominciato a comparire solo di recente. Con un po' di Spirit Fabric puoi evocarne uno e vincolarlo al tuo comando."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/spooky_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più Wraith alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:spooky_focus": 1
+  }
+}

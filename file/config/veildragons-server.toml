@@ -1,0 +1,61 @@
+#Multiplier on every dragon's base damage (an Alpha additionally hits harder in proportion to its size).
+# Default: 1.0
+# Range: 0.1 ~ 5.0
+damageScale = 1.0
+#Multiplier on every dragon's health (1.0: a youngling has 155 to 250 health, an Alpha five times that).
+# Default: 1.0
+# Range: 0.1 ~ 20.0
+healthScale = 1.0
+#How long the Roar roots a frightened target, in ticks (20 = 1 second). 0 turns the fear off. First-pass design value, meant to be scaled later.
+# Default: 20
+# Range: 0 ~ 200
+dreadTicks = 20
+#Scales the number of server-sent particles per dragon effect (0.25 for low-end machines). Ground telegraphs are never reduced: they are the gameplay.
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+fxScale = 1.0
+#Whether world generation places dragon nests (false: dragons only come from commands and spawn eggs).
+naturalNests = true
+#How long a cleared nest lies empty before its brood regrows, in ticks (168000 = 7 in-game days).
+# Default: 168000
+# Range: 1200 ~ 100000000
+nestRespawnTicks = 168000
+#How long an egg must incubate in the right conditions before it hatches, in ticks (24000 = 1 in-game day).
+# Default: 24000
+# Range: 20 ~ 10000000
+hatchTicks = 24000
+#One growth period of a tamed dragon in ticks: a hatchling becomes a juvenile after one, an adult after three. Feeding it adds a tenth of a period.
+# Default: 24000
+# Range: 20 ~ 10000000
+growthTicks = 24000
+#Whether dragons, phoenixes and wyverns of different species fight each other when they meet (the sea creatures stay neutral). False: they only fight players and tamed creatures.
+creatureFeuds = true
+#Multiplier on how far a creature notices a rival (28 blocks for a youngling, 56 for an awake Alpha, 20 for a sleeping one).
+# Default: 1.0
+# Range: 0.25 ~ 4.0
+feudRange = 1.0
+#Whether young creatures turn up in the wild far from nests (by biome element).
+roamers = true
+#Chance per player every 10 seconds that a wild encounter (a roaming young creature) is tried; it only happens if the biome and terrain suit one. 0.015 is roughly one try per 11 minutes. 0 turns random encounters off.
+# Default: 0.015
+# Range: 0.0 ~ 1.0
+roamerChance = 0.015
+#Seconds a player must wait after a wild encounter before the next one can be tried (so encounters never come in a row).
+# Default: 900
+# Range: 0 ~ 86400
+roamerCooldownSeconds = 900
+#Chance that a wild encounter is a grown adult instead of a young one: 1.3 times the size, twice the health, 1.4 times the damage (not an Alpha: those only live at nests).
+# Default: 0.15
+# Range: 0.0 ~ 1.0
+adultRoamerChance = 0.15
+#Whether creatures smash through blocks in their way (also needs the mobGriefing game rule): 0 = never, 1 = soft blocks only (leaves, plants, snow, glass, dirt, sand),
+#2 = by size (young ones soft blocks, adults stone and wood too, an Alpha up to iron-block hardness). Never: block entities (chests, furnaces...), obsidian, bedrock and the dragon_immune tag.
+# Default: 2
+# Range: 0 ~ 2
+creatureGriefing = 2
+#Whether your own tamed creatures also break blocks (off: they never damage your base).
+tamedGriefing = false
+#How rare nests are: the chance that a possible nest site actually gets a nest. 1.0 = every site, 0.5 = half (the default), 0.1 = one in ten, 0 = no nests. Sites are already about 850 blocks apart per species (about 640 for the sea creatures). Only affects terrain that is generated after you change it.
+# Default: 0.5
+# Range: 0.0 ~ 1.0
+nestChance = 0.5

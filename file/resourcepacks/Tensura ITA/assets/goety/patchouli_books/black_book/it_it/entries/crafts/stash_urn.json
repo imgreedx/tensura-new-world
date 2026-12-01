@@ -1,0 +1,16 @@
+{
+  "name": "Stash Urn",
+  "icon": "goety:stash_urn",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una semplice urna che custodisce smeraldi al suo interno, e che può persino andare in pezzi e rivelare il contenuto se colpita da un proiettile."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:stash_urn",
+      "recipe2": "goety:stash_urn2"
+    }
+  ]
+}

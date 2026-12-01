@@ -1,0 +1,20 @@
+#Cast time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds, counted from the cast.
+cooldown = 20
+#Number of spectral swords in the wheel.
+swords = 10
+#How long the wheel lasts in seconds before any unfired swords fade.
+durationSeconds = 10
+#Ticks between automatic sword launches.
+fireIntervalTicks = 10
+#Range in blocks for the look target and the nearest-enemy fallback.
+range = 20.0
+#Damage of each sword.
+damage = 54.38
+#Flight speed of a launched sword in blocks per tick.
+swordSpeed = 1.5
+#Radius of the wheel behind the caster in blocks. Visual and launch origin only.
+wheelRadius = 1.6

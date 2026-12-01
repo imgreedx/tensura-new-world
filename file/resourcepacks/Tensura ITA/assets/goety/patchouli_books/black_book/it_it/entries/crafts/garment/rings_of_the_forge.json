@@ -1,0 +1,22 @@
+{
+  "name": "Ring of the Forge",
+  "icon": "goety:ring_of_the_forge",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quando evochi Servi Zombie o Scheletro, c'è una piccola probabilità che arrivino già equipaggiati con un'armatura. Con questo anello la probabilità sale al 100%%."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_the_forge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se 'illagerServantTrainArmor' è attivo, indossando questo anello gli Illager appena addestrati otterranno un'armatura."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_the_forge": 1
+  }
+}

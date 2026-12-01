@@ -1,0 +1,22 @@
+{
+  "name": "Ice Storm Focus",
+  "icon": "goety:ice_storm_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo incantesimo evoca una sfera di gelo che attraversa lentamente gli ostacoli, congelando e ferendo le creature vicine. La sfera cresce di dimensioni mentre avanza."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ice_storm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() la Tempesta di ghiaccio partirà già più grande."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ice_storm_focus": 1
+  }
+}

@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 90000.0
+#Cooldown in seconds.
+cooldown = 90
+#The farthest point it can be aimed at in blocks.
+range = 32.0
+#The radius of the blast in blocks.
+radius = 10.0
+#Ticks it gathers before it goes off.
+delayTicks = 60
+#Total damage to every enemy inside the blast.
+damage = 950.0
+#How hard it drags enemies each tick while it gathers.
+pull = 0.06
+#Seconds of this school's affliction on every enemy caught.
+effectSeconds = 6.0

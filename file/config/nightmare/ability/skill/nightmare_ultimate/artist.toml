@@ -1,0 +1,14 @@
+#Magicule cost to acquire Artist (evolution from Imitator).
+mpAcquirement = 750000.0
+#Catalog entries required to evolve Imitator into Artist.
+evolutionCatalogRequired = 30
+#Whether Artist evolution is allowed.
+enableUltimateEvolution = true
+#Number of learning pulses required to fully learn a target (same as Imitator).
+learnRequired = 100
+#EP ratio gate for acting as a player (same as Imitator).
+epGateRatio = 0.5
+#Magicule cost for Gallery Fake skill acquisition.
+magiculeCostGalleryFake = 500000.0
+#Cooldown for Gallery Fake skill acquisition in ticks (20 ticks = 1 second).
+cooldownGalleryFake = 200

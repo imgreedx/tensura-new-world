@@ -1,0 +1,8 @@
+#Whether a caster who knows White Dragon's Appetite regenerates magicules in sunlight and can eat glowstone dust.
+enabled = true
+#Magicules regenerated per second in direct sunlight.
+magiculePerSecond = 250.0
+#Magicules restored by eating one glowstone dust.
+magiculePerGlowstone = 2000.0
+#Ticks between two bites.
+cooldownTicks = 20

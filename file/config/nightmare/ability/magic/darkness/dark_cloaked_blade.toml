@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds, started when the darkness leaves the blade.
+cooldown = 30
+#Seconds the held weapon stays cloaked.
+durationSeconds = 20
+#Extra dark damage dealt on every melee hit, as a fraction of the hit. 0.3 is +30%.
+bonusDamageFraction = 0.3
+#Barrier bypass level of cloaked melee hits. 1.0 ignores Tensura barriers completely.
+barrierBypass = 1.0
+#Whether a cloaked blade cuts apart a magic shield it strikes in one blow.
+cutsShields = true

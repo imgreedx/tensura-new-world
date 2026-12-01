@@ -1,0 +1,28 @@
+#Seconds Black Flame Brand stays on its target; its healing is sealed and the black flames stay lit.
+brandSeconds = 10
+#Damage when another Fire God spell lands on a branded target and sets the brand off.
+brandDetonateDamage = 240.0
+#Radius of the brand going off; others inside take half.
+brandDetonateRadius = 3.0
+#Seconds Conductor Mark stays on its target.
+conductSeconds = 12
+#Share of each Lightning God hit that jumps to every marked enemy in range (0.35 = 35%).
+conductShare = 0.35
+#How far a hit can jump to a marked enemy, in blocks.
+conductRange = 24.0
+#Ticks before the same marked enemy can be jumped to again.
+conductCooldownTicks = 10
+#Seconds of Paralysis from each jump.
+conductParalysisSeconds = 0.5
+#Extra share of a projectile or spell that Pyre Ward burns away, after its normal reduction (0.5 = 50%).
+pyreBurnShare = 0.5
+#Magicules restored per point of damage Pyre Ward burns away.
+pyreMagiculePerDamage = 3.0
+#Chance (0..1) Gale Wall turns an incoming projectile back.
+galeDeflectChance = 1.0
+#How high Tempest Cage lifts its target off where it was caught, in blocks.
+cageLift = 2.5
+#Pulses an enemy must stay on Frozen Floor before it freezes solid.
+floorFreezePulses = 3
+#Ticks an enemy stays frozen solid on Frozen Floor.
+floorFreezeTicks = 40

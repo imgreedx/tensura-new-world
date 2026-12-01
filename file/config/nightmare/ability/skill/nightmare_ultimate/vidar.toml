@@ -1,0 +1,144 @@
+#The Cost for the Ultimate Skill: Vidar, Lord of Revenge.
+mpAcquirement = 1000000.0
+#Whether Vidar, Lord of Revenge can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Reprisal and Seer into Vidar, Lord of Revenge.
+minEp = 5000000.0
+#Reprisal holders gain Seer once they carry this many total Reprise Marks.
+seerUnlockMarks = 15
+#Reprisal holders also need this many different rivals to gain Seer.
+seerUnlockRivals = 5
+#Seer holders gain Reprisal after this many Tensura auto-dodges (and a mastered Demon Lord Haki).
+reprisalUnlockDodges = 5000
+#Reprise Mark: an opponent needs at least this share of the user's max EP to be marked (0.7 = 30% weaker cannot be marked).
+markEpShare = 0.7
+#Reprise Mark: current magicules spent to place a mark. Without them, no mark is placed.
+markCost = 100000.0
+#Reprise Mark: seconds before the same opponent can be marked again.
+markCooldownSeconds = 180
+#Clairvoyant Footwork: auto-dodge chance added (0-100).
+footworkDodge = 25.0
+#Clairvoyant Footwork: auto-dodge chance added once mastered (0-100).
+footworkDodgeMastered = 50.0
+#Clairvoyant Footwork: share of damage that still lands.
+footworkTaken = 0.6
+#Clairvoyant Footwork: share of damage that still lands once mastered.
+footworkTakenMastered = 0.4
+#Clairvoyant Footwork: critical chance added (0-100).
+footworkCrit = 50.0
+#Absolute Refusal: total marks needed to revive.
+refusalMarks = 10
+#Absolute Refusal: revive cooldown in seconds.
+refusalCooldownSeconds = 120
+#Absolute Refusal: share of max health restored on revive.
+refusalHealthShare = 0.3
+#Absolute Refusal: ticks of invulnerability after reviving.
+refusalInvulnerableTicks = 60
+#Absolute Refusal: attacks of the killing type reflected after reviving.
+refusalReflects = 15
+#Absolute Refusal: share of each reflected attack sent back.
+refusalReflectShare = 1.0
+#Understanding: hits from the same skill by the same attacker before it is recorded.
+understandingHits = 3
+#Understanding: seconds the recorded skill is put on cooldown when it is negated.
+understandingSkillCooldownSeconds = 15
+#Understanding: seconds before Understanding can negate again.
+understandingCooldownSeconds = 60
+#That trick is getting old: total marks needed to return dodged attacks.
+trickMarks = 15
+#Memory of an Adversary: marks a killer needs before their abilities are analyzed on the user's death.
+memoryMarks = 10
+#You and Me: share of damage from a non-rival countered while a rival is near.
+youAndMeShare = 0.3
+#You and Me: size of the square area searched for a rival, in blocks.
+youAndMeRange = 64.0
+#Overcome Odds: marks the looked-at target needs.
+oddsMarks = 3
+#Overcome Odds: targeting range in blocks.
+oddsRange = 30.0
+#Overcome Odds: attack damage added per mark (0.1 = 10%).
+oddsDamagePerMark = 0.1
+#Overcome Odds: highest attack damage bonus (3.0 = 300%).
+oddsDamageCap = 3.0
+#Overcome Odds: seconds the damage bonus lasts.
+oddsDurationSeconds = 60
+#Overcome Odds: cooldown in seconds.
+oddsCooldownSeconds = 120
+#Overcome Odds: seconds of near-perfect dodge, dodge negation and crit.
+oddsPerfectSeconds = 30
+#Overcome Odds: seconds of near-perfect dodge, dodge negation and crit once mastered.
+oddsPerfectSecondsMastered = 40
+#Overcome Odds: auto-dodge chance during the perfect window (0-100).
+oddsDodge = 99.0
+#Overcome Odds: dodge negation chance during the perfect window (0-100).
+oddsNegate = 100.0
+#Overcome Odds: critical chance during the perfect window (0-100).
+oddsCrit = 100.0
+#Analyze Rival: multiplier on a copied ability's magicule cost.
+analyzeCostMultiplier = 2.5
+#Analyze Rival: success chance for non-unique abilities.
+analyzeChance = 0.8
+#Analyze Rival: success chance for Unique Skills.
+uniqueChance = 0.4
+#Analyze Rival: most Unique Skills that can be copied (shared with Reprisal's count).
+maxUniques = 2
+#Analyze Rival: cooldown after copying a Unique Skill, in seconds. Halved on failure.
+uniqueCooldownSeconds = 1200
+#Analyze Rival: cooldown after copying anything else, in seconds.
+analyzeCooldownSeconds = 30
+#Precognitive Battle: marks the chosen rival needs.
+battleMarks = 3
+#Precognitive Battle: most wins (and swords) per battle.
+battleWins = 5
+#Precognitive Battle: seconds before the battle ends on its own.
+battleSeconds = 600
+#Precognitive Battle: seconds between a win and the next double appearing.
+battleRespawnSeconds = 5
+#Precognitive Battle: cooldown in seconds.
+battleCooldownSeconds = 300
+#Red sword: true damage of the follow-up.
+redDamage = 300.0
+#Blue sword: seconds of Heavy Gravity on the blocked attacker.
+blueGravitySeconds = 12
+#Blue sword: Heavy Gravity level.
+blueGravityLevel = 3
+#Yellow sword: seconds the target's Unique Skills are disabled.
+yellowSealSeconds = 3
+#Green sword: true damage of the follow-up.
+greenDamage = 150.0
+#Green sword: max health added.
+greenHealth = 250.0
+#Green sword: seconds the extra max health lasts.
+greenSeconds = 300
+#Black sword: seconds the countered Ultimate Skill is disabled.
+blackSealSeconds = 2
+#Black sword: seconds of Necrosis on the attacker.
+blackNecrosisSeconds = 30
+#Grand Finale: ticks the counter state lasts.
+finaleWindowTicks = 120
+#Grand Finale: true damage dealt on top of the countered damage.
+finaleDamage = 250.0
+#Grand Finale: cooldown in seconds, before reductions.
+finaleCooldownSeconds = 10
+#Grand Finale: lowest cooldown after the per-mark reduction.
+finaleCooldownMin = 4
+#Grand Finale: max health cut from the countered attacker.
+finaleHealthCut = 100.0
+#Grand Finale: seconds the max health cut lasts.
+finaleHealthCutSeconds = 30
+#Grand Finale: seconds of Anti Skill on the countered attacker.
+finaleAntiSkillSeconds = 3
+#Grand Finale: whether a counter shows the eye-glint effect.
+finaleGlint = true
+#Sword Grab: ticks the counter stance lasts.
+grabWindowTicks = 60
+#Sword Grab: cooldown in seconds.
+grabCooldownSeconds = 180
+#Sword Grab: damage reduction against the user from a snapped weapon.
+grabReduction = 0.25
+#View Rival: whether rivals' coordinates can be viewed.
+viewEnabled = true
+#View Rival: whether a mastered Vidar can teleport to a rival.
+viewTeleport = true
+#View Rival: seconds of windup before teleporting.
+viewTeleportWindupSeconds = 10

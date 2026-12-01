@@ -1,0 +1,22 @@
+{
+  "name": "Hunter's Bow",
+  "icon": "goety:hunters_bow",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un arco fatto per la caccia: ogni animale ucciso da una freccia scoccata con quest'arco lascerà più bottino persino di un'arma con Saccheggio III."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:hunters_bow"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'arco si ripara sull'incudine combinandolo con un arco qualsiasi."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hunters_bow": 1
+  }
+}

@@ -1,0 +1,20 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 800.0
+#Cooldown in seconds.
+cooldown = 3
+#Number of bubbles in one volley.
+bubbleCount = 6
+#Total width of the fan in degrees.
+fanDegrees = 24.0
+#Travel speed of each bubble in blocks per tick.
+speed = 0.8
+#Maximum travel distance in blocks before a bubble pops on its own.
+range = 28.0
+#Extra reach around a bubble that counts as a hit, in blocks.
+hitRadius = 0.35
+#Total damage of each bubble.
+damage = 33.75
+#Knockback of each bubble. Entities tagged no_forced_move are never moved.
+knockback = 0.3

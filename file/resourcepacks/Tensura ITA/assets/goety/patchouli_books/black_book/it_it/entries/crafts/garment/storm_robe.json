@@ -1,0 +1,31 @@
+{
+  "name": "Storm Robe",
+  "icon": "goety:storm_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una variante delle Wind Robe che racchiude il fulmine stesso nel suo tessuto. Come le Wind Robe, ti permette di cadere lentamente. Indossarla dimezza inoltre il costo in anime degli incantesimi della Tempesta, ma purtroppo non di quelli del Vento."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:storm_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se l'evocatore indossa questa veste, le creature delle tempeste si cureranno lentamente usando la sua Energia delle anime."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:storm_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Storm Crown dimezza il tempo di lancio degli incantesimi della Tempesta e impedisce ai tuoi servi della tempesta di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:storm_robe": 1,
+    "goety:storm_crown": 3
+  }
+}

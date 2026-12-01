@@ -1,0 +1,12 @@
+#Space damage multiplier while Spacetime Infliction is toggled (Spatial Domination uses 3.0).
+spacetimeInflictionBoost = 4.0
+#Magicule per severance point for Space-Time Cleanse.
+magiculeCostCleansePerSeverance = 100.0
+#Cooldown in seconds for Space-Time Cleanse.
+cleanseCooldown = 3
+#Maximum blocks for short Spatial Transfer blink.
+shortTeleportRange = 60.0
+#Magicule per block for coordinate warp (Spatial Transfer shift).
+warpMpPerBlock = 5.0
+#Ultimate skill ids that satisfy the learn gate (§3 may mirror into SpacetimeManipulationCompat).
+requiredUltimateSkillIds = ["trnightmare:azathoth", "trnightmare:yog-sotohort"]

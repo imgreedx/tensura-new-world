@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 25
+#How long hits echo, in ticks.
+durationTicks = 200
+#Delay before a hit echoes, in ticks.
+echoDelayTicks = 20
+#Echo damage as a fraction of the original hit.
+echoDamageFraction = 0.5
+#The echo only lands if the target is still within this many blocks of the caster.
+echoRange = 32.0

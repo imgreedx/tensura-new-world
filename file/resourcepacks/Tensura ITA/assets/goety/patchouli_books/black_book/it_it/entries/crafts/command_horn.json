@@ -1,0 +1,28 @@
+{
+  "name": "Commanding Horn",
+  "icon": "goety:command_horn",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Commanding Horn ti permette di cambiare l'atteggiamento di movimento dei servi entro 4 blocchi da te, e dispone di varie modalità che puoi cambiare cliccando col tasto destro da accovacciato mentre lo impugni."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:command_horn"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In modalità Nessuna, il corno fa passare i servi da In attesa a Al seguito e viceversa. Nelle altre modalità, tutti i servi vicini entreranno nella modalità impostata sul corno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche cliccare col tasto destro su un blocco per farli spostare lì, a meno che i servi non siano di guardia e il corno non sia in modalità Guardia. I servi che hanno già ricevuto un comando o che fanno parte di un $(l:crafts/grimoire_of_grounding)Grimoire of Grounding$(), però, non risentono del corno."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:patrol_plan",
+      "text": "Usando un Command Horn in modalità Nessuna con un $(l:crafts/patrol_plan)Patrol Plan$() pieno nella mano secondaria, tutti i servi selezionati pattuglieranno le posizioni indicate. Suonandolo cliccando col tasto destro da accovacciato, i servi selezionati smetteranno di pattugliare."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 10
+#Ticks the tornado breath lasts.
+durationTicks = 20
+#Ticks between two damage pulses.
+pulseTicks = 5
+#The length of the breath cone in blocks.
+length = 12.0
+#The full opening angle of the breath cone in degrees.
+coneDegrees = 35.0
+#Total damage of each pulse.
+pulseDamage = 55.0
+#The push of each pulse.
+knockback = 0.6
+#Whether enemy spell projectiles inside the cone are blown away.
+deleteSpells = true
+#Whether enemy physical projectiles inside the cone are turned back.
+deflectProjectiles = true

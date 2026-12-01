@@ -1,0 +1,150 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_ellade"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "odyssey:greek_spear"
+	}
+	id: "5A6F110000000000"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70030100000009"]
+			id: "5A6F110000000001"
+			rewards: [{
+				id: "5A6F110000000003"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F110000000002"
+				item: { count: 1, id: "odyssey:ancient_bronze_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F110000000001"]
+			id: "5A6F110000000004"
+			rewards: [{
+				id: "5A6F110000000006"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F110000000005"
+				item: { count: 1, id: "odyssey:greek_spear" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F110000000004"]
+			id: "5A6F110000000007"
+			rewards: [{
+				id: "5A6F110000000009"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_odyssey_hephaestus_forge"
+				criterion: ""
+				icon: {
+					id: "odyssey:hephaestus_forge"
+				}
+				id: "5A6F110000000008"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F110000000007"]
+			id: "5A6F11000000000A"
+			rewards: [{
+				id: "5A6F11000000000C"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "odyssey:hoplite"
+				id: "5A6F11000000000B"
+				type: "kill"
+				value: 3L
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F11000000000A"]
+			id: "5A6F11000000000D"
+			rewards: [{
+				id: "5A6F11000000000F"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				entity: "odyssey:harpy"
+				id: "5A6F11000000000E"
+				type: "kill"
+				value: 2L
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F11000000000D"]
+			id: "5A6F110000000010"
+			rewards: [{
+				id: "5A6F110000000012"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				entity: "odyssey:centaur"
+				id: "5A6F110000000011"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F110000000010"]
+			id: "5A6F110000000013"
+			rewards: [{
+				id: "5A6F110000000015"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				id: "5A6F110000000014"
+				item: { count: 1, id: "odyssey:hydra_venom" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F110000000013"]
+			id: "5A6F110000000016"
+			rewards: [{
+				id: "5A6F110000000018"
+				type: "xp"
+				xp: 4
+			}]
+			tasks: [{
+				id: "5A6F110000000017"
+				item: { count: 1, id: "odyssey:bireme_item" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+	]
+}

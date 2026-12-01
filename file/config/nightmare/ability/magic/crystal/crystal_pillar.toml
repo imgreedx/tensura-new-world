@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 20
+#How long the wall stands, in ticks.
+durationTicks = 160
+#How far in front of the caster the wall rises, in blocks.
+distance = 3.0
+#Width of the wall in blocks.
+width = 5.0
+#Height of the wall in blocks.
+height = 4.0
+#Thickness of the wall in blocks.
+thickness = 0.8
+#Whether the wall stops enemy arrows and other non-spell projectiles.
+blockProjectiles = true
+#Whether the wall stops enemy Tensura spell projectiles.
+blockSpells = true
+#Whether light and holy projectiles are reflected back at their shooter instead of being stopped.
+reflectLightAndHoly = true
+#Speed multiplier for reflected projectiles.
+reflectSpeedMultiplier = 1.2
+#How hard enemies pressing into the wall are shoved back, in blocks per tick. Entities tagged no_forced_move are only stopped.
+pushBack = 0.35

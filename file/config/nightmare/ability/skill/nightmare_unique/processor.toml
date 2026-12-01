@@ -1,0 +1,22 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 40000.0
+#Magicule Cost to activate Allocate.
+magiculeCostAllocate = 1000.0
+#Magicule Cost to activate Overclock.
+magiculeCostClock = 15000.0
+#Base number of Threads
+defaultThreads = 2
+#Number of Threads on Mastery.
+masteryThreads = 3
+#Cooldown for activating Allocate.
+allocateCooldown = 10
+#How long overclock buffs user at base.
+clockBuffTime = 40
+#The base percentage of the overclock buff.
+clockBuffPerc = 30
+#How long the skill is disabled after using overclock in seconds.
+clockCooldown = 300
+#How many frames of invulnerability dodging is buffed by per thread.
+iFrameBuff = 1
+#CastingTime buff per thread.
+castBuff = 2

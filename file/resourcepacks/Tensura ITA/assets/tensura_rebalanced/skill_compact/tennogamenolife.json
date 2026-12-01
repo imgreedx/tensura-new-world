@@ -1,0 +1,120 @@
+{
+ "tennogamenolife:far_cry": {
+  "overview": [
+   "Danneggia ogni entità non alleata in un ampio raggio, ma in questo pack NON distrugge il terreno: i danni al terreno sono disattivati nella configurazione.",
+   "L'esplosione di gioco tenta 1,300 danni base su ogni bersaglio idoneo. Il proiettile dell'esplosione visiva separata ha zero danni; non è il colpo che ferisce."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:reisen": {
+  "overview": [
+   "Copia l'abilità suprema del bersaglio per poco tempo."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "l sen copy": {
+    "text": [
+     "Prende di mira un giocatore davanti a te."
+    ],
+    "mastery": []
+   },
+   "pseudo code dragon roar": {
+    "text": [
+     "Richiede un Machina Cannon nella mano principale.",
+     "L'attacco del cannone colpisce il bersaglio con 1,300 danni base. La sequenza di onde aggiuntive parte da 500 danni secondari e cala a ogni onda; i raggi puramente visivi non fanno danni."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tennogamenolife:barrier": {
+  "overview": [
+   "Il bersaglio non può muoversi per un po'."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:black_arrow": {
+  "overview": [
+   "Condensa gli spiriti in una freccia distruttiva e scagliala contro il bersaglio."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:eternal_fourth_protection": {
+  "overview": [
+   "Mantieni la barriera difensiva Eternal Fourth Protection."
+  ],
+  "mastery": [
+   "Se la lanci senza un bersaglio mirato, il raggio della barriera sale da 5 a 8 blocchi. Le barriere attorno a un bersaglio selezionato usano ancora la sua taglia."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:godly_smite": {
+  "overview": [
+   "Genera un proiettile esplosivo solo visivo: 0.0 danni base."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:heavenly_shift": {
+  "overview": [
+   "Teletrasportati all'istante o torna a una coordinata salvata."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "instant shift": {
+    "text": [
+     "Spostati all'istante verso la destinazione che stai mirando."
+    ],
+    "mastery": []
+   },
+   "coordinate shift": {
+    "text": [
+     "Segna una coordinata o carica un ritorno al segno salvato. Accovacciati e premi per scegliere tra segnare e tornare."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "tennogamenolife:magic_beads": {
+  "overview": [
+   "Comprimi i tuoi Magicule in una perla da conservare."
+  ],
+  "mastery": [
+   "Non cambia la perla generata, il costo di 20.000 MP né la ricarica di 600 secondi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:spirit_circuit_overload": {
+  "overview": [
+   "Quando il circuito supera i limiti che il suo involucro può reggere, ali, aureola e persino l'anima diventano combustibile: si rivela ancora una volta la vera forma di quel guscio chiamato vita, un'arma fatta per annientare ogni cosa."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "tennogamenolife:tengeki": {
+  "overview": [
+   "Tieni premuto per caricare e rilascia Tengeki sulla posizione mirata entro 100 blocchi. Ogni bersaglio vivente colpito subisce 3,000 danni magici base; la carica allarga l'esplosione invece di moltiplicare i danni. L'esplosione visiva infligge 0 danni; i 3,000 arrivano dal colpo ad area separato. La protezione di Eternal Fourth Protection può escludere un bersaglio."
+  ],
+  "mastery": [
+   "Non aumenta i 3.000 danni, la velocità di carica, i limiti del raggio né la ricarica."
+  ],
+  "modes": {}
+ }
+}

@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 14000.0
+#Cooldown in seconds, started when the stasis ends.
+cooldown = 25
+#Radius of the stasis sphere around the caster, in blocks.
+radius = 8.0
+#How long the stasis lasts, in ticks.
+durationTicks = 120
+#Most projectiles held at once.
+maxHeld = 64
+#Lowest speed a redirected projectile leaves at, in blocks per tick.
+minRedirectSpeed = 1.0
+#Highest speed a redirected projectile leaves at, in blocks per tick.
+maxRedirectSpeed = 4.0

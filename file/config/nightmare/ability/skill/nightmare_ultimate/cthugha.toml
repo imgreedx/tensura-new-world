@@ -1,0 +1,32 @@
+#Magicule obtainment cost.
+mpAcquirement = 2400000.0
+#Multidimensional Barrier max-health multiplier when not mastered.
+barrierHealthMultiplier = 4.0
+#Multidimensional Barrier max-health multiplier when mastered.
+barrierHealthMultiplierMastered = 6.0
+#Multidimensional Barrier toggle cooldown (Tensura seconds).
+barrierToggleCooldownSeconds = 5
+#Scorch Excitation ally search radius.
+scorchRadius = 12.0
+#Scorch Excitation magicule overcap rate when self-only.
+scorchSelfMagiculeOvercapRate = 0.15
+#Scorch Excitation magicule overcap rate when affecting allies.
+scorchAllyMagiculeOvercapRate = 0.1
+#Scorch Excitation mastery gain interval (ticks).
+scorchMasteryTickStep = 100
+#Scorch Excitation ally boost base duration.
+scorchAllyBoostBaseDuration = 240
+#Scorch Excitation insanity base duration.
+scorchInsanityBaseDuration = 600
+#Scorch Excitation ally boost progression interval.
+scorchAllyBoostTickStep = 200
+#Scorch Excitation insanity progression interval for allies.
+scorchInsanityTickStepAllies = 300
+#Scorch Excitation insanity progression interval for self-only mode.
+scorchInsanityTickStepSelf = 400
+#Minimum max magicules required to evolve Raguel into Cthugha.
+evolutionMinMagiculeCap = 2400000.0
+#Masayuki defeats required to evolve Raguel into Cthugha.
+evolutionMasayuukiDefeats = 1
+#Whether Cthugha evolution is allowed.
+enableUltimateEvolution = true

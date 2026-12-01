@@ -1,0 +1,30 @@
+#Scale ordinary environmental hazards to player maximum health only. Mobs and bosses retain native damage and cadence. Native immunity, enchantments and defenses still apply.
+enabled = true
+#Player maximum-health fraction per SECOND of ordinary burning or fire contact, before defenses. At 20 TPS each hit is one twentieth of this value. Ordinary player fire grants no resistance learning points. Replaces the old per-tick setting.
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+fireMaxHealthFractionPerSecond = 0.05
+#Player maximum-health fraction per second of ordinary fire in the Nether. Does not change attributed dragon attacks.
+# Default: 0.075
+# Range: 0.0 ~ 1.0
+netherFireMaxHealthFractionPerSecond = 0.075
+#Player maximum-health fraction per SECOND in lava, before defenses. Burning and contact share one hit per tick. Replaces the old per-tick setting.
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+lavaMaxHealthFractionPerSecond = 0.1
+#Player maximum-health fraction per second in Nether lava; independent of the ordinary fire setting.
+# Default: 0.125
+# Range: 0.0 ~ 1.0
+netherLavaMaxHealthFractionPerSecond = 0.125
+#Player maximum-health fraction per second once fully frozen. The native 40-tick freezing interval is preserved, so each native hit deals twice this fraction.
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+freezingMaxHealthFractionPerSecond = 0.05
+#Player maximum-health fraction per second after air runs out. Native air, respiration and water-breathing checks and the 20-tick drowning interval are preserved.
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+drowningMaxHealthFractionPerSecond = 0.1
+#Player maximum-health fraction per second inside a suffocating block, spread over 20 native game ticks.
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+suffocationMaxHealthFractionPerSecond = 0.1

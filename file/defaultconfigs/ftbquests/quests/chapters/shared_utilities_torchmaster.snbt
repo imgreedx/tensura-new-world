@@ -1,0 +1,553 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shared_utilities_torchmaster"
+	group: "75A8F235AC625C64"
+	icon: {
+		id: "torchmaster:dreadlamp"
+	}
+	id: "5DE1F623C52F8C28"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5D3ED637BF5E6B5D"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 12.13d
+			y: 8.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "70BCD3A9B1F7A2F7"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.75d
+			x: 12.13d
+			y: 6.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70000100000004"]
+			icon: {
+				id: "artifacts:flame_pendant"
+			}
+			id: "592394ACE3203540"
+			rewards: [{
+				id: "1FF39A202B073468"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "artifacts:amateur_archaeologist"
+				criterion: ""
+				icon: {
+					id: "artifacts:flame_pendant"
+				}
+				id: "1B605D12421BECB2"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["592394ACE3203540"]
+			icon: {
+				id: "artifacts:onion_ring"
+			}
+			id: "136A241530636FBC"
+			optional: true
+			rewards: [{
+				id: "09A80126CA49C387"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "artifacts:adventurous_eater"
+				criterion: ""
+				icon: {
+					id: "artifacts:onion_ring"
+				}
+				id: "0874938AFD27370F"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["592394ACE3203540"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "540CDD14F8B9F4B7"
+			rewards: [{
+				id: "149A6396CAB5A100"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "artifacts:chest_slayer"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "040EC31CDDF51107"
+				type: "advancement"
+			}]
+			x: 5.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["592394ACE3203540"]
+			id: "7932142CE0A322CD"
+			rewards: [{
+				id: "597D24639C2DCC17"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "7DC0B8AC04C3CB6A"
+				item: { count: 1, id: "artifacts:everlasting_beef" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["592394ACE3203540"]
+			id: "44788E31C4FC2B61"
+			rewards: [{
+				id: "33842947AE585D2F"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "34083D129186E9F5"
+				item: { count: 1, id: "artifacts:novelty_drinking_hat" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "5631119D682654E8"
+			rewards: [{
+				id: "4634A42FD548A0A2"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:root"
+				criterion: ""
+				icon: {
+					id: "minecraft:chest"
+				}
+				id: "5F2B04B26C753B73"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			icon: {
+				id: "lootr:lootr_barrel"
+			}
+			id: "294B81E24AF50044"
+			rewards: [{
+				id: "47A394D66022351D"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:1barrel"
+				criterion: ""
+				icon: {
+					id: "lootr:lootr_barrel"
+				}
+				id: "6A0C7A806EDF0F59"
+				type: "advancement"
+			}]
+			x: 9.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			icon: {
+				id: "minecraft:chest_minecart"
+			}
+			id: "2C036651A60280C8"
+			rewards: [{
+				id: "7881FD40E84D5CA4"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:1cart"
+				criterion: ""
+				icon: {
+					id: "minecraft:chest_minecart"
+				}
+				id: "681749A4A4426265"
+				type: "advancement"
+			}]
+			x: 9.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			icon: {
+				id: "lootr:lootr_chest"
+			}
+			id: "316A3306E2BA1BD9"
+			rewards: [{
+				id: "3363299963984A99"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:1chest"
+				criterion: ""
+				icon: {
+					id: "lootr:lootr_chest"
+				}
+				id: "66953EC6384340E0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["316A3306E2BA1BD9"]
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "1CEF559315849A6E"
+			rewards: [{
+				id: "359AF5395CBB19E2"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:10loot"
+				criterion: ""
+				icon: {
+					id: "minecraft:gold_block"
+				}
+				id: "0A24C678A4088F3E"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1CEF559315849A6E"]
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "4DD4B1CA55976235"
+			rewards: [{
+				id: "7B1ECCBEFACAD335"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:25loot"
+				criterion: ""
+				icon: {
+					id: "minecraft:emerald_block"
+				}
+				id: "37B779C1232E3CA1"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4DD4B1CA55976235"]
+			icon: {
+				id: "minecraft:diamond_block"
+			}
+			id: "124315FEBFF70EF2"
+			rewards: [{
+				id: "6F23F686158D27E3"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:50loot"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond_block"
+				}
+				id: "77212BF907A2BB74"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 11.75d
+		}
+		{
+			dependencies: ["124315FEBFF70EF2"]
+			icon: {
+				id: "minecraft:netherite_block"
+			}
+			id: "5CAC64CA63AB9DCC"
+			rewards: [
+				{
+					id: "507FCC5F5F9F542B"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "15A16AA48DF445DB"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "lootr:100loot"
+				criterion: ""
+				icon: {
+					id: "minecraft:netherite_block"
+				}
+				id: "28EDECD58908F9D4"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 13.5d
+		}
+		{
+			dependencies: ["316A3306E2BA1BD9"]
+			icon: {
+				id: "minecraft:enchanted_golden_apple"
+			}
+			id: "0B54C514A3D7BEE7"
+			optional: true
+			rewards: [
+				{
+					id: "0BC923B96B27A90C"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "1CC1D72898677FC4"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "lootr:social"
+				criterion: ""
+				icon: {
+					id: "minecraft:enchanted_golden_apple"
+				}
+				id: "12CD7ED4D162969D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["316A3306E2BA1BD9"]
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "186402B2A8DF7925"
+			optional: true
+			rewards: [{
+				id: "276832B0EBEBA8E5"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:trapped_chest"
+				criterion: ""
+				icon: {
+					id: "minecraft:tnt"
+				}
+				id: "2131B015A66E68AF"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:item_frame"
+			}
+			id: "7FE8828C71B4FF52"
+			rewards: [{
+				id: "57D49DDFF9F186F4"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:1frame"
+				criterion: ""
+				icon: {
+					id: "minecraft:item_frame"
+				}
+				id: "1832CF6063ABCA4A"
+				type: "advancement"
+			}]
+			x: 12.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "lootr:lootr_shulker"
+			}
+			id: "7A1239F0AFC7E75F"
+			rewards: [{
+				id: "269AD7C557921B50"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:1shulker"
+				criterion: ""
+				icon: {
+					id: "lootr:lootr_shulker"
+				}
+				id: "2CF979047687B064"
+				type: "advancement"
+			}]
+			x: 12.25d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "lootr:suspicious_gravel"
+			}
+			id: "7FDE20F64B3F4B6D"
+			rewards: [{
+				id: "468B6374C432C3A0"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:all_gravel"
+				criterion: ""
+				icon: {
+					id: "lootr:suspicious_gravel"
+				}
+				id: "4D2333E44F38AE32"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_trapdoor"
+			}
+			id: "1FFB4D77A5975193"
+			optional: true
+			rewards: [
+				{
+					id: "7917A782099E32F8"
+					type: "xp"
+					xp: 1
+				}
+				{
+					id: "0B79638D015B0E21"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "lootr:emergency_escape_hatch"
+				criterion: ""
+				icon: {
+					id: "minecraft:iron_trapdoor"
+				}
+				id: "7C61F243E944BBAA"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5631119D682654E8"]
+			icon: {
+				id: "lootr:decorated_pot"
+			}
+			id: "57D4FD74571FF523"
+			rewards: [{
+				id: "0F8D1EB35CAFAB11"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				advancement: "lootr:pot_opened"
+				criterion: ""
+				icon: {
+					id: "lootr:decorated_pot"
+				}
+				id: "37E93835764B3D7E"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["57D4FD74571FF523"]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "136F0437707C7C34"
+			rewards: [
+				{
+					id: "3F8CF2A3A4B988B3"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "1923E201E4A389B3"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "lootr:archaeologist"
+				criterion: ""
+				icon: {
+					id: "minecraft:brush"
+				}
+				id: "685A89B588739BE3"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 8.25d
+		}
+	]
+}

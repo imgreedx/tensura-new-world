@@ -1,0 +1,14 @@
+#How far a shot reaches in blocks.
+range = 64.0
+#Damage multiplier against undead.
+undeadMultiplier = 1.5
+#Damage of a .454 Casull shot.
+casullDamage = 45.0
+#Ticks between .454 Casull shots.
+casullCooldownTicks = 8
+#Damage of a Jackal shot, dealt to everything it passes through.
+jackalDamage = 120.0
+#Ticks between Jackal shots.
+jackalCooldownTicks = 24
+#Most targets a Jackal shot can pass through.
+jackalPierce = 5

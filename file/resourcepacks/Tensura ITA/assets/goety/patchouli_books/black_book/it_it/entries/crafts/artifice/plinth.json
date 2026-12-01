@@ -1,0 +1,31 @@
+{
+  "name": "Cursed Plinth",
+  "icon": "goety:plinth_stone",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un Cursed Plinth è una bassa lastra di pietra su cui golem e $(l:world/bestiary/haunted_armor)Haunted Armor$() possono riposare come statue. Mentre riposano recuperano il 2%% della salute ogni secondo e riparano armature e armi allo stesso ritmo, non emettono suoni, non possono essere feriti e non spariscono mai. La statua guarda nella direzione in cui è stato piazzato il Plinth; un Rotation Focus fa ruotare la lastra e la statua insieme a lei. Lega una $(l:crafts/waystone)Waystone$() a un Plinth, poi usala su uno dei tuoi golem o delle tue Haunted Armor: raggiungerà il Plinth e lì si tramuterà in pietra. Anche un servo a cui hai semplicemente ordinato di sorvegliare un Plinth lo adotta, una volta che ci sale sopra."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:plinth_stone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando un nemico si avvicina entro 4 blocchi dal Cursed Plinth, la statua prende vita e attacca. Dopo cinque secondi senza bersagli torna al suo Plinth e riprende a riposare. Ogni livello dell'incantesimo Radius sul Plinth aggiunge 6 blocchi alla distanza a cui il guardiano si risveglia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un singolo Cursed Plinth regge le Haunted Armor e i golem più piccoli. Squall, Ice, Grave e Redstone Golem richiedono un quadrato di 3x3 Plinth, la Redstone Monstrosity uno di 5x5; il guardiano riposa sulla lastra centrale, e una Waystone legata a una qualsiasi lastra del quadrato lo condurrà lì. Per il quadrato va bene qualsiasi Cursed Plinth, di qualunque pietra. Un Plinth si illumina mentre ripara il guardiano che ci sta sopra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Cursed Plinth si forgiano allo stesso modo da tutte le pietre usate per i piedistalli: Stone, Deepslate, Blackstone, Nether Brick, End Stone, Prismarine, Ominous Stone, Highrock, Marble, Crypt Stone e Shade Stone. Anche un golem o un'Haunted Armor che non ti appartiene, se resta inattivo su un Plinth, lo adotta: è così che i guardiani delle rovine vegliano sulle loro sale."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:plinth_stone": 1
+  }
+}

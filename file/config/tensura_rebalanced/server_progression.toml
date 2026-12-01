@@ -1,0 +1,23 @@
+#Server-wide limits include offline players and reserved harvest festivals. Existing awakenings are preserved.
+#-1 means unlimited; 0 prevents new awakenings. Restart after changing these settings.
+[awakening]
+	# Default: -1
+	# Range: > -1
+	maxTrueDemonLords = -1
+	# Default: -1
+	# Range: > -1
+	maxTrueHeroes = -1
+
+#Permanent EP is base maximum aura + base maximum magicules. Equipment and temporary modifiers are separate.
+#-1 means unlimited. Existing permanent EP above a configured cap is reduced on login/tick.
+#A player holding both titles uses the larger cap; either unlimited title makes their cap unlimited.
+[ep]
+	# Default: -1.0
+	# Range: -1.0 ~ 1.7976931348623157E308
+	unawakenedCap = -1.0
+	# Default: -1.0
+	# Range: -1.0 ~ 1.7976931348623157E308
+	trueDemonLordCap = -1.0
+	# Default: -1.0
+	# Range: -1.0 ~ 1.7976931348623157E308
+	trueHeroCap = -1.0

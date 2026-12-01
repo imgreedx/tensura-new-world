@@ -1,0 +1,14 @@
+#EP obtainment cost.
+epAcquirement = 5000.0
+#Max extra damage from EP scaling.
+maxScaledDamage = 500.0
+#Target EP reference for scaling.
+scalingReferenceEp = 5000000.0
+#Hits per toggle cycle.
+hitsPerCycle = 3
+#Minimum magicule spent per proc.
+procMagiculeMin = 5000.0
+#Magicule cost divisor from base magicule.
+procMagiculeFromBaseDivisor = 100.0
+#Maximum magicule spent per proc.
+procMagiculeMax = 1000000.0

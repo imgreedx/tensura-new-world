@@ -1,0 +1,22 @@
+{
+  "name": "Discharge Focus",
+  "icon": "goety:discharge_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scateni un'esplosione di elettricità nel punto in cui ti trovi, ferendo e folgorando tutte le creature vicine. L'esplosione infligge danni da shock e non colpisce chi la lancia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/discharge_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con lo $(l:crafts/staff/storm_staff)Storm Staff$() aumenta la probabilità di infliggere Spasms e si aggiunge un effetto di fulmine a catena."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:discharge_focus": 1
+  }
+}

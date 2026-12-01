@@ -1,0 +1,35 @@
+{
+  "base_weight": 1,
+  "size": {
+    "mean": 180.0,
+    "std_dev": 40.0
+  },
+  "zones": [
+    "deep_ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_deep_ocean",
+      "multiplier": 1.6
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "weather_weights": [
+    {
+      "weather": "thunder",
+      "multiplier": 2.0
+    }
+  ],
+  "moon_weights": [
+    {
+      "phase": "full_moon",
+      "multiplier": 2.0
+    }
+  ],
+  "temperament": "fishtastic:erratic"
+}

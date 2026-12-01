@@ -1,0 +1,22 @@
+#Chant time in seconds before the beam fires.
+castTime = 3
+#Chant time in seconds once Piercing Blood is mastered.
+castTimeMastered = 1
+#Damage the beam deals every second to everything it passes through.
+damagePerSecond = 350.0
+#Magicules drained every second while the beam fires.
+magiculePerSecond = 45000.0
+#Damage the caster takes every second while the beam fires.
+selfDamagePerSecond = 50.0
+#If false, the beam stops instead of letting its own blood cost kill the caster.
+selfDamageCanKill = false
+#Ticks between each beam hit; damage and costs are split evenly across the hits in a second.
+hitInterval = 4
+#Beam range in blocks.
+range = 48.0
+#Beam radius in blocks for hitting entities.
+radius = 0.8
+#Seconds of Bleeding every beam hit inflicts.
+bleedSeconds = 4
+#Cooldown in seconds after the beam ends.
+cooldown = 8

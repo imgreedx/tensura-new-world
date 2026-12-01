@@ -1,0 +1,24 @@
+{
+  "name": "Rituale della geoturgia",
+  "icon": "minecraft:deepslate_bricks",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Altare a quota 32 o inferiore, non esposto al cielo $(br)$(l)OPPURE$()$() $(li)1 Smithing Table $(li)8 Block of Amethyst $(li)16 blocchi di Deepslate"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/geoturgy_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Piazzando l'Altare in profondità e circondandolo di deepslate e ametista, potrai attingere alla terra per creare ogni genere di gioiello e di magia."
+    }
+  ]
+}

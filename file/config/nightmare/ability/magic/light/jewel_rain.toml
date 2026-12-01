@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 52500.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the rain can be aimed, in blocks.
+aimRange = 40.0
+#Radius of the rain in blocks.
+radius = 12.0
+#How long the rain lasts, in ticks.
+durationTicks = 100
+#Ticks between damage waves. Every enemy inside is struck once per wave.
+hitInterval = 5
+#Light damage of each wave.
+damage = 24.0
+#The most hits a single enemy can take from one rain.
+maxHitsPerTarget = 20

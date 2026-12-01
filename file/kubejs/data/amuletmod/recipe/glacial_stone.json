@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:snow_block"
+    },
+    "E": {
+      "item": "minecraft:packed_ice"
+    },
+    "G": {
+      "item": "tensura:low_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:glacial_stone"
+  }
+}

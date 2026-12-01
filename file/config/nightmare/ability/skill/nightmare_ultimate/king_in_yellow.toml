@@ -1,0 +1,78 @@
+#The Cost for the Ultimate Skill: King in Yellow.
+mpAcquirement = 666000.0
+#Number of subordinates required for King in Yellow.
+requiredSubordinates = 25
+#Number of mastered skills required for King in Yellow.
+requiredMasteredSkills = 35
+#Whether King in Yellow can be obtained naturally
+enableUltimateEvolution = true
+#The radius of Carcosa (in blocks).
+carcosaRadius = 24.0
+#The duration of Carcosa (in seconds).
+carcosaDurationSeconds = 60
+#The Cost of Carcosa.
+carcosaMagiculeCost = 0.0
+#The Cooldown of Carcosa (in seconds).
+carcosaCooldown = 120
+#The duration of Carcosa's afflictions (in ticks).
+carcosaAfflictionTicks = 100
+#The range of the Yellow Sign (in blocks).
+yellowSignRange = 16.0
+#EP threshold for the Yellow Sign (targetEP < ownerEP * threshold).
+yellowSignEpRatio = 0.1
+#EP threshold for the Yellow Sign on targets with Spiritual Attack Resistance.
+yellowSignResistedEpRatio = 0.05
+#Whether the Yellow Sign can be used on players.
+yellowSignAffectsPlayers = false
+#The Cooldown of the Yellow Sign (in seconds).
+yellowSignCooldown = 5
+#The Cooldown of Avatar (in seconds).
+avatarCooldown = 600
+#The percent of max HP, SHP and EP the user has after Avatar. 0.5 = 50%
+avatarRestoreFraction = 0.5
+#The range of Phantom of Truth (in blocks).
+phantomRange = 24.0
+#The Cost of Phantom of Truth.
+phantomMagiculeCost = 50000.0
+#EP threshold for Phantom of Truth to kill instantly (targetEP < ownerEP * threshold).
+phantomKillEpRatio = 0.35
+#The duration of Phantom of Truth's afflictions (in ticks).
+phantomAfflictionTicks = 600
+#The Cooldown of Phantom of Truth (in seconds).
+phantomCooldown = 30
+#The level of Insanity from Carcosa and Phantom of Truth.
+insanityAmplifier = 2
+#The level of Fear from Carcosa and Phantom of Truth.
+fearAmplifier = 4
+#The chance for an ability to fail under Memory Loss. 0.15 = 15%
+memoryLossFailChance = 0.15
+#The seconds Memory Loss adds to every Cooldown.
+memoryLossCooldownFlat = 1
+#The Cooldown multiplier of Memory Loss.
+memoryLossCooldownMultiplier = 1.2
+#The percent of max HP Madness drains per second. 0.01 = 1%
+madnessHpDrain = 0.01
+#The percent of max SHP Madness drains per second. 0.01 = 1%
+madnessShpDrain = 0.01
+#The range Madness makes a creature search for something to attack (in blocks).
+madnessAggroRadius = 16.0
+#The time before Memory Loss or Madness can be inflicted again after it clears (in seconds).
+afflictionImmunitySeconds = 60
+#The range of Twin Suns of Carcosa (in blocks).
+twinSunsRange = 64.0
+#The Cost of Twin Suns of Carcosa.
+twinSunsMagiculeCost = 500000.0
+#The Cooldown of Twin Suns of Carcosa (in seconds).
+twinSunsCooldown = 180
+#The illusion damage each sun deals to its target.
+twinSunsDamage = 15000.0
+#The direct spiritual damage each sun deals to its target.
+twinSunsSpiritualDamage = 1500.0
+#The radius each sun's impact reaches around the target (in blocks).
+twinSunsSplashRadius = 8.0
+#The share of a sun's damage dealt to others caught in the impact. 0.25 = 25%
+twinSunsSplashFraction = 0.25
+#The time the first sun takes to fall (in ticks).
+twinSunsFallTicks = 50
+#The time between the first and second sun landing (in ticks).
+twinSunsGapTicks = 12

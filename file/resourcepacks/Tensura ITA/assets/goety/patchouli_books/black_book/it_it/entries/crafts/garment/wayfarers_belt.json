@@ -1,0 +1,18 @@
+{
+  "name": "Wayfarer's Belt",
+  "icon": "goety:wayfarers_belt",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La Wayfarer's Belt non solo ti fa muovere un po' più veloce, ma ti permette anche di salire su un blocco senza saltare. Aumenta inoltre l'altezza del salto e dimezza i danni da caduta."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wayfarers_belt"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wayfarers_belt": 1
+  }
+}

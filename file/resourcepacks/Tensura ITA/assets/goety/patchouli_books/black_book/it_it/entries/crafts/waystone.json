@@ -1,0 +1,20 @@
+{
+  "name": "Waystone",
+  "icon": "goety:waystone",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Puoi legare una Waystone a una posizione precisa semplicemente cliccando col tasto destro su un blocco, e poi usarla per praticare ogni sorta di magia oscura su quel punto, a patto che si trovi nella stessa dimensione."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:waystone",
+      "text": "Quando la usi, la pietra riconosce chi la impugna come suo proprietario."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cliccando col tasto destro con una Waystone legata su alcuni servi, questi inizieranno a sorvegliare quella posizione entrando in modalità Guardia, purché si trovi nella stessa dimensione. Cliccando col destro da accovacciato con una Waystone legata cancellerai le informazioni che ha memorizzato."
+    }
+  ]
+}

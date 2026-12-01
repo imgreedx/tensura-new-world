@@ -1,0 +1,36 @@
+#Armor from aura multiplier when not mastered.
+armorFromAuraMultiplierNormal = 0.01
+#Armor from aura multiplier when mastered.
+armorFromAuraMultiplierMastered = 0.015
+#Aura drain per tick when mastered.
+auraDrainMastered = 0.5
+#Aura drain per tick when not mastered.
+auraDrainNormal = 1.0
+#Targeting range for soul strike.
+soulStrikeRange = 8.0
+#Execute when target EP below this fraction of max.
+executeEpFraction = 0.3
+#Non-execute damage as fraction of target max health.
+pierceDamageHealthFraction = 1.2
+#Cooldown (ticks) when not mastered.
+cooldownTicksNormal = 300
+#Cooldown (ticks) when mastered.
+cooldownTicksMastered = 200
+#Aura spent on each soul strike.
+soulStrikeAuraCost = 2000.0
+
+[equipmentBreak]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0

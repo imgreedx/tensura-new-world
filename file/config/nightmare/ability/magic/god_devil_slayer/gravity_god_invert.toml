@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 22000.0
+#Cooldown in seconds.
+cooldown = 18
+#The farthest point it can be aimed at, in blocks.
+range = 28.0
+#Radius of the inverted area in blocks.
+radius = 7.0
+#Ticks enemies float upward before gravity snaps back.
+liftTicks = 40
+#How fast enemies rise while gravity is inverted.
+liftSpeed = 0.35
+#Damage of the slam when gravity returns.
+damage = 320.0
+#Seconds of Heavy Gravity from the slam.
+effectSeconds = 4.0

@@ -1,0 +1,61 @@
+#Acquirement / evolution max MP requirement.
+mpAcquireRequirement = 2.0E7
+#Current EP required to evolve or run checkevoconditions.
+epAcquireRequirement = 6.0E7
+#Placeholder Zagan requirement: bedrock blocks mined (MC stats).
+zaganBedrockRequired = 10
+#Know It All: flat Ability Mastery Gain while skill toggled on.
+knowItAllMasteryBonus = 35.0
+#Know It All: flat Ability Learning Gain while skill toggled on.
+knowItAllLearningBonus = 35.0
+#Know It All: melee dodge chance (0-1).
+knowItAllMeleeDodge = 0.75
+#Know It All: projectile dodge chance (0-1).
+knowItAllProjectileDodge = 0.75
+#Know It All: critical damage multiplier bonus (1.0 = +100% crit damage).
+knowItAllCritDamageBonus = 1.0
+#Max concurrently active created skills (FIFO removes oldest).
+maxActiveCreatedSkills = 3
+#Skill Creation menu cooldown (seconds) after creating a skill.
+skillCreationCooldownSeconds = 5
+#Extra unique skill IDs in Skill Creation (after Creator + Astral extras).
+extraUniqueSkills = []
+#Extra ultimate skill IDs in Skill Creation when Akashic Records is mastered.
+extraUltimateSkills = []
+#Godly Body MP cost.
+godlyBodyMpCost = 1500000.0
+#Star King Vessel (clone) max HP.
+starKingVesselHp = 15000.0
+#Star King Vessel max spiritual HP.
+starKingVesselShp = 35000.0
+#Star King Vessel attack damage.
+starKingVesselAttack = 15.0
+#Star King Vessel armor.
+starKingVesselArmor = 100.0
+#Star King Vessel stats when summoning from bound Manas in inner world.
+starKingManasVesselHp = 1500.0
+#Star King Manas vessel attack damage.
+starKingManasVesselAttack = 40.0
+#Star King Manas vessel armor.
+starKingManasVesselArmor = 100.0
+#Random extra created skills granted to a full Star King vessel (0 disables).
+starKingBonusCreatedSkills = 2
+#Residual Breeder Reactor: ticks between MP pulses.
+reactorIntervalTicks = 115
+#Residual Breeder Reactor: fraction of max MP gained per pulse.
+reactorMpFraction = 0.05
+#Residual Breeder Reactor: fraction when mastered.
+reactorMpFractionMastered = 0.1
+#Residual Breeder Reactor: max MP multiplier cap (5.25 = 525%).
+reactorMaxMpMultiplier = 5.25
+#Star Order cooldown after imprint (Tensura seconds).
+starOrderCooldownSeconds = 600
+#Star King Creation cooldown (seconds) after summoning a vessel.
+starKingCooldownSeconds = 3600
+materialCreationSoftThreshold = 16000
+#Whether Astral Light can evolve into Akashic Records.
+enableUltimateEvolution = true
+#Material Creation: highest tier paid from current magicules; higher tiers cost base max magicules and become bound.
+materialCreationSoftTier = "RARE"
+#Material Creation: multiplier on every manifestation cost.
+materialCreationCostMultiplier = 1.0

@@ -1,0 +1,424 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shared_adventure_and_exploration_bettermineshafts"
+	group: "33322506917678CD"
+	icon: {
+		id: "minecraft:filled_map"
+	}
+	id: "0783D2EC1E47D549"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "1D8CBE53A7C82B9E"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "270E38F3CC792EDF"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "01A6A7B8DFCD890B"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 0.75d
+		}
+	]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["59811703A06D9055"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "694D39044A91C4EF"
+			rewards: [{
+				id: "0D486302F84EA289"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "0077108F10545EFD"
+				structure: "bettermineshafts:mineshaft_ice"
+				type: "structure"
+			}]
+			x: 4.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "16A350AA3FAE6BE7"
+			rewards: [{
+				id: "6A60498D5FE08678"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "68776A9A83316CAB"
+				structure: "bettermineshafts:mineshaft_jungle"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "58694AB98AF58B90"
+			rewards: [{
+				id: "56553524DCBB9864"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "5A026EDBBCF8B47C"
+				structure: "bettermineshafts:mineshaft_lush"
+				type: "structure"
+			}]
+			x: 7.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "02765486FD72EF1A"
+			rewards: [{
+				id: "2CCD7F62397685E6"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "495E6B7C0DE5CB6C"
+				structure: "bettermineshafts:mineshaft_mesa"
+				type: "structure"
+			}]
+			x: 4.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "4A3FA59FD1D656DD"
+			rewards: [{
+				id: "6CBEE92DF2C1246A"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "7D59731B2DBDD288"
+				structure: "bettermineshafts:mineshaft_mushroom"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "79BCEE41C509AF17"
+			rewards: [{
+				id: "2F8740F776DE1139"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "551674111BA0A350"
+				structure: "bettermineshafts:mineshaft_oak"
+				type: "structure"
+			}]
+			x: 7.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "246E8A20B7B2AF8C"
+			rewards: [{
+				id: "5B2128CC648157B9"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "34235C9A0DB70894"
+				structure: "bettermineshafts:mineshaft_overgrown"
+				type: "structure"
+			}]
+			x: 4.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "1F1C89A74FAB27B5"
+			rewards: [{
+				id: "3A88B3BECFF8BE4C"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "72B05AB6226888A8"
+				structure: "bettermineshafts:mineshaft_red_desert"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "5CDE0FF5CBB479E4"
+			rewards: [{
+				id: "560E6166C9BA1095"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "7C7A41739AEB8C6A"
+				structure: "bettermineshafts:mineshaft_spruce"
+				type: "structure"
+			}]
+			x: 7.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["59811703A06D9055"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "6498B0EC0BD65FFE"
+			rewards: [{
+				id: "1A4CB9901065C44C"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "3F110F32B8BE6BE6"
+				structure: "bettermineshafts:mineshaft_spruce_snowy"
+				type: "structure"
+			}]
+			x: 4.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			id: "2056F5C23C145A1A"
+			rewards: [{
+				id: "261F561C7B98CD7D"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6CFD1131908B6060"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2056F5C23C145A1A"]
+			id: "59811703A06D9055"
+			rewards: [{
+				id: "1CF415557374EB19"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "29F4E716FDD3D027"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			icon: {
+				id: "tno_tensura_extras:diablo_spawn_egg"
+			}
+			id: "4554933DC2C6C02F"
+			rewards: [
+				{
+					id: "31437C4C7A8AAD16"
+					type: "xp"
+					xp: 2
+				}
+				{
+					id: "15B64B574ED27ACB"
+					type: "xp"
+					xp: 1
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "tno_tensura_extras:diablo"
+				icon: {
+					id: "tno_tensura_extras:diablo_spawn_egg"
+				}
+				id: "199DBA5EF74A854F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			id: "4215CD7C6FADE737"
+			rewards: [{
+				id: "0C6EEEE13A9DD9FE"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "676215F6BFFA5B6A"
+				item: { count: 1, id: "tno_tensura_extras:teleport_magic_tube" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "6021C0F4130C4A77"
+			rewards: [{
+				id: "43DDB7E6D09027F3"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2605713EA17B1322"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			id: "6A8F9E7D44E13FD3"
+			rewards: [{
+				id: "414720E8C47B92F4"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "7CF267A6D0FDBC30"
+				item: { count: 1, id: "tensurabarriers:barrier_anchor" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5A70000100000004"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "67B251DF25BE7FDA"
+			rewards: [{
+				id: "506304B24E078679"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "680CC2CEE6FD4EEE"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 7.75d
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Call Focus",
+  "icon": "goety:call_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alcuni focus possono richiamare a te tutti i servi associati, ma certi servi non hanno questa possibilità, oppure magari vuoi evocarne uno in particolare. Il Call Focus serve proprio a questo. Ti basta fare clic sinistro sul servo per memorizzarlo, così potrai richiamarlo ogni volta che lanci l'incantesimo. Per cancellarlo, fai clic destro a vuoto da accovacciato."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/call_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:call_focus": 1
+  }
+}

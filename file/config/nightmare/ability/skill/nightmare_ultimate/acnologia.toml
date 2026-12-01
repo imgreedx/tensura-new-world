@@ -1,0 +1,80 @@
+#The Cost for the Ultimate Skill: Acnologia, Lord of Ancient Times.
+mpAcquirement = 5000000.0
+#Magic Devouring - MP drain per hit (1.5% of target max MP).
+magicDevouringMpDrain = 1.5
+#Magic Devouring - MP drain per hit when mastered (3% of target max MP).
+magicDevouringMpDrainMastered = 3.0
+#Giga Flare - Magic Damage per hit.
+gigaFlareDamage = 300.0
+#Giga Flare - Magic Damage per hit when mastered.
+gigaFlareDamageMastered = 400.0
+#Eternal Flare - Gravity Damage and Magic Damage per star (each).
+eternalFlareDamage = 100.0
+#Eternal Flare - Gravity Damage and Magic Damage per star when mastered (each).
+eternalFlareDamageMastered = 150.0
+#Light Plunge - Magic Damage.
+lightPlungeDamage = 300.0
+#Hegemony - Magic Damage aura.
+hegemonyDamage = 100.0
+#Dragon Body - Attack Damage increase.
+dragonBodyAttackBonus = 10.0
+#Dragon Body - Spiritual HP increase.
+dragonBodySpiritualHpBonus = 3000.0
+#Dragon Body - HP increase.
+dragonBodyHpBonus = 1000.0
+#Whether Acnologia evolution is allowed.
+enableUltimateEvolution = true
+#Magic Devouring - Ticks between bites while held.
+magicDevouringInterval = 5
+#Magic Devouring - Reach of the maw in blocks.
+magicDevouringRange = 7.0
+#Magic Devouring - Chance per bite to devour one magic the target knows and you do not.
+magicDevouringLearnChance = 0.08
+#Magic Devouring - Chance per bite to devour a magic when mastered.
+magicDevouringLearnChanceMastered = 0.16
+#Magic Devouring - MP cost per bite.
+magicDevouringCost = 500.0
+#Giga Flare - Ticks between hits while held.
+gigaFlareInterval = 10
+#Giga Flare - Length of the beam in blocks.
+gigaFlareRange = 48.0
+#Giga Flare - Radius of the beam in blocks.
+gigaFlareRadius = 1.6
+#Giga Flare - MP cost per hit.
+gigaFlareCost = 2500.0
+#Eternal Flare - Number of collapsing stars.
+eternalFlareStars = 8
+#Eternal Flare - Number of collapsing stars when mastered.
+eternalFlareStarsMastered = 12
+#Eternal Flare - Radius in which the stars seek enemies.
+eternalFlareSeekRadius = 24.0
+#Eternal Flare - Blast radius of each star.
+eternalFlareBlastRadius = 2.5
+#Eternal Flare - Cooldown in seconds.
+eternalFlareCooldown = 15
+#Eternal Flare - MP cost.
+eternalFlareCost = 15000.0
+#Light Plunge - Length of the beam in blocks.
+lightPlungeRange = 48.0
+#Light Plunge - Cooldown in seconds.
+lightPlungeCooldown = 4
+#Light Plunge - MP cost.
+lightPlungeCost = 3000.0
+#Light Plunge - Ticks during which a struck caster cannot release the magic it was casting.
+lightPlungeSpellBreakTicks = 40
+#Hegemony - Radius of the aura in blocks.
+hegemonyRadius = 12.0
+#Hegemony - Ticks between pulses while held.
+hegemonyInterval = 20
+#Hegemony - Duration in ticks of the Fear each pulse applies.
+hegemonyFearDuration = 100
+#Hegemony - Highest Fear level (amplifier) the aura can stack to.
+hegemonyMaxFear = 4
+#Hegemony - MP cost per pulse.
+hegemonyCost = 2000.0
+#Chance per Tensura wizard tower chest of an Ancient Grimoire.
+ancientGrimoireTowerChance = 0.05
+#Chance per Ancient City chest of a Between Time Grimoire.
+betweenTimeAncientCityChance = 0.03
+#Chance of a Between Time Grimoire when a Warden dies.
+betweenTimeWardenChance = 0.08

@@ -1,0 +1,30 @@
+#Magicule cost of each blast.
+magiculeCost = 300.0
+#Cooldown in ticks once the chain ends.
+cooldownTicks = 30
+#Launch speed in blocks per tick. About 0.8 carries you 8 blocks.
+launchSpeed = 0.8
+#Extra upward speed added when launching off the ground.
+groundLift = 0.25
+#The fire damage of the blast behind you.
+damage = 25.0
+#The fire damage of the blast behind you when mastered.
+masteredDamage = 75.0
+#The length of the cone behind you in blocks.
+coneLength = 4.0
+#The half-angle of the cone behind you in degrees.
+coneAngle = 35.0
+#Blasts in one chain.
+chainLength = 3
+#Ticks from the first blast in which the chain can continue.
+chainWindowTicks = 40
+#Minimum ticks between two blasts of a chain.
+chainGapTicks = 4
+#The fire damage of Howitzer Spin.
+spinDamage = 50.0
+#The fire damage of Howitzer Spin when mastered.
+masteredSpinDamage = 200.0
+#The radius of Howitzer Spin in blocks.
+spinRadius = 3.0
+#Ticks of fall damage immunity after each blast.
+fallImmunityTicks = 40

@@ -1,0 +1,18 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Mastery points needed to master Spin.
+maxMastery = 1000
+#Critical Ratio: damage multiplier for physical projectiles (arrows, tridents, thrown items, Tusk nails) while Spin is in a slot.
+criticalRatioMultiplier = 1.5
+#Ratio (unmastered): Aura cost per press to arm the next projectile.
+ratioAuraCost = 500.0
+#Ratio (unmastered): cooldown in seconds after the armed projectile lands.
+ratioCooldownSeconds = 5
+#Ratio (mastered): Aura cost each time a landed projectile stuns.
+masteredProcAuraCost = 200.0
+#Ratio (mastered): internal cooldown in seconds between stuns.
+masteredProcCooldownSeconds = 4
+#Ratio: Paralysis duration in ticks on normal targets.
+stunTicks = 20
+#Ratio: Paralysis duration in ticks on bosses.
+bossStunTicks = 10

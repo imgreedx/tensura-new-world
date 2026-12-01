@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 25000.0
+#Cooldown in seconds.
+cooldown = 15
+#Lightning damage to the first target.
+damage = 280.0
+#Damage lost on each jump. 0.1 is 10% less per jump.
+damageLossPerJump = 0.1
+#Most targets one cast can strike.
+maxTargets = 8
+#How far the first target can be, in blocks.
+range = 32.0
+#How far the dragon can jump between targets, in blocks.
+jumpRange = 12.0
+#Ticks between jumps.
+jumpDelay = 3

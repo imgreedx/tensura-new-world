@@ -1,0 +1,43 @@
+{
+  "name": "Sculk Converter",
+  "icon": "goety:sculk_converter",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Sculk Catalyst trasforma i morti in Sculk, ma per farlo sembra divorare l'Energia delle anime delle creature. Con il Soul Absorber riesci a far assorbire al Catalyst l'Energia delle anime dalla $(l:intro/cursed_cage)Cursed Cage$() e a fargli diffondere lo Sculk tutt'intorno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:sculk_converter",
+      "text": "Il Sculk Converter ha bisogno di un segnale di redstone per assorbire Energia delle anime e diffondere lo Sculk."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "C": "goety:cursed_cage",
+          "S": "goety:sculk_converter"
+        },
+        "symmetrical": true
+      },
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Sculk Converter può anche essere incantato con Potency: assorbirà più Energia delle anime e diffonderà più Sculk. Pare che i tuoi armeggi su questo strano oggetto gli impediscano di diffondere lo Sculk quando muore una creatura nelle vicinanze."
+    }
+  ]
+}

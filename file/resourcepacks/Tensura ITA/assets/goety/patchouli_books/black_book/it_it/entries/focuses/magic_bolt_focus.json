@@ -1,0 +1,18 @@
+{
+  "name": "Magic Bolt Focus",
+  "icon": "goety:magic_bolt_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo focus ti permette di scagliare un dardo che maledice i bersagli e lascia al suolo una pozza nociva di magia nera."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/magic_bolt_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:magic_bolt_focus": 1
+  }
+}

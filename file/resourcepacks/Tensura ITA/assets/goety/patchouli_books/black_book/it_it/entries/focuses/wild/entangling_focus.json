@@ -1,0 +1,22 @@
+{
+  "name": "Entangling Focus",
+  "icon": "goety:entangling_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo incantesimo fa spuntare radici avvinghianti sotto un bersaglio. Se le radici riescono ad afferrarlo in tempo, non potrà muoversi finché non si ritireranno sottoterra. Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$(), le radici spunteranno sotto 8 creature non alleate vicine."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/entangling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Indossando una $(l:crafts/garment/wild_robe)Wild Robe$(), le radici continueranno a ferire il bersaglio intrappolato."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:entangling_focus": 1
+  }
+}

@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 700.0
+#Cooldown in seconds.
+cooldown = 2
+#Spikes per volley.
+spikes = 5
+#The spread of the volley in degrees.
+spreadDegrees = 6.0
+#The damage of each spike.
+damage = 25.31
+#The damage of each spike when mastered.
+masteredDamage = 37.13
+#The range of the spikes in blocks.
+range = 32.0
+#The flight speed of the spikes in blocks per tick.
+speed = 2.2
+#Ticks of Bleeding added by each lodged spike.
+bleedTicks = 60
+#Seconds a lodged spike stays visible.
+lodgeSeconds = 3

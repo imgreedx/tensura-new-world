@@ -1,0 +1,19 @@
+{
+  "name": "Hunting Focus",
+  "icon": "goety:hunting_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I $(l:summons/black_wolves)lupi neri$() sono segugi soprannaturali, o forse demoniaci, citati nel folklore: si dice che vaghino per tutto l'Overworld. Con questo focus puoi evocarli in tuo aiuto. In cima alle montagne evocherai invece le $(l:summons/twilight_goats)capre del crepuscolo$(), feroci cugine delle capre comuni. Sott'acqua evocherai gli $(l:summons/snappers)Snapper$(), creature feroci simili a piranha che azzannano i tuoi nemici."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/hunting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() evocherai più lupi; indossando una Wild Robe li renderai più forti, e i loro artigli e morsi maledicono il bersaglio. Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() richiamerai le Twilight Goat. Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() evocherai gli Snapper... anche sulla terraferma. Gli Snapper si teletrasportano da te solo se lanci l'incantesimo da accovacciato sott'acqua."
+    }
+  ]
+}

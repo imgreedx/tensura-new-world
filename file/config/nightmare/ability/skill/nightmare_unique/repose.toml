@@ -1,0 +1,30 @@
+#Magicules spent to obtain the Commandment of Repose.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Repose naturally.
+tenCommandmentOnly = true
+#Domain of Repose: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Repose: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Domain of Repose: whether the user's own movement inside their Domain is punished too.
+affectsUser = true
+#Domain of Repose: whether creative-mode players are spared.
+sparesCreative = true
+#Domain of Repose: seconds of continuous movement before Exhaustion sets in.
+moveSeconds = 3
+#Domain of Repose: seconds of standing still that remove Exhaustion.
+stillSeconds = 3
+#Domain of Repose: seconds Exhaustion lasts once it leaves the Domain behind.
+exhaustionSeconds = 30
+#Domain of Repose: blocks someone must move within a quarter second to count as moving.
+moveThreshold = 0.08
+#Perfect Repose: share of max HP restored each second held still (0.02 = 2%).
+healShare = 0.02
+#Perfect Repose: share of max MP restored each second held still (0.02 = 2%).
+magiculeShare = 0.02
+#Perfect Repose: share of max AP restored each second held still (0.02 = 2%).
+auraShare = 0.02
+#Perfect Repose: seconds of stillness before the damage reduction starts.
+guardDelaySeconds = 5
+#Perfect Repose: damage reduction once settled (0.3 = 30%).
+guardReduction = 0.3

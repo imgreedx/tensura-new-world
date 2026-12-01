@@ -1,0 +1,20 @@
+#Cast time in ticks.
+castTicks = 10
+#Magicule cost.
+magiculeCost = 1200.0
+#Cooldown in seconds. It starts once the clinging bubbles pop.
+cooldown = 8
+#Length of the spray cone in blocks.
+range = 10.0
+#Full opening angle of the spray cone in degrees.
+coneDegrees = 30.0
+#How long the spray keeps flowing from the caster, in ticks.
+sprayTicks = 16
+#Ticks between bubbles sticking to each enemy inside the spray.
+attachInterval = 2
+#Most bubbles that can cling to a single enemy.
+maxPerTarget = 8
+#How long clinging bubbles last before popping on their own, in ticks.
+lifeTicks = 200
+#Total damage of each clinging bubble when it pops.
+damagePerBubble = 13.5

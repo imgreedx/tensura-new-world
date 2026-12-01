@@ -1,0 +1,23 @@
+{
+  "name": "Lava Bomb Focus",
+  "icon": "goety:lavaball_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Senti il potere del Nether prendere il sopravvento su di te. A differenza dei Ghast, tu non piangi. Dopotutto, è un dolore che fa bene. Le tue palle di lava non danneggiano l'ambiente se le lanci da accovacciato."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/lavaball_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() scaglierai due bombe di lava in più."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:lavaball_focus": 1
+  }
+}

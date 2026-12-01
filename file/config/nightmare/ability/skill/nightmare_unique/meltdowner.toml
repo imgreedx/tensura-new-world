@@ -1,0 +1,180 @@
+#Magicules needed to acquire Meltdowner.
+magiculeAcquirement = 60000.0
+#Overheat: heat at which Meltdowner overheats.
+heatMax = 100.0
+#Meltdowner, Level 5: multiplier on the overheat threshold (1.5 = 50% more).
+ultHeatMultiplier = 1.5
+#Overheat: share of the threshold above which beams start to scatter.
+heatScatterShare = 0.8
+#Overheat: most degrees a scattering beam strays from your aim.
+scatterDegrees = 6.0
+#Overheat: heat lost every second.
+heatCoolPerSecond = 20.0
+#Heat Sink: multiplier on cooling.
+heatSinkCoolMultiplier = 1.5
+#Overheat: seconds Meltdowner stays locked after overheating (every mode but Grand Meltdown goes on cooldown for this long).
+overheatLockSeconds = 5.0
+#Controlled Output: seconds Meltdowner stays locked after overheating.
+controlledLockSeconds = 2.5
+#Overheat: share of max health burnt away when you overheat.
+overheatBurnShare = 0.08
+#Overheat: health share you must be under when you overheat for it to count toward evolution.
+overheatSurviveHealthShare = 0.1
+#Overheat: seconds you must stay alive afterwards for it to count toward evolution.
+overheatSurviveSeconds = 10.0
+#Meltdowner damage is split between Light and Disintegration; this share goes to Disintegration, which passes through barriers.
+disintegrationShare = 0.5
+#Level 5: barrier bypass level of the Light half of every beam.
+levelFiveBarrierBypass = 2.0
+#Meltdowner Beam: reach in blocks.
+beamRange = 48.0
+#Meltdowner Beam: damage.
+beamDamage = 90.0
+#Focused Beam: damage multiplier.
+focusedDamageMultiplier = 1.5
+#Meltdowner Beam: most creatures pierced.
+beamPierce = 6
+#Meltdowner Beam: solid blocks a beam passes through.
+beamPenetration = 3
+#Focused Beam: solid blocks a beam passes through.
+focusedPenetration = 5
+#Meltdowner Beam: heat per shot.
+beamHeat = 12.0
+#Meltdowner Beam: Magicules per shot.
+beamMagiculeCost = 1200.0
+#Meltdowner Beam: cooldown in seconds.
+beamCooldownSeconds = 1
+#Meltdowner Beam: melt soft blocks in the beam's path (still respects mobGriefing and claims).
+meltBlocks = true
+#Meltdowner Beam: hardest block (destroy time) a beam melts instead of passing through.
+meltMaxHardness = 1.5
+#Continuous Beam (mastered): ticks you hold before the beam turns continuous.
+continuousHoldTicks = 8
+#Continuous Beam: damage per pulse.
+continuousDamage = 22.0
+#Continuous Beam: ticks between pulses.
+continuousIntervalTicks = 4
+#Continuous Beam: longest stream in seconds.
+continuousMaxSeconds = 2.0
+#Continuous Beam: heat per second.
+continuousHeatPerSecond = 18.0
+#Continuous Beam: Magicules per second.
+continuousMagiculePerSecond = 800.0
+#Rapid Fire: beams per volley.
+rapidBeams = 5
+#Rapid Volley: beams per volley.
+rapidVolleyBeams = 8
+#Rapid Fire: damage per beam.
+rapidDamage = 35.0
+#Rapid Fire: cone half-angle in degrees.
+rapidSpreadDegrees = 9.0
+#Rapid Fire: heat per volley.
+rapidHeat = 15.0
+#Rapid Fire: Magicules per volley.
+rapidMagiculeCost = 1500.0
+#Rapid Fire: cooldown in seconds.
+rapidCooldownSeconds = 2
+#Rapid Volley: cone half-angle in degrees.
+rapidVolleySpreadDegrees = 14.0
+#Rapid Volley: heat per volley.
+rapidVolleyHeat = 24.0
+#Rapid Volley: Magicules per volley.
+rapidVolleyMagiculeCost = 2400.0
+#Rapid Volley: cooldown in seconds.
+rapidVolleyCooldownSeconds = 3
+#Particle Shield: share of damage from the front it stops.
+shieldReduction = 0.6
+#Meltdowner, Level 5: share of damage from any side the full-body shield stops.
+fullShieldReduction = 0.75
+#Particle Shield: reach in blocks for absorbing projectiles and burning attackers.
+shieldRadius = 2.4
+#Particle Shield: damage to anything touching it.
+shieldBurnDamage = 15.0
+#Particle Shield: ticks between burns.
+shieldBurnIntervalTicks = 10
+#Particle Shield: heat per second while up.
+shieldHeatPerSecond = 8.0
+#Particle Shield: heat per absorbed projectile.
+shieldAbsorbHeat = 2.0
+#Particle Shield: Magicules per second while up.
+shieldMagiculePerSecond = 500.0
+#Electron Mirror: damage of the beam sent back at a shooter.
+mirrorDamage = 40.0
+#Diffusion Card: cards out at once.
+cardMax = 3
+#Extra Cards: cards out at once.
+cardMaxUpgraded = 5
+#Diffusion Card: beams a card splits a beam into.
+cardSplits = 8
+#Extra Cards: beams a card splits a beam into.
+cardSplitsUpgraded = 12
+#Diffusion Card: seconds a card floats before fading.
+cardSeconds = 30.0
+#Volley and Diffusion radials: ticks the key must be held before the radial opens.
+radialHoldTicks = 5
+#Diffusion Card: Magicules per card.
+cardMagiculeCost = 2000.0
+#Diffusion Card: how far in blocks a card is thrown.
+cardThrowDistance = 6.0
+#Diffusion Card: reach in blocks of split beams.
+splitRange = 24.0
+#Split beams: share of the parent beam's damage each split beam deals.
+splitDamageShare = 0.45
+#Diffusion Card: cooldown in seconds.
+cardCooldownSeconds = 1
+#Meltdowner Lance: ticks of charging before the lance fires.
+lanceChargeTicks = 20
+#Meltdowner Lance: longest lance in seconds.
+lanceMaxSeconds = 4.0
+#Meltdowner Lance: damage per pulse.
+lanceDamage = 60.0
+#Meltdowner Lance: ticks between pulses.
+lanceIntervalTicks = 4
+#Meltdowner Lance: radius in blocks of the lance.
+lanceWidth = 1.5
+#Meltdowner Lance: reach in blocks.
+lanceRange = 48.0
+#Meltdowner Lance: hardest block (destroy time) the lance carves through.
+lanceMeltHardness = 3.0
+#Meltdowner Lance: most blocks carved per pulse.
+lanceMaxBlocksPerPulse = 40
+#Meltdowner Lance: heat per second.
+lanceHeatPerSecond = 25.0
+#Meltdowner Lance: Magicules per second.
+lanceMagiculePerSecond = 3000.0
+#Meltdowner Lance: cooldown in seconds.
+lanceCooldownSeconds = 8
+#Particle Rain: reach in blocks to the target area.
+rainRange = 48.0
+#Particle Rain: radius in blocks of the target area.
+rainRadius = 6.0
+#Particle Rain: seconds the rain lasts.
+rainSeconds = 3.0
+#Particle Rain: beams per second.
+rainBeamsPerSecond = 10
+#Particle Rain: damage per beam.
+rainDamage = 50.0
+#Particle Rain: heat per cast.
+rainHeat = 30.0
+#Particle Rain: Magicules per cast.
+rainMagiculeCost = 8000.0
+#Particle Rain: cooldown in seconds.
+rainCooldownSeconds = 20
+#Diffusion Halberd: seconds the card ring lasts (shown as the Diffusion cooldown while it is up).
+halberdSeconds = 20.0
+#Diffusion Halberd: radius in blocks of the card ring.
+halberdRadius = 2.2
+#Diffusion Halberd: Magicules per cast.
+halberdMagiculeCost = 10000.0
+#Diffusion Halberd: cooldown in seconds after the ring fades.
+halberdCooldownSeconds = 30
+#Grand Meltdown: seconds it lasts (shown as its cooldown while it is active).
+grandSeconds = 15.0
+#Grand Meltdown: seconds of exhaustion afterwards.
+grandExhaustionSeconds = 10.0
+#Grand Meltdown: Magicules per cast.
+grandMagiculeCost = 50000.0
+#Grand Meltdown: cooldown in seconds after it ends.
+grandCooldownSeconds = 165
+#Grand Meltdown: electron orbs that each fire a split beam.
+grandOrbs = 6

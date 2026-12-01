@@ -1,0 +1,26 @@
+#Magicules spent to obtain the Commandment of Purity.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Purity naturally.
+tenCommandmentOnly = true
+#Domain of Purity: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Purity: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Domain of Purity: whether creative-mode players are spared. The user is never spared otherwise.
+sparesCreative = true
+#Impurity: seconds the stacks last; gaining a stack refreshes them.
+impuritySeconds = 30
+#Impurity: share of potency and duration removed per stack (0.1 = 10%).
+impurityPerStack = 0.1
+#Impurity: stacks that Purify a creature.
+purifyStacks = 5
+#Purified: seconds a Purified creature cannot gain positive or negative effects.
+purifiedSeconds = 5
+#Absolute Purification: magicule cost.
+purificationCost = 50000.0
+#Absolute Purification: cooldown in seconds.
+purificationCooldown = 60
+#Absolute Purification: share of max HP and MP restored per effect removed (0.05 = 5%).
+purificationRestore = 0.05
+#Absolute Purification: seconds the user cannot gain positive or negative effects.
+purificationSeconds = 5

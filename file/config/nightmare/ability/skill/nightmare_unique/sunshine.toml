@@ -1,0 +1,156 @@
+#EP / magicule obtainment cost to acquire Sunshine.
+epAcquirement = 100000.0
+#Learn threshold for Fire Storm.
+stormLearnThreshold = 100
+#Mastery threshold for Fire Storm.
+stormMasteryThreshold = 200
+#Maximum targeting range for Storm mode.
+stormRange = 30.0
+#Ticks between each Fire Storm hit.
+stormHitInterval = 10
+#Ticks between each Fire Storm surge.
+stormSurgeInterval = 20
+#Secondary magic damage per Fire Storm hit.
+stormMagicDamage = 10.0
+#Fire Storm surge damage.
+stormFireSurgeDamage = 30.0
+#Secondary surge magic damage.
+stormMagicSurgeDamage = 15.0
+#Burn ticks applied by Storm.
+stormBurnTicks = 100
+#Spiral barrier height.
+spiralHeight = 5
+#Attack bonus: sunrise
+attackBonusSunrise = 4.0
+#Attack bonus: day
+attackBonusDay = 6.0
+#Attack bonus: noon
+attackBonusNoon = 10.0
+#Attack bonus: afternoon
+attackBonusAfternoon = 6.0
+#Attack bonus: moonrise
+attackBonusMoonrise = -2.0
+#Attack bonus: night
+attackBonusNight = -4.0
+#Speed bonus (ADD_MULTIPLIED_TOTAL): sunrise
+speedBonusSunrise = 0.05
+#Speed bonus: day
+speedBonusDay = 0.1
+#Speed bonus: noon
+speedBonusNoon = 0.2
+#Speed bonus: afternoon
+speedBonusAfternoon = 0.1
+#Speed bonus: moonrise
+speedBonusMoonrise = -0.05
+#Speed bonus: night
+speedBonusNight = -0.1
+#Max health bonus: sunrise
+healthBonusSunrise = 4.0
+#Max health bonus: day
+healthBonusDay = 8.0
+#Max health bonus: noon
+healthBonusNoon = 16.0
+#Max health bonus: afternoon
+healthBonusAfternoon = 8.0
+#Max health bonus: moonrise
+healthBonusMoonrise = -2.0
+#Max health bonus: night
+healthBonusNight = -4.0
+#Armor bonus: sunrise
+armorBonusSunrise = 2.0
+#Armor bonus: day
+armorBonusDay = 4.0
+#Armor bonus: noon
+armorBonusNoon = 6.0
+#Armor bonus: afternoon
+armorBonusAfternoon = 4.0
+#Armor bonus: moonrise
+armorBonusMoonrise = -1.0
+#Armor bonus: night
+armorBonusNight = -2.0
+#Fire resistance duration when toggled on (ticks).
+rhittaFireResistDuration = 1400
+#Fire resistance refresh duration (ticks).
+rhittaFireResistRefresh = 600
+#Glowing duration (ticks).
+glowingDuration = 500
+#Damage boost percent to Heat, Light and Fire while toggled (no Rhitta).
+noRhittaDamagePercentage = 10
+#Damage boost percent with Rhitta.
+hasRhittaDamagePercentage = 25
+
+#Roar mode: MP, damage, explosion radius (scalar), cooldown (seconds).
+[Roar]
+	#Current MP (magicule) cost to use this mode or segment.
+	magiculeCost = 35.0
+	#Duration in ticks (effects, zones, projectiles) when applicable.
+	durationTicks = 0
+	#Effect amplifier level (0 = I) when applicable.
+	level = 0
+	#Cooldown in ticks after this mode activates.
+	cooldownTicks = 3
+	#Primary damage when this mode deals damage.
+	damage = 20.0
+	#Damage when mastered; if 0, 'damage' is used for both.
+	damageMastered = 0.0
+	#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+	scalar = 2.0
+	#Second scalar (e.g. secondary radius) when applicable.
+	scalar2 = 0.0
+
+#Sun mode: MP, damage, explosion radius (scalar), cooldown (seconds).
+[Sun]
+	#Current MP (magicule) cost to use this mode or segment.
+	magiculeCost = 60.0
+	#Duration in ticks (effects, zones, projectiles) when applicable.
+	durationTicks = 0
+	#Effect amplifier level (0 = I) when applicable.
+	level = 0
+	#Cooldown in ticks after this mode activates.
+	cooldownTicks = 5
+	#Primary damage when this mode deals damage.
+	damage = 40.0
+	#Damage when mastered; if 0, 'damage' is used for both.
+	damageMastered = 0.0
+	#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+	scalar = 5.0
+	#Second scalar (e.g. secondary radius) when applicable.
+	scalar2 = 0.0
+
+#Fire Storm mode: MP, primary hit damage, cloud duration (ticks), width/height (scalars), cooldown (seconds).
+[FireStorm]
+	#Current MP (magicule) cost to use this mode or segment.
+	magiculeCost = 75.0
+	#Duration in ticks (effects, zones, projectiles) when applicable.
+	durationTicks = 200
+	#Effect amplifier level (0 = I) when applicable.
+	level = 0
+	#Cooldown in ticks after this mode activates.
+	cooldownTicks = 8
+	#Primary damage when this mode deals damage.
+	damage = 20.0
+	#Damage when mastered; if 0, 'damage' is used for both.
+	damageMastered = 0.0
+	#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+	scalar = 6.0
+	#Second scalar (e.g. secondary radius) when applicable.
+	scalar2 = 8.0
+
+#Spiral mode: MP, barrier damage, size (scalar), cooldown (seconds).
+[Spiral]
+	#Current MP (magicule) cost to use this mode or segment.
+	magiculeCost = 110.0
+	#Duration in ticks (effects, zones, projectiles) when applicable.
+	durationTicks = 0
+	#Effect amplifier level (0 = I) when applicable.
+	level = 0
+	#Cooldown in ticks after this mode activates.
+	cooldownTicks = 25
+	#Primary damage when this mode deals damage.
+	damage = 200.0
+	#Damage when mastered; if 0, 'damage' is used for both.
+	damageMastered = 0.0
+	#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+	scalar = 4.5
+	#Second scalar (e.g. secondary radius) when applicable.
+	scalar2 = 0.0

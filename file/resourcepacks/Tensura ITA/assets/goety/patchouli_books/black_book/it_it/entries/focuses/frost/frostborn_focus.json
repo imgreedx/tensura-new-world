@@ -1,0 +1,22 @@
+{
+  "name": "Frostborn Focus",
+  "icon": "goety:frostborn_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo evoca un $(l:summons/ice_golems)Ice Golem$(), un servo possente, resistente ai danni da congelamento e che di rado può scatenare un'esplosione di gelo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/frostborn_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() avrai la possibilità di evocare un golem aggiuntivo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frostborn_focus": 1
+  }
+}

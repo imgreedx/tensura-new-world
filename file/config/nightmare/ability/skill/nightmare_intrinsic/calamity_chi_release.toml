@@ -1,0 +1,14 @@
+#Attack bonus from aura fraction when not mastered.
+attackFromAuraFractionNormal = 0.01
+#Attack bonus from aura fraction when mastered.
+attackFromAuraFractionMastered = 0.02
+#Aura drain per tick when not mastered.
+auraDrainNormal = 2.0
+#Aura drain per tick when mastered.
+auraDrainMastered = 1.0
+#Heal on damage dealt: aura * this when not mastered.
+onDamageHealAuraFractionNormal = 0.02
+#Heal on damage dealt when mastered.
+onDamageHealAuraFractionMastered = 0.04
+#Mastery tick interval.
+masteryTickInterval = 6

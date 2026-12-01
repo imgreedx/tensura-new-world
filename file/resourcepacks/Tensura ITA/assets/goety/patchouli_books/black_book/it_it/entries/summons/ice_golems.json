@@ -1,0 +1,24 @@
+{
+  "name": "Golem di ghiaccio",
+  "icon": "goety:ice_golem_spawn_egg",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un golem di gelo glaciale e neve, più potente di un Golem di neve ma meno di un Golem di ferro. Attacca colpendo i nemici con le sue mani irte di spuntoni di ghiaccio e, di tanto in tanto, schianta il terreno ed evoca una $(l:focuses/frost/frost_nova_focus)nova di gelo$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ice_golem"
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:ice_golem",
+      "text": "Clicca con il tasto destro il Blue Ice al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/frost/frostborn_focus)Frostborn Focus$(), oppure creare un golem permanente con questa struttura. Puoi curarli cliccandoli con il tasto destro con Ice, Packed Ice o Blue Ice."
+    }
+  ]
+}

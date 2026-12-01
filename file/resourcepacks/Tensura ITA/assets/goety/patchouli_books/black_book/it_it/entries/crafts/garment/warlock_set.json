@@ -1,0 +1,31 @@
+{
+  "name": "Set del Warlock",
+  "icon": "goety:warlock_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Warlock sono noti per le loro vesti marroni dall'aria decisamente fungina, con una bella fascia avvolta attorno. Con un po' di Red Wool, un paio di Wartful Egg e qualche Nether Wart, hai capito come creare la tua fascia da Warlock, grazie alla quale usare un Wartful Egg non ti ferisce più."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:warlock_sash"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:warlock_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Warlock Robe rende chi la indossa resistente ai danni magici, dà il 10%% di probabilità di non consumare Wartful Egg o Snap Fungus e il 25%% di probabilità che le Snap Wart mature lascino un Snap Fungus in più. La fascia e la veste rendono anche più probabile che i ragni lascino Spider Egg. Se chi la indossa subisce un effetto negativo, l'indumento userà automaticamente i Wartful Egg presenti nel suo inventario."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come per il cappello e la veste da strega, indossando le Warlock Robe tutte le streghe e i Warlock diventeranno neutrali e disposti a barattare."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:warlock_robe": 2,
+    "goety:warlock_robe_dark": 2
+  }
+}

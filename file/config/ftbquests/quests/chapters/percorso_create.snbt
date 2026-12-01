@@ -1,0 +1,275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_create"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "5A6F010000000000"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70020100000009"]
+			id: "5A6F010000000001"
+			rewards: [{
+				id: "5A6F010000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 8L
+				id: "5A6F010000000002"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F010000000001"]
+			id: "5A6F010000000004"
+			rewards: [{
+				id: "5A6F010000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F010000000005"
+				item: { count: 1, id: "create:cogwheel" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F010000000004"]
+			id: "5A6F010000000007"
+			rewards: [{
+				id: "5A6F010000000009"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_water_wheel"
+				criterion: ""
+				icon: {
+					id: "create:water_wheel"
+				}
+				id: "5A6F010000000008"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F010000000007"]
+			id: "5A6F01000000000A"
+			rewards: [{
+				id: "5A6F01000000000C"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_millstone"
+				criterion: ""
+				icon: {
+					id: "create:millstone"
+				}
+				id: "5A6F01000000000B"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F01000000000A"]
+			id: "5A6F01000000000D"
+			rewards: [{
+				id: "5A6F01000000000F"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_encased_fan"
+				criterion: ""
+				icon: {
+					id: "create:encased_fan"
+				}
+				id: "5A6F01000000000E"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F01000000000D"]
+			id: "5A6F010000000010"
+			rewards: [{
+				id: "5A6F010000000012"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_mechanical_press"
+				criterion: ""
+				icon: {
+					id: "create:mechanical_press"
+				}
+				id: "5A6F010000000011"
+				type: "advancement"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F010000000010"]
+			id: "5A6F010000000013"
+			rewards: [{
+				id: "5A6F010000000015"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_mechanical_mixer"
+				criterion: ""
+				icon: {
+					id: "create:mechanical_mixer"
+				}
+				id: "5A6F010000000014"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F010000000013"]
+			id: "5A6F010000000016"
+			rewards: [{
+				id: "5A6F010000000018"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_blaze_burner"
+				criterion: ""
+				icon: {
+					id: "create:blaze_burner"
+				}
+				id: "5A6F010000000017"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F010000000016"]
+			id: "5A6F010000000019"
+			rewards: [{
+				id: "5A6F01000000001B"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "5A6F01000000001A"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F010000000019"]
+			id: "5A6F01000000001C"
+			rewards: [{
+				id: "5A6F01000000001E"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A6F01000000001D"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F01000000001C"]
+			id: "5A6F01000000001F"
+			rewards: [{
+				id: "5A6F010000000021"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F010000000020"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F01000000001F"]
+			id: "5A6F010000000022"
+			rewards: [{
+				id: "5A6F010000000024"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_mechanical_arm"
+				criterion: ""
+				icon: {
+					id: "create:mechanical_arm"
+				}
+				id: "5A6F010000000023"
+				type: "advancement"
+			}]
+			x: 8.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F010000000022"]
+			id: "5A6F010000000025"
+			rewards: [{
+				id: "5A6F010000000027"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "tensura_guida:missioni/place_create_steam_engine"
+				criterion: ""
+				icon: {
+					id: "create:steam_engine"
+				}
+				id: "5A6F010000000026"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5A6F010000000025"]
+			id: "5A6F010000000028"
+			rewards: [{
+				id: "5A6F01000000002A"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F010000000029"
+				item: { count: 1, id: "create:controls" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 3.5d
+		}
+	]
+}

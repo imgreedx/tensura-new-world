@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 1500.0
+#Cooldown in seconds.
+cooldown = 8
+#The radius of the spinning arcs in blocks.
+radius = 4.0
+#Full turns the arcs make.
+rotations = 3
+#Ticks the spin lasts.
+durationTicks = 20
+#The damage of each hit.
+damage = 42.19
+#The damage of each hit when mastered.
+masteredDamage = 54.0
+#The most hits one enemy can take per cast.
+maxHitsPerTarget = 2
+#How far above and below the caster the arcs reach in blocks.
+height = 2.0
+#The push of each hit.
+knockback = 0.4

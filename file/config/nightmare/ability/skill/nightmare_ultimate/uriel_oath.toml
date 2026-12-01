@@ -1,0 +1,48 @@
+#Magicule cost to acquire Uriel Lord of Oath.
+mpAcquirement = 1500000.0
+#Law degradation bonus while toggled.
+lawPower = 1.0
+#Law degradation bonus while toggled at high EP.
+lawPowerHighEp = 2.0
+#EP required for high law power.
+lawPowerHighEpThreshold = 1000000.0
+#Space boost while toggled (if no native spatial domination/manipulation).
+spaceBoost = 4.0
+#Extra law degradation from spatial package when mastered.
+masteredLawPower = 1.0
+#EP required for mastered law bonus.
+masteredLawPowerThreshold = 800000.0
+#Imprison MP cost.
+imprisonCost = 45000.0
+#Imprison duration in seconds.
+imprisonDuration = 300
+#Imprison duration in seconds when mastered.
+imprisonDurationMastered = 600
+#Imprison cooldown in seconds.
+imprisonCooldown = 10
+#Imprison miss cooldown in seconds.
+imprisonMissCooldown = 10
+#Imprison miss cooldown in seconds when mastered.
+imprisonMissCooldownMastered = 5
+#Magicules drained from imprisoned targets every 10 ticks.
+imprisonDrainPerPulse = 500.0
+#Universal Barrier self points multiplier by max HP.
+barrierSelfMultiplier = 2.5
+#Universal Barrier ally points multiplier by max HP.
+barrierAllyMultiplier = 1.75
+#Universal Barrier cooldown in seconds.
+barrierCooldown = 10
+#Insulated Prison base MP cost before per-target EP costs.
+insulatedPrisonCost = 50000.0
+#Insulated Prison duration in seconds.
+insulatedPrisonDuration = 100
+#Insulated Prison duration in seconds when mastered.
+insulatedPrisonDurationMastered = 200
+#Insulated Prison cooldown in seconds.
+insulatedPrisonCooldown = 700
+#Insulated Prison fallback cooldown in seconds when no targets are hit.
+insulatedPrisonFailCooldown = 10
+#Magicule cost per 1 blocked damage for Universal Barrier.
+barrierMpPerDamage = 3.0
+#Whether uriel of Oath can be obtained naturally
+enableUltimateEvolution = true

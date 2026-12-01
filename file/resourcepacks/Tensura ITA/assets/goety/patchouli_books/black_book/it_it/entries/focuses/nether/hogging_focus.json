@@ -1,0 +1,23 @@
+{
+  "name": "Hogging Focus",
+  "icon": "goety:hogging_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Hogging Focus evoca un hoglin etereo di breve durata che carica un nemico ed esplode al contatto."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/hogging_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() evocherai più Burning Hoglin alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hogging_focus": 1
+  }
+}

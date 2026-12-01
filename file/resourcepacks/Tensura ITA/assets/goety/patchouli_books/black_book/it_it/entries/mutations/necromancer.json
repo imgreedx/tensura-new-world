@@ -1,0 +1,56 @@
+{
+  "name": "Negromante",
+  "icon": "goety:necro_cape",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il rotolo contiene istruzioni per concedere, o risvegliare, l'intelletto in chi è malato da tempo immemore, permettendoti di creare e comandare Negromanti non morti a partire dagli Scheletri."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_skeleton_to_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi insegnare ai Negromanti a evocare qualcosa di più dei soli Zombi. Cliccandoli con il tasto destro con certi Focus di Negromanzia potranno evocare altri tipi di servi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Accettano solo focus che evocano una creatura non morta che non sanno già evocare da soli. Accettano Rotting Focus, Osseous Focus, Spooky Focus, Reaping Focus, Vanguard Focus e Blackguard Focus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se lo clicchi con il tasto destro a mano vuota, il Negromante evocherà Servi non morti per te. Si cura allo stesso modo dei normali Servi scheletro."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:necromancer_servant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_stray_to_cairn_necromancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cairn_necromancer_servant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_mossy_skeleton_to_mossy_necromancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mossy_necromancer_servant"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_jar",
+      "text": "Se un Negromante cade e tu hai con te un $(l:crafts/empty_soul_jar)Empty Soul Jar$(), la sua anima lo riempirà. Usa poi il vaso con il tasto destro su uno Scheletro e il Negromante tornerà in vita in quel nuovo corpo. Si dice anche che nutrirlo con il vaso di un altro negromante ne accresca il potere..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_jar": 6
+  }
+}

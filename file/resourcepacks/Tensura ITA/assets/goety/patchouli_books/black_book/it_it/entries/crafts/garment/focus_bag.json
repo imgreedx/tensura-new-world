@@ -1,0 +1,21 @@
+{
+  "name": "Focus Bag",
+  "icon": "goety:focus_bag",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Portarti dietro diversi $(l:focuses)Focus$() è diventato un problema. Per fortuna hai ideato una borsa di cuoio da indossare in vita, che contiene più Focus a portata di mano: premi il tasto Focus Bag (predefinito: C) oppure, con una bacchetta in mano, il tasto Cerchio dei Focus (predefinito: X)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus_bag",
+      "text": "La Focus Bag contiene fino a 10 Focus."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus_pack",
+      "text": "Il Focus Pack contiene fino a 20 Focus."
+    }
+  ]
+}

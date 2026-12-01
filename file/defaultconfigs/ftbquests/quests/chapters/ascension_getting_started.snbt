@@ -1,0 +1,943 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ascension_getting_started"
+	group: "33322506917678CD"
+	icon: {
+		id: "minecraft:red_dye"
+	}
+	id: "72FC2E25E9466476"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "0C62E528B33E1643"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: 33.25d
+			y: 4.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4987E30969182565"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: 33.25d
+			y: 2.25d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7003010000000B"]
+			icon: {
+				id: "ascension:ultimate_catalyst"
+			}
+			id: "13A376C62C9CE93D"
+			rewards: [
+				{
+					id: "44D17D27EDDDB13B"
+					type: "xp"
+					xp: 2
+				}
+				{
+					count: 2
+					id: "29545E5CDF70DDC9"
+					item: {
+						count: 1
+						id: "minecraft:deepslate_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "ascension:root"
+				criterion: ""
+				icon: {
+					id: "ascension:ultimate_catalyst"
+				}
+				id: "49DA0F1A6EAC3156"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "001C8260DB42FDCC"
+			rewards: [{
+				id: "7F98F3301DF0C706"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:blood_moon"
+				criterion: ""
+				icon: {
+					id: "minecraft:redstone"
+				}
+				id: "74933A9446CA00D3"
+				type: "advancement"
+			}]
+			x: 29.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3FDD35E7D29A0B2D"
+			rewards: [{
+				id: "42F944BBC5FD83A4"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "ascension:blood_wisp"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "2DEF6467DB4B8DEE"
+				type: "advancement"
+			}]
+			x: 4.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3FDD35E7D29A0B2D"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "7844DAA6B6669870"
+			rewards: [{
+				id: "1CB857C4E1513B8B"
+				type: "xp"
+				xp: 4
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:blood_elemental"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "31D8E57079B2A296"
+				type: "advancement"
+			}]
+			x: 4.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3A370D6F1EE282A6"
+			rewards: [
+				{
+					id: "3BD79BAD08DA006F"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "174E75748CF2AC24"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:codex_complete"
+				criterion: ""
+				icon: {
+					id: "minecraft:writable_book"
+				}
+				id: "4362B1B343FFC7C2"
+				type: "advancement"
+			}]
+			x: 29.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "ascension:skill_stone"
+			}
+			id: "38C0B7210A28BFCF"
+			rewards: [{
+				id: "3D4C3637004DADA0"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "ascension:first_unique"
+				criterion: ""
+				icon: {
+					id: "ascension:skill_stone"
+				}
+				id: "1B098B9BDFDD58C9"
+				type: "advancement"
+			}]
+			x: 19.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["38C0B7210A28BFCF"]
+			icon: {
+				id: "ascension:bird_feather"
+			}
+			id: "38EC089B8EF7FD92"
+			rewards: [{
+				id: "570A8F347E4580E6"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "797ED591B126CE09"
+				item: { count: 1, id: "ascension:bird_feather" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["38EC089B8EF7FD92"]
+			icon: {
+				id: "minecraft:red_dye"
+			}
+			id: "26D1E3DBFECA2026"
+			rewards: [{
+				id: "6E9BAE8C21FA2B2D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:devour"
+				criterion: ""
+				icon: {
+					id: "minecraft:red_dye"
+				}
+				id: "1AB40D17AD657792"
+				type: "advancement"
+			}]
+			x: 13.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["38EC089B8EF7FD92"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "0EDCCB924E43B9B8"
+			rewards: [{
+				id: "7AD949C1A9D5AF86"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:guilt_five"
+				criterion: ""
+				icon: {
+					id: "minecraft:bell"
+				}
+				id: "159EA6269E42A681"
+				type: "advancement"
+			}]
+			x: 15.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["38EC089B8EF7FD92"]
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "04D97EADC21B50F7"
+			rewards: [{
+				id: "5A0773864FB1638A"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:moth_to_flame"
+				criterion: ""
+				icon: {
+					id: "minecraft:lantern"
+				}
+				id: "76BBFDAEC1291CC3"
+				type: "advancement"
+			}]
+			x: 17.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["38EC089B8EF7FD92"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "2D60D393B2132EE4"
+			rewards: [{
+				id: "503A6C63AEACF1CB"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:three_birds"
+				criterion: ""
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "70D23FA86DC233EA"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["2D60D393B2132EE4"]
+			icon: {
+				id: "ascension:bird_feather"
+			}
+			id: "57E69DA5EF3BA347"
+			rewards: [
+				{
+					id: "70CAF2729561E75B"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "129A9C30887FA57D"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:ultimate_apocalypse_bird"
+				criterion: ""
+				icon: {
+					id: "ascension:bird_feather"
+				}
+				id: "7A903EAB3C213755"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["57E69DA5EF3BA347"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "0F21D7725F0D0F9A"
+			rewards: [
+				{
+					id: "620C61BA98C5F7F0"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "05E613F31597FE8A"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:head_collector"
+				criterion: ""
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "5A50742AF8EAC03D"
+				type: "advancement"
+			}]
+			x: 9.25d
+			y: 9.25d
+		}
+		{
+			dependencies: ["57E69DA5EF3BA347"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "6C69AEF40FA54CCF"
+			rewards: [
+				{
+					id: "6A058D9011AB7316"
+					type: "xp"
+					xp: 7
+				}
+				{
+					id: "1DDB10AE13636503"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:sentence_ten"
+				criterion: ""
+				icon: {
+					id: "minecraft:chain"
+				}
+				id: "16707218A215E8A6"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 9.25d
+		}
+		{
+			dependencies: ["38C0B7210A28BFCF"]
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "42F347EE0EABC8C4"
+			rewards: [{
+				id: "2779F24473906BF4"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "ascension:explosive_goodbye"
+				criterion: ""
+				icon: {
+					id: "minecraft:tnt"
+				}
+				id: "1DC7D316DAB60829"
+				type: "advancement"
+			}]
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["38C0B7210A28BFCF"]
+			icon: {
+				id: "ascension:lucky_gacha"
+			}
+			id: "44FA13D74798463C"
+			rewards: [{
+				id: "39FA0B7B82066749"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "ascension:lucky_gacha"
+				criterion: ""
+				icon: {
+					id: "ascension:lucky_gacha"
+				}
+				id: "5339F81FC163335B"
+				type: "advancement"
+			}]
+			x: 23.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["38C0B7210A28BFCF"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "7808A74F1BFA2D7F"
+			rewards: [{
+				id: "4D8C2FED6614714B"
+				type: "xp"
+				xp: 4
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:master_unique"
+				criterion: ""
+				icon: {
+					id: "minecraft:experience_bottle"
+				}
+				id: "4B6BA9B43484F6BB"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7808A74F1BFA2D7F"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "2E411FB5F6A86227"
+			rewards: [
+				{
+					id: "76B57D8F57A63541"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "04DF01C875813E8B"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:unique_collector"
+				criterion: ""
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "512E3E7B7C20D91A"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["38C0B7210A28BFCF"]
+			icon: {
+				id: "ascension:majin_candy"
+			}
+			id: "5B7E44B569B8A6AD"
+			rewards: [{
+				id: "556776464CC08D31"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "ascension:sugar_rush"
+				criterion: ""
+				icon: {
+					id: "ascension:majin_candy"
+				}
+				id: "24034FAB98BA9099"
+				type: "advancement"
+			}]
+			x: 25.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "7B60ED9EA1D74798"
+			rewards: [{
+				id: "509F60EA9ECCE1BD"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:frost_moon"
+				criterion: ""
+				icon: {
+					id: "minecraft:blue_ice"
+				}
+				id: "6E24A013D0486A34"
+				type: "advancement"
+			}]
+			x: 32.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "53E0F42F37CD025B"
+			rewards: [{
+				id: "6A9037AF2F6E8743"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:harvest_moon"
+				criterion: ""
+				icon: {
+					id: "minecraft:wheat"
+				}
+				id: "2F71E175E0D52018"
+				type: "advancement"
+			}]
+			x: 32.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "ascension:heaven_essence"
+			}
+			id: "6F348E91693A22BC"
+			rewards: [{
+				id: "7F466FE647A2E763"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "39426A79F4C195E9"
+				item: { count: 1, id: "ascension:heaven_essence" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6F348E91693A22BC"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "0068DE938B37D823"
+			rewards: [{
+				id: "30D489AF8146176B"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "ascension:halo_spirit"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "13DCD85807263087"
+				type: "advancement"
+			}]
+			x: 2.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F348E91693A22BC"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "42B321F7AA82A577"
+			rewards: [
+				{
+					id: "111A5AFDC7C670DA"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "61F89EADAA6FBA29"
+					type: "xp"
+					xp: 4
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:halo_vessel_slain"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "62E276AA8551BBE3"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["42B321F7AA82A577"]
+			icon: {
+				id: "ascension:ringed_requiem"
+			}
+			id: "0431159C553053D0"
+			rewards: [
+				{
+					id: "384DDF13FC5F9B7A"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "2E459471F2058A3B"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3E4FFA81FAEF744C"
+				item: { count: 1, id: "ascension:ringed_requiem" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sunflower"
+			}
+			id: "20A29241F9962B77"
+			rewards: [{
+				id: "5934956B3CD0AF75"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:holy_dawn"
+				criterion: ""
+				icon: {
+					id: "minecraft:sunflower"
+				}
+				id: "24A0A4BF93BDDA6B"
+				type: "advancement"
+			}]
+			x: 34.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ascension:hyperbolic_fabric"
+			}
+			id: "0C021642C59F27EE"
+			rewards: [{
+				id: "1C78444722D8D572"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				advancement: "ascension:hyperbolic_chamber"
+				criterion: ""
+				icon: {
+					id: "ascension:hyperbolic_fabric"
+				}
+				id: "073B0E12C5FBC2D2"
+				type: "advancement"
+			}]
+			x: 34.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "66F0FDEE8054CC33"
+			rewards: [{
+				id: "5139D8E3A6D8AFEA"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				advancement: "ascension:first_research"
+				criterion: ""
+				icon: {
+					id: "minecraft:amethyst_shard"
+				}
+				id: "13ADA6924A8D140E"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["66F0FDEE8054CC33"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "74A47787D45EA6F7"
+			rewards: [{
+				id: "17D8A15D67CBB554"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "ascension:never_ending"
+				criterion: ""
+				icon: {
+					id: "minecraft:clock"
+				}
+				id: "62387921285DE76D"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["74A47787D45EA6F7"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "1EBAAAF6937937C7"
+			rewards: [
+				{
+					id: "03E9057C9028216C"
+					type: "xp"
+					xp: 6
+				}
+				{
+					id: "349D9A71D340E2F7"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:full_research"
+				criterion: ""
+				icon: {
+					id: "minecraft:beacon"
+				}
+				id: "7FDB3CEC6B3475C2"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:black_concrete"
+			}
+			id: "0F404F8BE0B4D847"
+			rewards: [
+				{
+					id: "32A3BD29BE8C631C"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "7A706CBA4E9A44CE"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:solar_eclipse"
+				criterion: ""
+				icon: {
+					id: "minecraft:black_concrete"
+				}
+				id: "5C6206F81FB4ABE3"
+				type: "advancement"
+			}]
+			x: 36.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "594102D7F38BE61A"
+			rewards: [
+				{
+					id: "581A88244B1C6744"
+					type: "xp"
+					xp: 4
+				}
+				{
+					id: "0E4C8CA51D6E77F1"
+					type: "xp"
+					xp: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "ascension:void_moon"
+				criterion: ""
+				icon: {
+					id: "minecraft:ender_eye"
+				}
+				id: "2E1AF14F26FF803E"
+				type: "advancement"
+			}]
+			x: 36.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13A376C62C9CE93D"]
+			icon: {
+				id: "ascension:gilded_diorite"
+			}
+			id: "05CB98A00FF472D5"
+			rewards: [
+				{
+					id: "4081C25F616CE11B"
+					type: "xp"
+					xp: 3
+				}
+				{
+					count: 2
+					id: "2B6CAB3C185A869B"
+					item: {
+						count: 1
+						id: "minecraft:polished_diorite"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "ascension:gilded_diorite"
+				}
+				id: "225B49860E1CBD79"
+				structure: "ascension:halo_tower"
+				type: "structure"
+			}]
+			x: 27.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["05CB98A00FF472D5"]
+			id: "0E60AEF1CE509B64"
+			rewards: [{
+				id: "52590BD579EB9D0C"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "677F5924D082C61F"
+				item: { count: 1, id: "ascension:soul_echo" }
+				type: "item"
+			}]
+			x: 27.25d
+			y: 4.0d
+		}
+	]
+}

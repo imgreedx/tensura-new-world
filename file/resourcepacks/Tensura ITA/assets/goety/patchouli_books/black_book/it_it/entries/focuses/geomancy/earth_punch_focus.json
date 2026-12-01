@@ -1,0 +1,19 @@
+{
+  "name": "Earth's Punch Focus",
+  "icon": "goety:earth_punch_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus fa emergere un pugno di terra sotto un bersaglio o in un punto preciso, che ferisce le entità non alleate e le scaraventa in aria."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/earth_punch_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() farai emergere più pugni contro i nemici vicini."
+    }
+  ]
+}

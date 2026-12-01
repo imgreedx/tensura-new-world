@@ -1,0 +1,414 @@
+{
+  "title": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.title",
+    "fallback": "Graves Without Names"
+  },
+  "summary": {
+    "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.summary",
+    "fallback": "Someone has been burying raiders, strays, and husks outside a desert village. Follow the fresh graves to an old pyramid and find the undertaker responsible."
+  },
+  "sequential_objectives": true,
+  "dialogue": {
+    "intro": {
+      "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.intro",
+      "fallback": "Someone has been burying the dead outside the village. Raiders. Strays. Even husks. We did not ask for a cemetery."
+    },
+    "offer": [
+      [
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.0.0",
+          "fallback": "Why does that worry you?"
+        },
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.0.1",
+          "fallback": "Because the graves are fresh, the bodies are not ours, and whoever digs them comes after sunset."
+        }
+      ],
+      [
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.1.0",
+          "fallback": "Has anyone seen the gravedigger?"
+        },
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.1.1",
+          "fallback": "Only at a distance. A dead man carrying a shovel bright enough to catch the sun."
+        }
+      ],
+      [
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.2.0",
+          "fallback": "Where do the tracks lead?"
+        },
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.2.1",
+          "fallback": "Toward the old pyramid. Nobody here is volunteering to follow them."
+        }
+      ],
+      [
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.3.0",
+          "fallback": "What do you want me to do?"
+        },
+        {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.offer.3.1",
+          "fallback": "Find out whether he is burying corpses... or collecting them."
+        }
+      ]
+    ],
+    "return": {
+      "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.return",
+      "fallback": "So there really is an undertaker in the pyramid."
+    },
+    "reward": {
+      "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.reward",
+      "fallback": "Take this. I still do not like him, but a creature that buries raiders instead of joining them is a problem I can postpone."
+    },
+    "done": {
+      "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.dialogue.done",
+      "fallback": "The graves are still appearing. They are straighter than ours, which is irritating."
+    }
+  },
+  "goals": [
+    {
+      "id": "follow_the_fresh_graves",
+      "type": "reach_structure",
+      "structure": "minecraft:desert_pyramid",
+      "search_radius": 7000,
+      "completion_range": 72,
+      "stage": 0,
+      "auto_advance": true
+    },
+    {
+      "id": "read_the_burial_ledger",
+      "type": "read_book",
+      "item": "minecraft:written_book",
+      "amount": 1,
+      "structure": "minecraft:desert_pyramid",
+      "search_radius": 7000,
+      "stage": 1,
+      "spawn_in_chest": true,
+      "container": "minecraft:barrel",
+      "quest_item_name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_item_name",
+        "fallback": "Burial Ledger of Qasra"
+      },
+      "quest_item_tag": "amar_burial_ledger",
+      "quest_book": {
+        "title": {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.title",
+          "fallback": "Burial Ledger of Qasra"
+        },
+        "author": {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.author",
+          "fallback": "Amar"
+        },
+        "pages": [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.0",
+            "fallback": "BURIAL LEDGER\n\nUnnamed traveler. Found west of the village. No possessions worth recording."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.1",
+            "fallback": "Two raiders. One red sash, one broken crossbow. Buried separately. They argued enough while alive."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.2",
+            "fallback": "Stray. No name. Arrow removed before burial. Professional courtesy."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.3",
+            "fallback": "Husk. No marks. Sand in the lungs, though that seems redundant."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.4",
+            "fallback": "Child of Qasra. Name damaged on the old token. Reburied beneath clean stone."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.5",
+            "fallback": "Three pillagers. No one claimed them. This is not the same as no one having loved them."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.6",
+            "fallback": "Amar.\nUndertaker.\nGrave prepared.\nOccupant absent."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.1.quest_book.pages.7",
+            "fallback": "I have delayed the final entry again.\n\nThis is becoming unprofessional."
+          }
+        ]
+      },
+      "auto_advance": true
+    },
+    {
+      "id": "stop_the_grave_robber",
+      "type": "kill_entity",
+      "entity": "minecraft:vindicator",
+      "amount": 1,
+      "stage": 2,
+      "from_threats": true,
+      "auto_advance": true,
+      "completion_dialogue_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.2.completion_dialogue_line",
+        "fallback": "The grave-robber collapses beside the burial chamber. A shovel scrapes across stone somewhere behind you."
+      }
+    },
+    {
+      "id": "speak_to_the_undertaker",
+      "talk": "minecraft:husk",
+      "amount": 1,
+      "stage": 3,
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.goals.3.name",
+        "fallback": "Amar the Undertaker"
+      }
+    },
+    {
+      "id": "kill_the_undertaker",
+      "kill": "minecraft:husk",
+      "amount": 1,
+      "stage": 3,
+      "attack_only": true,
+      "from_threats": true
+    }
+  ],
+  "spare_rewards": {
+    "xp": 180,
+    "items": {
+      "minecraft:bone": 6
+    }
+  },
+  "rewards": {
+    "xp": 45,
+    "items": {
+      "minecraft:emerald": 7
+    }
+  },
+  "traits": {
+    "spare": [
+      "amar_heard_out"
+    ],
+    "attack": [
+      "amar_killed"
+    ],
+    "complete": [
+      "undertaker_found"
+    ]
+  },
+  "threats": [
+    {
+      "entity": "minecraft:vindicator",
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.0.name",
+        "fallback": "Varek the Grave-Robber"
+      },
+      "structure": "minecraft:desert_pyramid",
+      "search_radius": 7000,
+      "stage": 2,
+      "spawn_min_radius": 5,
+      "spawn_max_radius": 11,
+      "spare": false,
+      "glow": false,
+      "max_health": 140.0,
+      "equipment": {
+        "mainhand": {
+          "item": "minecraft:iron_axe",
+          "count": 1,
+          "enchantments": [
+            {
+              "id": "minecraft:sharpness",
+              "level": 2
+            },
+            {
+              "id": "minecraft:unbreaking",
+              "level": 2
+            }
+          ]
+        },
+        "chest": {
+          "item": "minecraft:iron_chestplate",
+          "count": 1,
+          "enchantments": [
+            {
+              "id": "minecraft:protection",
+              "level": 2
+            }
+          ]
+        },
+        "feet": "minecraft:leather_boots"
+      },
+      "target_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.0.target_line",
+        "fallback": "Dead men don't need valuables. Walk away."
+      }
+    },
+    {
+      "entity": "minecraft:husk",
+      "name": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.name",
+        "fallback": "Amar the Undertaker"
+      },
+      "structure": "minecraft:desert_pyramid",
+      "search_radius": 7000,
+      "stage": 3,
+      "spawn_min_radius": 4,
+      "spawn_max_radius": 9,
+      "spare": true,
+      "glow": false,
+      "max_health": 120.0,
+      "equipment": {
+        "mainhand": {
+          "item": "minecraft:diamond_shovel",
+          "count": 1,
+          "enchantments": [
+            {
+              "id": "minecraft:smite",
+              "level": 7
+            },
+            {
+              "id": "minecraft:unbreaking",
+              "level": 2
+            }
+          ]
+        },
+        "chest": {
+          "item": "minecraft:chainmail_chestplate",
+          "count": 1,
+          "enchantments": [
+            {
+              "id": "minecraft:protection",
+              "level": 2
+            },
+            {
+              "id": "minecraft:unbreaking",
+              "level": 2
+            }
+          ]
+        },
+        "legs": {
+          "item": "minecraft:leather_leggings",
+          "count": 1
+        },
+        "feet": {
+          "item": "minecraft:leather_boots",
+          "count": 1
+        }
+      },
+      "target_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.target_line",
+        "fallback": "Leave that body."
+      },
+      "talk": [
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.0.0",
+            "fallback": "Why?"
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.0.1",
+            "fallback": "Because you have already killed him. There is no need to be rude afterward."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.1.0",
+            "fallback": "He was robbing the graves."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.1.1",
+            "fallback": "Then his professional judgment was poor. His burial does not need to be."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.2.0",
+            "fallback": "You are burying monsters."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.2.1",
+            "fallback": "I am burying bodies. Monsters are a matter for people with more philosophical free time."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.3.0",
+            "fallback": "Who are you?"
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.3.1",
+            "fallback": "Amar. Undertaker. The first name was mine. The profession appears to have survived me."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.4.0",
+            "fallback": "You are dead."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.4.1",
+            "fallback": "Yes. I have filed the complaint."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.5.0",
+            "fallback": "Why use the pyramid?"
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.5.1",
+            "fallback": "Dry stone. Deep rooms. Few relatives object to the location, and the dead have shown no preference."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.6.0",
+            "fallback": "Your ledger has an empty grave."
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.6.1",
+            "fallback": "Mine."
+          }
+        ],
+        [
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.7.0",
+            "fallback": "Why have you not used it?"
+          },
+          {
+            "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.talk.7.1",
+            "fallback": "Because I cannot locate the body with sufficient confidence. This is embarrassing in my profession."
+          }
+        ]
+      ],
+      "attack_choice_label": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.attack_choice_label",
+        "fallback": "You're adding one more grave today."
+      },
+      "spare_choice_label": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.spare_choice_label",
+        "fallback": "I'm not here to stop you. Tell me about your grave."
+      },
+      "attack_return_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.attack_return_line",
+        "fallback": "Amar falls beside the graves he kept for others. His own remains empty."
+      },
+      "spared_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.spared_line",
+        "fallback": "Good. Digging alone encourages introspection."
+      },
+      "post_spare_line": {
+        "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.post_spare_line",
+        "fallback": "There is one burial I have postponed longer than is professionally defensible."
+      },
+      "mercy_outcome": {
+        "offer_quest_chance": 100,
+        "offered_quest": "mebahelrpgrquest:undertaker_chain_2_the_grave_he_cannot_fill",
+        "ambush_player": 0,
+        "nothing_chance": 0,
+        "offer_line": {
+          "translate": "quest.mebahelrpgrquest.undertaker_chain_1_graves_without_names.threats.1.mercy_outcome.offer_line",
+          "fallback": "Help me find where they took my body. After that, I may finally complete the ledger."
+        }
+      }
+    }
+  ]
+}

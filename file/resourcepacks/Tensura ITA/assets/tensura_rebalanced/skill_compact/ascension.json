@@ -1,0 +1,1039 @@
+{
+ "ascension:energy_charge": {
+  "overview": [
+   "Versa magicule nell'Aura: mentre tieni premuto, consuma ogni secondo una parte delle magicule massime e ricarica la tua Aura, un po' di più con la padronanza, per pochi secondi prima di una breve ricarica."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:image_training": {
+  "overview": [
+   "Evoca una tua copia d'ombra con cui allenarti: costa metà della tua aura e delle tue Magicule attuali, risponde con colpi che niente può attutire, e ucciderla ti rimborsa una piccola parte dei tuoi EP attuali.",
+   "Scala dei danni: {ncfg:ascension.IMAGE_TRAINING_DAMAGE_SCALE|pct}."
+  ],
+  "mastery": [
+   "Non cambia le statistiche del doppio d'allenamento, il pagamento delle risorse o il rimborso di EP."
+  ],
+  "modes": {}
+ },
+ "ascension:maximum_charge": {
+  "overview": [
+   "La versione più forte di Energy Charge: spende il {ncfg:ascension.MAXIMUM_CHARGE_MAGICULE_COST_PER_SEC|pct} delle tue Magicule massime al secondo (addebitate ogni tick) e ripristina il {ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC|pct} della tua Aura massima al secondo ({ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC_M|pct} con padronanza)."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:angel_wings": {
+  "overview": [
+   "Apri ali di luce e plana come con un'elitra, senza l'oggetto: all'inizio una spinta a tempo, con la padronanza un'attivazione libera e illimitata."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:blockade": {
+  "overview": [
+   "Punta un bersaglio e bloccane la rigenerazione: per qualche secondo Self, Ultraspeed e Infinite Regeneration vengono disattivate a ogni tick."
+  ],
+  "mastery": [
+   "La durata in secondi di Blockade passa da {ncfg:ascension.BLOCKADE_DURATION_SECONDS|int} a {ncfg:ascension.BLOCKADE_DURATION_SECONDS_M|int}."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_blade": {
+  "overview": [
+   "Premi per scagliare una lama di sangue al costo in salute configurato; Blood Spirit resta esente dal costo in salute. Un lancio riuscito da giocatore avvia quattro secondi di recupero. Premere di nuovo durante il recupero non spara e non consuma salute. Nessun costo in MP o Aura.",
+   "La lama mantiene danni, velocità e scalatura configurati, più un punto di padronanza per lancio.",
+   "Ogni lama infligge {ncfg:ascension.BLOOD_BLADE_DAMAGE} danni da sangue base prima dello scaling nativo e delle difese. Il pagamento in salute è di {ncfg:ascension.BLOOD_BLADE_HEALTH_COST} HP, non richiesto per Blood Spirit."
+  ],
+  "mastery": [
+   "Non cambia danni della lama, costo in salute, velocità o recupero. Il lancio continua a dare punti pratica finché l'abilità non è padroneggiata."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_domination": {
+  "overview": [
+   "Domina il tuo sangue: la forma più forte di Blood Manipulation moltiplica ogni colpo di attributo sangue finché è attiva, e si padroneggia lentamente restando accesa."
+  ],
+  "mastery": [
+   "Aumenta il bonus ai danni di sangue dal {ncfg:ascension.BLOOD_DOMINATION_BONUS|pct} al {ncfg:ascension.BLOOD_DOMINATION_BONUS_M|pct}."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_frenzy": {
+  "overview": [
+   "Attiva/disattiva i bonus configurati a danni e velocità d'attacco. Il mantenimento in Aura ora è il {ncfg:ascension.BLOOD_FRENZY_AURA_DRAIN_FRACTION|pct2} dell'Aura massima al secondo, o il {ncfg:ascension.BLOOD_FRENZY_AURA_DRAIN_FRACTION_M|pct2} con padronanza, addebitato in modo graduale a ogni tick. Se l'Aura non basta, si disattiva comunque e i bonus spariscono.",
+   "Mentre è attiva, ottieni un punto padronanza di pratica ogni 5 secondi. Restano la padronanza da uccisione e il ripristino di Aura configurato alle uccisioni."
+  ],
+  "mastery": [
+   "Il bonus ai danni d'attacco cambia di {calc:compact.delta:ncfg:ascension.BLOOD_FRENZY_ATTACK_DAMAGE_BONUS~ncfg:ascension.BLOOD_FRENZY_ATTACK_DAMAGE_BONUS_M|plus}: {ncfg:ascension.BLOOD_FRENZY_ATTACK_DAMAGE_BONUS|int} → {ncfg:ascension.BLOOD_FRENZY_ATTACK_DAMAGE_BONUS_M|int}."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_manipulation": {
+  "overview": [
+   "Comanda il tuo sangue: quando è attiva, i tuoi attacchi con attributo sangue colpiscono più forte, e si padroneggia lentamente anche solo restando attiva."
+  ],
+  "mastery": [
+   "Aumenta il bonus ai danni da sangue da {ncfg:ascension.BLOOD_MANIPULATION_BONUS|pct} a {ncfg:ascension.BLOOD_MANIPULATION_BONUS_M|pct}."
+  ],
+  "modes": {}
+ },
+ "ascension:bubble_majin": {
+  "overview": [
+   "Trasforma i nemici idonei in caramelle che contengono la loro energia e le abilità trasferibili, porta oggetti nel magazzino tascabile e spendi aura per recuperare."
+  ],
+  "mastery": [],
+  "modes": {
+   "storage": {
+    "text": [
+     "Apri il tuo magazzino spaziale per depositare o prelevare oggetti."
+    ],
+    "mastery": []
+   },
+   "candy beam": {
+    "text": [
+     "Trasforma in caramella il bersaglio che miri, se abbastanza più debole: lo uccidi e conservi il {ncfg:ascension.BUBBLE_MAJIN_CANDY_EP_RETAINED|pct} dei suoi EP più le abilità idonee. Per i boss servono cinque volte i loro EP; i bersagli protetti non si possono trasformare."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.BUBBLE_MAJIN_CANDY_COOLDOWN_SECONDS~ncfg:ascension.BUBBLE_MAJIN_CANDY_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.BUBBLE_MAJIN_CANDY_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "regeneration": {
+    "text": [
+     "Torna all'istante in piena salute spendendo il {ncfg:ascension.BUBBLE_MAJIN_REGEN_AURA_COST|pct} della tua aura massima."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.BUBBLE_MAJIN_REGEN_COOLDOWN_SECONDS~ncfg:ascension.BUBBLE_MAJIN_REGEN_COOLDOWN_SECONDS_M|duration} e scende a {ncfg:ascension.BUBBLE_MAJIN_REGEN_COOLDOWN_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:deus_sanguis": {
+  "overview": [
+   "Mordi i nemici, assumi una forma volante più piccola e prosciuga le creature vicine per curarti."
+  ],
+  "mastery": [],
+  "modes": {
+   "bite": {
+    "text": [
+     "Mordi un nemico entro tre blocchi con {ncfg:ascension.DEUS_SANGUIS_BITE_DAMAGE} danni da sangue base, con quattro secondi di paralisi, cecità e oscurità."
+    ],
+    "mastery": [
+     "Infligge {calc:compact.delta:ncfg:ascension.DEUS_SANGUIS_BITE_DAMAGE~ncfg:ascension.DEUS_SANGUIS_BITE_DAMAGE_M} danni base in più, portando il morso a {ncfg:ascension.DEUS_SANGUIS_BITE_DAMAGE_M}."
+    ]
+   },
+   "shift": {
+    "text": [
+     "Passa a una forma volante con metà della tua taglia e della salute massima; premi di nuovo per tornare normale."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.DEUS_SANGUIS_SHIFT_COOLDOWN_SECONDS~ncfg:ascension.DEUS_SANGUIS_SHIFT_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.DEUS_SANGUIS_SHIFT_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "health drain": {
+    "text": [
+     "Tieni premuto per assorbire ogni secondo il {ncfg:ascension.DEUS_SANGUIS_DRAIN_FRACTION|pct} della salute attuale delle creature vicine e curarti della salute che hanno davvero perso. Mentre assorbi ti muovi più lentamente."
+    ],
+    "mastery": [
+     "Prosciuga a ogni impulso un altro {calc:compact.delta:ncfg:ascension.DEUS_SANGUIS_DRAIN_FRACTION~ncfg:ascension.DEUS_SANGUIS_DRAIN_FRACTION_M|pct} della salute attuale, arrivando al {ncfg:ascension.DEUS_SANGUIS_DRAIN_FRACTION_M|pct}."
+    ]
+   }
+  }
+ },
+ "ascension:dragon_slayer": {
+  "overview": [
+   "Consuma cuori di drago per aumentare l'energia in modo permanente ed entra in una furia draconica che accresce la forza."
+  ],
+  "mastery": [],
+  "modes": {
+   "dragon infusion": {
+    "text": [
+     "Consuma un cuore di drago da una delle due mani per ottenere {ncfg:ascension.DRAGON_SLAYER_INFUSION_EP_GAIN} EP permanenti, divisi tra MP massimi e aura."
+    ],
+    "mastery": [
+     "Ogni cuore concede {calc:compact.delta:ncfg:ascension.DRAGON_SLAYER_INFUSION_EP_GAIN~ncfg:ascension.DRAGON_SLAYER_INFUSION_EP_GAIN_MASTERED} EP in più, arrivando a {ncfg:ascension.DRAGON_SLAYER_INFUSION_EP_GAIN_MASTERED}."
+    ]
+   },
+   "dragon rage": {
+    "text": [
+     "Ottieni Strength di livello {ncfg:ascension.DRAGON_SLAYER_RAGE_AMPLIFIER|level} per {ncfg:ascension.DRAGON_SLAYER_RAGE_DURATION_SECONDS|duration}."
+    ],
+    "mastery": [
+     "Forza aumenta di {calc:compact.delta:ncfg:ascension.DRAGON_SLAYER_RAGE_AMPLIFIER~ncfg:ascension.DRAGON_SLAYER_RAGE_AMPLIFIER_M} livelli fino al livello {ncfg:ascension.DRAGON_SLAYER_RAGE_AMPLIFIER_M|level} e dura {calc:compact.delta:ncfg:ascension.DRAGON_SLAYER_RAGE_DURATION_SECONDS~ncfg:ascension.DRAGON_SLAYER_RAGE_DURATION_SECONDS_M|duration} in più, arrivando a {ncfg:ascension.DRAGON_SLAYER_RAGE_DURATION_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:evil_majin": {
+  "overview": [
+   "Divora le creature più deboli, trasforma i gruppi in caramelle e tieni il bottino nel deposito tascabile."
+  ],
+  "mastery": [],
+  "modes": {
+   "storage": {
+    "text": [
+     "Apri il tuo magazzino spaziale per depositare o prelevare oggetti."
+    ],
+    "mastery": []
+   },
+   "candy for me": {
+    "text": [
+     "Trasforma i nemici idonei entro 12 blocchi in una caramella che contiene il {ncfg:ascension.EVIL_MAJIN_CANDY_EP_RETAINED|pct} dei loro EP totali e le loro abilità non supreme. Ti servono il doppio degli EP di un bersaglio normale, o cinque volte quelli di un boss."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS~ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS_M|duration}, a {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "hunger": {
+    "text": [
+     "Tieni premuto per divorare le creature e i blocchi o fluidi selezionati davanti a te, con {ncfg:ascension.EVIL_MAJIN_HUNGER_DAMAGE} danni base della nebbia. Accovacciati e premi per cambiare cosa consuma la nebbia."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS~ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:eye_of_mind": {
+  "overview": [
+   "Valuta i bersagli, copia le abilità di base analizzandole, indebolisci i nemici con lo sguardo e spara un raggio mortale continuo."
+  ],
+  "mastery": [],
+  "modes": {
+   "analytical appraisal": {
+    "text": [
+     "Attiva/disattiva la valutazione dettagliata del bersaglio entro 20 blocchi."
+    ],
+    "mastery": [
+     "La valutazione arriva 10 blocchi più lontano, fino a 30 blocchi."
+    ]
+   },
+   "analysis": {
+    "text": [
+     "Analizza un bersaglio con il 25% di probabilità di apprendere un'abilità comune, extra o innata idonea che non conosci."
+    ],
+    "mastery": [
+     "La probabilità di copia sale di 25 punti percentuali, fino al 50%."
+    ]
+   },
+   "detrimental gaze": {
+    "text": [
+     "Infliggi al bersaglio mirato Debolezza, Lentezza e Affaticamento I per un minuto."
+    ],
+    "mastery": [
+     "Tutti e tre gli effetti salgono di un livello, fino al livello II."
+    ]
+   },
+   "ray of death": {
+    "text": [
+     "Tieni premuto per mantenere un raggio che danneggia i nemici e consuma il {ncfg:ascension.EYE_OF_MIND_RAY_MAGICULE_PER_SEC|pct} degli MP massimi al secondo.",
+     "Danni base del raggio senza padronanza ai tuoi EP attuali: {calc:compact.ascension.ray_normal}."
+    ],
+    "mastery": [
+     "Infligge {calc:compact.ascension.ray_delta} danni base in più, portando il raggio a {calc:compact.ascension.ray_mastered}."
+    ]
+   }
+  }
+ },
+ "ascension:great_mage": {
+  "overview": [
+   "Apprendi nuova magia dall'esperienza o dai cerchi magici osservati, poi registra gli incantesimi noti nei tomi."
+  ],
+  "mastery": [],
+  "modes": {
+   "magic chant": {
+    "text": [
+     "Spendi {ncfg:ascension.GREAT_MAGE_CHANT_XP_COST} livelli di esperienza per imparare una magia idonea a caso che non conosci ancora."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.GREAT_MAGE_CHANT_COOLDOWN_SECONDS~ncfg:ascension.GREAT_MAGE_CHANT_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.GREAT_MAGE_CHANT_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "study": {
+    "text": [
+     "Guarda un cerchio magico attivo e copiabile entro 16 blocchi per impararne l'incantesimo."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.GREAT_MAGE_COOLDOWN_SECONDS~ncfg:ascension.GREAT_MAGE_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.GREAT_MAGE_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "create tome": {
+    "text": [
+     "Apri il menu di scrittura dei tomi per registrare un incantesimo conosciuto da usare in seguito."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:hell_passage": {
+  "overview": [
+   "Apri uno squarcio verso l'Inferno che dura poco, o esci da esso, in cambio di una parte delle tue Magicule attuali."
+  ],
+  "mastery": [
+   "I secondi di ricarica di Hell Passage passano da {ncfg:ascension.HELL_PASSAGE_COOLDOWN_SECONDS|int} a {ncfg:ascension.HELL_PASSAGE_COOLDOWN_SECONDS_M|int}."
+  ],
+  "modes": {}
+ },
+ "ascension:hyperbolic_passage": {
+  "overview": [
+   "Apri per poco un portale bianco verso la Stanza Iperbolica, una dimensione di addestramento dove le uccisioni rendono il triplo degli EP, in cambio di una parte delle tue magicule attuali."
+  ],
+  "mastery": [
+   "I secondi di ricarica di Hyperbolic Passage passano da {ncfg:ascension.HYPERBOLIC_PASSAGE_COOLDOWN_SECONDS|int} a {ncfg:ascension.HYPERBOLIC_PASSAGE_COOLDOWN_SECONDS_M|int}."
+  ],
+  "modes": {}
+ },
+ "ascension:imprisoned_jester": {
+  "overview": [
+   "Attacca con picche caotiche e, quando sei gravemente ferito, sacrificati in un'esplosione fisica e spirituale."
+  ],
+  "mastery": [
+   "Aggiunge un altro {ncfg:ascension.IMPRISONED_JESTER_PHYSICAL_BONUS_MASTERED_ADD|pct} al bonus ai danni fisici e {ncfg:ascension.IMPRISONED_JESTER_CRIT_CHANCE_MASTERED_ADD|pct} alla probabilità di colpo critico."
+  ],
+  "modes": {
+   "chaos spades": {
+    "text": [
+     "Tieni premuto per proiettare un flusso di picche caotiche; i danni crescono con i tuoi EP.",
+     "Con i tuoi EP attuali, ogni picca ha {calc:compact.ascension.spades_damage} danni base."
+    ],
+    "mastery": []
+   },
+   "explosive goodbye": {
+    "text": [
+     "Quando la tua salute scende sotto il {ncfg:ascension.IMPRISONED_JESTER_EXPLODE_HP_THRESHOLD|pct}, esplodi e muori. L'esplosione colpisce le creature vicine con danni fisici e danni spirituali diretti.",
+     "Ogni canale di danno infligge ora {calc:compact.ascension.missing_health} danni base, in base alla salute che ti manca."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:intimidating_roar": {
+  "overview": [
+   "Ogni creatura vivente entro {ncfg:ascension.INTIMIDATING_ROAR_RADIUS|int} blocchi (tranne te, alleati e giocatori compresi) riceve Paura I e Debolezza I per {ncfg:ascension.INTIMIDATING_ROAR_DURATION_SECONDS|int} s."
+  ],
+  "mastery": [
+   "La durata in secondi del ruggito intimidatorio passa da {ncfg:ascension.INTIMIDATING_ROAR_DURATION_SECONDS|int} a {ncfg:ascension.INTIMIDATING_ROAR_DURATION_SECONDS_M|int}."
+  ],
+  "modes": {}
+ },
+ "ascension:king_of_curses": {
+  "overview": [
+   "Lancia fendenti maledetti, fai detonare un'esplosione a distanza e riempi l'area di un santuario con attacchi ripetuti."
+  ],
+  "mastery": [],
+  "modes": {
+   "dismantle": {
+    "text": [
+     "Scaglia un rapido fendente maledetto nella direzione in cui miri.",
+     "Danni base del fendente senza padronanza con i tuoi EP attuali: {calc:compact.ascension.dismantle_normal}."
+    ],
+    "mastery": [
+     "Infligge {calc:compact.ascension.dismantle_delta} danni base in più, arrivando a {calc:compact.ascension.dismantle_mastered}; la ricarica cala di 3s e scende a 3s."
+    ]
+   },
+   "cleave": {
+    "text": [
+     "Scaglia 14 fendenti ad anello attorno a te.",
+     "Danni base per fendente senza padronanza: {calc:compact.ascension.cleave_normal}."
+    ],
+    "mastery": [
+     "Scaglia sei fendenti in più, fino a 20; ognuno infligge {calc:compact.ascension.cleave_delta} danni base in più, fino a {calc:compact.ascension.cleave_mastered}."
+    ]
+   },
+   "fuga": {
+    "text": [
+     "Fa esplodere una detonazione mirata fino a 20 blocchi di distanza.",
+     "Danni base dell'esplosione senza padronanza con i tuoi EP attuali: {calc:compact.ascension.fuga_normal}."
+    ],
+    "mastery": [
+     "Infligge {calc:compact.ascension.fuga_delta} danni base in più, arrivando a {calc:compact.ascension.fuga_mastered}, e raggiunge 12 blocchi più lontano, fino a 32."
+    ]
+   },
+   "malevolent shrine": {
+    "text": [
+     "Crea per 10 s un santuario di 15 blocchi che fa piovere quattro fendenti a ogni tick e ferisce di continuo le creature all'interno. Attivarlo consuma anche il 30% dell'Aura massima.",
+     "Danni base per fendente cadente senza padronanza: {calc:compact.ascension.shrine_normal}."
+    ],
+    "mastery": [
+     "Dura 5 s in più, fino a 15 s, e si allarga di cinque blocchi fino a 20; ogni fendente che cade infligge {calc:compact.ascension.shrine_delta} danni base in più, arrivando a {calc:compact.ascension.shrine_mastered}."
+    ]
+   }
+  }
+ },
+ "ascension:magic_scribe": {
+  "overview": [
+   "I Whisper Djinn la ricevono in automatico solo se l'integrazione dell'addon con Iron's Spellbooks è attiva; in questo pack è disattivata, quindi nessuno la riceve in automatico."
+  ],
+  "mastery": [
+   "Le pergamene possono uscire con qualsiasi livello tra il minimo e il massimo dell'incantesimo scelto, invece che sempre al minimo. Riduce la ricarica dell'azione da 30 a 10 secondi."
+  ],
+  "modes": {}
+ },
+ "ascension:magicule_attunement": {
+  "overview": [
+   "Sintonizzati con le Magicule dell'ambiente: mentre è attiva le tue Magicule si rigenerano più in fretta, e la padronanza cresce da sola restando attiva."
+  ],
+  "mastery": [
+   "Porta il bonus totale alla rigenerazione di MP dal {ncfg:ascension.MAGICULE_ATTUNEMENT_BONUS|pct} al {ncfg:ascension.MAGICULE_ATTUNEMENT_BONUS_M|pct}."
+  ],
+  "modes": {}
+ },
+ "ascension:magicule_dominion": {
+  "overview": [
+   "Domina le Magicule attorno a te: la più forte delle tre attivazioni di rigenerazione, la sua padronanza cresce lenta mentre è attiva e sostituisce del tutto Attunement e Resonance."
+  ],
+  "mastery": [
+   "Porta il bonus totale alla rigenerazione degli MP da {ncfg:ascension.MAGICULE_DOMINION_BONUS|pct} a {ncfg:ascension.MAGICULE_DOMINION_BONUS_M|pct}."
+  ],
+  "modes": {}
+ },
+ "ascension:magicule_nourishment": {
+  "overview": [
+   "Premi: ricarica la fame e concede saturazione al costo del 15% delle magicule massime (7.5% con padronanza). Ricarica 10s (5s con padronanza)."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:magicule_resonance": {
+  "overview": [
+   "Entra in risonanza con le Magicule attorno a te: mentre è attiva, le tue Magicule si rigenerano più in fretta di quanto permettesse Attunement, e la padronanza cresce lentamente da sola."
+  ],
+  "mastery": [
+   "Cambia il bonus totale alla rigenerazione degli MP da {ncfg:ascension.MAGICULE_RESONANCE_BONUS|pct} a {ncfg:ascension.MAGICULE_RESONANCE_BONUS_M|pct}."
+  ],
+  "modes": {}
+ },
+ "ascension:magnetized_vacuum": {
+  "overview": [
+   "Per {ncfg:ascension.MAGNETIZED_VACUUM_DURATION_SECONDS|int} s ({ncfg:ascension.MAGNETIZED_VACUUM_DURATION_SECONDS_M|int} s con padronanza) ogni oggetto a terra e sfera di esperienza entro {ncfg:ascension.MAGNETIZED_VACUUM_RADIUS|int} blocchi ({ncfg:ascension.MAGNETIZED_VACUUM_RADIUS_M|int} con padronanza) viene attirato verso di te e raccolto subito."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:one_who_seals": {
+  "overview": [
+   "Sigilla le creature, accumula energia nelle pietre di soppressione e prendi un'abilità idonea da un bersaglio più debole."
+  ],
+  "mastery": [],
+  "modes": {
+   "seal": {
+    "text": [
+     "Intrappola una creatura non giocatore abbastanza più debole in una pietra sigillante che puoi portare con te."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.ONE_WHO_SEALS_SEAL_COOLDOWN_SECONDS~ncfg:ascension.ONE_WHO_SEALS_SEAL_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.ONE_WHO_SEALS_SEAL_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "suppress": {
+    "text": [
+     "Conserva il {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION|pct} dei tuoi MP e della tua Aura massimi base in una pietra di soppressione, riducendo la tua capacità energetica. Accovacciati e mira una creatura non giocatore per sopprimerla invece."
+    ],
+    "mastery": [
+     "Conserva il {calc:compact.delta:ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION~ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct} in più della capacità energetica interessata, arrivando al {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct}."
+    ]
+   },
+   "enough is enough": {
+    "text": [
+     "Rimuovi un'abilità idonea non suprema da un bersaglio abbastanza più debole e trasformala in una pietra abilità. Magia e Spirito combattivo sono esclusi; le abilità uniche richiedono un vantaggio di EP maggiore."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS~ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS_M|duration}, a {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:prickly_hands": {
+  "overview": [
+   "Il sanguinamento infligge 0.5 danni da sangue per livello ogni secondo e ignora l'invulnerabilità dopo il colpo: 0.5 al secondo senza padronanza (2.5 in tutto), 1 al secondo con padronanza (10 in tutto)."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:purple_lightning": {
+  "overview": [
+   "Canta e rilascia un fulmine viola sul bersaglio selezionato o sul punto mirato. Usa di proposito la configurazione di Thunder di Tensura: {cfg:aspectual.Thunder.magicDamage} danni da oscurità in un'esplosione di {cfg:aspectual.Thunder.blastRadius} blocchi. Il fulmine ignora Darkness Resistance e Nullification e non appicca incendi. Costa {cfg:aspectual.Thunder.magiculeCost} MP."
+  ],
+  "mastery": [
+   "I danni diventano {cfg:aspectual.Thunder.magicDamageMastered} e il raggio dell'esplosione {cfg:aspectual.Thunder.blastRadiusMastered} blocchi. Con la correzione della ricarica del pack attiva, il recupero diventa {cfg:aspectual.Thunder.cooldownMastered|duration}, contro {cfg:aspectual.Thunder.cooldown|duration}."
+  ],
+  "modes": {}
+ },
+ "ascension:sealer": {
+  "overview": [
+   "Intrappola le creature in pietre sigillanti, accumula energia in pietre di soppressione e ottieni forza d'attacco permanente."
+  ],
+  "mastery": [],
+  "modes": {
+   "seal": {
+    "text": [
+     "Intrappola in una pietra sigillo una creatura non giocatore abbastanza più debole; la pietra cade dove si trovava."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.SEALER_SEAL_COOLDOWN_SECONDS~ncfg:ascension.SEALER_SEAL_COOLDOWN_SECONDS_M|duration}, arrivando a {ncfg:ascension.SEALER_SEAL_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "suppress": {
+    "text": [
+     "Conserva il {ncfg:ascension.SEALER_SUPPRESS_FRACTION|pct} dei tuoi MP massimi base e dell'Aura in una pietra di soppressione, riducendo la tua capacità energetica."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.SEALER_SUPPRESS_COOLDOWN_SECONDS~ncfg:ascension.SEALER_SUPPRESS_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.SEALER_SUPPRESS_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "stored strength": {
+    "text": [
+     "Aggiunge in modo permanente {ncfg:ascension.SEALER_STRENGTH_PER_STACK} danni d'attacco per uso, fino a un bonus totale di {ncfg:ascension.SEALER_STRENGTH_CAP}."
+    ],
+    "mastery": [
+     "Ogni cumulo aggiunge {calc:compact.delta:ncfg:ascension.SEALER_STRENGTH_PER_STACK~ncfg:ascension.SEALER_STRENGTH_PER_STACK_M} danni d'attacco in più, arrivando a {ncfg:ascension.SEALER_STRENGTH_PER_STACK_M} per cumulo; il limite sale di {calc:compact.delta:ncfg:ascension.SEALER_STRENGTH_CAP~ncfg:ascension.SEALER_STRENGTH_CAP_M} fino a {ncfg:ascension.SEALER_STRENGTH_CAP_M}."
+    ]
+   }
+  }
+ },
+ "ascension:sharpened_claws": {
+  "overview": [
+   "Combatti a mani nude: quando è attiva, ogni pugno infligge danni fissi al posto del normale colpo disarmato, di più con la padronanza.",
+   "Danni: {ncfg:ascension.SHARPENED_CLAWS_DAMAGE|int}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:slayer_of_dragons": {
+  "overview": [
+   "Consuma cuori di drago per far crescere in modo permanente la tua energia, potenziati con la furia draconica e combina tre attacchi a soffio."
+  ],
+  "mastery": [],
+  "modes": {
+   "dragon infusion": {
+    "text": [
+     "Consuma un cuore di drago da una delle due mani per ottenere {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN} EP permanenti, divisi tra MP massimi e Aura."
+    ],
+    "mastery": [
+     "Ogni cuore concede {calc:compact.delta:ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN~ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN_MASTERED} EP in più, arrivando a {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN_MASTERED}."
+    ]
+   },
+   "draconic rage": {
+    "text": [
+     "Ottieni Forza di livello {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_STRENGTH_AMP|level}, Rafforzamento di livello {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_STRENGTHEN_AMP|level} e Resistenza di livello {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_RESISTANCE_AMP|level} per {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_DURATION_SECONDS|duration}."
+    ],
+    "mastery": []
+   },
+   "dragon king roar": {
+    "text": [
+     "Tieni premuto per scatenare insieme soffio di fiamma, ghiaccio e tuono. Rilascia per fermarti e far partire la ricarica di {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_COOLDOWN_SECONDS|duration}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:timeless_mage": {
+  "overview": [
+   "Scrivi tomi di incantesimi, sopprimi la rigenerazione con un raggio continuo e strappa a un nemico una magia conosciuta."
+  ],
+  "mastery": [],
+  "modes": {
+   "create tome": {
+    "text": [
+     "Apri il menu di scrittura dei tomi per registrare un incantesimo conosciuto da usare in seguito."
+    ],
+    "mastery": []
+   },
+   "zoltraak": {
+    "text": [
+     "Tieni premuto per colpire col raggio il bersaglio mirato, infliggendo il {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_HP_FRACTION|pct} della sua salute massima ogni mezzo secondo e bloccandone la rigenerazione. Con abbastanza vantaggio di EP massimi uccide all'istante."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS~ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "magic dominate": {
+    "text": [
+     "Rimuovi una magia elementale o spirituale a caso dal bersaglio mirato. Non impari l'incantesimo rimosso."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS~ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS_M|duration}, a {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:toxic_skin": {
+  "overview": [
+   "La tua pelle trasuda veleno: chi ti colpisce in mischia resta avvelenato per qualche secondo, più a lungo e più forte con la padronanza.",
+   "Chi ti attacca in mischia riceve Veleno I per {ncfg:ascension.TOXIC_SKIN_POISON_DURATION_SECONDS} s: 1 danno ogni 1,25 s, senza infliggere il colpo di grazia. Con padronanza: Veleno II per {ncfg:ascension.TOXIC_SKIN_POISON_DURATION_SECONDS_M} s, con un tick circa ogni 0,6 s. I non morti sono immuni al Veleno."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "ascension:trash_gamer": {
+  "overview": [
+   "Duplica gli oggetti in mano, ottieni potenziamenti casuali e scambia la tua salute massima con uno scatto di velocità e una padronanza più rapida."
+  ],
+  "mastery": [],
+  "modes": {
+   "duplication glitch": {
+    "text": [
+     "Crea una copia dell'oggetto nella mano principale, spendendo il {ncfg:ascension.TRASH_GAMER_DUP_MP_FRACTION|pct} dei tuoi MP attuali. Contenitori e oggetti in lista nera non si possono copiare."
+    ],
+    "mastery": [
+     "Il costo in MP scende del {calc:compact.reduction:ncfg:ascension.TRASH_GAMER_DUP_MP_FRACTION~ncfg:ascension.TRASH_GAMER_DUP_MP_FRACTION_M|pct} degli MP attuali, fino al {ncfg:ascension.TRASH_GAMER_DUP_MP_FRACTION_M|pct}."
+    ]
+   },
+   "buff glitch": {
+    "text": [
+     "Ottieni un effetto benefico casuale a un livello casuale da I a X per {ncfg:ascension.TRASH_GAMER_BUFF_DURATION_SECONDS|duration}."
+    ],
+    "mastery": [
+     "La ricarica cala di {calc:compact.reduction:ncfg:ascension.TRASH_GAMER_BUFF_COOLDOWN_SECONDS~ncfg:ascension.TRASH_GAMER_BUFF_COOLDOWN_SECONDS_M|duration} e scende a {ncfg:ascension.TRASH_GAMER_BUFF_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "prodigy": {
+    "text": [
+     "Per {ncfg:ascension.TRASH_GAMER_PRODIGY_DURATION_SECONDS|duration}, riduci la tua salute massima a 1 HP in cambio del {ncfg:ascension.TRASH_GAMER_PRODIGY_SPEED_BONUS|pct} di velocità di movimento in più e di una crescita della padronanza più rapida. Sopravvivi fino alla fine per riavere la tua salute massima."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:unbound_jester": {
+  "overview": [
+   "Emetti impulsi di danni fisici e spirituali, colpisci i nemici con la tua salute e condanna i bersagli più deboli a danni ricorrenti che premiano la loro sconfitta."
+  ],
+  "mastery": [],
+  "modes": {
+   "chaos theater": {
+    "text": [
+     "Premi per emettere un impulso di danni attorno a te, o tieni premuto per ripeterlo ogni secondo. Ogni impulso infligge danni fisici e spirituali diretti alle creature vicine.",
+     "Con i tuoi EP attuali, ogni canalizzazione infligge {calc:compact.ascension.theater_damage} danni base."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS~ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS_M|duration}, fino a {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS_M|duration}."
+    ]
+   },
+   "curtain call": {
+    "text": [
+     "Investi le creature intorno a te con danni fisici e spirituali diretti senza sacrificare la tua vita.",
+     "Al momento ogni canalizzazione infligge {calc:compact.ascension.current_health} danni base, in base alla tua salute attuale."
+    ],
+    "mastery": []
+   },
+   "final punishment": {
+    "text": [
+     "Condanna un bersaglio abbastanza più debole per {ncfg:ascension.UNBOUND_JESTER_PUNISH_DURATION_SECONDS|duration}, infliggendogli ogni secondo il {ncfg:ascension.UNBOUND_JESTER_PUNISH_HP_FRACTION|pct} della salute massima. Se muore durante la condanna ottieni il {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_ABSORB|pct} dei suoi EP."
+    ],
+    "mastery": [
+     "La ricarica scende di {calc:compact.reduction:ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS~ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS_M|duration}, a {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS_M|duration}."
+    ]
+   }
+  }
+ },
+ "ascension:blood_sovereign": {
+  "overview": [
+   "Gli attacchi di sangue prosciugano salute e ripristinano la tua. Attivala per il furto vita in mischia, limitato al {ncfg:new_balance.BLOOD_LIFESTEAL_CAP|pct} dei danni che arrivano davvero a un nemico; colpi annullati e alleati non curano.",
+   "Finché la possiedi, rinnova di giorno Forza III, Velocità II e Rapidità II. Di notte diventano Forza VI, Velocità IV e Rapidità IV, con Rigenerazione II e Resistenza II."
+  ],
+  "mastery": [],
+  "modes": {
+   "sanguine domain": {
+    "text": [
+     "Tieni premuto per prosciugare ogni secondo il {ncfg:ascension.BS_DOMAIN_PERCENT|pct} degli HP massimi dei nemici entro {ncfg:ascension.BS_DOMAIN_RADIUS} blocchi, farli sanguinare e curarti del {ncfg:ascension.BS_DOMAIN_HEAL|pct} della salute sottratta. Il rilascio avvia la ricarica.",
+     "Ricarica: {ncfg:ascension.BS_DOMAIN_COOLDOWN} s. Con padronanza: {ncfg:ascension.BS_DOMAIN_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "blood ascension": {
+    "text": [
+     "Premi per ripristinare tutti gli HP e ottenere Rigenerazione VIII, Assorbimento XX, Forza VIII, Resistenza IV, Resistenza al fuoco e Velocità IV per {ncfg:ascension.BS_ASCENSION_SECONDS} s.",
+     "Ricarica: {ncfg:ascension.BS_ASCENSION_COOLDOWN} s. Con padronanza: {ncfg:ascension.BS_ASCENSION_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "crimson judgement": {
+    "text": [
+     "Premi per prosciugare il {ncfg:ascension.BS_JUDGEMENT_PERCENT|pct} degli HP massimi di ogni nemico entro {ncfg:ascension.BS_JUDGEMENT_RADIUS} blocchi, applicare il sanguinamento e curarti del totale degli HP sottratti.",
+     "Ricarica: {ncfg:ascension.BS_JUDGEMENT_COOLDOWN} s. Con padronanza: {ncfg:ascension.BS_JUDGEMENT_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:all_seeing_truth": {
+  "overview": [
+   "Conferisce valutazione di livello IV a 40 blocchi di portata. Mentre è attiva puoi schivare i normali danni in arrivo e moltiplicare la padronanza ottenuta dalle altre abilità; il bonus di padronanza ha un limite di {ncfg:new_balance.TRUTH_MASTERY_BONUS|pct}.",
+   "La probabilità di schivata passiva è del {ncfg:ascension.AST_DODGE_CHANCE|pct}; i danni che ignorano l'invulnerabilità non si possono schivare."
+  ],
+  "mastery": [],
+  "modes": {
+   "deep analysis": {
+    "text": [
+     "Premi guardando una creatura entro {ncfg:ascension.AST_RANGE} blocchi per elencarne le abilità apprese e gli HP attuali/massimi.",
+     "Ricarica: {ncfg:ascension.AST_ANALYSIS_COOLDOWN} s."
+    ],
+    "mastery": []
+   },
+   "time sight": {
+    "text": [
+     "Premi per {ncfg:ascension.AST_TIME_SECONDS} s di frame di invulnerabilità, Velocità III, Rigenerazione III e Resistenza V.",
+     "Ricarica: {ncfg:ascension.AST_TIME_COOLDOWN} s. Con padronanza: {ncfg:ascension.AST_TIME_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "judgement ray": {
+    "text": [
+     "Premi mentre guardi un nemico per infliggergli danni magici pari al {ncfg:ascension.AST_RAY_PERCENT|pct} dei suoi HP massimi.",
+     "Ricarica: {ncfg:ascension.AST_RAY_COOLDOWN} s. Con padronanza: {ncfg:ascension.AST_RAY_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "perfect analysis": {
+    "text": [
+     "Copia un'abilità permanente casuale Common, Extra, Intrinsic, Resistance o Unique dalla creatura che guardi. Salta le abilità che hai già, quelle non saccheggiabili, i bersagli protetti e quelli protetti dal furto di abilità. Una Unique copiata usa la sua ricarica dedicata più lunga.",
+     "Ricarica: {ncfg:ascension.AST_COPY_COOLDOWN} s. Con padronanza: {ncfg:ascension.AST_COPY_COOLDOWN_M} s.",
+     "Ricarica della copia di abilità uniche: {ncfg:ascension.ALL_SEEING_TRUTH_UNIQUE_COPY_COOLDOWN} s."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:ruler_of_death": {
+  "overview": [
+   "Finché la possiedi, il tuo allineamento diventa Caos. Quando è attiva, Death's Grip assorbe ogni secondo il {ncfg:ascension.ROD_GRIP_PERCENT|pct} degli HP massimi dei nemici entro {ncfg:ascension.ROD_GRIP_RADIUS} blocchi.",
+   "I suoi danni seguono le normali regole di annullamento; gli alleati protetti sono esclusi."
+  ],
+  "mastery": [],
+  "modes": {
+   "domain of death": {
+    "text": [
+     "Premi per creare un dominio di morte per {ncfg:ascension.ROD_DOMAIN_SECONDS} s, fino a {ncfg:ascension.ROD_DOMAIN_RADIUS} blocchi. Ogni secondo infligge il {ncfg:ascension.ROD_DOMAIN_PERCENT|pct} degli HP massimi dei nemici e rinnova Lentezza IX e Debolezza IV.",
+     "Ricarica: {ncfg:ascension.ROD_DOMAIN_COOLDOWN} s."
+    ],
+    "mastery": []
+   },
+   "reversed curse": {
+    "text": [
+     "Premi per ripristinare tutti gli HP e azzerare le ricariche normali delle abilità apprese. Non azzera la propria ricarica né quella del Jackpot di God of Fortune.",
+     "Ricarica: {ncfg:ascension.ROD_REVERSE_COOLDOWN} s. Con padronanza: {ncfg:ascension.ROD_REVERSE_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "sovereign slash": {
+    "text": [
+     "Premi per falciare i nemici in un ampio cono frontale fino a {ncfg:ascension.ROD_SLASH_RANGE} blocchi, infliggendo il {ncfg:ascension.ROD_SLASH_PERCENT|pct} dei loro HP massimi.",
+     "Ricarica: {ncfg:ascension.ROD_SLASH_COOLDOWN} s. Con padronanza: {ncfg:ascension.ROD_SLASH_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:god_of_fortune": {
+  "overview": [
+   "Aggiunge fino a {ncfg:new_balance.FORTUNE_MASTERY_BONUS} di padronanza ai guadagni delle altre abilità. Mentre è attivata, limita un normale colpo subito al {ncfg:ascension.GOF_DAMAGE_CAP|pct} dei tuoi HP massimi; i danni che superano l'invulnerabilità sono esclusi.",
+   "Duplication non può copiare contenitori né gli oggetti EP bloccati del pack, come Suppression Stones, Majin Candy, Skill Stones e Sealing Stones."
+  ],
+  "mastery": [],
+  "modes": {
+   "divine roll": {
+    "text": [
+     "Premi guardando un nemico entro {ncfg:ascension.GOF_ROLL_RANGE} blocchi per evocare un Divine Smite ritardato. Tira danni da 1 a 100% degli HP massimi; il tiro jackpot separato infligge dieci volte gli HP massimi. Resistenze e annullamento dei danni valgono comunque.",
+     "Ricarica: {ncfg:ascension.GOF_ROLL_COOLDOWN} s. Con padronanza: {ncfg:ascension.GOF_ROLL_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "lucky break": {
+    "text": [
+     "Premi per {ncfg:ascension.GOF_LUCKY_SECONDS} s di danni inflitti moltiplicati a caso, tra {ncfg:ascension.GOF_LUCKY_MIN}× e {ncfg:ascension.GOF_LUCKY_MAX}× per colpo.",
+     "Ricarica: {ncfg:ascension.GOF_LUCKY_COOLDOWN} s. Con padronanza: {ncfg:ascension.GOF_LUCKY_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "jackpot": {
+    "text": [
+     "Premi per azzerare le normali ricariche delle abilità apprese. Non azzera Jackpot né il Reversed Curse di Ruler of Death, così da evitare un ciclo infinito di reset.",
+     "Ricarica: {ncfg:ascension.GOF_JACKPOT_COOLDOWN} s. Con padronanza: {ncfg:ascension.GOF_JACKPOT_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   },
+   "divine duplication": {
+    "text": [
+     "Premi per copiare l'intera pila nella mano principale nell'inventario, o lasciarla a terra se è pieno. Può copiare anche una pila idonea nella mano secondaria. Gli oggetti rifiutati non costano nulla e non avviano la ricarica.",
+     "Ricarica: {ncfg:ascension.GOF_DUPE_COOLDOWN} s. Con padronanza: {ncfg:ascension.GOF_DUPE_COOLDOWN_M} s."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:apocalypse_bird": {
+  "overview": [
+   "Unisce le tre abilità degli uccelli in un'abilità suprema a tema vuoto. I suoi attacchi possono danneggiare la salute fisica e spirituale.",
+   "Attacchi ostili e penalità ignorano alleati, creature possedute e giocatori protetti secondo le regole di bersaglio dei Bird del pack."
+  ],
+  "mastery": [
+   "Non cambia danni, costi, deviazione o modalità disponibili di questa abilità suprema. La ricompensa unica Bird Feather si ottiene padroneggiando ciascuna delle tre abilità uccello richieste."
+  ],
+  "modes": {
+   "head collector": {
+    "text": [
+     "Tieni premuto per danneggiare i nemici vicini ogni {ncfg:ascension.APOCALYPSE_BIRD_HEAD_INTERVAL} s: {ncfg:ascension.APOCALYPSE_BIRD_HEAD_DAMAGE} danni del vuoto agli HP più altrettanti agli SHP per bersaglio, prima delle difese. Applica anche Ipnotizzato e Luminescenza. Paga {ncfg:ascension.APOCALYPSE_BIRD_HEAD_MP} MP al secondo; il rilascio avvia la ricarica."
+    ],
+    "mastery": []
+   },
+   "absolute sentence": {
+    "text": [
+     "Premi per silenziare le abilità nemiche rimovibili. Infligge {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_DAMAGE} danni da vuoto per ogni abilità silenziata. Le abilità protette e non rimovibili sono escluse. Costa {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_MP} MP."
+    ],
+    "mastery": []
+   },
+   "punishment": {
+    "text": [
+     "Tieni premuto Punishment per pagarne il costo di attivazione e rimandare gli attacchi in arrivo a chi li ha lanciati. La parte deviata cresce con il tempo di pressione, fino ad annullare l'intero colpo. Rilasciando termini la difesa e avvii la ricarica; non conserva un attacco divorante successivo."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:punishing_bird": {
+  "overview": [
+   "Un'abilità unica di rappresaglia: attivandola rifletti parte dei danni nemici in arrivo, e venire colpito rafforza per poco Peck.",
+   "Attacchi ostili e penalità ignorano alleati, creature possedute e giocatori protetti secondo le regole di bersaglio dei Bird del pack."
+  ],
+  "mastery": [
+   "La padronanza aumenta i danni di Peck, i danni riflessi e la rappresaglia dei danni accumulati.",
+   "Padroneggiare questo uccello dà anche una Bird Feather, una sola volta."
+  ],
+  "modes": {
+   "peck": {
+    "text": [
+     "Scatta in avanti finché non vieni bloccato, danneggiando i nemici lungo il percorso. I danni raddoppiano se sei stato colpito nel secondo precedente.",
+     "Peck infligge {ncfg:ascension.PUNISHING_BIRD_PECK_DAMAGE} danni base, o {ncfg:ascension.PUNISHING_BIRD_PECK_DAMAGE_M} con padronanza, raddoppiati durante la finestra di ritorsione."
+    ],
+    "mastery": []
+   },
+   "punishment": {
+    "text": [
+     "Premi per aprire una finestra di furia che annulla i colpi normali in arrivo e ne accumula i danni. Una volta pronta, premi di nuovo o lascia scadere il timer per scatenare in avanti un attacco divorante. I danni che ignorano l'invulnerabilità non vengono accumulati.",
+     "Il rilascio infligge i danni subiti accumulati una volta, o il doppio con padronanza, prima delle difese. La normale passiva di riflessione restituisce il {ncfg:ascension.PUNISHING_BIRD_REFLECT|pct} dei danni subiti, o il {ncfg:ascension.PUNISHING_BIRD_REFLECT_M|pct} con padronanza."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:judgement_bird": {
+  "overview": [
+   "Accumula Colpa con Absolute Justice, poi consumala per un verdetto fisico e spirituale.",
+   "Attacchi ostili e penalità ignorano alleati, creature possedute e giocatori protetti secondo le regole di bersaglio dei Bird del pack."
+  ],
+  "mastery": [
+   "La padronanza aumenta i danni fissi contro i nemici senza Colpa."
+  ],
+  "modes": {
+   "absolute justice": {
+    "text": [
+     "Premi per attivare Absolute Justice. I tuoi colpi applicano o aumentano la Colpa, fino a cinque livelli; premi di nuovo per disattivare Justice."
+    ],
+    "mastery": []
+   },
+   "final verdict": {
+    "text": [
+     "Premi per colpire i nemici idonei entro {ncfg:ascension.JUDGEMENT_BIRD_VERDICT_RADIUS} blocchi. Senza Guilt: {ncfg:ascension.JUDGEMENT_BIRD_VERDICT_DAMAGE} danni fisici e spirituali, o {ncfg:ascension.JUDGEMENT_BIRD_VERDICT_DAMAGE_M} con padronanza.",
+     "Con Colpa: {ncfg:ascension.JUDGEMENT_BIRD_GUILT_PERCENT|pct} di HP e SHP massimi per livello, fino a cinque livelli, prima delle difese. Consuma la Colpa. Ricarica: {ncfg:ascension.JUDGEMENT_BIRD_VERDICT_COOLDOWN} s. Nessun costo in MP/AP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:big_bird": {
+  "overview": [
+   "Usa la lanterna per rivelare e ipnotizzare i nemici prima di divorarli con le fauci.",
+   "Attacchi ostili e penalità ignorano alleati, creature possedute e giocatori protetti secondo le regole di bersaglio dei Bird del pack."
+  ],
+  "mastery": [
+   "La padronanza aumenta i danni di Devouring Maw.",
+   "Padroneggiare questo uccello dà anche una Bird Feather, una sola volta."
+  ],
+  "modes": {
+   "guiding lantern": {
+    "text": [
+     "Attiva/disattiva la lanterna. Ogni secondo paga MP, poi fa brillare i nemici vicini e li rende Mesmerized. I bersagli Mesmerized subiscono più danni. Spegnere la lanterna avvia la ricarica."
+    ],
+    "mastery": []
+   },
+   "devouring maw": {
+    "text": [
+     "Paga MP per colpire un'area corta e ampia davanti a te. I bersagli luminosi subiscono anche danni spirituali.",
+     "Maw infligge {ncfg:ascension.BIG_BIRD_MAW_DAMAGE} danni base per bersaglio, oppure {ncfg:ascension.BIG_BIRD_MAW_DAMAGE_M} con padronanza. Sui bersagli ipnotizzati si applica in più il moltiplicatore dei danni subiti x{ncfg:ascension.BIG_BIRD_MESMERIZED_MULTIPLIER}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:the_system": {
+  "overview": [
+   "In questo pack l'hub di Ascension, le finestre System/Job Change e le relative azioni di progressione sono sospesi in modo predefinito. I progressi e i dati dell'esercito esistenti vengono conservati.",
+   "Ottieni esperienza dalle ricompense di EP idonee, dalle missioni giornaliere, dai dungeon e dalla progressione del System. Spendi i punti ottenuti nel menu di stato. I bonus alle statistiche sono limitati al {ncfg:new_balance.SYSTEM_STAT_CAP|pct} degli attributi base; oltre quel limite non puoi spendere."
+  ],
+  "mastery": [
+   "La padronanza basata sulla progressione e i relativi sblocchi sono inattivi finché il sottosistema Ascension è sospeso. La padronanza salvata resta."
+  ],
+  "modes": {
+   "the menu": {
+    "text": [
+     "Apri la schermata di stato del System con livello, esperienza, punti disponibili e missioni. Si apre sul client, non come menu dell'inventario."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:shadow_necromancer": {
+  "overview": [
+   "In questo pack l'hub di Ascension, le finestre System/Job Change e le relative azioni di progressione sono sospesi in modo predefinito. I progressi e i dati dell'esercito esistenti vengono conservati.",
+   "Ottieni esperienza dalle ricompense di EP idonee, dalle missioni giornaliere, dai dungeon e dalla progressione del System. Spendi i punti ottenuti nel menu di stato. I bonus alle statistiche sono limitati al {ncfg:new_balance.SYSTEM_STAT_CAP|pct} degli attributi base; oltre quel limite non puoi spendere.",
+   "La progressione del Sistema è limitata a {ncfg:new_balance.SYSTEM_LEVEL_CAP} livelli. Il tuo esercito custodito è limitato a {ncfg:new_balance.NECROMANCER_ARMY} ombre."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "the menu": {
+    "text": [
+     "Apri la schermata di stato e progressione del Sistema."
+    ],
+    "mastery": []
+   },
+   "arise": {
+    "text": [
+     "Tenta di estrarre un'ombra da un nemico idoneo sconfitto da poco. Fonte, probabilità di estrazione, EP del nemico e spazio libero nell'esercito devono superare i controlli originali."
+    ],
+    "mastery": []
+   },
+   "shadow army": {
+    "text": [
+     "Apri la schermata dell'esercito d'ombra per gestire, evocare e congedare i soldati custoditi."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:shadow_monarch": {
+  "overview": [
+   "Ottieni esperienza dalle ricompense di EP idonee, dalle missioni giornaliere, dai dungeon e dalla progressione del System. Spendi i punti ottenuti nel menu di stato. I bonus alle statistiche sono limitati al {ncfg:new_balance.SYSTEM_STAT_CAP|pct} degli attributi base; oltre quel limite non puoi spendere.",
+   "La progressione continua fino al livello {ncfg:new_balance.MONARCH_LEVEL_CAP}, così la padronanza originale di Monarch può completarsi. L'esercito è limitato a {ncfg:new_balance.MONARCH_ARMY} ombre."
+  ],
+  "mastery": [],
+  "modes": {
+   "the menu": {
+    "text": [
+     "Apri la schermata di stato e progressione del Sistema."
+    ],
+    "mastery": []
+   },
+   "arise": {
+    "text": [
+     "Tenta un'estrazione d'ombra di livello supremo da un nemico sconfitto idoneo, nei limiti di estrazione nativi e della capienza dell'esercito."
+    ],
+    "mastery": []
+   },
+   "shadow army": {
+    "text": [
+     "Gestisci l'esercito d'ombra immagazzinato e i suoi soldati attivi."
+    ],
+    "mastery": []
+   },
+   "shadow exchange": {
+    "text": [
+     "Scambia la tua posizione con un'ombra idonea; restano validi i controlli su destinazione e ricarica."
+    ],
+    "mastery": []
+   },
+   "ruler s authority": {
+    "text": [
+     "Paga MP per sollevare un nemico visibile entro 32 blocchi, rallentarlo per poco e poi schiantarlo a terra dopo 14 tick per i danni fisici configurati."
+    ],
+    "mastery": []
+   },
+   "monarch s domain": {
+    "text": [
+     "Attiva o disattiva Monarch's Domain, che rafforza il tuo esercito d'ombre attivo nella sua area finché resta attivo."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "ascension:judgement_pulse": {
+  "overview": [
+   "Marchia con un impulso sacro la creatura che guardi. Il colpo arriva dopo 24 tick, danneggia il bersaglio e infligge metà danni ai bersagli secondari vicini. Il bersaglio deve restare vivo, entro 48 blocchi e in vista.",
+   "Danni: {ncfg:ascension.PULSE_DAMAGE}; portata: {ncfg:ascension.PULSE_RANGE} blocchi; ricarica: {ncfg:ascension.PULSE_COOLDOWN} s."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "ascension:judgement_ray": {
+  "overview": [
+   "Marchia la creatura che guardi per un colpo sacro dopo sette tick. Vengono colpiti i nemici nella colonna marchiata; spostarsi prima dell'impatto permette di evitarlo.",
+   "Danni: {ncfg:ascension.RAY_DAMAGE}; gittata: {ncfg:ascension.RAY_RANGE} blocchi; ricarica: {ncfg:ascension.RAY_COOLDOWN} s."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "ascension:light_beam": {
+  "overview": [
+   "Scaglia subito un colpo di elemento luce sulla creatura che guardi. Senza bersaglio disegna solo il raggio; la ricarica parte comunque.",
+   "Danni: {ncfg:ascension.LIGHT_BEAM_DAMAGE}; portata: {ncfg:ascension.LIGHT_BEAM_RANGE} blocchi; ricarica: {ncfg:ascension.LIGHT_BEAM_COOLDOWN} s."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_wave": {
+  "overview": [
+   "Lancia un'onda di sangue lungo il terreno che danneggia i nemici in un'area frontale sempre più ampia.",
+   "Costo: {ncfg:ascension.BLOOD_WAVE_COST} MP. Lancio: {ncfg:ascension.BLOOD_WAVE_CAST|sec}; con padronanza: {ncfg:ascension.BLOOD_WAVE_CAST_M|sec}. Ricarica: {ncfg:ascension.BLOOD_WAVE_COOLDOWN} s."
+  ],
+  "mastery": [
+   "La potenza di Blood Wave, Curdle e Zone cresce con la padronanza. Tendril ottiene colpi ripetuti; il lancio diventa più rapido."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_tendril": {
+  "overview": [
+   "Lanciala su un nemico visibile entro 30 blocchi. Un tentacolo di sangue colpisce dopo sette tick; con la padronanza i colpi diventano quattro.",
+   "Costo: {ncfg:ascension.BLOOD_TENDRIL_COST} MP. Lancio: {ncfg:ascension.BLOOD_TENDRIL_CAST|sec}; con padronanza: {ncfg:ascension.BLOOD_TENDRIL_CAST_M|sec}. Ricarica: {ncfg:ascension.BLOOD_TENDRIL_COOLDOWN} s."
+  ],
+  "mastery": [
+   "La potenza di Blood Wave, Curdle e Zone cresce con la padronanza. Tendril ottiene colpi ripetuti; il lancio diventa più rapido."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_curdle": {
+  "overview": [
+   "Lancia su un nemico visibile entro 30 blocchi per sollevarlo e immobilizzarlo, danneggiarlo più volte e finirlo con un colpo più forte.",
+   "Costo: {ncfg:ascension.BLOOD_CURDLE_COST} MP. Lancio: {ncfg:ascension.BLOOD_CURDLE_CAST|sec}; con padronanza: {ncfg:ascension.BLOOD_CURDLE_CAST_M|sec}. Ricarica: {ncfg:ascension.BLOOD_CURDLE_COOLDOWN} s."
+  ],
+  "mastery": [
+   "La potenza di Blood Wave, Curdle e Zone cresce con la padronanza. Tendril ottiene colpi ripetuti; il lancio diventa più rapido."
+  ],
+  "modes": {}
+ },
+ "ascension:blood_zone": {
+  "overview": [
+   "Crea attorno a te un campo di sangue che danneggia di continuo i nemici e ti cura con la salute sottratta. All'inizio dura otto secondi, dieci con la padronanza completa.",
+   "Costo: {ncfg:ascension.BLOOD_ZONE_COST} MP. Lancio: {ncfg:ascension.BLOOD_ZONE_CAST|sec}; con padronanza: {ncfg:ascension.BLOOD_ZONE_CAST_M|sec}. Ricarica: {ncfg:ascension.BLOOD_ZONE_COOLDOWN} s."
+  ],
+  "mastery": [
+   "La potenza di Blood Wave, Curdle e Zone cresce con la padronanza. Tendril ottiene colpi ripetuti; il lancio diventa più rapido."
+  ],
+  "modes": {}
+ },
+ "ascension:disintegration": {
+  "overview": [
+   "Completa il canto sacro guardando un nemico. Paga il {ncfg:ascension.DISINTEGRATION_FRACTION|pct} dei tuoi MP attuali e marchia il bersaglio per un colpo fisico e spirituale ritardato di otto secondi. I danni dipendono dagli MP che avevi prima del pagamento, divisi per {ncfg:ascension.DISINTEGRATION_DIVISOR}. Il bersaglio marchiato resta immobilizzato durante la carica; gli alleati protetti non si possono scegliere."
+  ],
+  "mastery": [
+   "La padronanza accorcia il canto da {ncfg:ascension.DISINTEGRATION_CAST|sec} a {ncfg:ascension.DISINTEGRATION_CAST_M|sec}."
+  ],
+  "modes": {}
+ }
+}

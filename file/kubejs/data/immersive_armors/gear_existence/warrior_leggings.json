@@ -1,0 +1,87 @@
+{
+  "type": "immersive_armors:warrior_leggings",
+  "epGain": 0.02,
+  "minEP": 10000,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1,
+          "slot": "legs"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 500,
+          "slot": "legs"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 1.5,
+          "slot": "legs"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 1500,
+          "slot": "legs"
+        }
+      ]
+    },
+    {
+      "EP": 225000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 2,
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 2,
+          "slot": "legs"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 4000,
+          "slot": "legs"
+        }
+      ]
+    },
+    {
+      "EP": 750000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 3,
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 3,
+          "slot": "legs"
+        },
+        {
+          "type": "tensura:max_aura",
+          "amount": 10000,
+          "slot": "legs"
+        }
+      ]
+    }
+  ]
+}

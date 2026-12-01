@@ -1,0 +1,23 @@
+{
+  "name": "Flight Focus",
+  "icon": "goety:flying_focus",
+  "category": "goety:focuses/wind",
+  "advancement": "minecraft:end/elytra",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con la potenza del drago aggraziato e il controllo dell'Elytra, sei riuscito a perfezionare il Launching Focus per volare davvero con la tua bacchetta o il tuo bastone (tenendo premuto il tasto destro del mouse)."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/flying_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() volerai più veloce."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:flying_focus": 1
+  }
+}

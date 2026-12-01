@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 40
+#How long the veil lasts, in ticks.
+durationTicks = 300
+#Damage multiplier of the first melee or spell hit out of the veil. The hit ends the veil.
+ambushMultiplier = 1.6
+#Radius in which mobs targeting the caster drop their target, in blocks.
+dropTargetRadius = 48.0
+#Whether the caster's armour and held items are hidden from other players too, not just their body.
+hideEquipment = true

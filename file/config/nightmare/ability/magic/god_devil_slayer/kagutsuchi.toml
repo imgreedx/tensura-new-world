@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost to cast.
+magiculeCost = 18000.0
+#Cooldown in seconds.
+cooldown = 14
+#Blocks the fireball travels each tick.
+speed = 1.2
+#The farthest the fireball flies in blocks.
+range = 40.0
+#How close the fireball must pass to an enemy to strike it.
+hitRadius = 1.2
+#Total damage to the enemy struck.
+damage = 260.0
+#The radius of the blast in blocks.
+blastRadius = 6.0
+#Total damage of the blast to every enemy inside it.
+blastDamage = 100.0
+#Seconds of black burn.
+burnSeconds = 6.0
+#The knockback of the blast.
+knockback = 0.8

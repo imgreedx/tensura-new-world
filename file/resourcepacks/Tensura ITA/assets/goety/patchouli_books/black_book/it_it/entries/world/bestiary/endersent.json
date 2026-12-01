@@ -1,0 +1,26 @@
+{
+  "name": "Endersent",
+  "icon": "goety:void_frame",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_an_endersent",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La forza di queste entità supera quella di quasi tutte le creature che hai incontrato: con le loro braccia a forma di martello non si scherza."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:endersent",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quasi tutti i racconti su di loro li descrivono a guardia di qualcosa, che sia un oggetto o un luogo. Pare che acquisiscano forza e abilità quando si legano a un Eye of Ender."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_shard",
+      "text": "Un Endersent incantato non lascia cadere solo il suo occhio, ma anche un Void Shard, che si può usare su un Void Shrine."
+    }
+  ]
+}

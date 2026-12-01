@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost to cast.
+magiculeCost = 120000.0
+#Cooldown in seconds.
+cooldown = 60
+#Spatial damage of the cut.
+damage = 900.0
+#Length of the cut in blocks.
+length = 12.0
+#Width of the cut in blocks.
+width = 8.0
+#Height of the cut in blocks.
+height = 5.0
+#Barrier bypass level. 1.0 ignores Tensura barriers completely.
+barrierBypass = 1.0
+#Whether the cut ignores armor and its enchantments.
+ignoresArmor = true
+#Whether the cut splits a magic shield it touches.
+cutsShields = true
+#Ticks the tear stays open.
+tearTicks = 60
+#Spatial damage for crossing the tear.
+tearDamage = 100.0
+#Ticks before the tear can hurt the same target again.
+tearHitDelay = 20

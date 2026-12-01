@@ -1,0 +1,1521 @@
+{
+  "_nota": "Catene evolutive delle creature nominate con Tensura. 'da' = creature di partenza; 'forme' = in cosa si trasforma: la prima al nome, le altre quando la creatura triplica l'EP che aveva entrando nella forma attuale. 'finale' = ultimo stadio (più grande, abilità di Tensura). Ranghi: ogni passaggio sale al massimo di 2 ranghi (3 dal rango F al nome) e per i ranghi alti serve che il padrone abbia abbastanza EP. Se una forma è una creatura di Tensura, gli ordini li gestisce Tensura.",
+  "catene": {
+    "geld": {
+      "da": [
+        "minecraft:piglin",
+        "mobclasses:piglin_bard",
+        "mobclasses:piglin_deadeye",
+        "mobclasses:piglin_assassin"
+      ],
+      "forme": [
+        "tensura:orc",
+        "minecraft:piglin_brute",
+        "mobclasses:piglin_juggernaut",
+        "tensura:orc_lord",
+        "tensura:orc_disaster"
+      ],
+      "finale": {
+        "titolo": "Re Demone Orco",
+        "abilita": [
+          "tensura:starved",
+          "tensura:self_regeneration",
+          "tensura:body_armor",
+          "tensura:demon_lord_haki",
+          "tensura:commander"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "lupi": {
+      "da": [
+        "minecraft:wolf"
+      ],
+      "forme": [
+        "tensura:direwolf"
+      ]
+    },
+    "lupi_nebbia": {
+      "da": [
+        "twilightforest:hostile_wolf"
+      ],
+      "forme": [
+        "twilightforest:mist_wolf",
+        "tensura:direwolf"
+      ]
+    },
+    "slime": {
+      "da": [
+        "minecraft:slime",
+        "twilightforest:maze_slime",
+        "goety:crypt_slime"
+      ],
+      "forme": [
+        "tensura:slime",
+        "tensura:metal_slime"
+      ],
+      "finale": {
+        "titolo": "Slime Re",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "ragni": {
+      "da": [
+        "minecraft:spider",
+        "minecraft:cave_spider",
+        "twilightforest:hedge_spider",
+        "twilightforest:swarm_spider",
+        "goety:web_spider"
+      ],
+      "forme": [
+        "threateningly_mobs:shadow_spider",
+        "twilightforest:king_spider",
+        "tensura:black_spider",
+        "tensura:knight_spider"
+      ],
+      "moltiplicatore": 3,
+      "finale": {
+        "titolo": "Regina dei Ragni",
+        "abilita": [
+          "tensura:sticky_steel_thread",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "zombi": {
+      "da": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "mobclasses:zombie_brawler"
+      ],
+      "forme": [
+        "mobclasses:zombie_warrior",
+        "threateningly_mobs:elite_zombie_warrior",
+        "threateningly_mobs:undead_paladin"
+      ],
+      "finale": {
+        "titolo": "Paladino della Morte",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:haki"
+        ]
+      }
+    },
+    "scheletri": {
+      "da": [
+        "minecraft:skeleton",
+        "minecraft:stray"
+      ],
+      "forme": [
+        "mobclasses:skeleton_ranger",
+        "block_factorys_bosses:soul_knight_wither_skeleton",
+        "threateningly_mobs:skeleton_predator"
+      ],
+      "finale": {
+        "titolo": "Cavaliere delle Anime",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:magic_sense",
+          "tensura:haki"
+        ]
+      }
+    },
+    "coboldi": {
+      "da": [
+        "twilightforest:kobold"
+      ],
+      "forme": [
+        "twilightforest:redcap",
+        "twilightforest:lower_goblin_knight"
+      ],
+      "finale": {
+        "titolo": "Cavaliere Goblin",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "predoni": {
+      "da": [
+        "minecraft:pillager",
+        "minecraft:vindicator",
+        "mobclasses:pillager_arbalist"
+      ],
+      "forme": [
+        "mobclasses:vindicator_berserker"
+      ],
+      "finale": {
+        "titolo": "Signore della Guerra",
+        "abilita": [
+          "tensura:strength",
+          "tensura:unyielding"
+        ]
+      }
+    },
+    "greci": {
+      "da": [
+        "odyssey:greek_archer"
+      ],
+      "forme": [
+        "odyssey:hoplite",
+        "odyssey:strategos"
+      ],
+      "finale": {
+        "titolo": "Generale dell'Ellade",
+        "abilita": [
+          "tensura:commander",
+          "tensura:haki"
+        ]
+      }
+    },
+    "arpie": {
+      "da": [
+        "odyssey:harpy",
+        "trnightmare:harpy"
+      ],
+      "forme": [
+        "odyssey:siren",
+        "trnightmare:harpy_queen"
+      ],
+      "finale": {
+        "titolo": "Regina delle Sirene",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:water_manipulation"
+        ]
+      }
+    },
+    "orsi": {
+      "da": [
+        "minecraft:polar_bear"
+      ],
+      "forme": [
+        "tensura:giant_bear",
+        "tensura:horned_bear"
+      ],
+      "finale": {
+        "titolo": "Orso Re",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "pipistrelli": {
+      "da": [
+        "minecraft:bat"
+      ],
+      "forme": [
+        "tensura:giant_bat"
+      ]
+    },
+    "rane": {
+      "da": [
+        "minecraft:frog"
+      ],
+      "forme": [
+        "tensura:aqua_frog"
+      ],
+      "finale": {
+        "titolo": "Rana Guardiana",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "api": {
+      "da": [
+        "minecraft:bee"
+      ],
+      "forme": [
+        "tensura:hell_moth",
+        "tensura:army_wasp"
+      ],
+      "finale": {
+        "titolo": "Regina Vespa",
+        "abilita": [
+          "tensura:poison",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "felini": {
+      "da": [
+        "minecraft:ocelot",
+        "minecraft:cat"
+      ],
+      "forme": [
+        "tensura:winged_cat",
+        "tensura:blade_tiger"
+      ],
+      "finale": {
+        "titolo": "Tigre Calamità",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "volpi": {
+      "da": [
+        "minecraft:fox"
+      ],
+      "forme": [
+        "trnightmare:lesser_mystic_fox",
+        "mysticism:okami"
+      ],
+      "finale": {
+        "titolo": "Volpe dalle Nove Code",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "bovini": {
+      "da": [
+        "minecraft:cow",
+        "twilightforest:deer"
+      ],
+      "forme": [
+        "tensura:cattledeer",
+        "twilightforest:minotaur",
+        "mythika:minotaur"
+      ],
+      "finale": {
+        "titolo": "Re Minotauro",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "lucertole": {
+      "da": [
+        "minecraft:axolotl"
+      ],
+      "forme": [
+        "tensura:salamander",
+        "tensura:basilisk"
+      ],
+      "finale": {
+        "titolo": "Basilisco Re",
+        "abilita": [
+          "tensura:poison",
+          "tensura:physical_attack_resistance"
+        ]
+      }
+    },
+    "conigli": {
+      "da": [
+        "minecraft:rabbit"
+      ],
+      "forme": [
+        "tensura:horned_rabbit"
+      ],
+      "finale": {
+        "titolo": "Coniglio Cornuto Re",
+        "abilita": [
+          "tensura:strength"
+        ]
+      }
+    },
+    "umvuthana": {
+      "da": [
+        "mowziesmobs:umvuthana",
+        "mowziesmobs:umvuthana_crane"
+      ],
+      "forme": [
+        "mowziesmobs:umvuthana_raptor"
+      ],
+      "finale": {
+        "titolo": "Capo Umvuthana",
+        "abilita": [
+          "tensura:strength",
+          "tensura:commander"
+        ]
+      }
+    },
+    "draghetti": {
+      "da": [
+        "threateningly_mobs:forest_drake"
+      ],
+      "forme": [
+        "threateningly_mobs:fire_lizard"
+      ],
+      "finale": {
+        "titolo": "Drago della Foresta",
+        "abilita": [
+          "tensura:flame_breath",
+          "tensura:dragon_skin"
+        ]
+      }
+    },
+    "nani": {
+      "da": [
+        "dwarfs_tyranny:dwarf_villager",
+        "dwarfs_tyranny:dwarf_blacksmith",
+        "dwarfs_tyranny:dwarf_innkeeper",
+        "dwarfs_tyranny:dwarf_jeweler"
+      ],
+      "forme": [
+        "dwarfs_tyranny:dwarf_guard"
+      ],
+      "finale": {
+        "titolo": "Campione di Dwargon",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "arcimaghi": {
+      "da": [
+        "minecraft:evoker",
+        "goety:envioker"
+      ],
+      "forme": [
+        "goety:sorcerer",
+        "goety:necromancer"
+      ],
+      "finale": {
+        "titolo": "Arcinegromante",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:darkness_attack_resistance"
+        ]
+      }
+    },
+    "inquisitori": {
+      "da": [
+        "goety:conquillager",
+        "goety:inquillager"
+      ],
+      "forme": [
+        "goety:preacher"
+      ],
+      "finale": {
+        "titolo": "Gran Predicatore",
+        "abilita": [
+          "tensura:haki",
+          "tensura:commander"
+        ]
+      }
+    },
+    "orda": {
+      "da": [
+        "goety:piker"
+      ],
+      "forme": [
+        "goety:trampler",
+        "goety:crusher"
+      ],
+      "finale": {
+        "titolo": "Campione dell'Orda",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "eretici": {
+      "da": [
+        "goety:heretic",
+        "goety:reprobate"
+      ],
+      "forme": [
+        "goety:maverick"
+      ],
+      "finale": {
+        "titolo": "Eresiarca Minore",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:haki"
+        ]
+      }
+    },
+    "tempeste": {
+      "da": [
+        "goety:cryologer"
+      ],
+      "forme": [
+        "goety:storm_caster"
+      ],
+      "finale": {
+        "titolo": "Signore delle Tempeste",
+        "abilita": [
+          "tensura:lightning_manipulation",
+          "tensura:cold_resistance"
+        ]
+      }
+    },
+    "spettri": {
+      "da": [
+        "goety:haunt",
+        "twilightforest:wraith"
+      ],
+      "forme": [
+        "goety:wraith",
+        "goety:border_wraith",
+        "goety:muck_wraith"
+      ],
+      "finale": {
+        "titolo": "Spettro Sovrano",
+        "abilita": [
+          "tensura:darkness_attack_resistance",
+          "tensura:pain_nullification"
+        ]
+      }
+    },
+    "ragni_gelo": {
+      "da": [
+        "goety:icy_spider"
+      ],
+      "forme": [
+        "irons_spellbooks:ice_spider"
+      ],
+      "finale": {
+        "titolo": "Ragno del Gelo Eterno",
+        "abilita": [
+          "tensura:cold_nullification",
+          "tensura:sticky_steel_thread"
+        ]
+      }
+    },
+    "segugi": {
+      "da": [
+        "goety:hellhound",
+        "goety:stormhound",
+        "goety:black_wolf",
+        "goety:hostile_black_wolf",
+        "goety:winter_wolf",
+        "goety:skeleton_wolf"
+      ],
+      "forme": [
+        "goety:warg",
+        "goety:skeletal_warg"
+      ],
+      "finale": {
+        "titolo": "Cerbero Minore",
+        "abilita": [
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "costrutti": {
+      "da": [
+        "goety:redstone_cube",
+        "goety:stone_ministrosity"
+      ],
+      "forme": [
+        "goety:redstone_ministrosity",
+        "goety:ice_golem",
+        "goety:squall_golem",
+        "goety:redstone_golem"
+      ],
+      "finale": {
+        "titolo": "Colosso di Redstone",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:physical_attack_resistance"
+        ]
+      }
+    },
+    "tombe": {
+      "da": [
+        "goety:frayed",
+        "goety:rattled"
+      ],
+      "forme": [
+        "goety:skeleton_pillager",
+        "goety:zombie_vindicator",
+        "threateningly_mobs:skeleton_predator",
+        "goety:wight"
+      ],
+      "finale": {
+        "titolo": "Re delle Tombe",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:coercion"
+        ]
+      }
+    },
+    "enderling": {
+      "da": [
+        "goety:snareling",
+        "cataclysm:endermaptera"
+      ],
+      "forme": [
+        "goety:blastling",
+        "goety:watchling"
+      ],
+      "finale": {
+        "titolo": "Sentinella dell'End",
+        "abilita": [
+          "tensura:spatial_motion",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "sussurri": {
+      "da": [
+        "goety:whisperer"
+      ],
+      "forme": [
+        "goety:wavewhisperer",
+        "goety:leapleaf"
+      ],
+      "finale": {
+        "titolo": "Voce della Foresta",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "devastatori": {
+      "da": [
+        "goety:ravaged"
+      ],
+      "forme": [
+        "goety:black_beast",
+        "minecraft:ravager"
+      ],
+      "finale": {
+        "titolo": "Devastatore Corazzato",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "ghast": {
+      "da": [
+        "goety:mini_ghast"
+      ],
+      "forme": [
+        "goety:malghast",
+        "twilightforest:carminite_ghastguard"
+      ],
+      "finale": {
+        "titolo": "Ghast Sovrano",
+        "abilita": [
+          "tensura:flame_breath",
+          "tensura:heat_nullification"
+        ]
+      }
+    },
+    "fate": {
+      "da": [
+        "threateningly_mobs:knowledge_fairy",
+        "threateningly_mobs:icefairy",
+        "threateningly_mobs:nature_fairy"
+      ],
+      "forme": [
+        "threateningly_mobs:ice_fairy_guardian"
+      ],
+      "finale": {
+        "titolo": "Regina delle Fate",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:multilayer_barrier"
+        ]
+      }
+    },
+    "vermi": {
+      "da": [
+        "threateningly_mobs:flamelarva"
+      ],
+      "forme": [
+        "threateningly_mobs:sandworm",
+        "threateningly_mobs:cave_hunter",
+        "threateningly_mobs:basalt_wyvern"
+      ],
+      "finale": {
+        "titolo": "Drago di Basalto",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:flame_breath"
+        ]
+      }
+    },
+    "scarabei": {
+      "da": [
+        "threateningly_mobs:mega_aphid"
+      ],
+      "forme": [
+        "threateningly_mobs:dracoscorpius",
+        "threateningly_mobs:solscarab_maximus"
+      ],
+      "finale": {
+        "titolo": "Scarabeo del Sole",
+        "abilita": [
+          "tensura:heat_nullification",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "crostacei": {
+      "da": [
+        "threateningly_mobs:cannon_crab",
+        "threateningly_mobs:beast_horsehoe_crab"
+      ],
+      "forme": [
+        "threateningly_mobs:castylosaurus"
+      ],
+      "finale": {
+        "titolo": "Crostaceo Titano",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "gelo": {
+      "da": [
+        "threateningly_mobs:ice_weaver"
+      ],
+      "forme": [
+        "threateningly_mobs:snow_servent",
+        "threateningly_mobs:frostbite"
+      ],
+      "finale": {
+        "titolo": "Signore del Gelo",
+        "abilita": [
+          "tensura:cold_nullification",
+          "tensura:ice_breath"
+        ]
+      }
+    },
+    "idre": {
+      "da": [
+        "threateningly_mobs:hydra_cub"
+      ],
+      "forme": [
+        "threateningly_mobs:flower_of_dragon",
+        "threateningly_mobs:hydra"
+      ],
+      "finale": {
+        "titolo": "Idra Ancestrale",
+        "abilita": [
+          "tensura:self_regeneration",
+          "tensura:poison"
+        ]
+      }
+    },
+    "statue": {
+      "da": [
+        "threateningly_mobs:guardian_statue"
+      ],
+      "forme": [
+        "threateningly_mobs:scorch_golem"
+      ],
+      "finale": {
+        "titolo": "Colosso Ardente",
+        "abilita": [
+          "tensura:heat_nullification",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "uccelli": {
+      "da": [
+        "threateningly_mobs:peaker"
+      ],
+      "forme": [
+        "threateningly_mobs:plague_bird"
+      ],
+      "finale": {
+        "titolo": "Uccello della Pestilenza",
+        "abilita": [
+          "tensura:poison",
+          "tensura:wind_manipulation"
+        ]
+      }
+    },
+    "cinghiali": {
+      "da": [
+        "minecraft:pig",
+        "twilightforest:boar"
+      ],
+      "forme": [
+        "minecraft:hoglin",
+        "occultism:possessed_hoglin",
+        "threateningly_mobs:steelboar"
+      ],
+      "finale": {
+        "titolo": "Cinghiale d'Acciaio",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor",
+          "tensura:steel_strength"
+        ]
+      }
+    },
+    "angeli": {
+      "da": [
+        "trnightmare:lesser_angel"
+      ],
+      "forme": [
+        "trnightmare:greater_angel",
+        "trnightmare:arch_angel"
+      ],
+      "finale": {
+        "titolo": "Serafino",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:multilayer_barrier"
+        ]
+      }
+    },
+    "caduti": {
+      "da": [
+        "trnightmare:lesser_fallen"
+      ],
+      "forme": [
+        "trnightmare:greater_fallen",
+        "trnightmare:arch_fallen"
+      ],
+      "finale": {
+        "titolo": "Angelo Caduto Supremo",
+        "abilita": [
+          "tensura:darkness_attack_resistance",
+          "tensura:haki"
+        ]
+      }
+    },
+    "fantasmi": {
+      "da": [
+        "trnightmare:lesser_phantom"
+      ],
+      "forme": [
+        "trnightmare:greater_phantom",
+        "trnightmare:arch_phantom"
+      ],
+      "finale": {
+        "titolo": "Fantasma Sovrano",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "ogre": {
+      "da": [
+        "trnightmare:ogre"
+      ],
+      "forme": [
+        "trnightmare:giant",
+        "trnightmare:enlightened_ogre"
+      ],
+      "finale": {
+        "titolo": "Re dei Giganti",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "sabotatori": {
+      "da": [
+        "twilightforest:blockchain_goblin"
+      ],
+      "forme": [
+        "twilightforest:redcap_sapper"
+      ],
+      "finale": {
+        "titolo": "Sabotatore Goblin",
+        "abilita": [
+          "tensura:strength"
+        ]
+      }
+    },
+    "giganti": {
+      "da": [
+        "twilightforest:yeti"
+      ],
+      "forme": [
+        "twilightforest:troll",
+        "twilightforest:giant_miner",
+        "twilightforest:armored_giant",
+        "mythika:cyclops"
+      ],
+      "finale": {
+        "titolo": "Gigante delle Vette",
+        "abilita": [
+          "tensura:strength",
+          "tensura:cold_nullification"
+        ]
+      }
+    },
+    "scarabei_tf": {
+      "da": [
+        "twilightforest:pinch_beetle",
+        "twilightforest:slime_beetle"
+      ],
+      "forme": [
+        "twilightforest:fire_beetle"
+      ],
+      "finale": {
+        "titolo": "Scarabeo Corazzato",
+        "abilita": [
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "carminite": {
+      "da": [
+        "twilightforest:carminite_broodling",
+        "twilightforest:carminite_ghastling"
+      ],
+      "forme": [
+        "twilightforest:carminite_ghastguard",
+        "twilightforest:carminite_golem"
+      ],
+      "finale": {
+        "titolo": "Golem di Carminite",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:physical_attack_resistance"
+        ]
+      }
+    },
+    "deepling": {
+      "da": [
+        "cataclysm:deepling"
+      ],
+      "forme": [
+        "cataclysm:deepling_angler",
+        "cataclysm:deepling_brute",
+        "cataclysm:deepling_priest"
+      ],
+      "finale": {
+        "titolo": "Profeta degli Abissi",
+        "abilita": [
+          "tensura:water_manipulation",
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "coboldi_ardenti": {
+      "da": [
+        "cataclysm:koboleton"
+      ],
+      "forme": [
+        "cataclysm:ignited_revenant",
+        "cataclysm:kobolediator"
+      ],
+      "finale": {
+        "titolo": "Gladiatore delle Ossa",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "draugr": {
+      "da": [
+        "cataclysm:draugr"
+      ],
+      "forme": [
+        "cataclysm:elite_draugr",
+        "cataclysm:royal_draugr",
+        "cataclysm:aptrgangr"
+      ],
+      "finale": {
+        "titolo": "Re dei Draugr",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:haki"
+        ]
+      }
+    },
+    "crociati": {
+      "da": [
+        "mobclasses:fallen_paladin",
+        "mobclasses:wither_witcher"
+      ],
+      "forme": [
+        "mobclasses:wither_crusader"
+      ],
+      "finale": {
+        "titolo": "Crociato Wither",
+        "abilita": [
+          "tensura:darkness_attack_resistance",
+          "tensura:haki"
+        ]
+      }
+    },
+    "vuoto": {
+      "da": [
+        "mobclasses:void_priest",
+        "mobclasses:void_arcanist"
+      ],
+      "forme": [
+        "mobclasses:void_warden"
+      ],
+      "finale": {
+        "titolo": "Custode del Vuoto",
+        "abilita": [
+          "tensura:spatial_motion",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "erranti": {
+      "da": [
+        "mobclasses:stray_frostcaller"
+      ],
+      "forme": [
+        "mobclasses:stray_tundra_hunter"
+      ],
+      "finale": {
+        "titolo": "Cacciatore della Tundra",
+        "abilita": [
+          "tensura:cold_resistance"
+        ]
+      }
+    },
+    "maree": {
+      "da": [
+        "mobclasses:tidecaller"
+      ],
+      "forme": [
+        "mobclasses:kelpguard"
+      ],
+      "finale": {
+        "titolo": "Guardiano delle Maree",
+        "abilita": [
+          "tensura:water_manipulation",
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "predoni_palude": {
+      "da": [
+        "mobclasses:desert_rogue",
+        "mobclasses:bogged_venomshot"
+      ],
+      "forme": [
+        "mobclasses:mire_reaver"
+      ],
+      "finale": {
+        "titolo": "Mietitore della Palude",
+        "abilita": [
+          "tensura:poison"
+        ]
+      }
+    },
+    "abissi": {
+      "da": [
+        "aquamirae:eel"
+      ],
+      "forme": [
+        "aquamirae:anglerfish",
+        "aquamirae:maw"
+      ],
+      "finale": {
+        "titolo": "Divoratore degli Abissi",
+        "abilita": [
+          "tensura:water_breathing",
+          "tensura:corrosion"
+        ]
+      }
+    },
+    "maghi_iron": {
+      "da": [
+        "irons_spellbooks:necromancer"
+      ],
+      "forme": [
+        "irons_spellbooks:archevoker"
+      ],
+      "finale": {
+        "titolo": "Arcimago Evocatore",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:multilayer_barrier"
+        ]
+      }
+    },
+    "naga": {
+      "da": [
+        "mowziesmobs:naga"
+      ],
+      "forme": [
+        "mowziesmobs:bluff"
+      ],
+      "finale": {
+        "titolo": "Naga Celeste",
+        "abilita": [
+          "tensura:wind_manipulation",
+          "tensura:poison"
+        ]
+      }
+    },
+    "nani_caduti": {
+      "da": [
+        "dwarfs_tyranny:skeleton_dwarf_villager",
+        "dwarfs_tyranny:skeleton_dwarf_blacksmith",
+        "dwarfs_tyranny:skeleton_dwarf_innkeeper",
+        "dwarfs_tyranny:skeleton_dwarf_jeweler"
+      ],
+      "forme": [
+        "dwarfs_tyranny:skeleton_dwarf_guard"
+      ],
+      "finale": {
+        "titolo": "Re Nanico Caduto",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "spiriti_sangue": {
+      "da": [
+        "ascension:halo_spirit"
+      ],
+      "forme": [
+        "ascension:blood_wisp"
+      ],
+      "finale": {
+        "titolo": "Spirito del Sangue",
+        "abilita": [
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "wyrm_roost_stalker": {
+      "da": [
+        "wyrmroost:roost_stalker"
+      ],
+      "forme": [
+        "wyrmroost:canari_wyvern",
+        "wyrmroost:silver_glider",
+        "wyrmroost:alpine",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_canari_wyvern": {
+      "da": [
+        "wyrmroost:canari_wyvern"
+      ],
+      "forme": [
+        "wyrmroost:silver_glider",
+        "wyrmroost:alpine",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_silver_glider": {
+      "da": [
+        "wyrmroost:silver_glider"
+      ],
+      "forme": [
+        "wyrmroost:alpine",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_alpine": {
+      "da": [
+        "wyrmroost:alpine"
+      ],
+      "forme": [
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_overworld_drake": {
+      "da": [
+        "wyrmroost:overworld_drake"
+      ],
+      "forme": [
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_lesser_desertwyrm": {
+      "da": [
+        "wyrmroost:lesser_desertwyrm"
+      ],
+      "forme": [
+        "wyrmroost:dragon_fruit_drake",
+        "wyrmroost:alpine",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "wyrm_dragon_fruit_drake": {
+      "da": [
+        "wyrmroost:dragon_fruit_drake"
+      ],
+      "forme": [
+        "wyrmroost:alpine",
+        "wyrmroost:overworld_drake",
+        "wyrmroost:royal_red"
+      ],
+      "finale": {
+        "titolo": "Vero Drago Minore",
+        "abilita": [
+          "tensura:dragon_skin",
+          "tensura:dragon_eye",
+          "tensura:flame_breath",
+          "tensura:haki"
+        ]
+      }
+    },
+    "velo_anchorjaw_isopod": {
+      "da": [
+        "veildragons:anchorjaw_isopod"
+      ],
+      "forme": [
+        "veildragons:anchorjaw_isopod_alpha"
+      ]
+    },
+    "velo_bellveil_ray": {
+      "da": [
+        "veildragons:bellveil_ray"
+      ],
+      "forme": [
+        "veildragons:bellveil_ray_alpha"
+      ]
+    },
+    "velo_briarloom": {
+      "da": [
+        "veildragons:briarloom"
+      ],
+      "forme": [
+        "veildragons:briarloom_alpha"
+      ]
+    },
+    "velo_brineglass": {
+      "da": [
+        "veildragons:brineglass"
+      ],
+      "forme": [
+        "veildragons:brineglass_alpha"
+      ]
+    },
+    "velo_cathedral_nautilus": {
+      "da": [
+        "veildragons:cathedral_nautilus"
+      ],
+      "forme": [
+        "veildragons:cathedral_nautilus_alpha"
+      ]
+    },
+    "velo_cinderquill": {
+      "da": [
+        "veildragons:cinderquill"
+      ],
+      "forme": [
+        "veildragons:cinderquill_alpha"
+      ]
+    },
+    "velo_coalheart": {
+      "da": [
+        "veildragons:coalheart"
+      ],
+      "forme": [
+        "veildragons:coalheart_alpha"
+      ]
+    },
+    "velo_copperlash": {
+      "da": [
+        "veildragons:copperlash"
+      ],
+      "forme": [
+        "veildragons:copperlash_alpha"
+      ]
+    },
+    "velo_crownwake": {
+      "da": [
+        "veildragons:crownwake"
+      ],
+      "forme": [
+        "veildragons:crownwake_alpha"
+      ]
+    },
+    "velo_dawnglass": {
+      "da": [
+        "veildragons:dawnglass"
+      ],
+      "forme": [
+        "veildragons:dawnglass_alpha"
+      ]
+    },
+    "velo_galehook": {
+      "da": [
+        "veildragons:galehook"
+      ],
+      "forme": [
+        "veildragons:galehook_alpha"
+      ]
+    },
+    "velo_gravemantle": {
+      "da": [
+        "veildragons:gravemantle"
+      ],
+      "forme": [
+        "veildragons:gravemantle_alpha"
+      ]
+    },
+    "velo_hollowtide": {
+      "da": [
+        "veildragons:hollowtide"
+      ],
+      "forme": [
+        "veildragons:hollowtide_alpha"
+      ]
+    },
+    "velo_ironplume": {
+      "da": [
+        "veildragons:ironplume"
+      ],
+      "forme": [
+        "veildragons:ironplume_alpha"
+      ]
+    },
+    "velo_kilnvein": {
+      "da": [
+        "veildragons:kilnvein"
+      ],
+      "forme": [
+        "veildragons:kilnvein_alpha"
+      ]
+    },
+    "velo_mirelung": {
+      "da": [
+        "veildragons:mirelung"
+      ],
+      "forme": [
+        "veildragons:mirelung_alpha"
+      ]
+    },
+    "velo_mosslight": {
+      "da": [
+        "veildragons:mosslight"
+      ],
+      "forme": [
+        "veildragons:mosslight_alpha"
+      ]
+    },
+    "velo_nightbloom": {
+      "da": [
+        "veildragons:nightbloom"
+      ],
+      "forme": [
+        "veildragons:nightbloom_alpha"
+      ]
+    },
+    "velo_prismwake": {
+      "da": [
+        "veildragons:prismwake"
+      ],
+      "forme": [
+        "veildragons:prismwake_alpha"
+      ]
+    },
+    "velo_rainveil": {
+      "da": [
+        "veildragons:rainveil"
+      ],
+      "forme": [
+        "veildragons:rainveil_alpha"
+      ]
+    },
+    "velo_reefvault": {
+      "da": [
+        "veildragons:reefvault"
+      ],
+      "forme": [
+        "veildragons:reefvault_alpha"
+      ]
+    },
+    "velo_rimeveil": {
+      "da": [
+        "veildragons:rimeveil"
+      ],
+      "forme": [
+        "veildragons:rimeveil_alpha"
+      ]
+    },
+    "velo_sablechime": {
+      "da": [
+        "veildragons:sablechime"
+      ],
+      "forme": [
+        "veildragons:sablechime_alpha"
+      ]
+    },
+    "velo_threadwing": {
+      "da": [
+        "veildragons:threadwing"
+      ],
+      "forme": [
+        "veildragons:threadwing_alpha"
+      ]
+    },
+    "cefalopodi": {
+      "da": [
+        "minecraft:squid",
+        "minecraft:glow_squid"
+      ],
+      "forme": [
+        "cataclysm:cindaria",
+        "myths_of_the_sea:kraken"
+      ],
+      "finale": {
+        "titolo": "Kraken degli Abissi",
+        "abilita": [
+          "tensura:water_manipulation",
+          "tensura:water_breathing",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "serpenti_marini": {
+      "da": [
+        "myths_of_the_sea:abaia"
+      ],
+      "forme": [
+        "myths_of_the_sea:hippocampus",
+        "myths_of_the_sea:leviathan"
+      ],
+      "finale": {
+        "titolo": "Leviatano dei Mari Gelidi",
+        "abilita": [
+          "tensura:water_manipulation",
+          "tensura:cold_resistance",
+          "tensura:scale_armor"
+        ]
+      }
+    },
+    "palude": {
+      "da": [
+        "myths_of_the_sea:bunyip"
+      ],
+      "forme": [
+        "tensura:leech_lizard",
+        "tensura:armorsaurus"
+      ],
+      "finale": {
+        "titolo": "Bunyip Primordiale",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:strength",
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "capre": {
+      "da": [
+        "minecraft:goat"
+      ],
+      "forme": [
+        "mythika:satyr"
+      ],
+      "finale": {
+        "titolo": "Pan, Signore dei Boschi",
+        "abilita": [
+          "tensura:charm",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "polli": {
+      "da": [
+        "minecraft:chicken"
+      ],
+      "forme": [
+        "tensura:dragon_peacock",
+        "goety:wildfire",
+        "veildragons:coalheart"
+      ],
+      "finale": {
+        "titolo": "Fenice di Brace",
+        "abilita": [
+          "tensura:flame_breath",
+          "tensura:heat_nullification"
+        ]
+      }
+    },
+    "arieti": {
+      "da": [
+        "twilightforest:bighorn_sheep"
+      ],
+      "forme": [
+        "threateningly_mobs:flame_horn_re"
+      ],
+      "finale": {
+        "titolo": "Ariete di Fiamma",
+        "abilita": [
+          "tensura:strength",
+          "tensura:heat_resistance",
+          "tensura:flame_attack_resistance"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Set Senza Nome",
+  "icon": "goety:nameless_cape",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dopo aver scoperto le più recondite vie della negromanzia, hai ideato un nuovo abito per ostentare la tua padronanza delle Arti oscure."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_cape"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il set funziona come il vecchio Necro Set, con qualche miglioria, e non infligge penalità a chi lo indossa sotto la luce del sole."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Cambiare colore",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Puoi anche cambiare il colore delle gemme e delle rifiniture della Crown o della Cape cliccando col tasto destro su un Haunted Mirror con una tintura, tenendo il pezzo nella mano secondaria. Per rimuovere il colore personalizzato, clicca col destro sullo specchio con un secchio d'acqua, sempre tenendo il pezzo nella mano secondaria."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:nameless_cape": 1,
+    "goety:nameless_crown": 2
+  }
+}

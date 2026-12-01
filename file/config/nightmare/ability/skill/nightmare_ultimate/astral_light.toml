@@ -1,0 +1,29 @@
+#Acquirement MP cost display baseline (evolution uses evolutionMinMagiculeCap).
+mpAcquirement = 750000.0
+#Minimum max magicules required to evolve (750k default).
+evolutionMinMagiculeCap = 750000.0
+#Anti-Skill creations via Creator must exceed this integer (default: need >10 i.e. count 11+).
+antiSkillCreatesFloor = 10
+#Tachyon Processing: flat Ability Mastery Gain while In-Slot on that mode.
+tachyonMasteryBonus = 25.0
+#Tachyon Processing: flat Ability Learning Gain while In-Slot on that mode.
+tachyonLearningBonus = 25.0
+#Bodily Recreation: seconds of hold required (skill tick = 1/s; hold uses 20 MC ticks per slice).
+bodilyHoldSeconds = 60
+#Bodily Recreation: MP drained each second while held.
+bodilyMpPerTickSecond = 5000.0
+#Bodily Recreation: cooldown after success (Tensura seconds).
+bodilyCooldownSeconds = 3600
+#Directive Imprint: cooldown after a successful imprint (Tensura seconds).
+directiveImprintCooldownSeconds = 600
+materialCreationSoftThreshold = 8192
+#Extra unique skill IDs merged into Astral Light Skill Creation (after Tensura Creator).
+astralExtraUniqueSkills = ["trnightmare:infinity", "trnightmare:ending", "trnightmare:coffin_of_darkness", "trnightmare:tempter", "trnightmare:breaker", "trnightmare:deadly_poison", "trnightmare:investigator"]
+#Ultimate skill IDs only offered from Astral Light Skill Creation when Astral Light is mastered.
+astralMasteredCreationUltimates = ["trnightmare:susanoo", "trnightmare:tsukiyomi", "trnightmare:amaterasu", "trnightmare:sandalaphon_judgment", "trnightmare:hastur", "trnightmare:agni", "trnightmare:belial", "trnightmare:azazel", "trnightmare:samael", "trnightmare:faust"]
+#Whether Creator can evolve into Astral Light.
+enableUltimateEvolution = true
+#Material Creation: highest tier paid from current magicules; higher tiers cost base max magicules and become bound.
+materialCreationSoftTier = "RARE"
+#Material Creation: multiplier on every manifestation cost.
+materialCreationCostMultiplier = 1.0

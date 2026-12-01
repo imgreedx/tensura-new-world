@@ -1,0 +1,25 @@
+{
+  "name": "Dark Anvil",
+  "icon": "goety:dark_anvil",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_dark_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le incudini sanno essere davvero fastidiose. Non solo si rompono, ma pretendono parecchia esperienza e hanno pure un limite a quanta ne accettano. Con la Dark Alloy puoi forgiare un'incudine di gran lunga migliore."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Dark Anvil si ripara da sola se piazzata sopra una $(l:intro/cursed_cage)Cursed Cage$(), da cui ogni tanto prende una grossa quantità di Energia delle anime per aggiustarsi. Usarla non raddoppia il costo di riparazione dell'oggetto, ma lo aumenta solo di 1. E invece di impedirti di riparare o incantare quando il costo in livelli è troppo alto, il costo si ferma al limite massimo, così potrai comunque lavorare l'oggetto sull'incudine."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:chipped_dark_anvil": 1,
+    "goety:damaged_dark_anvil": 1
+  }
+}

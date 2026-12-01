@@ -1,0 +1,24 @@
+{
+  "name": "Rituale dell'End",
+  "icon": "goety:void_block",
+  "category": "goety:rituals",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Trovarsi nell'End $(li)16 Void Block $(li)64 varianti di End Stone $(li)32 blocchi di Purpur di qualsiasi tipo"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/end_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'essenza concentrata del Vuoto aiuta a incanalare i poteri della fine di tutte le cose nei rituali arcani."
+    }
+  ]
+}

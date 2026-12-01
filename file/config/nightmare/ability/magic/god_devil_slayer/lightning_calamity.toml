@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the storm can be called to in blocks.
+range = 32.0
+#The radius of the storm in blocks.
+radius = 8.0
+#Ticks the storm lasts.
+durationTicks = 60
+#Ticks between two bolts.
+strikeTicks = 3
+#The radius of each bolt's impact in blocks.
+strikeRadius = 2.5
+#Total damage of each bolt.
+strikeDamage = 90.0
+#The most total damage the storm deals to one enemy.
+damageCap = 750.0

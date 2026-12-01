@@ -1,0 +1,473 @@
+{
+ "foxablazeultimate:ciel": {
+  "overview": [
+   "Ha registrato in silenzio tutto del suo padrone fino al momento in cui ha ricevuto un nome, e solo allora si è concesso di uscire dall'ombra."
+  ],
+  "mastery": [
+   "Usa i costi MP padroneggiati per Analysis, Synthesise e Separate. Cambia la probabilità di copia per analisi da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "La ricarica delle azioni riuscite passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella delle azioni fallite da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Separate riuscita usa la propria ricarica con padronanza."
+  ],
+  "modes": {
+   "analytical appraisal": {
+    "text": [
+     "Apre l'interfaccia di analisi."
+    ],
+    "mastery": []
+   },
+   "analysis": {
+    "text": [
+     "Analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, o {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza."
+    ],
+    "mastery": []
+   },
+   "refine": {
+    "text": [
+     "Apri la creazione ripetuta, oppure accovacciati e premi per raffinare oggetti dal menu di raffinazione."
+    ],
+    "mastery": []
+   },
+   "crafting": {
+    "text": [
+     "Apre il menu di scomposizione per recuperare gli ingredienti. Accovacciati e premi per aprire invece sintesi e separazione."
+    ],
+    "mastery": []
+   },
+   "synthesise": {
+    "text": [
+     "Apri l'interfaccia di sintesi delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza."
+    ],
+    "mastery": []
+   },
+   "separate": {
+    "text": [
+     "Apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza."
+    ],
+    "mastery": []
+   },
+   "authority management": {
+    "text": [
+     "Alterna tra Normal Assistance ed Emergency Takeover."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:fortuna": {
+  "overview": [
+   "Teletrasportati nello spazio, adatta la tua barriera agli attacchi ripetuti e proietta un'aura sacra che cura gli alleati e spaventa i nemici più deboli."
+  ],
+  "mastery": [],
+  "modes": {
+   "spacetime operation": {
+    "text": [
+     "Teletrasportati alle spalle del nemico che miri, o verso il punto mirato se non c'è un nemico selezionato. Portata massima: {cfg:fox_fortuna.Fortuna.teleportRange} blocchi."
+    ],
+    "mastery": []
+   },
+   "multidimensional barrier": {
+    "text": [
+     "Consuma 2.000 Magicule al secondo mentre è attiva ed entra in ricarica per 60 secondi quando la disattivi.",
+     "Riduzione iniziale della barriera: {cfg:fox_fortuna.Fortuna.barrierInitialReduction}.",
+     "Riduzione della barriera per passo: {cfg:fox_fortuna.Fortuna.barrierReductionPerStep}."
+    ],
+    "mastery": []
+   },
+   "sacred haki": {
+    "text": [
+     "Tieni premuto per proiettare il Sacred Haki: purifica e cura gli alleati nel tuo campo e spaventa i nemici con EP abbastanza inferiori ai tuoi."
+    ],
+    "mastery": [
+     "La ricarica di rilascio si accorcia di {calc:compact.reduction:extra.Haki.cooldown~extra.Haki.cooldownMastered} secondi, fino a {cfg:extra.Haki.cooldownMastered}."
+    ]
+   },
+   "haki coat": {
+    "text": [
+     "Applica un rivestimento di Haki che permette agli attacchi fisici e dello Spirito combattivo di superare Physical Attack Resistance. Premi di nuovo per rimuoverlo; altrimenti dura {cfg:extra.SacredHaki.coatDuration|sec}."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:hell_sniper": {
+  "overview": [
+   "Tieni premuto per caricare, poi rilascia per schierare un cerchio di mira. Sniping scaglia un ago contro il nemico selezionato; la padronanza sblocca una formazione fissa che spara raffiche ripetute in automatico. Entrambe le modalità colpiscono nemici viventi non giocatori ed escludono gli alleati."
+  ],
+  "mastery": [
+   "Porta i danni base diretti di ogni ago da {cfg:fox_hell_sniper.HellSniper.damage} a {cfg:fox_hell_sniper.HellSniper.damageMastered} e sblocca Infinite Sniping. Sniping mantiene il tempo di carica e il costo di attivazione normali."
+  ],
+  "modes": {
+   "sniping": {
+    "text": [
+     "Tieni premuto per {cfg:fox_hell_sniper.HellSniper.snipingChargeSeconds} s, poi rilascia mirando a un nemico idoneo non giocatore entro {cfg:fox_hell_sniper.HellSniper.targetingRange} blocchi. Una carica troppo breve o un bersaglio non valido non avviano il lancio.",
+     "Un lancio valido costa {cfg:fox_hell_sniper.HellSniper.magiculeCost} MP base e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.cooldownSeconds} secondi. Dopo essere apparso, aver mirato e essersi scaldato, il cerchio spara un ago da {cfg:fox_hell_sniper.HellSniper.damage} danni diretti base, o {cfg:fox_hell_sniper.HellSniper.damageMastered} con padronanza, prima delle difese."
+    ],
+    "mastery": []
+   },
+   "infinite sniping": {
+    "text": [
+     "Richiede padronanza. Tieni premuto per {cfg:fox_hell_sniper.HellSniper.infiniteChargeSeconds} s, poi rilascia. Paga {cfg:fox_hell_sniper.HellSniper.infiniteMagiculeCost} MP base una volta e avvia una ricarica di {cfg:fox_hell_sniper.HellSniper.infiniteCooldownSeconds} secondi. Non puoi avviare un'altra formazione finché questa è attiva.",
+     "Evoca {cfg:fox_hell_sniper.HellSniper.infiniteCircleCount} cerchi, da 3 a 32 al massimo, in un anello fisso attorno al punto di rilascio. Dopo la comparsa della formazione, la mira e il riscaldamento, attacca per {cfg:fox_hell_sniper.HellSniper.infiniteDurationSeconds} s, cercando bersagli entro {cfg:fox_hell_sniper.HellSniper.infiniteTargetingRange} blocchi da quel centro fisso.",
+     "Ogni raffica parte ogni {cfg:fox_hell_sniper.HellSniper.infiniteShotIntervalTicks|sec}. Ogni cerchio può sparare a un bersaglio idoneo dentro il suo cono di mira; ogni ago infligge {cfg:fox_hell_sniper.HellSniper.damageMastered} danni base diretti prima delle difese. Le raffiche non richiedono altri MP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:mammon": {
+  "overview": [
+   "Controlla i nemici, potenzia gli attacchi, proteggiti con uno scudo e ruba abilità idonee o parte degli EP massimi di un'altra creatura."
+  ],
+  "mastery": [],
+  "modes": {
+   "heart control": {
+    "text": [
+     "Mira a un nemico idoneo e tieni premuto per prenderne il controllo. Accovacciati e premi per liberare un bersaglio già sotto il tuo controllo temporaneo."
+    ],
+    "mastery": []
+   },
+   "greed flare": {
+    "text": [
+     "Potenzia l'attacco tuo o di un alleato, oppure colpisci un nemico con una vampata alimentata dagli spiriti. Accovacciati e usala su un potenziamento d'attacco esistente per rimuoverlo.",
+     "Con la tua salute spirituale attuale, il colpo nemico senza padronanza ha {calc:compact.spiritual:unique.Greed.flareAttack} danni base."
+    ],
+    "mastery": [
+     "Il colpo nemico infligge {calc:compact.spiritualdelta:unique.Greed.flareAttack~unique.Greed.flareAttackMastery} danni base in più, arrivando a {calc:compact.spiritual:unique.Greed.flareAttackMastery}."
+    ]
+   },
+   "death wish": {
+    "text": [
+     "Tieni nel mirino un nemico vicino tenendo premuto per {cfg:unique.Greed.deathTime|duration} per tentare un attacco mortale che ignora la schivata. Mentre ti concentri, il bersaglio subisce interferenze al movimento."
+    ],
+    "mastery": []
+   },
+   "multilayer barrier": {
+    "text": [
+     "Premi per aggiungere o togliere la tua barriera. Accovacciati e premi mirando a un alleato per aggiungere o togliere la sua."
+    ],
+    "mastery": []
+   },
+   "life steal": {
+    "text": [
+     "Ruba per sempre il {cfg:fox_mammon.Mammon.lifeStealEpFraction|pct} degli EP massimi di un bersaglio idoneo. I tuoi EP massimi devono superare i suoi."
+    ],
+    "mastery": [
+     "Ruba {calc:compact.delta:fox_mammon.Mammon.lifeStealEpFraction~fox_mammon.Mammon.lifeStealEpFractionMastered|pct} in più dei loro EP massimi, portando il trasferimento al {cfg:fox_mammon.Mammon.lifeStealEpFractionMastered|pct}."
+    ]
+   },
+   "skill steal": {
+    "text": [
+     "Ruba un'abilità idonea a caso che non possiedi già, togliendola al bersaglio. Con questa modalità non si possono rubare abilità uniche e supreme."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:raphael": {
+  "overview": [
+   "Ascolta i principi di tutte le cose; in silenzio, deduci cause ed effetti; riduci i mille poteri a un'unica risposta vera."
+  ],
+  "mastery": [
+   "Usa i costi MP padroneggiati per Analysis, Synthesise e Separate. Cambia la probabilità di copia per analisi da {cfg:fox_raphael.Raphael.analysisCopyChance|pct} a {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct}.",
+   "Il bonus all'apprendimento passa da {cfg:fox_raphael.Raphael.learningBonus} a {cfg:fox_raphael.Raphael.learningBonusMastered}; quello alla padronanza da {cfg:fox_raphael.Raphael.masteryBonus} a {cfg:fox_raphael.Raphael.masteryBonusMastered}. Anche Presence Sense e i bonus fissi agli AP/MP ottenuti usano i valori con padronanza.",
+   "La ricarica delle azioni riuscite passa da {cfg:fox_raphael.Raphael.activationCooldownSuccess} s a {cfg:fox_raphael.Raphael.activationCooldownSuccessMastered} s; quella delle azioni fallite da {cfg:fox_raphael.Raphael.activationCooldownFail} s a {cfg:fox_raphael.Raphael.activationCooldownFailMastered} s. Separate riuscita usa la propria ricarica con padronanza."
+  ],
+  "modes": {
+   "analytical appraisal": {
+    "text": [
+     "Mostra informazioni sui bersagli vicini."
+    ],
+    "mastery": []
+   },
+   "analysis": {
+    "text": [
+     "Analizza il bersaglio scelto e tenta una copia magica idonea. Costo base: {cfg:fox_raphael.Raphael.magiculeCostAnalysis} MP, o {cfg:fox_raphael.Raphael.magiculeCostAnalysisMastered} MP con padronanza."
+    ],
+    "mastery": []
+   },
+   "refine": {
+    "text": [
+     "Apre le funzioni di raffinazione di Raphael."
+    ],
+    "mastery": []
+   },
+   "crafting": {
+    "text": [
+     "Apre le funzioni di creazione di Raphael."
+    ],
+    "mastery": []
+   },
+   "synthesise": {
+    "text": [
+     "Apri l'interfaccia di sintesi delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSynthesise} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostSynthesiseMastered} MP con padronanza."
+    ],
+    "mastery": []
+   },
+   "separate": {
+    "text": [
+     "Apri l'interfaccia di separazione delle abilità. Costo base: {cfg:fox_raphael.Raphael.magiculeCostSeparate} MP, oppure {cfg:fox_raphael.Raphael.magiculeCostSeparateMastered} MP con padronanza."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:satanael": {
+  "overview": [
+   "Accumula ira e recupera Magicule in combattimento. Domina i nemici con un'aura d'ira o spendi tutta l'ira in uno Stampede potente e sfiancante."
+  ],
+  "mastery": [
+   "Queste modalità non hanno una potenza separata con padronanza."
+  ],
+  "modes": {
+   "wrath domination": {
+    "text": [
+     "Consuma di continuo 100 Magicule al secondo e colpisce i nemici entro 30 blocchi da chi la usa, dando loro Satanael Rage per 40 secondi."
+    ],
+    "mastery": []
+   },
+   "stampede release": {
+    "text": [
+     "A {cfg:fox_satanael.Satanael.stampedeRequiredWrath} di ira, entri in Stampede per {cfg:fox_satanael.Satanael.stampedeDurationTicks|sec}. Attacco, armatura, velocità e produzione di Magicule salgono ogni secondo; alla fine subisci {cfg:fox_satanael.Satanael.stampedeWeaknessDurationTicks|sec} di debolezza."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:shub_niggurath": {
+  "overview": [
+   "La copia su te stesso è limitata alle abilità innate, comuni ed extra: 2% di EP base permanenti, con 300 secondi di ricarica."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "foxablazeultimate:uriel": {
+  "overview": [
+   "Imprigiona i nemici, conserva oggetti, rimuovi le interferenze magiche, prendi il controllo della magia ostile e difenditi o attacca col potere spaziale."
+  ],
+  "mastery": [],
+  "modes": {
+   "imprison": {
+    "text": [
+     "Intrappola il bersaglio mirato in Infinite Imprisonment per {cfg:fox_uriel.Uriel.imprisonDuration|sec}; premi di nuovo per liberarlo."
+    ],
+    "mastery": [
+     "La prigionia dura {calc:compact.scaledelta:fox_uriel.Uriel.imprisonDuration~fox_uriel.Uriel.masteredPowerMultiplier|sec} in più, fino a {calc:compact.product:fox_uriel.Uriel.imprisonDuration~fox_uriel.Uriel.masteredPowerMultiplier|sec}."
+    ]
+   },
+   "imaginary space": {
+    "text": [
+     "Apre il magazzino immaginario esclusivo di Uriel, con 90 slot e un limite di 999 per cumulo."
+    ],
+    "mastery": []
+   },
+   "anomaly cleanse": {
+    "text": [
+     "Rimuovi da te gli effetti di Law Manipulation e Magic Interference. Accovacciati e premi mirando qualcuno per purificare lui invece."
+    ],
+    "mastery": [
+     "La ricarica si accorcia di {calc:compact.cooldownreduction:fox_uriel.Uriel.cleanseCooldown~fox_uriel.Uriel.masteredCooldownMultiplier|duration}, a {calc:compact.cooldown:fox_uriel.Uriel.cleanseCooldown~fox_uriel.Uriel.masteredCooldownMultiplier|duration}."
+    ]
+   },
+   "law takeover": {
+    "text": [
+     "Richiede padronanza. Prendi il controllo di un proiettile magico idoneo e metti in ricarica la stessa magia di chi l'ha lanciato."
+    ],
+    "mastery": []
+   },
+   "multilayer barrier": {
+    "text": [
+     "Premi per aggiungere o rimuovere la tua barriera. Accovacciati e premi per proteggere invece l'entità che miri.",
+     "Prima della padronanza, il tuo scudo ha {calc:compact.hp:fox_uriel.Uriel.barrierSelfMultiplier} HP di barriera alla tua salute massima."
+    ],
+    "mastery": [
+     "Il tuo scudo ottiene {calc:compact.hpdelta:fox_uriel.Uriel.barrierSelfMultiplier~fox_uriel.Uriel.masteredPowerMultiplier} HP di barriera in più, fino a {calc:compact.hpmastered:fox_uriel.Uriel.barrierSelfMultiplier~fox_uriel.Uriel.masteredPowerMultiplier}."
+    ]
+   },
+   "dimension ray": {
+    "text": [
+     "Tieni premuto per sparare un raggio spaziale continuo da {cfg:fox_uriel.Uriel.rayDamage} danni base per colpo. Rilascia per fermarti."
+    ],
+    "mastery": [
+     "Aggiunge {calc:compact.scaledelta:fox_uriel.Uriel.rayDamage~fox_uriel.Uriel.masteredPowerMultiplier} danni base, arrivando a {calc:compact.product:fox_uriel.Uriel.rayDamage~fox_uriel.Uriel.masteredPowerMultiplier}."
+    ]
+   },
+   "dimension storm": {
+    "text": [
+     "Evoca raggi spaziali intorno al punto in cui miri, ognuno da {cfg:fox_uriel.Uriel.stormDamage} danni base."
+    ],
+    "mastery": [
+     "Aggiunge {calc:compact.scaledelta:fox_uriel.Uriel.stormDamage~fox_uriel.Uriel.masteredPowerMultiplier} danni base, arrivando a {calc:compact.product:fox_uriel.Uriel.stormDamage~fox_uriel.Uriel.masteredPowerMultiplier}."
+    ]
+   }
+  }
+ },
+ "foxablazeultimate:veldora": {
+  "overview": [
+   "Soffia fulmini, colpisci con le tempeste e crea un dominio di tempesta che infligge danni. Con una spada puoi canalizzare un fendente prolungato di fulmine nero."
+  ],
+  "mastery": [],
+  "modes": {
+   "storm breath": {
+    "text": [
+     "Tieni premuto per sprigionare di continuo Storm Breath, infliggendo danni da soffio di fulmine ai nemici davanti a te e respingendoli."
+    ],
+    "mastery": []
+   },
+   "storm lightning": {
+    "text": [
+     "Evoca fulmini neri sul nemico preso di mira."
+    ],
+    "mastery": []
+   },
+   "storm domain": {
+    "text": [
+     "Scatena un dominio di tempesta attorno a chi la usa."
+    ],
+    "mastery": []
+   },
+   "black lightning": {
+    "text": [
+     "Con una spada in mano, tieni premuto per alzarla e calarla, poi mantieni davanti a te una nebbia di fulmini neri. Danni base primari: {cfg:fox_veldora.Veldora.slashDamage} per colpo.",
+     "Puoi muoverti e girarti durante carica e incanalamento; la nebbia segue la tua mira attuale."
+    ],
+    "mastery": [
+     "I danni principali aumentano di {calc:compact.delta:fox_veldora.Veldora.slashDamage~fox_veldora.Veldora.slashDamageMastered}, arrivando a {cfg:fox_veldora.Veldora.slashDamageMastered} prima della scalatura."
+    ]
+   }
+  }
+ },
+ "foxablazeultimate:beelzebuth": {
+  "overview": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati."
+  ],
+  "mastery": [
+   "Dimezza i costi base in MP di Isolation, Corrosion, Soul Steal e Soul Consume. Applica il moltiplicatore extra di padronanza configurato a portata e danni di predazione/nebbia e a raggio e danni della corrosione; le ricariche ereditate vengono divise per quel moltiplicatore. Anche la portata massima selezionabile della predazione usa quella con padronanza di Gluttony."
+  ],
+  "modes": {
+   "predation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "imaginary space": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "isolation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "corrosion": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "receive": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "soul steal": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "soul consume": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:velgrynd": {
+  "overview": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "scorching dragon liberation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "scorching excitation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "dimension jump": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "scorching dragon hegemony accelerated excitation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "foxablazeultimate:azathoth": {
+  "overview": [
+   "Ritirata in questo pack: ottenimento e uso normali disattivati."
+  ],
+  "mastery": [
+   "Espande Spatial Storage dal numero di pagine normale configurato a quello con padronanza, con 27 slot per pagina. Se la capienza configurata viene ridotta, gli slot occupati già salvati vengono conservati."
+  ],
+  "modes": {
+   "soul gluttony": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "void collapse": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "imaginary space": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "spacetime domination": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "dragon liberation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   },
+   "dragon nucleation": {
+    "text": [
+     "Questa modalità ritirata è disattivata in questo pack."
+    ],
+    "mastery": []
+   }
+  }
+ }
+}

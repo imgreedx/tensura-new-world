@@ -1,0 +1,22 @@
+{
+  "name": "Skull Focus",
+  "icon": "goety:skull_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con questo focus puoi evocare dei Teschi infestati da spiriti dell'aldilà, che ti seguiranno e si lanceranno contro qualsiasi mob ostile nei paraggi, esplodendo all'impatto."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/skull_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più teschi alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:skull_focus": 1
+  }
+}

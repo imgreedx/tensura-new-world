@@ -1,0 +1,24 @@
+{
+  "name": "Bombardment Focus",
+  "icon": "goety:bombardment_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una versione potenziata del modesto incantesimo Palla di fuoco. Ora puoi scagliare una raffica di palle di fuoco e librarti in volo come i Blaze."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/bombardment_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Incantare il focus con Durata aumenta il numero di raffiche che puoi sparare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() scaglierai due palle di fuoco in più per raffica."
+    }
+  ]
+}

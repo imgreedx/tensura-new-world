@@ -1,0 +1,40 @@
+{
+  "name": "Ragni strani",
+  "icon": "minecraft:cobweb",
+  "category": "goety:world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai notato che ultimamente si aggirano strani ragni, in certe zone particolari o semplicemente nell'oscurità, come gli altri mostri."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:web_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ragni che producono più ragnatele delle altre varianti: questi aracnidi codardi sparano le loro tele contro il bersaglio e attaccano solo quando è intrappolato. Se il bersaglio si avvicina, il ragno cerca di fuggire. Producono ragnatele di continuo, e per questo lasciano cadere Cobweb intatte."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:icy_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ragni che compaiono nei biomi freddi: i loro morsi infliggono Lentezza, proprio come le frecce di un Randagio. Camminano sulla Powder Snow e ne sono immuni."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_bone_spider",
+      "entity": "goety:bone_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_bone_spider",
+      "text": "Diffusi nelle Cripte, questi aracnidi ricoperti d'ossa scagliano Bone Shard da lontano e mordono se il bersaglio è vicino."
+    }
+  ]
+}

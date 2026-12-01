@@ -1,0 +1,64 @@
+{
+  "name": "Apostoli del Nether",
+  "icon": "goety:unholy_blood",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I seguaci più vicini al primo Cultista del Nether, Apollyon: questi esseri terrificanti diffondevano il verbo della Grande Fiamma al fianco del loro signore quando camminavano nell'Overworld. Alcuni Apostoli un tempo erano Re, Signori o Nobili; altri erano semplici Villici, fino ai più sciocchi tra i Villici stolti. Quando l'emissario compare, l'acqua attorno a lui ribolle e il cielo si oscura."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:apostle",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Apostolo non si degna di usare il suo vero potere contro un violento miscredente. Lo bersaglia con le frecce, scagliando di tanto in tanto un Hell Blast o evocando servi demoniaci a sua difesa. Dopo aver incassato un certo numero di colpi, o dopo aver lanciato un incantesimo, il demone si teletrasporta lasciandosi dietro una nube di fumo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando scende a metà della salute massima, l'Apostolo si rigenera e rivela la sua vera potenza. Se lo affronti nell'Overworld o in dimensioni simili, una tempesta si abbatte sul mondo non appena si mostra nella sua forma orrenda. I meteoriti iniziano a cadergli attorno, e la vera battaglia comincia. L'Apostolo cercherà di teletrasportarsi più spesso, e le sue frecce diventeranno molto più potenti, nei danni e negli effetti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per tutto lo scontro scaglia incantesimi orribili sul bersaglio, da una pioggia di lava ad anime dannate alle fiamme del Nether lanciate contro il nemico. Se il bersaglio gli è vicino, l'Apostolo evoca un cerchio di fuoco che, dopo pochi istanti, esplode scagliando in cielo qualunque creatura si trovi nei paraggi. Le esplosioni e il tornado di fiamme maledicono il bersaglio con Maleficio ardente, che annulla gli effetti della Resistenza al fuoco."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Apostolo si rigenera ogni volta che le sue frecce trafiggono le vittime. Se però viene colpito con un'arma incantata con Anatema, non potrà rigenerarsi per un periodo che dipende dal livello dell'incantesimo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:unholy_blood",
+      "text": "Nel sangue di un Apostolo scorrono energie necrotiche e infernali. Con esso si può ingannare la morte o compiere miracoli. Pare che un Apostolo non ne abbia poi molto, e che solo uccidendolo se ne possa estrarre una quantità apprezzabile. Quando muore, la tempesta si placa e i meteoriti smettono di cadere."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:inferno",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gli Inferno sono cugini dei Blaze, ma sono incantati perché la semplice acqua non li fermi, e le loro fiamme bruciano persino chi è immune al fuoco."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:malghast",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Più piccoli dei Ghast ma di gran lunga superiori, questi mostri straziati vomitano sfere di fiamma empia che bruciano qualsiasi cosa. Di tanto in tanto sparano anche una normale palla di lava, che puoi rispedire indietro con un colpo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:unholy_blood[minecraft:custom_data={Pure:1b}]",
+      "text": "Si sussurra che il loro sangue resti Puro se cade nel Nether..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:unholy_blood": 6
+  }
+}

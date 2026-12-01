@@ -1,0 +1,16 @@
+#Charge time in ticks. Releasing early cancels the spell.
+castTicks = 60
+#Magicule cost, spent when the charge begins.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 60
+#The length of the beam in blocks. It stops at walls.
+range = 40.0
+#Extra reach around the beam that counts as a hit, in blocks.
+hitRadius = 1.5
+#Total damage to every enemy on the beam.
+damage = 900.0
+#Damage multiplier against dragons.
+dragonMultiplier = 2.0
+#Ticks the beam stays visible.
+beamTicks = 20

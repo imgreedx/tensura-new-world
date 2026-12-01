@@ -1,0 +1,60 @@
+{
+ "routes": [
+  {
+   "id": "radice Earth di mortal_cultivation",
+   "grants": [
+    "tensura:earth_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "una radice spirituale Earth o Heaven (estratta a {name:mortal_cultivation:foundation_establishment_race})",
+   "needs": [
+    "race:mortal_cultivation:foundation_establishment_race"
+   ]
+  },
+  {
+   "id": "radice Fire di mortal_cultivation",
+   "grants": [
+    "tensura:flame_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "una radice spirituale Fire o Heaven (estratta a {name:mortal_cultivation:foundation_establishment_race})",
+   "needs": [
+    "race:mortal_cultivation:foundation_establishment_race"
+   ]
+  },
+  {
+   "id": "radice Water di mortal_cultivation",
+   "grants": [
+    "tensura:water_attack_resistance",
+    "tensura:poison_resistance"
+   ],
+   "kind": "given",
+   "text": "una radice spirituale Water o Heaven (estratta a {name:mortal_cultivation:foundation_establishment_race})",
+   "needs": [
+    "race:mortal_cultivation:foundation_establishment_race"
+   ]
+  },
+  {
+   "id": "radice Wind di mortal_cultivation",
+   "grants": [
+    "tensura:wind_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "una radice spirituale Wind o Heaven (estratta a {name:mortal_cultivation:foundation_establishment_race})",
+   "needs": [
+    "race:mortal_cultivation:foundation_establishment_race"
+   ]
+  },
+  {
+   "id": "radice Space di mortal_cultivation",
+   "grants": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "kind": "given",
+   "text": "una radice spirituale Space o Heaven (estratta a {name:mortal_cultivation:foundation_establishment_race})",
+   "needs": [
+    "race:mortal_cultivation:foundation_establishment_race"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+#Magicules needed to acquire Electromaster.
+magiculeAcquirement = 60000.0
+#Electro Body: share of Lightning damage you still take before mastery (0.5 = 50% less).
+electroBodyDamageTaken = 0.5
+#Level 5: share of a blocked Lightning hit that heals you instead (1.0 = all of it).
+electroBodyHealShare = 1.0
+#Electric Field: radius in blocks in which moving creatures are felt.
+fieldRadius = 24.0
+#Electric Field: a creature closer than this behind you triggers the ping.
+fieldBehindRadius = 8.0
+#Electric Field: half-angle in degrees of your front view; anything outside it counts as behind you.
+fieldFrontAngle = 110.0
+#Electric Field: seconds before the same creature can ping again.
+fieldPingCooldownSeconds = 3.0
+#Electric Field: most markers drawn at once.
+fieldMaxMarkers = 24
+#Magnetic Levitation: blocks within this many blocks of you hold you up.
+levitationRadius = 2.5
+#Magnetic Levitation: climbing speed up magnetic walls, in blocks per tick.
+levitationClimbSpeed = 0.2
+#Magnetic Levitation: hover sink speed in blocks per tick. Keep it above 0.032 on servers with allow-flight off.
+levitationHoverSink = 0.04
+#Magnetic Levitation: sink speed while sneaking, in blocks per tick.
+levitationSneakSink = 0.18
+#Magnetic Levitation: radius in blocks of the Shift yank.
+yankRadius = 12.0
+#Magnetic Levitation: pull strength of the Shift yank per pulse.
+yankStrength = 0.35
+#Magnetic Levitation: ticks between Shift yank pulses.
+yankIntervalTicks = 5
+#Railgun: reach in blocks.
+railgunRange = 64.0
+#Railgun: most targets the beam pierces.
+railgunPierce = 5
+#Railgun: Magicules spent per shot, on top of the coin.
+railgunMagiculeCost = 1000.0
+#Railgun: cooldown in seconds.
+railgunCooldownSeconds = 5
+#Coin Toss: Railgun cooldown in seconds.
+coinTossCooldownSeconds = 3
+#Railgun: Lightning damage with a Bronze Coin.
+railgunBronzeDamage = 60.0
+#Railgun: Lightning damage with a Silver Coin.
+railgunSilverDamage = 120.0
+#Railgun: Lightning damage with a Gold Coin.
+railgunGoldDamage = 200.0
+#Railgun: Lightning damage with a Stellar Gold Coin.
+railgunStellarDamage = 400.0
+#Railgun: break glass, panes and leaves along the beam (still respects mobGriefing and claims).
+railgunBreaksBlocks = true
+#Rapid Fire: seconds between automatic shots while held.
+rapidFireIntervalSeconds = 1.5
+#Rapid Fire: most coins fired per hold.
+rapidFireMaxShots = 5
+#Level 5: resistance bypass level of the Railgun (1 = resistances, 2 = nullifications too).
+levelFiveBypassLevel = 2.0
+#Iron Sand Sword: blade reach in blocks.
+sandSwordReach = 6.0
+#Grand Saw: blade reach in blocks.
+grandSawReach = 9.0
+#Iron Sand Sword: Lightning damage per swing.
+sandSwordDamage = 35.0
+#Iron Sand Sword: ticks between automatic swings while held.
+sandSwordSwingTicks = 10
+#Iron Sand Sword: Magicules drained every second.
+sandSwordMagiculePerSecond = 400.0
+#Iron Sand Sword: radius in blocks searched for sand lying next to an iron block.
+sandSearchRadius = 6
+#Iron Sand Sword: blade thickness in blocks used for hits along the blade.
+sandSwordWidth = 0.6
+#Grand Saw: Paralysis seconds on hit.
+grandSawParalysisSeconds = 1.0
+#Lightning Spear: reach in blocks.
+spearRange = 32.0
+#Lightning Spear: Lightning damage to the first target.
+spearDamage = 75.0
+#Lightning Spear: Lightning damage of each arc.
+spearArcDamage = 40.0
+#Lightning Spear: number of arcs.
+spearArcs = 2
+#Ten Billion Volts: number of arcs.
+tenBillionArcs = 4
+#Ten Billion Volts: damage multiplier in rain or thunder.
+tenBillionMultiplier = 2.0
+#Lightning Spear: arc jump radius in blocks.
+spearArcRadius = 6.0
+#Lightning Spear: Magicules spent per throw.
+spearMagiculeCost = 1500.0
+#Lightning Spear: cooldown in seconds.
+spearCooldownSeconds = 6
+#Electromagnetic Burst: charge time in seconds.
+burstChargeSeconds = 2.0
+#Electromagnetic Burst: pulse radius in blocks.
+burstRadius = 12.0
+#Electromagnetic Burst: Lightning damage to every enemy in the pulse.
+burstDamage = 200.0
+#Electromagnetic Burst: seconds of Magic Interference, golem stalls and disabled defenses.
+burstDisruptSeconds = 5.0
+#Electromagnetic Burst: Magic Interference amplifier.
+burstInterferenceAmplifier = 0
+#Electromagnetic Burst: Magicules spent per pulse.
+burstMagiculeCost = 8000.0
+#Electromagnetic Burst: cooldown in seconds.
+burstCooldownSeconds = 60
+#Blackout: Anti-Skill seconds on enemies.
+blackoutSeconds = 2.0
+#Railgun, Level 5 - Magnetic Round: reach in blocks to grab an anvil, iron block or minecart.
+roundGrabReach = 6.0
+#Railgun, Level 5 - Magnetic Round: flight distance in blocks.
+roundRange = 96.0
+#Railgun, Level 5 - Magnetic Round: speed in blocks per tick.
+roundSpeed = 1.6
+#Railgun, Level 5 - Magnetic Round: Lightning damage to everything it runs through.
+roundDamage = 600.0
+#Railgun, Level 5 - Magnetic Round: radius in blocks of the tunnel it bores.
+roundTunnelRadius = 1.2
+#Railgun, Level 5 - Magnetic Round: hardest block it can bore through (obsidian is 50).
+roundMaxHardness = 50.0
+#Railgun, Level 5 - Magnetic Round: most blocks one round can break.
+roundMaxBlocks = 600
+#Railgun, Level 5 - Magnetic Round: Magicules spent per round.
+roundMagiculeCost = 20000.0
+#Railgun, Level 5 - Magnetic Round: cooldown in seconds.
+roundCooldownSeconds = 20
+#Railgun, Level 5 - Iron Sand Whip: reach in blocks.
+whipReach = 10.0
+#Railgun, Level 5 - Iron Sand Whip: half-angle in degrees of the lash.
+whipAngle = 55.0
+#Railgun, Level 5 - Iron Sand Whip: Lightning damage per lash.
+whipDamage = 45.0
+#Railgun, Level 5 - Iron Sand Whip: pull strength per lash.
+whipPull = 0.9
+#Railgun, Level 5 - Iron Sand Whip: ticks between lashes while held.
+whipLashTicks = 12
+#Railgun, Level 5 - Iron Sand Whip and Wall: Magicules drained every second.
+whipMagiculePerSecond = 600.0
+#Railgun, Level 5 - Iron Sand Wall: distance in front of you in blocks.
+wallDistance = 2.5
+#Railgun, Level 5 - Iron Sand Wall: width in blocks.
+wallWidth = 5.0
+#Railgun, Level 5 - Iron Sand Wall: height in blocks.
+wallHeight = 4.0
+#Railgun, Level 5 - Billion Volt Spear: number of arcs.
+billionVoltArcs = 6
+#Railgun, Level 5 - Billion Volt Spear: a real lightning bolt strikes the last link in rain or thunder.
+billionVoltStrike = true
+#Railgun, Level 5 - Pulse Lock: seconds Electromagnetic Burst keeps enemies from flying.
+pulseLockSeconds = 3.0
+#Railgun, Level 5 - Pulse Lock: durability damage to each iron, chain or magisteel armour piece.
+pulseLockArmorDamage = 40
+#Railgun, Level 5 - Electronic Intrusion: seconds your lightning stalls constructs and disables defenses.
+intrusionSeconds = 2.0
+#Railgun, Level 5 - Electronic Intrusion: radius in blocks around a hit in which defenses are disabled.
+intrusionRadius = 3.0
+#Railgun, Level 5 - Magnetic Flight: radius in blocks in which iron or magisteel lets you fly.
+flightRadius = 6.0
+#Railgun, Level 5 - Magnetic Deflection: radius in blocks in which metal projectiles curve away.
+deflectRadius = 5.0
+#Railgun, Level 5 - Level 6 Shift: duration in seconds.
+shiftSeconds = 20.0
+#Railgun, Level 5 - Level 6 Shift: damage multiplier of all Railgun, Level 5 attacks while it lasts.
+shiftDamageMultiplier = 1.5
+#Railgun, Level 5 - Level 6 Shift: Magicules spent to enter it.
+shiftMagiculeCost = 50000.0
+#Railgun, Level 5 - Level 6 Shift: cooldown in seconds, counted from when it ends.
+shiftCooldownSeconds = 180
+#Railgun, Level 5 - Level 6 Shift: seconds of Exhaustion and Paralysis when it ends.
+shiftExhaustionSeconds = 5.0
+#Railgun, Level 5 - Level 6 Shift: share of max health lost when it ends (never lethal).
+shiftHealthCost = 0.25

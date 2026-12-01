@@ -1,0 +1,18 @@
+{
+  "name": "Mirror Focus",
+  "icon": "goety:illusion_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Studiando la magia delle illusioni puoi creare un Focus che evoca diversi sosia, pronti a distrarre le creature ostili perché non attacchino te. I sosia non infliggono alcun danno... a meno che tu non indossi un set completo di Illusive Robes, anche se comunque non faranno chissà quanto male."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/illusion_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:illusion_focus": 1
+  }
+}

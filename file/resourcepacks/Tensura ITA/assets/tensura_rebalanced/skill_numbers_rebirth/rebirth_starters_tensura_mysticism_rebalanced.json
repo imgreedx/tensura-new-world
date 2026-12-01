@@ -1,0 +1,198 @@
+{
+ "mysticism:exoskeleton": {
+  "activation": "Hold",
+  "summary": "Tieni premuto per un'armatura che cresce con i tuoi EP massimi.",
+  "text": "Un guscio vivente che cresce con te.",
+  "facts": [
+   [
+    "Use",
+    "Tieni premuto: il guscio c'è solo finché tieni premuto il tasto"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Cooldown",
+    "3 s dopo che la rilasci"
+   ],
+   [
+    "Gear",
+    "Puoi comunque indossare un'armatura sopra"
+   ]
+  ],
+  "tier": {
+   "head": [
+    "EP MASSIMI",
+    "ARMOUR",
+    "TOUGH",
+    "COME UN SET DI"
+   ],
+   "rows": [
+    [
+     "< 50,000",
+     "7",
+     "2",
+     "Cuoio di mostro C"
+    ],
+    [
+     "50,000",
+     "10",
+     "4",
+     "Cuoio di mostro B"
+    ],
+    [
+     "80,000",
+     "12",
+     "8",
+     "Cuoio di mostro A"
+    ],
+    [
+     "800,000",
+     "22",
+     "15",
+     "Cuoio di mostro speciale A"
+    ],
+    [
+     "4,000,000",
+     "28",
+     "20",
+     "Hihi'irokane"
+    ]
+   ],
+   "ep": [
+    0,
+    50000,
+    80000,
+    800000,
+    4000000
+   ]
+  },
+  "warn": [
+   "Non è passiva: niente ti protegge finché non la tieni premuta (o, una volta padroneggiata, finché non la attivi)."
+  ],
+  "mastered": "Con padronanza: diventa attivabile e tiene il guscio attivo. Attivare Dragon Skin la disattiva.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify exoskeleton_hold_*: armatura/resistenza mysticism:exoskeleton 7/2 (20k EP), 10/4 (60k), 12/8 (100k), 22/15 (1M), 28/20 (5M) solo mentre tieni premuto, rimossa al rilascio, ricarica 3; l'attivazione con padronanza ha mantenuto 12/8 per 120 tick; senza tenere premuto: 0. ExoskeletonSkill.java; mysticism intrinsic_config.toml [Exoskeleton] 50000/80000/800000/4000000"
+ },
+ "mysticism:light_manipulation": {
+  "activation": "Toggle / Hold",
+  "summary": "Potenziamento di luce gratuito; un breve raggio con mantenimento sugli MP massimi.",
+  "text": "Comanda la luce stessa: attacchi di luce più forti e un raggio tutto tuo.",
+  "facts": [
+   [
+    "Use",
+    "Attiva/disattiva per il potenziamento di luce gratuito; tieni premuto per il raggio"
+   ],
+   [
+    "Boost",
+    "Danni di luce [good]x1.5[/] mentre è attiva, gratis"
+   ],
+   [
+    "Beam",
+    "Di base: canalizzazione fino a 3 s, poi 10 s di recupero condiviso dei canali elementali; rilasciando i danni si fermano subito"
+   ],
+   [
+    "MP",
+    "Avvio predefinito: il maggiore tra 100 MP e il 2% degli MP massimi. Mantenimento: il maggiore tra 400 MP/s e l'8% degli MP massimi al secondo, pagato a ogni tick in cui tieni premuto"
+   ],
+   [
+    "Damage",
+    "Di base: 4 danni di luce grezzi per colpo riuscito, 6 con padronanza; al massimo 2 colpi/s per bersaglio; portata massima 18 blocchi"
+   ],
+   [
+    "Scaling",
+    "I danni del singolo colpo non sono DPS: potenziamenti di luce, EP/MP massimi e difese del bersaglio cambiano i danni reali"
+   ],
+   [
+    "Upgrade",
+    "Padroneggiata con 2,000,000 di EP massimi base: Light Domination, x2.0"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "Revisione di codice e configurazione 2026-10-21: Rebalance Core1.2.0 ManipulationChannels e manipulations.toml sincronizzato dal server; Mysticism Rebalanced1.1.0 MixinLightManipulationChannel e MixinLightManipulationHitCadence. I valori nativi esatti di LightManipulationSkill/BeamProjectile/SolarBeamProjectile sono fissati in validation/light-manipulation-audit-20261021. Il potenziamento passivo e Domination restano nativi; i valori dei canali del giocatore sono i predefiniti configurabili indicati."
+ },
+ "mysticism:relapse": {
+  "activation": "Press",
+  "summary": "Evoca un tuo clone d'ombra; ricarica di 300 s.",
+  "text": "Richiama nel mondo un'eco del tuo io dimenticato perché combatta al tuo fianco.",
+  "facts": [
+   [
+    "Use",
+    "Premi (Aleph). Le forme successive sbloccano Bet, Gimel, Daleth e Aleph: Null"
+   ],
+   [
+    "Clone",
+    "Un clone con le tue abilità e Magicule, danni d'attacco x1.5, ma Lentezza V e Fragilità II"
+   ],
+   [
+    "Dismiss",
+    "Accovacciati e premi per rimuovere il clone, anche durante la ricarica"
+   ],
+   [
+    "Cooldown",
+    "300 s (240 / 180 / 120 / 60 s nelle forme successive)"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "warn": [
+   "Solo la linea Forgotten può equipaggiare questa abilità."
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify relapse_forgotten: 1 tensura:clone, Lentezza 4 + Fragilità 1 (200 tick, rinnovate), attacco del clone 0.75 contro 0.5 di chi lancia (x1.5), ricarica 300, una seconda pressione in ricarica non ha fatto nulla, il ciclo delle modalità resta su Aleph, accovacciati+premi ha rimosso il clone; relapse_human_slot: slot rifiutato. RelapseSkill.java; mysticism intrinsic_config.toml [Relapse]"
+ },
+ "mysticism:restricted": {
+  "activation": "2 modes",
+  "summary": "Niente crescita di Magicule e quasi nessuna nuova abilità; guadagno e rigenerazione di Aura x3; attiva/disattiva per velocità e armatura.",
+  "text": "Una maledizione del cielo. I tuoi magicule non crescono mai e non puoi apprendere altre abilità, quindi vivi di spirito combattivo e Aura.",
+  "facts": [
+   [
+    "Curse",
+    "[bad]Niente crescita di Magicule, niente nuove abilità[/]"
+   ],
+   [
+    "Allowed",
+    "Tecniche dello spirito combattivo (non Energy né Maximum Charge), Resistenze e Annullamenti, Eye of Truth, Unpredictability, Divine Ki Release, Tenacity, Flame Domination (pagata con l'Aura), le abilità della tua linea di razza e la Unique con cui nasci"
+   ],
+   [
+    "Aura",
+    "Guadagno e rigenerazione di Aura [good]x3[/]"
+   ],
+   [
+    "Toggle",
+    "Gratis: +20% alla velocità di movimento e +2 di armatura, che crescono con la padronanza fino a +{cfg:mysticism_unique.Restricted.maximumStatBoost|pct} e +{cfg:mysticism_unique.Restricted.maximumFlatStatBoost|int} di armatura"
+   ],
+   [
+    "Mentre è attiva",
+    "Danni dello spirito combattivo {cfg:mysticism_unique.Restricted.battlewillMultiplier|mult}, danni in mischia {cfg:mysticism_unique.Restricted.physicalAttackMultiplier|mult}"
+   ],
+   [
+    "Slotted",
+    "Immune a Lentezza, Paura e Fardello"
+   ]
+  ],
+  "modes": [
+   {
+    "n": "Dash",
+    "trig": "Press",
+    "cost": "[ap]500 Aura[/]",
+    "d": "Scatta fino a {cfg:mysticism_unique.Restricted.decimateDistance|int} blocchi nella direzione in cui miri, colpendo tutto lungo il percorso con il tuo attacco + {cfg:mysticism_unique.Restricted.decimateDamage|int}. Devi essere a terra o in acqua."
+   },
+   {
+    "n": "Counter",
+    "trig": "Press",
+    "cost": "[ap]1,500 Aura[/]",
+    "d": "Una posizione di {cfg:mysticism_unique.Restricted.counterStateDuration|sec}: il colpo successivo non ha effetto e lascia l'attaccante Sbilanciato per {cfg:mysticism_unique.Restricted.counterImbalanceDuration|sec}. Ricarica {cfg:mysticism_unique.Restricted.counterCooldown|int} s."
+   }
+  ],
+  "warn": [
+   "È permanente per tutta la linea Restricted Human."
+  ],
+  "mastered": "Con padronanza: scatto di {cfg:mysticism_unique.Restricted.decimateDistanceMastered|int} blocchi / +{cfg:mysticism_unique.Restricted.decimateDamageMastered|int}, contrattacco {cfg:mysticism_unique.Restricted.counterStateDurationMastered|sec}, Resistance Degradation +1.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify restricted_*: magicule_gain -10000, aura_gain e aura_regeneration_multiplier x3 (ADD_MULTIPLIED_TOTAL +2); attivazione a padronanza 0: +0.2 a movimento/accovacciamento/caduta sicura e +2 armatura, padronanza 1000: +2.0 e +20; in slot: Lentezza e tensura:fear rifiutate, Debolezza applicata; Dash: -500 AP, spostamento di 11 blocchi, 7 colpi da 27.25 grezzi (1.5 x 1.5 critico + 25); Counter: -1500 AP, mysticism:countering 60 tick, colpo annullato, attaccante mysticism:imbalanced 100 tick, ricarica 15; mischia con attivazione dopo 3.19 contro 1.28. RestrictedSkill.java; mysticism unique_config.toml [Restricted]"
+ }
+}

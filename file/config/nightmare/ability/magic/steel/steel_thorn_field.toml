@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 14000.0
+#Cooldown in seconds.
+cooldown = 16
+#The range to the aimed point in blocks.
+aimRange = 32.0
+#The radius of the field in blocks.
+radius = 6.0
+#Seconds the field lasts.
+durationSeconds = 8
+#Damage per second to enemies inside the field.
+damagePerSecond = 21.75
+#Slowness level applied to enemies inside the field, starting at 0.
+slownessAmplifier = 2

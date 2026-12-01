@@ -1,0 +1,25 @@
+{
+  "name": "Mietitori",
+  "icon": "goety:spirit_fabric",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_reaper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Apparizioni incappucciate, abilissime con la falce e affamate di anime."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reaper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:grave_dust",
+      "title": "Grave Dust",
+      "text": "I Mietitori possono lasciar cadere della Grave Dust, utile per creare certi oggetti negromantici."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_dust": 2
+  }
+}

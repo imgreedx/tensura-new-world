@@ -1,0 +1,10 @@
+#Whether a caster who knows Lightning Dragon's Appetite feeds on lightning.
+enabled = true
+#Magicules restored when struck by lightning.
+magiculePerStrike = 5000.0
+#Magicules restored by draining a lightning rod with a sneaking right click.
+magiculePerRod = 1500.0
+#Seconds before the same lightning rod can be drained again.
+rodCooldownSeconds = 30
+#Whether a caster who knows Lightning Dragon's Appetite takes no lightning damage, including the lightning share of split magic.
+lightningImmunity = true

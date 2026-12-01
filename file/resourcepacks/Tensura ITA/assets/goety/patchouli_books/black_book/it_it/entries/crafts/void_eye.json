@@ -1,0 +1,17 @@
+{
+  "name": "Eye of the Void",
+  "icon": "goety:void_eye",
+  "category": "goety:crafts",
+  "advancement": "minecraft:story/enter_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Non sai cosa ti spinga a farlo, ma hai deciso di ricoprire un Eye of Ender con l'essenza del Vuoto, ottenendo un occhio speciale che conduce a $(l:world/final_terminal)un luogo di potere$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:void_eye",
+      "text": "Pare che usandolo venga lanciata una copia dell'occhio anziché l'occhio stesso. Ogni lancio, però, ne consuma la durabilità."
+    }
+  ]
+}

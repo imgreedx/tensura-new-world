@@ -1,0 +1,1030 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_hell"
+	group: "33322506917678CD"
+	icon: {
+		id: "tensura:daemon_core"
+	}
+	id: "293A05F81B2C67E9"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "62CB79AE31A6245F"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.75d
+			y: 12.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "79EAF81D144145E3"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.75d
+			y: 13.75d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70040100000009"]
+			icon: {
+				id: "tensura:daemon_essence"
+			}
+			id: "78131089292AAE66"
+			rewards: [{
+				id: "572137E83A5E3297"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:hell"
+				criterion: ""
+				icon: {
+					id: "tensura:daemon_essence"
+				}
+				id: "3FFE1E3CAF12B9A8"
+				type: "advancement"
+			}]
+			x: 16.25d
+			y: 10.5d
+		}
+		{
+			dependencies: ["78131089292AAE66"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "19C94C6328B110CD"
+			rewards: [{
+				id: "1E23DA7A09A00FB2"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:hella_cool"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "7A581FF4F8A4CDDD"
+				type: "advancement"
+			}]
+			x: 12.25d
+			y: 12.25d
+		}
+		{
+			dependencies: ["19C94C6328B110CD"]
+			icon: {
+				id: "tensura:low_magisteel_bone_golem"
+			}
+			id: "0745A21CDA4DE059"
+			optional: true
+			rewards: [{
+				id: "4F4ACE05865FEE67"
+				type: "xp"
+				xp: 9
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:build_body"
+				criterion: ""
+				icon: {
+					id: "tensura:low_magisteel_bone_golem"
+				}
+				id: "5593E0163601AFEA"
+				type: "advancement"
+			}]
+			x: 12.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0745A21CDA4DE059"]
+			icon: {
+				id: "tensura:daemon_core"
+			}
+			id: "4667BE91FFAE19F6"
+			optional: true
+			rewards: [
+				{
+					id: "626A75ABF4290114"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "0A2D3B5FFDC8DD02"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:rainbow_in_hell"
+				criterion: ""
+				icon: {
+					id: "tensura:daemon_core"
+				}
+				id: "730056264AE14BCE"
+				type: "advancement"
+			}]
+			x: 12.25d
+			y: 15.75d
+		}
+		{
+			dependencies: ["78131089292AAE66"]
+			icon: {
+				id: "tensura:adamantite_boots"
+			}
+			id: "5EC898F78AD722F4"
+			optional: true
+			rewards: [
+				{
+					id: "4E30B1EB0865B4B4"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "51FCF19377772AFE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:unholy_tourism"
+				criterion: ""
+				icon: {
+					id: "tensura:adamantite_boots"
+				}
+				id: "0D2D1B701DE7CF2A"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 12.25d
+		}
+		{
+			dependencies: ["78131089292AAE66"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "6175EED199CE42AA"
+			rewards: [{
+				id: "58F577579D1B31E0"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:underworld_barrens"
+				icon: {
+					id: "minecraft:grass_block"
+				}
+				id: "0E86EA2AE814DD60"
+				type: "biome"
+			}]
+			x: 14.25d
+			y: 12.25d
+		}
+		{
+			dependencies: ["78131089292AAE66"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "614390A8C94AC890"
+			rewards: [{
+				id: "2F835260E242C174"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:underworld_red_sands"
+				icon: {
+					id: "minecraft:grass_block"
+				}
+				id: "75C273379E152ADE"
+				type: "biome"
+			}]
+			x: 20.25d
+			y: 12.25d
+		}
+		{
+			dependencies: ["78131089292AAE66"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "1BD9A8161158E9AF"
+			rewards: [{
+				id: "6AC7D36B1D915491"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:underworld_sands"
+				icon: {
+					id: "minecraft:grass_block"
+				}
+				id: "55EDC7315DF9DB43"
+				type: "biome"
+			}]
+			x: 16.0d
+			y: 12.25d
+		}
+		{
+			dependencies: ["1BD9A8161158E9AF"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "3E24B47945C4897D"
+			rewards: [{
+				id: "679F222622AA9E6C"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "2EDC233A6C20C076"
+				structure: "tensura:hell/sand_ruin"
+				type: "structure"
+			}]
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["6175EED199CE42AA"]
+			icon: {
+				id: "tensura:greater_daemon_spawn_egg"
+			}
+			id: "7FC3E87B06F1433A"
+			rewards: [{
+				id: "7F4525DBD1CBC00E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:greater_daemon"
+				icon: {
+					id: "tensura:greater_daemon_spawn_egg"
+				}
+				id: "335F87A9A507856B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["696EB174CC7A61BE"]
+			icon: {
+				id: "tensura:monster_leather_b"
+			}
+			id: "667607B8985B38F3"
+			rewards: [{
+				id: "01AE8D88AB2F9A24"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				advancement: "tensura:monster_tamer"
+				criterion: ""
+				icon: {
+					id: "tensura:monster_leather_b"
+				}
+				id: "2A4ACC775E392754"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["667607B8985B38F3"]
+			icon: {
+				id: "tensura:monster_leather_a"
+			}
+			id: "3A4D8E8A9783D359"
+			rewards: [{
+				id: "3ADF9BD999F3F46A"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:hear_me_direwolves"
+				criterion: ""
+				icon: {
+					id: "tensura:monster_leather_a"
+				}
+				id: "6C7227A3C0C747AF"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3A4D8E8A9783D359"]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "4BECC185873601AF"
+			optional: true
+			rewards: [
+				{
+					id: "64CC7351E63C5821"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "557968FBFDB2AFEE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:good_boy"
+				criterion: ""
+				icon: {
+					id: "minecraft:bone"
+				}
+				id: "242367E4F90C7CD3"
+				type: "advancement"
+			}]
+			x: 0.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["667607B8985B38F3"]
+			icon: {
+				id: "tensura:monster_saddle"
+			}
+			id: "78B93FD12E811F52"
+			rewards: [{
+				id: "10B9ECAE088A34DC"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				id: "1309693A7199D3F9"
+				item: { count: 1, id: "tensura:monster_saddle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["78B93FD12E811F52"]
+			icon: {
+				id: "tensura:centipede_stinger"
+			}
+			id: "005234EF490F198E"
+			optional: true
+			rewards: [{
+				id: "061F5DD208FD9816"
+				type: "xp"
+				xp: 9
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:choo_choo"
+				criterion: ""
+				icon: {
+					id: "tensura:centipede_stinger"
+				}
+				id: "446446CC0C457BC9"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["78B93FD12E811F52"]
+			icon: {
+				id: "tensura:sissie_tooth"
+			}
+			id: "790CE5AE63052BC5"
+			optional: true
+			rewards: [{
+				id: "3E476BE3B3CFFA96"
+				type: "xp"
+				xp: 9
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:killer_fish"
+				criterion: ""
+				icon: {
+					id: "tensura:sissie_tooth"
+				}
+				id: "7614FCD10D9FEFFC"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["667607B8985B38F3"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "471B1D9D77A5D9C1"
+			rewards: [{
+				id: "6119AB379ECFFD6E"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:name_a_mob"
+				criterion: ""
+				icon: {
+					id: "minecraft:name_tag"
+				}
+				id: "2594474F700988C2"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["471B1D9D77A5D9C1"]
+			icon: {
+				id: "tensura:dark_jacket"
+			}
+			id: "67A766035671F0AF"
+			optional: true
+			rewards: [
+				{
+					id: "27B4E0D675C957F2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1DA22A7FAC8C558A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:ruler_of_monster"
+				criterion: ""
+				icon: {
+					id: "tensura:dark_jacket"
+				}
+				id: "3F74BCF729FA1A71"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["667607B8985B38F3"]
+			icon: {
+				id: "tensura:slime_chunk"
+			}
+			id: "39FDD541A92B5FFD"
+			rewards: [{
+				id: "4886F0147858B50F"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				advancement: "tensura:tamed_a_slime"
+				criterion: ""
+				icon: {
+					id: "tensura:slime_chunk"
+				}
+				id: "7DA4DC87E1EF6383"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["39FDD541A92B5FFD"]
+			icon: {
+				id: "tensura:slime_in_a_bucket"
+			}
+			id: "79090DB7F51FBA70"
+			rewards: [{
+				id: "778B7C2828D9AD33"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				advancement: "tensura:get_bucketed"
+				criterion: ""
+				icon: {
+					id: "tensura:slime_in_a_bucket"
+				}
+				id: "7719BDE21850E5D7"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["79090DB7F51FBA70"]
+			icon: {
+				id: "tensura:slime_core"
+			}
+			id: "59D5E5D4A0A5DF2D"
+			optional: true
+			rewards: [{
+				id: "209AFE83D9F734F2"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "tensura:grow_a_slime"
+				criterion: ""
+				icon: {
+					id: "tensura:slime_core"
+				}
+				id: "5607C4B316BE0D31"
+				type: "advancement"
+			}]
+			x: 10.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["59D5E5D4A0A5DF2D"]
+			icon: {
+				id: "tensura:slime_chunk_block"
+			}
+			id: "0294DE39D588DAA9"
+			optional: true
+			rewards: [
+				{
+					id: "37C1B0190F32CE3E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "208D03BB7693C72B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:king_slime"
+				criterion: ""
+				icon: {
+					id: "tensura:slime_chunk_block"
+				}
+				id: "728FFC213883D06F"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["59D5E5D4A0A5DF2D"]
+			icon: {
+				id: "tensura:slime_staff"
+			}
+			id: "0C11876FA9B7B69F"
+			optional: true
+			rewards: [
+				{
+					id: "74926C675F2038A9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "6EC676074A1CF702"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:slime_army"
+				criterion: ""
+				icon: {
+					id: "tensura:slime_staff"
+				}
+				id: "1AE72595C5C65AEF"
+				type: "advancement"
+			}]
+			x: 11.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["79090DB7F51FBA70"]
+			icon: {
+				id: "tensura:chilled_slime"
+			}
+			id: "22FD28820A5E9E9E"
+			optional: true
+			rewards: [
+				{
+					id: "72E924281052A241"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2733EBC2AB8E3BB7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "tensura:slime_traitor"
+				criterion: ""
+				icon: {
+					id: "tensura:chilled_slime"
+				}
+				id: "6D6553E150FA69E8"
+				type: "advancement"
+			}]
+			x: 14.25d
+			y: 5.75d
+		}
+		{
+			dependencies: ["39FDD541A92B5FFD"]
+			id: "689644E4386DB6D9"
+			rewards: [{
+				id: "16284C4A5F49779A"
+				type: "xp"
+				xp: 6
+			}]
+			tasks: [{
+				id: "006903E611FDBC96"
+				item: { count: 1, id: "tensura:chilled_slime" }
+				type: "item"
+			}]
+			x: 16.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39FDD541A92B5FFD"]
+			id: "646BBE48DCAE993C"
+			rewards: [{
+				id: "42B3197575F7ABEF"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0034A481ABA72619"
+				item: { count: 1, id: "tensura:slime_chunk" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39FDD541A92B5FFD"]
+			id: "49379D2BEB58D50A"
+			rewards: [{
+				id: "031C864D968CADFB"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "472A6A3EA7E2B23B"
+				item: { count: 1, id: "tensura:slime_core" }
+				type: "item"
+			}]
+			x: 19.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7CC53DD4D3A53BD6"]
+			icon: {
+				id: "tensura:hipokute_flower"
+			}
+			id: "53E263A1425849E8"
+			rewards: [{
+				id: "295EC08553DEEA8F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "tensura:ancient_forest"
+				icon: {
+					id: "tensura:hipokute_flower"
+				}
+				id: "349158AF5C5B0876"
+				type: "biome"
+			}]
+			x: 2.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "2D736F5BC111C3E7"
+			rewards: [{
+				id: "6B71D82D62D5D572"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "0C77F7E7BCD27577"
+				structure: "tensura:labyrinth/labyrinth_tree"
+				type: "structure"
+			}]
+			x: 7.75d
+			y: 13.75d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "2B3C0F74A465D28C"
+			rewards: [{
+				id: "16463ECDC0A0D9E8"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "046D1CBC4895B629"
+				structure: "tensura:ruin/warp/plains_warp_pad"
+				type: "structure"
+			}]
+			x: 9.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:grimoire_a"
+			}
+			id: "2047734C8722E429"
+			rewards: [{
+				id: "5FEC413DFF83F38A"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "tensura:grimoire_a"
+				}
+				id: "7B272DB1EFD1327A"
+				structure: "tensura:ruin/wizard_tower/ruined"
+				type: "structure"
+			}]
+			x: 9.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			icon: {
+				id: "tensura:aqua_frog_spawn_egg"
+			}
+			id: "1E42B6B2358D2790"
+			rewards: [{
+				id: "15211D433800C90E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:aqua_frog"
+				icon: {
+					id: "tensura:aqua_frog_spawn_egg"
+				}
+				id: "5C3539148E39F3E9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			icon: {
+				id: "tensura:beast_gnome_spawn_egg"
+			}
+			id: "0AF59B07E499C2B7"
+			rewards: [{
+				id: "69E08430908E7D79"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:beast_gnome"
+				icon: {
+					id: "tensura:beast_gnome_spawn_egg"
+				}
+				id: "69D081B309C4E540"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			icon: {
+				id: "tensura:blade_tiger_spawn_egg"
+			}
+			id: "02B382190CCD7F9C"
+			rewards: [{
+				id: "67729A6868201493"
+				type: "xp"
+				xp: 4
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:blade_tiger_spawn_egg"
+				}
+				id: "3296862426768F5A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:blade_tiger"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			icon: {
+				id: "tensura:cattledeer_spawn_egg"
+			}
+			id: "24B4B2D07A5C1FFE"
+			rewards: [{
+				id: "0519842F54E110E5"
+				type: "xp"
+				xp: 4
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:cattledeer_spawn_egg"
+				}
+				id: "4FEBAABFEEBA8D42"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:cattledeer"
+				type: "observation"
+			}]
+			x: 2.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:feathered_serpent_spawn_egg"
+			}
+			id: "09999AA01FF5C42A"
+			rewards: [{
+				id: "09DE215D1429F86F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:feathered_serpent"
+				icon: {
+					id: "tensura:feathered_serpent_spawn_egg"
+				}
+				id: "6F7546D0A8A8D848"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["53E263A1425849E8"]
+			icon: {
+				id: "tensura:giant_ant_spawn_egg"
+			}
+			id: "0BC162C8D5E0F6CD"
+			rewards: [{
+				id: "265151913F33E630"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:giant_ant"
+				icon: {
+					id: "tensura:giant_ant_spawn_egg"
+				}
+				id: "1A68C9471A2557E6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["24B4B2D07A5C1FFE"]
+			id: "21B27CDD59254EBB"
+			rewards: [{
+				id: "256318EE26EFF3E3"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "7D2511DEFD79B67E"
+				item: { count: 1, id: "tensura:monster_leather_d" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 13.75d
+		}
+		{
+			dependencies: ["02B382190CCD7F9C"]
+			id: "549DBC7ABCACEE53"
+			rewards: [{
+				id: "4736E4B9E1722703"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "6D20DA61999ED896"
+				item: { count: 1, id: "tensura:monster_leather_a" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["0BC162C8D5E0F6CD"]
+			id: "23D200EDA9B939F5"
+			rewards: [
+				{
+					id: "7D6C3F12FFFAACDC"
+					type: "xp"
+					xp: 2
+				}
+				{
+					count: 2
+					id: "41B28DD97506AA08"
+					item: {
+						count: 1
+						id: "minecraft:tripwire_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1C005B6100F48BC5"
+				item: { count: 1, id: "tensura:giant_ant_leg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.75d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Servo Maverick",
+  "icon": "goety:wicked_boline",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/craft_unholy_robe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Maverick sembrano così devoti al Nether da obbedire solo a chi lo è altrettanto. Tuttavia, se indossi il set Unholy vicino a un mercante che si trova sotto un blocco di Crying Obsidian, il neoconvertito ti vedrà come un signore del Nether e obbedirà ai tuoi ordini."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:maverick_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche commerciare con il tuo Servo Maverick dandogli uno Smeraldo, senza bisogno di indossare l'abbigliamento adatto. Puoi commerciare anche con altri Servi Maverick, purché tu sia alleato del loro padrone (se ne hanno uno) e indossi l'abbigliamento adatto."
+    }
+  ]
+}

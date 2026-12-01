@@ -1,0 +1,18 @@
+{
+  "name": "Feasting Focus",
+  "icon": "goety:feast_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie al potere delle Ender Pearl e dell'Hunger Core puoi far spuntare delle Zanne sotto i piedi di qualsiasi creatura intorno a te. È più preciso del solito Biting Focus, ma solo se la creatura resta ferma."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/feast_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:feast_focus": 1
+  }
+}

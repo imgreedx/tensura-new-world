@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 18
+#The reach of the mark in blocks.
+range = 32.0
+#Ticks between the mark and the strike.
+delayTicks = 6
+#Total damage to the marked enemy; others in the radius take half.
+damage = 80.0
+#The radius around the marked enemy that the strike also hits.
+radius = 0.0
+#Seconds of this school's affliction on every enemy struck.
+effectSeconds = 1.0

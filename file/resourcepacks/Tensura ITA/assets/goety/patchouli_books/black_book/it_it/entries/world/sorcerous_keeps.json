@@ -1,0 +1,23 @@
+{
+  "name": "Torri stregate",
+  "icon": "goety:crag_bricks",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli Illager tendono a dedicarsi a una sola branca della magia, ma si dice che alcuni cerchino di padroneggiarle tutte, rinchiudendosi in torri specializzate... insieme a qualche prigioniero."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/sorcerous_keep.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/sorcerous_keep"
+    }
+  ]
+}

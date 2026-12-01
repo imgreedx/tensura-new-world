@@ -1,0 +1,23 @@
+#Cast time in seconds.
+castTime = 1
+#Magicule cost to cast.
+magiculeCost = 50000.0
+#The piercing damage of the drill.
+damage = 450.0
+#The barrier bypass level of the drill.
+barrierBypass = 3.0
+#The range of the drill in blocks.
+range = 48.0
+#The speed of the drill (blocks per tick).
+speed = 1.5
+#The radius of the drill in blocks.
+radius = 1.6
+#Ticks the drill grinds at the end of its path.
+grindTicks = 20
+#Cooldown in seconds.
+cooldown = 6
+breakBlocks = true
+#The blast resistance that stops the drill (1200 = obsidian).
+maxBlastResistance = 1200.0
+#The max blocks per tick that show the break effect.
+breakEffectsPerTick = 8

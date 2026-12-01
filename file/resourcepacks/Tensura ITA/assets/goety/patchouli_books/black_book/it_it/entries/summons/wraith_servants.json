@@ -1,0 +1,48 @@
+{
+  "name": "Servo spettro",
+  "icon": "goety:wraith_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi spettri vengono richiamati e piegati alla tua volontà al punto che i loro Mazzi di ghiaccio non toccano né te né i tuoi alleati."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con uno $(l:focuses/necromancy/spooky_focus)Spooky Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_wraith_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare gli Spettri cliccandoli con il tasto destro tenendo dell'Ectoplasm."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "entity": "goety:muck_wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "text": "Una variante dello spettro: questi fantasmi che richiamano gas acido compaiono quando li evochi in un bioma di Palude."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "entity": "goety:border_wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "text": "Una variante dello spettro: queste creature che vomitano ghiaccio compaiono quando le evochi in una $(l:world/crypts)Cripta$()."
+    }
+  ]
+}

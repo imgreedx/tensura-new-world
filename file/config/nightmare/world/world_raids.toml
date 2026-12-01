@@ -1,0 +1,134 @@
+#Master switch for server-wide world raid events (Calamity raids and Calamity Nights). Admin commands still work while the scheduler is off.
+enabled = true
+#Whether the scheduler may start Calamity raids on its own.
+calamityRaidsEnabled = true
+#Whether the scheduler may start Calamity Nights on its own.
+calamityNightsEnabled = true
+#Whether the Orc Disaster horde can be rolled by the scheduler.
+orcEnabled = true
+#Whether the Daemon incursion can be rolled by the scheduler.
+daemonEnabled = true
+#Whether the Holy crusade can be rolled by the scheduler.
+holyEnabled = true
+#Whether Calamity beasts can be rolled by the scheduler.
+calamityEnabled = true
+#Roll weight of the Orc Disaster horde.
+orcWeight = 30
+#Roll weight of the Daemon incursion.
+daemonWeight = 25
+#Roll weight of the Holy crusade.
+holyWeight = 25
+#Roll weight of Calamity beasts.
+calamityWeight = 20
+#Lowest tier at which the scheduler may send a Calamity beast raid (admin commands ignore this).
+calamityBeastMinTier = 3
+#Fewest players that must be online for the scheduler to roll an event.
+minOnlinePlayers = 1
+#Chance, rolled once per in-game day, that a Calamity raid starts.
+calamityDailyChance = 0.03
+#In-game days after a Calamity raid before another may be rolled.
+calamityCooldownDays = 10
+#Chance, rolled once per dusk, that a Calamity Night starts.
+nightDailyChance = 0.02
+#In-game days after a Calamity Night before another may be rolled.
+nightCooldownDays = 12
+#Dimension the scheduler sends Calamity raids to.
+raidDimension = "minecraft:overworld"
+#Dimensions the scheduler may cast a Calamity Night over. Only dimensions with a day cycle make sense.
+nightDimensions = ["minecraft:overworld"]
+#Seconds between the server-wide announcement and the army landing.
+countdownSeconds = 300
+#Nearest a scheduled landing site may be to the online player it is picked around, in blocks.
+minDistance = 150
+#Farthest a scheduled landing site may be from the online player it is picked around, in blocks.
+maxDistance = 400
+#Players within this many blocks of the landing site count toward the raid's strength.
+strengthRadius = 256
+#Minutes after landing the defenders have to slay the raid boss before the army marches.
+timeLimitMinutes = 15
+#Minutes a marching army keeps going before it withdraws.
+marchMaxMinutes = 20
+#How far a marching army looks for a nation claim before settling for the nearest player, in blocks.
+marchSearchRadius = 2048
+#Seconds before the next wave arrives even if the current one still stands.
+waveTimeoutSeconds = 600
+#The next wave arrives once this share of the current wave or less is still alive.
+waveAdvanceFraction = 0.0
+#Players within this many blocks of the army see the raid's boss bar.
+barRange = 192
+#Chunk radius kept loaded around a Calamity raid while it runs.
+loadRadiusChunks = 3
+#Max EP of the strongest nearby player needed for tiers 1 to 5, in order.
+tierEpThresholds = [0, 50000, 250000, 1000000, 4000000]
+#Every this many extra players nearby raises the tier by one (0 disables).
+playersPerTierBonus = 3
+#Extra raiders per wave for every player beyond the first, as a share of the wave (0.35 = +35%).
+countPerExtraPlayer = 0.35
+#Cap on the player-count multiplier for wave sizes.
+maxCountMultiplier = 3.0
+#Max health added to raiders per tier above 1, as a share of their base health.
+healthPerTier = 0.2
+#Attack damage added to raiders per tier above 1, as a share of their base damage.
+damagePerTier = 0.15
+#Raid boss max health change per tier away from tier 3, as a share of its base health (tier 1 = 1 - 2x, tier 5 = 1 + 2x).
+bossHealthPerTier = 0.3
+#Whether raiders break blocks, set fires and blast walls on their way to their targets.
+griefing = true
+#Whether raider destruction obeys the mobGriefing gamerule.
+respectMobGriefingGamerule = true
+#Whether raiders spare FTB Chunks claims that are not nation claims.
+respectFtbClaims = true
+#Raiders never break blocks harder than this (stone 1.5, iron block 5, obsidian 50).
+maxBlockHardness = 25.0
+#Block hits all raiders of one event may land per second.
+blockHitsPerSecond = 8
+#Hits a block needs before it breaks: 1 + hardness x this value.
+hitsPerHardness = 2.0
+#Extra digging power per tier above 1 (a hit counts as 1 + this x (tier - 1)).
+digPowerPerTier = 0.25
+#Whether broken blocks drop as items. Container contents always drop.
+dropBrokenBlocks = true
+#Whether raiders of burning factions set fires.
+fires = true
+#Seconds between fire attempts for each burning raider.
+fireIntervalSeconds = 8
+#Whether siege raiders (bosses and siege captains) blast through walls.
+explosions = true
+#Power of raider blasts (TNT is 4).
+explosionPower = 3.0
+#Seconds between blasts for each siege raider.
+explosionIntervalSeconds = 15
+#Whether active nation Ward Pylon domes soak up raider block damage instead of the blocks.
+wardPylonsAbsorb = true
+#Multiplier on all world raid reward rolls.
+rewardMultiplier = 1.0
+#Smallest share of the total contribution a player needs to claim Calamity raid spoils.
+minContributionShare = 0.02
+#Multiplier on Calamity Night reward rolls.
+nightRewardMultiplier = 0.5
+#Seconds between raider waves around each player during a Calamity Night.
+nightWaveIntervalSeconds = 90
+#Raiders sent at each player per Calamity Night wave, before the tier bonus.
+nightBaseRaidersPerPlayer = 2
+#Extra raiders per Calamity Night wave for every tier above 1.
+nightRaidersPerTier = 1
+#Most living Calamity Night raiders hunting one player at once.
+nightMaxAlivePerPlayer = 6
+#Nearest a Calamity Night raider spawns to its player, in blocks.
+nightSpawnMinDistance = 24
+#Farthest a Calamity Night raider spawns from its player, in blocks.
+nightSpawnMaxDistance = 40
+#Lowest tier at which a captain comes for each player at midnight.
+nightCaptainsFromTier = 3
+#Max health added to hostile mobs during a Calamity Night, as a share of base health, before the tier bonus.
+nightMobHealthBonus = 0.5
+#Attack damage added to hostile mobs during a Calamity Night, as a share of base damage, before the tier bonus.
+nightMobDamageBonus = 0.3
+#Flat armor added to hostile mobs during a Calamity Night, before the tier bonus.
+nightMobArmorBonus = 4.0
+#Movement speed added to hostile mobs during a Calamity Night, as a share of base speed.
+nightMobSpeedBonus = 0.1
+#Extra share of every Calamity Night mob bonus per tier above 1 (0.25 = tier 5 gives double).
+nightBonusPerTier = 0.25
+#Whether players are kept from sleeping through a Calamity Night.
+nightBlocksSleep = true

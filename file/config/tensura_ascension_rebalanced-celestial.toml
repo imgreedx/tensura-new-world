@@ -1,0 +1,6 @@
+#Total probability of any natural celestial event per complete 24000-tick dawn-to-dawn cycle. One roll for the entire cycle, not one roll per event. Sleep or time skips can miss a selected event's window. Ascension's original per-event chance values serve only as relative selection weights.
+# Default: 0.08
+# Range: 0.0 ~ 1.0
+event-chance-per-cycle = 0.08
+#Exclude the last actual event kind from the next natural event's selection, even across quiet cycles and server restarts. Different event kinds may occur in consecutive cycles. Explicit admin summons still override natural scheduling.
+prevent-consecutive-repeats = true

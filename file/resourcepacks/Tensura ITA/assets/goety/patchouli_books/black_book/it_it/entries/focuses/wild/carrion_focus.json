@@ -1,0 +1,26 @@
+{
+  "name": "Carrion Focus",
+  "icon": "goety:carrion_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie alla carne marcia puoi ingrossare e rimpinzare alcune delle mosche evocate con lo $(l:focuses/wild/swarm_focus)Swarm Focus$(), trasformandole in $(l:summons/carrion_flies)Carrion Flies$(). Quando una di loro uccide il suo bersaglio, dal cadavere nasceranno dei vermi che ti seguiranno anche loro."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/carrion_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wild_staff)Wild Staff$() evocherai più Carrion Flies; indossando una Wild Robe le renderai più forti, aumentandone salute e danni."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aggiunto su suggerimento di @NUTTAR"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:carrion_focus": 1
+  }
+}

@@ -1,0 +1,60 @@
+#Enable Azathoth evolution.
+enableEvolution = true
+#Base max magicule required to acquire Azathoth (reduced per owned True Dragon ultimate).
+mpAcquirement = 2.0E7
+#Max magicule discount per owned True Dragon ultimate (Veldora, Velgrynd, Velzard, Velgaia).
+mpDiscountPerTrueDragon = 5000000.0
+#Minimum total EP (non-consumed) when player owns at least one True Dragon ultimate.
+epRequirement = 4.0E7
+#Minimum total EP (non-consumed) when player owns no True Dragon ultimates.
+epRequirementNoTrueDragon = 6.0E7
+#Named subordinates required.
+namedSubordinates = 100
+#Mastered skills required.
+masteredSkills = 100
+#MP cost to sacrifice a True Dragon into Azathoth after evolution (max magicule gate + drain amount).
+nucleationSacrificeMp = 250000.0
+#Soul Gluttony predation range.
+soulGluttonyRange = 12.0
+#Soul Gluttony base damage for mist.
+soulGluttonyDamage = 50.0
+#Soul Gluttony MP per tick while held.
+soulGluttonyMpPerTick = 500.0
+#Nihility generated per second while holding Nihility Generation.
+nihilityGenPerSecond = 500.0
+#Nihility per second while holding Nihility Generation with a named Raphael.
+nihilityGenNamedRaphaelPerSecond = 5000.0
+#Passive Nihility per second from named Raphael when mastered.
+nihilityPassivePerSecond = 500.0
+#Imaginary Blade nihility cost.
+imaginaryBladeNihility = 1500.0
+#Imaginary Blade nihility cost when mastered.
+imaginaryBladeNihilityMastered = 1000.0
+#Imaginary Blade void damage per hit.
+imaginaryBladeVoidDamage = 250.0
+#Soul Nucleation nihility cost.
+soulNucleationNihility = 50000.0
+#Cooldown (Manas skill ticks, ~one per second) after releasing Nihility Generation.
+nihilityGenReleaseCooldown = 3
+#Cooldown (Manas skill ticks, ~one per second) after releasing Darkest Void.
+darkestVoidReleaseCooldown = 3
+#Cooldown for Imaginary Space Isolation after removing Cook from the target.
+imaginarySpaceIsolationCooldownSeconds = 1
+#Chance for Imaginary Blade to pierce all Tensura defenses.
+imaginaryBladePierceChance = 0.25
+#Resistance degradation while Null toggle is active.
+nullResistanceDegradation = 1.0
+#Physical resistance degradation while Null toggle is active.
+nullPhysicalResistDegradation = 1.0
+#Dodge negate chance while Null toggle is active.
+nullDodgeNegateChance = 0.5
+#Whether azathoth can be obtained naturally
+enableUltimateEvolution = true
+#Enable Azathoth exclusive acquisition from slain players.
+exclusiveAcquisitionEnabled = true
+#Maximum fraction of current base max (magicule+aura) a single acquisition may consume.
+exclusiveAcquisitionLimit = 0.9
+#Cost multiplier applied to acquired skill default magicule cost.
+exclusiveAcquisitionCostMultiplier = 1.0
+#Protect Creator/Astral/Akashic and angel line skills from Azathoth acquisition.
+protectExclusiveSkills = true

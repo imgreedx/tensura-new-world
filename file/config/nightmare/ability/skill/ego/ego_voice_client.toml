@@ -1,0 +1,22 @@
+#Show ego speech in the Ego Voice panel. When off, ego speech goes to chat instead. Use /trnightmare egovoice to move the panel in game.
+enabled = true
+#Screen corner or edge the panel is pinned to: TOP_LEFT, TOP_CENTER, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT.
+anchor = "BOTTOM_LEFT"
+#Horizontal distance from the anchor in GUI pixels, pointing into the screen.
+offsetX = 2
+#Vertical distance from the anchor in GUI pixels, pointing into the screen.
+offsetY = 2
+#Maximum panel width in GUI pixels. Bottom-left/right panels also shrink to stay clear of the hotbar.
+width = 240
+#How many lines can wait in the queue. Older waiting lines are dropped once this is exceeded.
+maxQueued = 4
+#Typewriter speed in characters per second. 0 shows each line instantly.
+charsPerSecond = 70
+#Seconds a fully written line stays before fading. Long lines stay a little longer.
+holdSeconds = 3.5
+#Panel background opacity, 0.0 to 1.0.
+backgroundOpacity = 0.7
+#Show the speaking skill's icon as a portrait beside each line.
+showPortrait = true
+#Also copy every ego line into the chat history.
+logToChat = false

@@ -1,0 +1,27 @@
+{
+  "name": "Void Robe",
+  "icon": "goety:void_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Void Robe infondono in chi le indossa il potere dell'End. Avrai la possibilità di schivare gli attacchi teletrasportandoti, sarai immune a Void Touched e potrai attraversare liberamente i Void Block. Le vesti rendono inoltre meno costosi gli incantesimi del Vuoto."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:void_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:void_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Void Crown dimezza il tempo di lancio degli incantesimi del Vuoto e impedisce ad alcuni servi del vuoto di dissolversi come i Vex. Inoltre ti permette di fissare gli Enderman senza farli arrabbiare."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_robe": 1,
+    "goety:void_crown": 2
+  }
+}

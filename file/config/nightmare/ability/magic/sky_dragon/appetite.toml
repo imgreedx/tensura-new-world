@@ -1,0 +1,10 @@
+#Whether a caster who knows Sky Dragon's Appetite feeds on the air.
+enabled = true
+#Magicules restored per second high in the sky or under rain with an open sky.
+magiculePerSecond = 250.0
+#The height above which the air feeds the caster.
+minimumY = 150.0
+#Extra share restored while airborne. 0.5 is +50%.
+airborneBonus = 0.5
+#Whether a caster who knows Sky Dragon's Appetite takes no wind damage, including the wind share of split magic.
+windImmunity = true

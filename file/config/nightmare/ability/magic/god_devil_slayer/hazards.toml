@@ -1,0 +1,24 @@
+#Starburn damage each second per level, before the max-health share. Starburn and Radiation ignore Anti Skill.
+starburnDamage = 8.0
+#Starburn extra damage each second per level as a share of the victim's max health (0.005 = 0.5%).
+starburnHealthShare = 0.005
+#Radiation damage each second per level, before the max-health share.
+radiationDamage = 6.0
+#Radiation extra damage each second per level as a share of the victim's max health.
+radiationHealthShare = 0.006
+#Share of healing Radiation blocks per level (0.15 = 15% per level).
+radiationHealCut = 0.15
+#Highest level Starburn and Radiation stack to by being reapplied.
+maxLevel = 3
+#Seconds of Starburn or Radiation a Star Devil or Nuclear God hit leaves on its target.
+hitSeconds = 4
+#Radius in blocks of the patch of ground a single hit leaves burning.
+hitPatchRadius = 1.8
+#Ticks a single hit's patch of ground stays burning.
+hitPatchTicks = 100
+#Ticks the ground a burst lands on stays burning afterwards.
+burstLingerTicks = 200
+#Ticks a zone's ground keeps burning after the zone itself ends.
+zoneLingerTicks = 100
+#Ticks of Starburn or Radiation the burning ground refreshes on whoever stands in it.
+groundTicks = 60

@@ -1,0 +1,212 @@
+{
+ "tensura_kumodesu:deadly_poison": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Parecchio più letale di Poison.",
+  "text": [
+   "Parecchio più letale di Poison.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Veleno mortale invece di Veleno fatale."
+  ],
+  "block": [
+   "Parecchio più letale di Poison.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Veleno mortale invece di Veleno fatale."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:deadly_spider_poison": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
+  "text": [
+   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Deadly Spider Poison al posto di Deadly Poison."
+  ],
+  "block": [
+   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Deadly Spider Poison al posto di Deadly Poison."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:determination": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Moltiplicatore HP: {cfg:kumodesu_unique.Determination.hpMultiplier}",
+  "text": [
+   "Non lasciare che finisca qui.",
+   "Costo: questa classe di abilità non richiede energia per l'attivazione né mantenimento.",
+   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
+   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Determination: {cfg:kumodesu_unique.Determination.hpMultiplier}.",
+   "Costo di acquisizione in Magicule: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
+   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Determination: {cfg:kumodesu_unique.Determination.hpMultiplier}.",
+   "Costo di acquisizione in Magicule: {cfg:kumodesu_unique.Determination.mpAcquirement}."
+  ]
+ },
+ "tensura_kumodesu:divine_magic_release": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "È questo l'apice del controllo magico...?",
+  "text": [
+   "È questo l'apice del controllo magico...?",
+   "Rigenerazione di magicule: {cfg:kumodesu_intrinsic.DivineMagicRelease.magiculeregen}.",
+   "Velocità di recitazione: {cfg:kumodesu_intrinsic.DivineMagicRelease.chantSpeed}.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "È questo l'apice del controllo magico...?",
+   "Rigenerazione di magicule: {cfg:kumodesu_intrinsic.DivineMagicRelease.magiculeregen}.",
+   "Velocità di recitazione: {cfg:kumodesu_intrinsic.DivineMagicRelease.chantSpeed}.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:egg_laying": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+  "text": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:fatal_spider_poison": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
+  "text": [
+   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Fatal Spider Poison invece di Deadly Spider Poison."
+  ],
+  "block": [
+   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
+   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Fatal Spider Poison invece di Deadly Spider Poison."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:height_of_occultism": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+  "text": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:humanification": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Diventa più simile a un umano.",
+  "text": [
+   "Diventa più simile a un umano.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Diventa più simile a un umano.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:perseverance": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
+  "text": [
+   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
+   "Con padronanza: sblocca l'attivazione e porta l'effetto continuo dal livello I al livello II."
+  ],
+  "block": [
+   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
+   "Con padronanza: sblocca l'attivazione e porta l'effetto continuo dal livello I al livello II."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:resolve": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Moltiplicatore HP: {cfg:kumodesu_unique.Resolve.hpMultiplier}",
+  "text": [
+   "Continua.",
+   "Costo: questa classe di abilità non richiede energia per l'attivazione né mantenimento.",
+   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
+   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Resolve: {cfg:kumodesu_unique.Resolve.hpMultiplier}.",
+   "Costo di acquisizione Magicule: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
+   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Resolve: {cfg:kumodesu_unique.Resolve.hpMultiplier}.",
+   "Costo di acquisizione Magicule: {cfg:kumodesu_unique.Resolve.mpAcquirement}."
+  ]
+ },
+ "tensura_kumodesu:spider_movement": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Muoviti come un ragno nel buio.",
+  "text": [
+   "Muoviti come un ragno nel buio.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Muoviti come un ragno nel buio.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:taboo": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+  "text": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:weapon_creation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Permette di creare armi uniche da impugnare.",
+  "text": [
+   "Permette di creare armi uniche da impugnare.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Permette di creare armi uniche da impugnare.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensura_kumodesu:wondrous_weapon_creation": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Ti permette di creare armi meravigliose da impugnare.",
+  "text": [
+   "Ti permette di creare armi meravigliose da impugnare.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Ti permette di creare armi meravigliose da impugnare.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ }
+}

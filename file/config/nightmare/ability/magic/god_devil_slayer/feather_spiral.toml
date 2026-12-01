@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 76000.0
+#Cooldown in seconds.
+cooldown = 60
+#The farthest point the tornado can be called to in blocks.
+range = 32.0
+#The radius of the tornado in blocks.
+radius = 10.0
+#Ticks the tornado lasts.
+durationTicks = 60
+#Number of damage pulses while the tornado lasts.
+pulses = 6
+#Total damage to every enemy caught, spread over the pulses.
+damage = 750.0
+#How hard the tornado drags enemies inward each pulse.
+pull = 0.35

@@ -1,0 +1,19 @@
+{
+  "name": "Alarming Charm",
+  "icon": "goety:alarming_charm",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/kill_a_envioker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quando ti danno la caccia, gli Illager tendono ad annunciare il loro arrivo con file di zanne che spuntano sotto di te o con un Tormentor che ti carica. Visto quanto sono subdoli, hai ideato un amuleto che ti segnali il loro arrivo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:alarming_charm"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:alarming_charm": 1
+  }
+}

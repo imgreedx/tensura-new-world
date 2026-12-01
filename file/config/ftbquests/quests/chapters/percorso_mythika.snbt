@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_mythika"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "mythika:minotaur_spawn_egg"
+	}
+	id: "5A6F180000000000"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A7001010000000B"]
+			id: "5A6F180000000001"
+			rewards: [{
+				id: "5A6F180000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				entity: "mythika:satyr"
+				id: "5A6F180000000002"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F180000000001"]
+			id: "5A6F180000000004"
+			rewards: [{
+				id: "5A6F180000000006"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "mythika:minotaur"
+				id: "5A6F180000000005"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F180000000004"]
+			id: "5A6F180000000007"
+			rewards: [{
+				id: "5A6F180000000009"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				entity: "mythika:cyclops"
+				id: "5A6F180000000008"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+}

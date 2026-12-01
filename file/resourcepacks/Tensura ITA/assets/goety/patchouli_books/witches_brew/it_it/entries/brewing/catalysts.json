@@ -1,0 +1,561 @@
+{
+  "name": "Catalizzatori",
+  "icon": "goety:brew",
+  "category": "goety:brewing",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ecco i catalizzatori che danno un effetto al tuo Infuso! Come avrai notato, alcuni di questi effetti non ti suonano familiari, e la maggior parte è un'esclusiva della cara vecchia arte degli Infusi delle streghe!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ma non preoccuparti! La vecchia Nonna ti spiegherà cosa fanno alcuni di loro, visto che oggi si sente buona! Se il catalizzatore è un uovo generatore, vuol dire che devi far bollire nel calderone qualunque cosa nasca da quell'uovo! Ah, e alcuni effetti occupano più di 1 punto di capacità, quindi tienilo d'occhio mentre prepari l'Infuso! Hehahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.absorption"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.aging",
+      "text": "La vecchia Nonna adora tirare questi Infusi a quei marmocchi che le pasticciano l'orto! Funziona persino se quei mocciosi sono cadaveri ambulanti! Però pare che, per quanto potente sia l'Infuso, certi cretini abbiano una vita troppo lunga, o qualche altra stranezza, perché faccia effetto, come quei ciclopi strambi dell'oceano!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.arrowmantic",
+      "text": "Che fastidio quelle frecce! Tieni! Adesso saranno loro a dare fastidio a te! Hahahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bats",
+      "text": "Volate, miei tesori! Volate e mangiate la faccia dei miei nemici!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bees",
+      "text": "Ronzii d'api, rombi di volo, pungete il nemico, mielate il mio suolo!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.blind_jump",
+      "text": "Teletrasporta il bersaglio in un punto a caso! Più alto è il livello, più lontano può finire!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.blindness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bottling",
+      "text": "Diventa più bravo a preparare Infusi preparando un Infuso che ti fa preparare Infusi meglio!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.brew_dye",
+      "text": "Cambia il colore dell'Infuso in base alle tinture che ci butti dentro! Ma attenzione! Il colore cambierà se aggiungi un altro catalizzatore o un'altra tintura!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.chop_tree",
+      "text": "Con l'ascia di pietra lancio il mio intruglio! Vedo un albero, ne faccio un bel taglio!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.climbing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.combust",
+      "text": "FUOCO! HAHAHAHAHA!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.corpse_eater",
+      "text": "Hai mai desiderato banchettare con l'ultimo respiro delle tue vittime? Ora puoi! E pure gustoso!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.corrosion",
+      "text": "Vedi quei blocchi? Ora non più (a meno che non sia Obsidian)! Vedo la tua armatura e mi sa che potrebbe essere un po' più ammaccata! Hahahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.cursed",
+      "text": "Che una Maledizione ti colga! Niente cure per te! Ho fatto pure la rima, e adesso che farai?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.darkness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.deflective",
+      "text": "Perché bloccare un proiettile quando puoi rispedirlo dritto a chi l'ha scagliato?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.drought",
+      "text": "Troppa acqua! Con questo Infuso, di acqua non ce ne sarà più!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.ender_ground",
+      "text": "Insegna a quegli Enderman a non sparire quando li affetti o li inzuppi!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.ender_flux",
+      "text": "Conosci la vecchia storia dei gatti che, presi di sorpresa, saltano e graffiano il soffitto? Beh, e se invece saltassero in un posto tutto nuovo, e la sorpresa fosse un coltello in faccia?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.evil_eye",
+      "text": "Lo sguardo del male attira gente di ogni sorta: perfetto per dare una festa!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.explode",
+      "text": "Vedi quella casa laggiù? Tadaan! Adesso ha un bel buco!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.explosive",
+      "text": "Attento a ferire le creature con questo effetto, piccolo mascalzone! Da quel che ho sentito, potrebbero avere un carattere ESPLOSIVO! Hahahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.extinguish",
+      "text": "Ooh... Le fiamme se ne sono andate..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fertility",
+      "text": "Come sarebbe che non sei dell'umore? Mettiti a figliare! La Nonna ha bisogno di un paio di Leather Boots nuovi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fiery_aura",
+      "text": "Non starmi troppo vicino! Sono troppo bollente per te!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.fire_resistance"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fire_trail",
+      "text": "Prendimi se ci riesci, se reggi i miei stivali roventi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flammable",
+      "text": "Il fuoco brucia molto più del solito! Quasi fossi fatto d'erba!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flame_hands",
+      "text": "Parla con queste mani e andrai a fuoco!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flaying",
+      "text": "Strappa pelle, piume e lana agli animali! Lascia carne e polpa, ma non credere che se la passeranno bene! Hahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flimsy",
+      "text": "Fa piegare al vento persino lo sciocco più tenace!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flood",
+      "text": "Troppo poca acqua! Con questo Infuso, l'acqua ci sarà!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fortunate",
+      "text": "Bah! Chi ha bisogno di incantesimi quando ci sono gli Infusi! La vecchia Nonna ha bisogno di qualche diamante in più, e ha finito il lapislazzuli!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.freeze",
+      "text": "A volte alla vecchia Nonna va di pattinare nella sua palude, sul suo laghetto ghiacciato fatto in casa!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.freezing",
+      "text": "Ehi, bambini! Volete DIVENTARE un pupazzo di neve? Hehehahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.frog_leg",
+      "text": "Perché saltare solo da terra quando puoi saltare anche dall'aria?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.frosty_aura",
+      "text": "Non starmi troppo vicino! Sono troppo gelida per te!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.glowing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.gold_touched",
+      "text": "Non sarà oro massiccio, ma di sicuro li fa cadere stecchiti... d'oro!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.gravity_pulse",
+      "text": "Ehi, non fare il timido! Queste mani non si tirano mica i pugni da sole! Vieni qui!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_cactus",
+      "text": "Porto il verde sulle spiagge sabbiose di casa mia!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_cave_vines",
+      "text": "Quei rampicanti delle grotte rigogliose stanno proprio bene appesi nella mia caverna! Peccato che non siano luminosi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.growth",
+      "text": "Per quando le mie erbe non crescono abbastanza in fretta! La Nonna non ha intenzione di darvi la Bone Meal uno per uno!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_tree",
+      "text": "Che strega è una strega che non si circonda di alberi? Il catalizzatore può essere qualsiasi arboscello!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.haste"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.harvest",
+      "text": "Un secchio d'acqua rovina i semi! Con questo Infuso, il terreno si tiene i suoi frutti!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.health_boost"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.hunger"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.infest",
+      "text": "Fa infestare certe pietre e mattoni di pietra da quegli adorabili Silverfish!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.infest",
+      "text": "Se non trovi pietre infestate in giro, fai bollire un Silverfish nel calderone!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.insect_bane",
+      "text": "Questo effetto è ottimo per dare la caccia a quei deliziosi insetti, soprattutto quelli grossi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.insight",
+      "text": "Sto diventando più INTELLIGENTE!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.instant_damage"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.instant_health"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.invisibility"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.jump_boost"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.launch",
+      "text": "Su, su e via!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.leaf_shell",
+      "text": "Meglio accendere i fiammiferi! Quelle foglie non si rompono facilmente a mani nude!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.leeching",
+      "text": "Colpire un furfante con il pugno o con un bastoncino ti cura di una piccola percentuale della sua salute massima."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.levitation"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.love",
+      "text": "È ora di accoppiarsi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.luck"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.mossify",
+      "text": "Ogni tanto la Nonna deve portare fuori dalle grotte un po' di rigoglio! E anche un po' di Mossy Cobblestone e mattoni!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.mining_fatigue"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.nausea"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.night_vision"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.nyctophobia",
+      "text": "Prendete una lucina da notte, bambini! Vi servirà!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.part_lava",
+      "text": "Ho dimenticato di portarmi lo Strider. Mi sa che dovrò aprirmi un varco nei laghi di lava per andare in giro!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.part_water",
+      "text": "Ho lasciato la mia lama rotante a casa, e adesso come attraverso questo mare? Oh, per fortuna ho con me i miei Infusi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.photosynthesis",
+      "text": "Crogiolatevi al sole, tesorucci! Guardate bene quella palla di fuoco! Sono sicura che non vi accecherà!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.plunge",
+      "text": "Sembra che tu abbia mangiato un sacco dei biscotti della Nonna! Tieni, prendine ancora!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.poison"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pressure",
+      "text": "Ti sembra che tutti ti guardino in modo strano? Meno male che non fa davvero male! O forse sì? Hehahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pruning",
+      "text": "Via quelle dannate foglie fluttuanti dalla mia proprietà!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pulverize",
+      "text": "Da pietra a ciottolo, da ghiaia a sabbia! Portami del carbone e fammi un bel vetro!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.purify_buff",
+      "text": "Toglie tutti gli effetti non dannosi a quei dannati ragazzini!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.purify_debuff",
+      "text": "Toglie tutti gli effetti dannosi a quei dannati ragazzini!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.radiance",
+      "text": "Ecco un segreto della vecchia Nonna! A volte mi sento più giovane dopo aver preso a ciabattate un moccioso!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.raise_dead",
+      "text": "Svegliatevi, dormiglioni! La Nonna non può portare tutte queste borse da sola!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.rallying",
+      "text": "Fa picchiare più forte quei mocciosi quando gli stai vicino!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.regeneration"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.minecraft.regeneration",
+      "text": "Vi siete mai chiesti da dove vengano quelle storie di streghe che fanno lo stufato di persone?! Hehehahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.repulsive",
+      "text": "Cosa? Non ti piace il mio profumo dopo aver cercato di fare amicizia con la vecchia Nonna?!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.resistance"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sapped",
+      "text": "I miei pugni sembrano più duri, solo perché la tua faccia è più molle!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.saturation"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.save_effects",
+      "text": "Mi è venuta l'idea mangiando quegli Echo Shard! Fa sì che gli effetti restino anche dopo aver bevuto del latte, e a quanto pare persino dopo la morte? Sarà utile a quei maledetti tipi immortali, tipo quell'aggeggio a forma di bussola blu!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.shear",
+      "text": "Le mie braccia sono troppo vecchie per tosare quelle pecore! Ci penseranno i miei Infusi al posto della vecchia Nonna!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.shielding",
+      "text": "Pare che stare vicino alla vecchia Nonna renda i colpi un po' meno dolorosi!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.slimy",
+      "text": "Ho sentito che a voi marmocchi piace un sacco ricoprirvi di slime! Allora adorerete di sicuro la boccetta della vecchia Nonna!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.slow_falling"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.slowness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.smiting",
+      "text": "A volte la vecchia Nonna vuole il cortile sgombro dai cadaveri, soprattutto se camminano!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.snow",
+      "text": "Per quando alla Nonna viene voglia di giocare con la neve!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.snow_skin",
+      "text": "Vuoi DIVENTARE un pupazzo di neve?! Beh, prima devi farne bollire uno!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.speed"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.storms_wrath",
+      "text": "Che sia l'ira delle nuvole o l'amore del fulmine in persona, in ogni caso ti ritroverai con una nuova acconciatura!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.strength"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.strip",
+      "text": "Oh no, non sono così sfacciata da strapparti i vestiti! Solo l'armatura! Potrei toglierti quasi tutto se il mio Infuso è di livello più alto *occhiolino*."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sun_allergy",
+      "text": "Ehi, bambini! Volete DIVENTARE uno Scheletro? O uno Zombie? O un Phantom? O..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sweet_thorns",
+      "text": "La Nonna vuole fare la torta di bacche dolci, ma le sue povere gambe sono troppo stanche per arrivare fino alla taiga. Bah, allora mi faccio i cespugli di bacche da sola!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.swift_swim",
+      "text": "Nessuno si aspetta che una vecchia Nonna come me sfrecci così veloce in acqua!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.swirling",
+      "text": "Meglio non fare branco contro qualcuno con questo effetto, o finirai affettato mentre lui prende a pugni qualcun altro!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.thorn_trap",
+      "text": "Sei circondato, moccioso! Meglio che smetti di camminare, a meno che tu non voglia una faccia piena di spine! Hahahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.transpose",
+      "text": "Raduna ogni sorta di entità, oggetti compresi, nel punto in cui l'Infuso è atterrato o è stato bevuto!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.tripping",
+      "text": "Attenti a dove mettete i piedi, ragazzini! Potreste inciampare ed essere sbalzati in una direzione a caso! Se il livello è più alto, inciamperete di continuo!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.unluck"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.venomous_hands",
+      "text": "Le mie mani sono fatte di ragni! Hahahaha!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.void_touched",
+      "text": "Entra in contatto con il vuoto, moccioso! E bada che non ti tocchi nient'altro!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.water_breathing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.weakness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.webbed",
+      "text": "Quei ragni sì che lavorano in fretta! Anche se sembra che tessano ragnatele solo quando l'Infuso colpisce una creatura, e non quando cade a terra..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.wild_rage",
+      "text": "Lascia che l'odio scorra in te!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.wither"
+    }
+  ]
+}

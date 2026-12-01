@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:ender_pearl"
+    },
+    "E": {
+      "item": "minecraft:compass"
+    },
+    "G": {
+      "item": "tensura:low_quality_magic_crystal"
+    }
+  },
+  "result": {
+    "id": "amuletmod:recall_stone"
+  }
+}

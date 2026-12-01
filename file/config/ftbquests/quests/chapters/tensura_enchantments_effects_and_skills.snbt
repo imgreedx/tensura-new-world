@@ -1,0 +1,726 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tensura_enchantments_effects_and_skills"
+	group: "33322506917678CD"
+	icon: {
+		id: "minecraft:potion"
+	}
+	id: "34C0CEA83D35D343"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4C0B20879F601155"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.0d
+			x: 5.5d
+			y: 10.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "270EAE0D946EE083"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 7.5d
+			y: 14.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "641F4D14D05952E2"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.0d
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4E9E32FF5347B28F"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.5d
+			y: 5.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "1CC6B6111710CBDC"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 9.38d
+			y: 4.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "53DEF92F9BED7E10"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 9.38d
+			y: 2.25d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70010100000004"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "77D4BF5A36BAEC79"
+			rewards: [{
+				id: "18E8A7CEF80ABB9C"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "342713F4B565C54F"
+				type: "checkmark"
+			}]
+			x: 14.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "2D7E179200541E92"
+			rewards: [{
+				id: "1F6A8D9EEC93A7D4"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4D830E5A48ECCC98"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2D7E179200541E92"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "443ACE513B3CB3D8"
+			rewards: [{
+				id: "35ACD458E016B9DC"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5E52D3D3DF5ACD1B"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2D7E179200541E92"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "581BE34BFE9A67EC"
+			rewards: [{
+				id: "4CC199F84F1DE229"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0A56874738FD7268"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2D7E179200541E92"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "3B15F0B7488D711D"
+			rewards: [{
+				id: "0BE1878493C678D0"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "15A855C9DCC2A144"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "49BF25AAE65F6F8F"
+			rewards: [{
+				id: "48460DCE6B7A67B0"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "737AB6C95E4A5FB1"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 0.5d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "28A62F93DE4DC150"
+			rewards: [{
+				id: "6C1DFF60CAB0787C"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0F0D1D9FD14BD11D"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "35D1EBD8FD9588E4"
+			rewards: [{
+				id: "4490D407092E7FD2"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "45FB8E6FDBCD95F4"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "0F3AFECA028829BA"
+			rewards: [{
+				id: "03C7AD010067BB2E"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2DF367F30649F679"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "054DAB1E58BC17E9"
+			rewards: [{
+				id: "30B0499EC89848B4"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "20DE971B8CD9213C"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "64293F50FF12AA7D"
+			rewards: [{
+				id: "02D86343A9F4F451"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7DE5F866CA2E385D"
+				type: "checkmark"
+			}]
+			x: 10.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "14C02126E050CC87"
+			rewards: [{
+				id: "58BCF0B7066DFCAE"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4280FF7D372FC921"
+				type: "checkmark"
+			}]
+			x: 10.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "3C936965BB6BE259"
+			rewards: [{
+				id: "77226109F9D42156"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4DD888DABFE50731"
+				type: "checkmark"
+			}]
+			x: 10.25d
+			y: 5.75d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "06D8BF232B62A733"
+			rewards: [{
+				id: "682872319050C397"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "312B045D4651F873"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "376FA0F99E8E4E9D"
+			rewards: [{
+				id: "2F60139F6B73B2CB"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1922DDE07AD503EA"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "789A18E5ADDBBD82"
+			rewards: [{
+				id: "3DF327D3CBC861F4"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "702DBB159CE5B3B2"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 4.0d
+		}
+		{
+			dependencies: ["49BF25AAE65F6F8F"]
+			icon: {
+				id: "tensura:skill_reset_scroll"
+			}
+			id: "0D716C2B7F44090E"
+			rewards: [{
+				id: "36A04ED418DB58B0"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "574BFC96CAE4EDE0"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			icon: {
+				id: "tensura:army_wasp_spawn_egg"
+			}
+			id: "1FEB66265E4BBAF9"
+			rewards: [{
+				id: "76685D9AF225C792"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:army_wasp"
+				icon: {
+					id: "tensura:army_wasp_spawn_egg"
+				}
+				id: "7853B07C876BB203"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			icon: {
+				id: "tensura:folgen_spawn_egg"
+			}
+			id: "60A84E954C2CCB99"
+			rewards: [{
+				id: "32F55C4D93E39C97"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:folgen_spawn_egg"
+				}
+				id: "1CDF2D9D1D11F0CB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:folgen"
+				type: "observation"
+			}]
+			x: 6.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:giant_bat_spawn_egg"
+			}
+			id: "7FBCDE9A6DC15E96"
+			rewards: [{
+				id: "219C620AECBF569B"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:giant_bat_spawn_egg"
+				}
+				id: "2DFB1274F3FA1255"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:giant_bat"
+				type: "observation"
+			}]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:giant_cod_spawn_egg"
+			}
+			id: "789DFBEA388A6A4B"
+			rewards: [{
+				id: "24F1D25C1EE2BDFD"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:giant_cod_spawn_egg"
+				}
+				id: "3EA11D7B2D4F4023"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:giant_cod"
+				type: "observation"
+			}]
+			x: 6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:giant_salmon_spawn_egg"
+			}
+			id: "568730A15A548B4C"
+			rewards: [{
+				id: "7D9E0F2223AD4390"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:giant_salmon_spawn_egg"
+				}
+				id: "74CF046B0159F6C2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:giant_salmon"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			icon: {
+				id: "tensura:hell_caterpillar_spawn_egg"
+			}
+			id: "723E5563674D2079"
+			rewards: [{
+				id: "11B540F594ACE5DC"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:hell_caterpillar"
+				icon: {
+					id: "tensura:hell_caterpillar_spawn_egg"
+				}
+				id: "50A44568079DC41F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:hell_moth_spawn_egg"
+			}
+			id: "0E4B33333E8E750E"
+			rewards: [{
+				id: "0A4E047FD881A03F"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensura:hell_moth"
+				icon: {
+					id: "tensura:hell_moth_spawn_egg"
+				}
+				id: "0A2F4DDE354EF5B1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:horned_bear_spawn_egg"
+			}
+			id: "55CCA0511FC533D1"
+			rewards: [{
+				id: "6A707C419C9DF5F2"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:horned_bear_spawn_egg"
+				}
+				id: "519CCB018027C830"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:horned_bear"
+				type: "observation"
+			}]
+			x: 6.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:hover_lizard_spawn_egg"
+			}
+			id: "324A602686955EF1"
+			rewards: [{
+				id: "6A91EE07DC1A9318"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:hover_lizard_spawn_egg"
+				}
+				id: "3208334881800256"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:hover_lizard"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:kirara_mizutani_spawn_egg"
+			}
+			id: "608B24CADE982888"
+			rewards: [{
+				id: "5172BB24BAB9F4E0"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:kirara_mizutani_spawn_egg"
+				}
+				id: "27F3196DD4E2B11F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:kirara_mizutani"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4F4CA594F8D73165"]
+			icon: {
+				id: "tensura:landfish_spawn_egg"
+			}
+			id: "352A333C675B47AC"
+			rewards: [{
+				id: "12D2B8DCB2E12A33"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "tensura:landfish_spawn_egg"
+				}
+				id: "04A41CD5F58A9AA2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "tensura:landfish"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["32742A3675DF3F8D"]
+			icon: {
+				id: "tensura:akash_spawn_egg"
+			}
+			id: "4F4CA594F8D73165"
+			rewards: [{
+				id: "131370CF116A64F4"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "59E1B8A8612FED77"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 8.5d
+		}
+	]
+}

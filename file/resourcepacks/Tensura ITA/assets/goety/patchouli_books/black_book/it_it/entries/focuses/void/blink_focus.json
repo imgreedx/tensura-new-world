@@ -1,0 +1,18 @@
+{
+  "name": "Blink Focus",
+  "icon": "goety:blink_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questo focus ti permette di teletrasportarti nel punto che stai guardando, purché sia entro la portata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blink_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blink_focus": 1
+  }
+}

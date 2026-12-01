@@ -1,0 +1,23 @@
+{
+  "name": "Stellar Focus",
+  "icon": "goety:stellar_focus",
+  "category": "goety:focuses/void",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli echi del vuoto ti permettono di creare un incantesimo che, finché resti concentrato, evoca senza sosta proiettili che, un secondo dopo essere comparsi, puntano sulla posizione di un nemico ed esplodono in una scarica di energia del vuoto."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/stellar_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() evocherai più proiettili."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:stellar_focus": 1
+  }
+}

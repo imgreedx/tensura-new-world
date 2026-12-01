@@ -1,0 +1,36 @@
+{
+  "name": "Nameless Staff",
+  "icon": "goety:nameless_staff",
+  "category": "goety:crafts/staff",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grazie ai testi proibiti hai scoperto come imbrigliare il potere della notte, e hai creato un bastone potente che ti garantisce la supremazia nella negromanzia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:heart_of_the_night"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I $(l:focuses/soul_bolt_focus)Soul Bolt$() scagliati da questo bastone diventano i più potenti Necro Bolt. Lanciando l'$(l:focuses/illusion_focus)incantesimo Mirror$() mentre indossi il $(l:crafts/garment/nameless_set)Set Senza Nome$(), i tuoi doppi scaglieranno invece un singolo Necro Bolt contro il tuo bersaglio."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Cambiare colore",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Puoi anche cambiare il colore della sfera del bastone cliccando col tasto destro su un Haunted Mirror con una tintura, tenendo il bastone nella mano secondaria. Per rimuovere il colore personalizzato, clicca col destro sullo specchio con un secchio d'acqua, sempre tenendolo nella mano secondaria."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:heart_of_the_night": 1,
+    "goety:nameless_staff": 2
+  }
+}

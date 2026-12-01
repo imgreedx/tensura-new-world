@@ -1,0 +1,448 @@
+{
+ "tensuramoreoverlord:black_hole": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Anime: {ncfg:moreoverlord_soul.CONFIG.BlackHole.soulCost}",
+  "text": [
+   "Un incantesimo che porta il nome di un vuoto che inghiotte la vittima. È tra gli incantesimi più strani conosciuti da Ainz Ooal Gown.",
+   "Rilascio: lancia entro {ncfg:moreoverlord_soul.CONFIG.BlackHole.range} blocchi e attira i nemici in un'area estesa di {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius} blocchi. I danni base da gravità sono max({ncfg:moreoverlord_soul.CONFIG.BlackHole.secondaryDamage}, {ncfg:moreoverlord_soul.CONFIG.BlackHole.damage} × (1 − max(1, distanza) / max(1, {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius}))). La forza di attrazione è {ncfg:moreoverlord_soul.CONFIG.BlackHole.pullStrength} × (1 − min(0.92, max(1, distanza) / max(1, {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius}))), con un'ulteriore spinta di 0.12 verso l'alto. Interferenza al movimento V dura 6 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.BlackHole.soulCost} anime custodite una volta a rilascio completato; nessun costo MP/AP. I lanci falliti rimborsano le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.BlackHole.cooldownTicks} s (l'addon passa questo valore chiamato in tick all'API di ricarica come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.BlackHole.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.BlackHole.masteredCastTicks|sec}, prima dei modificatori di velocità di recitazione; danni base e costo in anime restano invariati.",
+   "Durante la salmodia, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.BlackHole.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus EP e delle difese."
+  ],
+  "block": [
+   "Rilascio: lancia entro {ncfg:moreoverlord_soul.CONFIG.BlackHole.range} blocchi e attira i nemici in un'area estesa di {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius} blocchi. I danni base da gravità sono max({ncfg:moreoverlord_soul.CONFIG.BlackHole.secondaryDamage}, {ncfg:moreoverlord_soul.CONFIG.BlackHole.damage} × (1 − max(1, distanza) / max(1, {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius}))). La forza di attrazione è {ncfg:moreoverlord_soul.CONFIG.BlackHole.pullStrength} × (1 − min(0.92, max(1, distanza) / max(1, {ncfg:moreoverlord_soul.CONFIG.BlackHole.radius}))), con un'ulteriore spinta di 0.12 verso l'alto. Interferenza al movimento V dura 6 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.BlackHole.soulCost} anime custodite una volta a rilascio completato; nessun costo MP/AP. I lanci falliti rimborsano le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.BlackHole.cooldownTicks} s (l'addon passa questo valore chiamato in tick all'API di ricarica come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.BlackHole.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.BlackHole.masteredCastTicks|sec}, prima dei modificatori di velocità di recitazione; danni base e costo in anime restano invariati.",
+   "Durante la salmodia, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.BlackHole.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus EP e delle difese."
+  ]
+ },
+ "tensuramoreoverlord:catastrophe_dragon_lord": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Catastrophe Field",
+  "text": [
+   "Un titolo di Signore dei Draghi evocato come una calamità. La sua legge non è una formula magica, ma un disastro scatenato da sangue e anime di drago.",
+   "Modalità: Catastrophe Field; Reality Collapse.",
+   "Catastrophe Field: applica Disintegrazione al bersaglio, amplificatore 5, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Catastrophe field: applica Interferenza magica al bersaglio, amplificatore 5, durata 300 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Catastrophe Field: applica Fardello al bersaglio, amplificatore 4, durata 200 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Collasso della realtà: applica Blocco spaziale al bersaglio, amplificatore 4, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Reality collapse: applica Disintegrazione al bersaglio, amplificatore 7, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Catastrophe Field: applica Disintegrazione al bersaglio, amplificatore 5, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Catastrophe field: applica Interferenza magica al bersaglio, amplificatore 5, durata 300 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Catastrophe Field: applica Fardello al bersaglio, amplificatore 4, durata 200 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Collasso della realtà: applica Blocco spaziale al bersaglio, amplificatore 4, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Reality collapse: applica Disintegrazione al bersaglio, amplificatore 7, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s)."
+  ]
+ },
+ "tensuramoreoverlord:cry_of_the_banshee": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Anime: {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.soulCost}",
+  "text": [
+   "Un incantesimo di morte ad area usato da Ainz Ooal Gown con Widen Magic. Lo si ricorda insieme a The Goal of All Life is Death.",
+   "Rilascio: i nemici in un'espansione di {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.radius} blocchi subiscono max({ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.secondaryDamage}, {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.damage} × (1 − distanza / max(1, {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.radius})) + {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.secondaryDamage}) danni oscuri base. Se il bersaglio è al {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.lowHealthExecuteRatio|pct} degli HP massimi o meno, moltiplica per 1,85. Silenzio II per 7 s; Paura IV e Maledizione IV per 9 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.soulCost} anime immagazzinate una volta, a rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime pagate. Ricarica: {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, all'API di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.masteredCastTicks|sec}, prima dei modificatori di velocità di salmodia; danni base e costo in anime non cambiano.",
+   "Durante la recitazione, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.resistanceDegradation}. I danni indicati sono prima di potenziamenti elementali, bonus da EP e difese."
+  ],
+  "block": [
+   "Rilascio: i nemici in un'espansione di {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.radius} blocchi subiscono max({ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.secondaryDamage}, {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.damage} × (1 − distanza / max(1, {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.radius})) + {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.secondaryDamage}) danni oscuri base. Se il bersaglio è al {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.lowHealthExecuteRatio|pct} degli HP massimi o meno, moltiplica per 1,85. Silenzio II per 7 s; Paura IV e Maledizione IV per 9 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.soulCost} anime immagazzinate una volta, a rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime pagate. Ricarica: {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, all'API di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.masteredCastTicks|sec}, prima dei modificatori di velocità di salmodia; danni base e costo in anime non cambiano.",
+   "Durante la recitazione, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.CryOfTheBanshee.resistanceDegradation}. I danni indicati sono prima di potenziamenti elementali, bonus da EP e difese."
+  ]
+ },
+ "tensuramoreoverlord:death_cavalier_charge": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva e sei un Death Cavalier, aumenta la velocità di movimento, poi carica e travolgi i nemici.",
+  "text": [
+   "Quando è attiva e sei un Death Cavalier, aumenta la velocità di movimento, poi carica e travolgi i nemici.",
+   "§5Void Gallop: scatta in avanti, infliggendo 168 danni magici base ai nemici lungo il percorso e ostacolandone i movimenti.",
+   "§8Pale Impact: travolgi i nemici vicini con {calc:compact.overlord.impact} danni magici base usando l'attacco e la velocità di movimento attuali, indebolendone le difese.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Quando è attiva e sei un Death Cavalier, aumenta la velocità di movimento, poi carica e travolgi i nemici.",
+   "§5Void Gallop: scatta in avanti, infliggendo 168 danni magici base ai nemici lungo il percorso e ostacolandone i movimenti.",
+   "§8Pale Impact: travolgi i nemici vicini con {calc:compact.overlord.impact} danni magici base usando l'attacco e la velocità di movimento attuali, indebolendone le difese.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:doom_knight_authority": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva e sei un Doom Knight, mantieni protezione magica, rinforzo e resistenza ai danni.",
+  "text": [
+   "Quando è attiva e sei un Doom Knight, mantieni protezione magica, rinforzo e resistenza ai danni.",
+   "§5Last Wall: ripristina 126 di salute, ottieni assorbimento e barriere temporanei e respingi i nemici vicini con 56 danni da paura base.",
+   "§8Black Challenge: sfida un nemico lontano e spaventa quelli intorno a lui, infliggendo 42 danni da paura base.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Quando è attiva e sei un Doom Knight, mantieni protezione magica, rinforzo e resistenza ai danni.",
+   "§5Last Wall: ripristina 126 di salute, ottieni assorbimento e barriere temporanei e respingi i nemici vicini con 56 danni da paura base.",
+   "§8Black Challenge: sfida un nemico lontano e spaventa quelli intorno a lui, infliggendo 42 danni da paura base.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:doomed_vanguard": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva e sei un Doom Warrior, indebolisce i nemici vicini con un'aura dannosa.",
+  "text": [
+   "Quando è attiva e sei un Doom Warrior, indebolisce i nemici vicini con un'aura dannosa.",
+   "§cBone Breaker: colpisci il nemico che stai mirando con {calc:compact.overlord.bone} danni magici base, indebolendone difese e movimento.",
+   "§4Grave Cleave: fendi i nemici davanti a te infliggendo a ciascuno {calc:compact.overlord.cleave} danni magici base e Paura.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Quando è attiva e sei un Doom Warrior, indebolisce i nemici vicini con un'aura dannosa.",
+   "§cBone Breaker: colpisci il nemico che stai mirando con {calc:compact.overlord.bone} danni magici base, indebolendone difese e movimento.",
+   "§4Grave Cleave: fendi i nemici davanti a te infliggendo a ciascuno {calc:compact.overlord.cleave} danni magici base e Paura.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:dragon_body": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Usa il soffio e il tesoro di un Overlord Dragon per evolverti verso Dragon Lord.",
+  "text": [
+   "Usa il soffio e il tesoro di un Overlord Dragon per evolverti verso Dragon Lord.",
+   "§cAncestral Breath: tieni premuto per un soffio ad ampio raggio; accovacciati per concentrarlo in un getto più stretto.",
+   "§cAncestral Breath: gli impulsi di soffio ampi usano {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.22} danni magici base senza padronanza, o {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.22} con padronanza. Da accovacciato concentri ogni impulso a {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.48} / {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.48} rispettivamente. Questi valori sono il 22% / 48% dell'impostazione attuale del soffio del drago.",
+   "§6Hoard Absorption: consuma i materiali del tesoro idonei che hai addosso per rafforzare il tuo potere draconico.",
+   "§dDragon Lord Trial: tenta la prova che fa avanzare un drago idoneo verso il rango di Dragon Lord.",
+   "Con padronanza: dimezza la preparazione del soffio da 28 a 14 tick (da 1,4 a 0,7 secondi), aggiunge 2 blocchi al raggio del soffio ad ampio raggio e usa i danni del soffio con padronanza sia per l'attacco ad ampio raggio che per quello concentrato."
+  ],
+  "block": [
+   "Usa il soffio e il tesoro di un Overlord Dragon per evolverti verso Dragon Lord.",
+   "§cAncestral Breath: tieni premuto per un soffio ad ampio raggio; accovacciati per concentrarlo in un getto più stretto.",
+   "§cAncestral Breath: gli impulsi di soffio ampi usano {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.22} danni magici base senza padronanza, o {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.22} con padronanza. Da accovacciato concentri ogni impulso a {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamage~0.48} / {calc:compact.times:ncfg:moreoverlord_dragon.CONFIG.System.breathDamageMastered~0.48} rispettivamente. Questi valori sono il 22% / 48% dell'impostazione attuale del soffio del drago.",
+   "§6Hoard Absorption: consuma i materiali del tesoro idonei che hai addosso per rafforzare il tuo potere draconico.",
+   "§dDragon Lord Trial: tenta la prova che fa avanzare un drago idoneo verso il rango di Dragon Lord.",
+   "Con padronanza: dimezza la preparazione del soffio da 28 a 14 tick (da 1,4 a 0,7 secondi), aggiunge 2 blocchi al raggio del soffio ad ampio raggio e usa i danni del soffio con padronanza sia per l'attacco ad ampio raggio che per quello concentrato."
+  ],
+  "custom_cost": true
+ },
+ "tensuramoreoverlord:dragon_emperor_displacement": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo base in MP: 0.0.",
+  "text": [
+   "Un rito di spostamento all'ombra dell'Imperatore Drago.",
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Costo base in MP: 0.0.",
+   "Costo base in AP: 0.0.",
+   "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
+   "Lancio: i tick di gioco vengono divisi per la velocità di salmodia, arrotondati per difetto, con un minimo di 1 tick. Chant Annulment permette di lanciare la magia di Tensura padroneggiata in 1 tick. I danni sono valori base prima di potenziamenti elementali, scaling sugli EP e difese del bersaglio."
+  ],
+  "block": [
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Costo base in MP: 0.0."
+  ]
+ },
+ "tensuramoreoverlord:dragon_lord_authority": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "World-Isolating Scale",
+  "text": [
+   "L'autorità di un Vero Signore dei Draghi: Magia selvaggia, protezione del mondo e leggi che non dipendono dalla Magia a livelli.",
+   "Modalità: World-Isolating Scale; Player-Killer Interdict; Remote Armor Puppet.",
+   "World Isolating Scale: applica Barriera magica al bersaglio, amplificatore 8 normalmente; 11 con padronanza, durata 320 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "World isolating scale: applica Physical Barrier al bersaglio, amplificatore 8 normalmente, 11 con padronanza, durata 320 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "World Isolating Scale: applica Occultamento della presenza al bersaglio, amplificatore 2, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Scala dell'isolamento del mondo: applica Blocco Spaziale al bersaglio, amplificatore 1, durata 120 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Player Killer Interdict: applica Silenzio al bersaglio, amplificatore 3, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Interdizione contro i giocatori assassini: applica Spatial Blockade al bersaglio, amplificatore 2, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Interdizione dei giocatori assassini: applica Energy Blockade al bersaglio, amplificatore 2, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Remote armor puppet: applica Interferenza magica al bersaglio, amplificatore 3, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Remote Armor Puppet: applica Interferenza al movimento al bersaglio, amplificatore 3, durata 180 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "World Isolating Scale: applica Barriera magica al bersaglio, amplificatore 8 normalmente; 11 con padronanza, durata 320 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "World isolating scale: applica Physical Barrier al bersaglio, amplificatore 8 normalmente, 11 con padronanza, durata 320 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "World Isolating Scale: applica Occultamento della presenza al bersaglio, amplificatore 2, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Scala dell'isolamento del mondo: applica Blocco Spaziale al bersaglio, amplificatore 1, durata 120 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Player Killer Interdict: applica Silenzio al bersaglio, amplificatore 3, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s)."
+  ]
+ },
+ "tensuramoreoverlord:fallen_down": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Anime: {ncfg:moreoverlord_soul.CONFIG.FallenDown.soulCost}",
+  "text": [
+   "Un incantesimo di livello super di Ainz Ooal Gown. Un pilastro bianco-azzurro cade dall'alto e lascia il terreno bruciato e pulito.",
+   "Rilascio: si lancia entro {ncfg:moreoverlord_soul.CONFIG.FallenDown.range} blocchi. I nemici entro {ncfg:moreoverlord_soul.CONFIG.FallenDown.radius} blocchi dal centro subiscono max(0.45 × {ncfg:moreoverlord_soul.CONFIG.FallenDown.damage}, {ncfg:moreoverlord_soul.CONFIG.FallenDown.damage} × (1 − distanza / max(1, {ncfg:moreoverlord_soul.CONFIG.FallenDown.radius}))) danni di luce base; i sopravvissuti subiscono un tentativo separato di {ncfg:moreoverlord_soul.CONFIG.FallenDown.secondaryDamage} danni oscuri. Brucia per 12 s; Fragilità VI per 13 s e Silenzio II per 6 s. Le applicazioni di danno separate restano soggette all'immunità ai colpi.",
+   "La distruzione del terreno usa raggio {ncfg:moreoverlord_soul.CONFIG.FallenDown.griefRadius} e probabilità {ncfg:moreoverlord_soul.CONFIG.FallenDown.griefChance|pct}, secondo le regole sul griefing.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.FallenDown.soulCost} anime conservate una volta, al rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime pagate. Ricarica: {ncfg:moreoverlord_soul.CONFIG.FallenDown.cooldownTicks} s (l'addon passa questa impostazione in tick all'API delle ricariche come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.FallenDown.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.FallenDown.masteredCastTicks|sec}, prima dei modificatori di velocità; danni base e costo in anime restano invariati.",
+   "Durante il canto, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.FallenDown.resistanceDegradation}. I danni indicati sono prima di potenziamenti elementali, bonus EP e difese."
+  ],
+  "block": [
+   "Rilascio: si lancia entro {ncfg:moreoverlord_soul.CONFIG.FallenDown.range} blocchi. I nemici entro {ncfg:moreoverlord_soul.CONFIG.FallenDown.radius} blocchi dal centro subiscono max(0.45 × {ncfg:moreoverlord_soul.CONFIG.FallenDown.damage}, {ncfg:moreoverlord_soul.CONFIG.FallenDown.damage} × (1 − distanza / max(1, {ncfg:moreoverlord_soul.CONFIG.FallenDown.radius}))) danni di luce base; i sopravvissuti subiscono un tentativo separato di {ncfg:moreoverlord_soul.CONFIG.FallenDown.secondaryDamage} danni oscuri. Brucia per 12 s; Fragilità VI per 13 s e Silenzio II per 6 s. Le applicazioni di danno separate restano soggette all'immunità ai colpi.",
+   "La distruzione del terreno usa raggio {ncfg:moreoverlord_soul.CONFIG.FallenDown.griefRadius} e probabilità {ncfg:moreoverlord_soul.CONFIG.FallenDown.griefChance|pct}, secondo le regole sul griefing.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.FallenDown.soulCost} anime conservate una volta, al rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime pagate. Ricarica: {ncfg:moreoverlord_soul.CONFIG.FallenDown.cooldownTicks} s (l'addon passa questa impostazione in tick all'API delle ricariche come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.FallenDown.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.FallenDown.masteredCastTicks|sec}, prima dei modificatori di velocità; danni base e costo in anime restano invariati.",
+   "Durante il canto, il degrado delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.FallenDown.resistanceDegradation}. I danni indicati sono prima di potenziamenti elementali, bonus EP e difese."
+  ]
+ },
+ "tensuramoreoverlord:ghoul_king_hunger": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Se attiva da Ghoul King, ti rigeneri e prosciughi i nemici vicini con un'aura velenosa.",
+  "text": [
+   "Se attiva da Ghoul King, ti rigeneri e prosciughi i nemici vicini con un'aura velenosa.",
+   "§cCorpse Gorge: consuma la carne marcia che hai in mano per ripristinare 112 di salute e ottenere per un po' Forza, Velocità e Rampage.",
+   "§4Hunger Pounce: balza sul nemico selezionato con 224 danni magici base e colpisci i nemici vicini per 98. Infliggi Fear e veleno letale, e recuperi salute.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Se attiva da Ghoul King, ti rigeneri e prosciughi i nemici vicini con un'aura velenosa.",
+   "§cCorpse Gorge: consuma la carne marcia che hai in mano per ripristinare 112 di salute e ottenere per un po' Forza, Velocità e Rampage.",
+   "§4Hunger Pounce: balza sul nemico selezionato con 224 danni magici base e colpisci i nemici vicini per 98. Infliggi Fear e veleno letale, e recuperi salute.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:grasp_heart": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Anime: {ncfg:moreoverlord_soul.CONFIG.GraspHeart.soulCost}",
+  "text": [
+   "Un incantesimo di nono livello caro ad Ainz Ooal Gown. La mano cerca il cuore; resistere significa stordimento, non salvezza.",
+   "Rilascio: bersaglio singolo entro {ncfg:moreoverlord_soul.CONFIG.GraspHeart.range} blocchi; {ncfg:moreoverlord_soul.CONFIG.GraspHeart.damage} danni oscuri base, moltiplicati per 2,25 quando il bersaglio è pari o sotto il {ncfg:moreoverlord_soul.CONFIG.GraspHeart.lowHealthExecuteRatio|pct} degli HP massimi. Applica anche Paralisi IV per 6 s e Maledizione IV per 9 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.GraspHeart.soulCost} anime salvate, una volta sola al rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.GraspHeart.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, al sistema di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.GraspHeart.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.GraspHeart.masteredCastTicks|sec}, prima dei modificatori di velocità di recitazione; danni base e costo in anime restano invariati.",
+   "Durante la recitazione, la degradazione delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.GraspHeart.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus da EP e delle difese."
+  ],
+  "block": [
+   "Rilascio: bersaglio singolo entro {ncfg:moreoverlord_soul.CONFIG.GraspHeart.range} blocchi; {ncfg:moreoverlord_soul.CONFIG.GraspHeart.damage} danni oscuri base, moltiplicati per 2,25 quando il bersaglio è pari o sotto il {ncfg:moreoverlord_soul.CONFIG.GraspHeart.lowHealthExecuteRatio|pct} degli HP massimi. Applica anche Paralisi IV per 6 s e Maledizione IV per 9 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.GraspHeart.soulCost} anime salvate, una volta sola al rilascio completato; nessun costo in MP/AP. I lanci falliti restituiscono le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.GraspHeart.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, al sistema di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.GraspHeart.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.GraspHeart.masteredCastTicks|sec}, prima dei modificatori di velocità di recitazione; danni base e costo in anime restano invariati.",
+   "Durante la recitazione, la degradazione delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.GraspHeart.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus da EP e delle difese."
+  ]
+ },
+ "tensuramoreoverlord:heavenly_dragon_lord": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Living Continent",
+  "text": [
+   "Un titolo da Dragon Lord legato al cielo. Considera altitudine e territorio come autorità, come un sovrano che guarda dall'alto il Nuovo Mondo.",
+   "Modalità: Living Continent; Stratosphere Crush; Ecosystem Command.",
+   "Continente vivente: applica Barriera magica al destinatario, amplificatore 9 normalmente; 13 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Living continent: applica Barriera fisica a chi la riceve, amplificatore 9 normalmente; 13 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Continente vivente: applica Presence Sense al destinatario, amplificatore 5 normalmente, 8 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Continente vivente: applica Protezione dal vento al bersaglio, amplificatore 5 normalmente; 8 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Stratosphere Crush: applica Fardello al bersaglio, amplificatore 7, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Schiacciamento stratosferico: applica Interferenza al movimento al bersaglio, amplificatore 5, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Comando dell'ecosistema: applica Burden al bersaglio, amplificatore 4, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Ecosystem command: applica Ispirazione al bersaglio, amplificatore 4 normalmente; 6 con padronanza, durata 420 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Comando dell'ecosistema: applica Wind Protection al bersaglio, amplificatore 5, durata 420 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Comando dell'ecosistema: applica Magic Barrier al bersaglio, amplificatore 5, durata 300 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Continente vivente: applica Barriera magica al destinatario, amplificatore 9 normalmente; 13 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Living continent: applica Barriera fisica a chi la riceve, amplificatore 9 normalmente; 13 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Continente vivente: applica Presence Sense al destinatario, amplificatore 5 normalmente, 8 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Continente vivente: applica Protezione dal vento al bersaglio, amplificatore 5 normalmente; 8 con padronanza, durata 520 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Stratosphere Crush: applica Fardello al bersaglio, amplificatore 7, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s)."
+  ]
+ },
+ "tensuramoreoverlord:old_world_cooldowns": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo base in MP: 0.0.",
+  "text": [
+   "La Wild Magic ricorda il Nuovo Mondo prima della Tier Magic. Le regole che sembrano fisse sono cose che l'anima può riscrivere.",
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Costo base in MP: 0.0.",
+   "Costo base in AP: 0.0.",
+   "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
+   "Lancio: i tick di gioco vengono divisi per la velocità di salmodia, arrotondati per difetto, con un minimo di 1 tick. Chant Annulment permette di lanciare la magia di Tensura padroneggiata in 1 tick. I danni sono valori base prima di potenziamenti elementali, scaling sugli EP e difese del bersaglio."
+  ],
+  "block": [
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Costo base in MP: 0.0."
+  ]
+ },
+ "tensuramoreoverlord:reality_slash": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Anime: {ncfg:moreoverlord_soul.CONFIG.RealitySlash.soulCost}",
+  "text": [
+   "Un incantesimo spaziale di alto livello che taglia la realtà stessa e ferisce i nemici lungo una linea perforante.",
+   "Rilascio: fendente spaziale in avanti; i danni base sono max({ncfg:moreoverlord_soul.CONFIG.RealitySlash.secondaryDamage} + 8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.damage} × 0.82). La portata è max(8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.range}) blocchi; la larghezza è max(1.15, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.radius} × 0.18). I blocchi fermano il fendente.",
+   "Accovacciato + rilascio: il fendente ampio usa il 72% della portata e dei danni normali, larghezza max(2.8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.radius} × 0.42). I colpi applicano Interferenza magica III per 5 s e Blocco spaziale II per 3.5 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.RealitySlash.soulCost} anime accumulate una volta a rilascio completato; nessun costo in MP/AP. I lanci falliti rimborsano le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.RealitySlash.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, all'API di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.RealitySlash.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.RealitySlash.masteredCastTicks|sec}, prima dei modificatori di velocità del canto; danni base e costo in anime non cambiano.",
+   "Durante il canto, la degradazione delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.RealitySlash.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus EP e delle difese."
+  ],
+  "block": [
+   "Rilascio: fendente spaziale in avanti; i danni base sono max({ncfg:moreoverlord_soul.CONFIG.RealitySlash.secondaryDamage} + 8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.damage} × 0.82). La portata è max(8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.range}) blocchi; la larghezza è max(1.15, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.radius} × 0.18). I blocchi fermano il fendente.",
+   "Accovacciato + rilascio: il fendente ampio usa il 72% della portata e dei danni normali, larghezza max(2.8, {ncfg:moreoverlord_soul.CONFIG.RealitySlash.radius} × 0.42). I colpi applicano Interferenza magica III per 5 s e Blocco spaziale II per 3.5 s.",
+   "Costo: {ncfg:moreoverlord_soul.CONFIG.RealitySlash.soulCost} anime accumulate una volta a rilascio completato; nessun costo in MP/AP. I lanci falliti rimborsano le anime. Ricarica: {ncfg:moreoverlord_soul.CONFIG.RealitySlash.cooldownTicks} s (l'addon passa questa impostazione, chiamata in tick, all'API di ricarica delle abilità come secondi).",
+   "Padronanza: il tempo di lancio scende da {ncfg:moreoverlord_soul.CONFIG.RealitySlash.castTicks|sec} a {ncfg:moreoverlord_soul.CONFIG.RealitySlash.masteredCastTicks|sec}, prima dei modificatori di velocità del canto; danni base e costo in anime non cambiano.",
+   "Durante il canto, la degradazione delle resistenze aumenta di {ncfg:moreoverlord_soul.CONFIG.RealitySlash.resistanceDegradation}. I danni indicati sono prima dei potenziamenti elementali, dei bonus EP e delle difese."
+  ]
+ },
+ "tensuramoreoverlord:soulbreaker": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo base in MP: 0.0.",
+  "text": [
+   "Una maledizione da Signore dei Draghi rivolta all'anima stessa. Risponde a magie e abilità colpendo chi le ha generate.",
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Costo base in MP: 0.0.",
+   "Costo base in AP: 0.0.",
+   "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
+   "Lancio: i tick di gioco vengono divisi per la velocità di salmodia, arrotondati per difetto, con un minimo di 1 tick. Chant Annulment permette di lanciare la magia di Tensura padroneggiata in 1 tick. I danni sono valori base prima di potenziamenti elementali, scaling sugli EP e difese del bersaglio."
+  ],
+  "block": [
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Costo base in MP: 0.0."
+  ]
+ },
+ "tensuramoreoverlord:twin_arcana": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Converti l'energia massima in anime immagazzinate, o attacca i nemici con echi oscuri.",
+  "text": [
+   "Converti l'energia massima in anime immagazzinate, o attacca i nemici con echi oscuri.",
+   "§5Soul Ledger: scambia per sempre parte dei tuoi MP e AP massimi con anime custodite.",
+   "§8Darkness Echo: infliggi 126 danni oscuri base al bersaglio selezionato e 42 danni oscuri base ai nemici vicini.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Converti l'energia massima in anime immagazzinate, o attacca i nemici con echi oscuri.",
+   "§5Soul Ledger: scambia per sempre parte dei tuoi MP e AP massimi con anime custodite.",
+   "§8Darkness Echo: infliggi 126 danni oscuri base al bersaglio selezionato e 42 danni oscuri base ai nemici vicini.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:undead_body": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Sostieni un corpo non morto da Overlord e consuma resti per sviluppare il suo potere razziale.",
+  "text": [
+   "Sostieni un corpo non morto da Overlord e consuma resti per sviluppare il suo potere razziale.",
+   "§8Remnant Devour: consuma un frammento d'anima, una reliquia d'osso o un'anima di morte condensata che tieni in mano per far progredire il tuo sviluppo da non morto. I frammenti d'anima ripristinano anche 14 punti salute ed eliminano veleno, fame e avvizzimento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Sostieni un corpo non morto da Overlord e consuma resti per sviluppare il suo potere razziale.",
+   "§8Remnant Devour: consuma un frammento d'anima, una reliquia d'osso o un'anima di morte condensata che tieni in mano per far progredire il tuo sviluppo da non morto. I frammenti d'anima ripristinano anche 14 punti salute ed eliminano veleno, fame e avvizzimento.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:vampiric_dragon_lord": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Coffin Body",
+  "text": [
+   "Un titolo di Signore dei Draghi legato alla non morte. Segue il modello dell'Elder Coffin Dragon Lord: anime, cadaveri e un corpo di drago oltre la vita.",
+   "Modalità: Coffin Body; Country of Zombies; Soul Hoard Predation.",
+   "Coffin body: applica Rigenerazione istantanea a chi lo riceve, amplificatore 5 normalmente; 8 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin Body: applica Occultamento della presenza a chi la riceve, amplificatore 3 di norma, 5 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin body: applica Magic Barrier a chi la riceve, amplificatore 5 normalmente, 8 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin Body: applica Barriera fisica al destinatario, amplificatore 4 normalmente; 7 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Country of Zombies: applica Potenziamento degli alleati al destinatario, amplificatore 5 di norma e 7 con padronanza, durata 500 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Country of zombies: applica Magic Barrier a chi la riceve, amplificatore 3, durata 500 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Country of zombies: applica Paura a chi lo riceve, amplificatore 2, durata 180 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Soul Hoard Predation: applica Prosciugamento dell'anima al bersaglio, amplificatore 7, durata 280 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Soul Hoard Predation: applica Maledizione al bersaglio, amplificatore 4, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Soul Hoard Predation: applica Blocco energetico al bersaglio, amplificatore 3, durata 180 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+  ],
+  "block": [
+   "Coffin body: applica Rigenerazione istantanea a chi lo riceve, amplificatore 5 normalmente; 8 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin Body: applica Occultamento della presenza a chi la riceve, amplificatore 3 di norma, 5 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin body: applica Magic Barrier a chi la riceve, amplificatore 5 normalmente, 8 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Coffin Body: applica Barriera fisica al destinatario, amplificatore 4 normalmente; 7 con padronanza, durata 340 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Country of Zombies: applica Potenziamento degli alleati al destinatario, amplificatore 5 di norma e 7 con padronanza, durata 500 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s)."
+  ]
+ },
+ "tensuramoreoverlord:wight_lord_dominion": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Quando è attiva e sei un Wight Lord, prosciuga i nemici attorno per curarti e ostacolarne il movimento.",
+  "text": [
+   "Quando è attiva e sei un Wight Lord, prosciuga i nemici attorno per curarti e ostacolarne il movimento.",
+   "§bSoul Seizure: colpisci un nemico scelto con 322 danni magici base, paralizzandolo e maledicendolo. Ripristina 70 di salute.",
+   "§3Dead Court: investi i nemici vicini con 154 danni magici base, rallentandoli, maledicendoli e zittendoli. Recuperi fino a 210 di salute in base ai nemici colpiti.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "block": [
+   "Quando è attiva e sei un Wight Lord, prosciuga i nemici attorno per curarti e ostacolarne il movimento.",
+   "§bSoul Seizure: colpisci un nemico scelto con 322 danni magici base, paralizzandolo e maledicendolo. Ripristina 70 di salute.",
+   "§3Dead Court: investi i nemici vicini con 154 danni magici base, rallentandoli, maledicendoli e zittendoli. Recuperi fino a 210 di salute in base ai nemici colpiti.",
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+  ],
+  "custom_cost": false
+ },
+ "tensuramoreoverlord:world_isolating_barrier": {
+  "wiki": "replace",
+  "scales": "none",
+  "summary": "Costo base in MP: 0.0.",
+  "text": [
+   "Magia selvaggia dei Signori dei Draghi: un confine pagato con l'anima, dal vecchio Nuovo Mondo, separato dalla Tier Magic.",
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "I costi base in MP/AP della tua abilità sono indicati per modalità nel riquadro dei valori. Le altre risorse e i pagamenti fatti durante un'azione sono elencati a parte, dove disponibili.",
+   "Costo base in MP: 0.0.",
+   "Costo base in AP: 0.0.",
+   "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
+   "Lancio: i tick di gioco vengono divisi per la velocità di salmodia, arrotondati per difetto, con un minimo di 1 tick. Chant Annulment permette di lanciare la magia di Tensura padroneggiata in 1 tick. I danni sono valori base prima di potenziamenti elementali, scaling sugli EP e difese del bersaglio."
+  ],
+  "block": [
+   "Lancio della barriera che isola il mondo: applica Spatial Blockade al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Silenzio al bersaglio, amplificatore 8, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Lancio della barriera che isola il mondo: applica Energy Blockade al bersaglio, amplificatore 5, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Cast world isolating barrier: applica Interferenza magica al bersaglio, amplificatore 6, durata 260 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
+   "Costo base in MP: 0.0."
+  ]
+ }
+}

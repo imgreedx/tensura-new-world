@@ -1,0 +1,346 @@
+#Skills added to Tensura's reincarnation pools by this addon.
+[Skills]
+	#Unique skills added to the reincarnation pool.
+	#Remove an entry to exclude that skill from random reincarnation rolls.
+	additionalUniqueSkills = ["ascension:eye_of_mind", "ascension:great_mage", "ascension:king_of_curses", "ascension:bubble_majin", "ascension:sealer", "ascension:dragon_slayer", "ascension:imprisoned_jester", "ascension:deus_sanguis", "ascension:trash_gamer"]
+
+#Integrations with other mods.
+[Integrations]
+	#Enable Iron's Spellbooks integration.
+	#When on: Tensura race tier/alignment grants IS spell-power and mana bonuses,
+	#Tensura's magic cost multiplier scales IS spell mana costs,
+	#and Whisper Djinn players are granted the Magic Scribe skill.
+	#When off: these behaviors are disabled at runtime (no restart required).
+	#Has no effect if Iron's Spellbooks is not installed.
+	enableIronsSpellbooksCompat = true
+
+	#Race-specific tweaks applied on top of the base Tensura race system.
+	[Races.Djinn]
+		#When true, players whose race is Wishbound Djinn or any later djinn tier
+		#(Primordial / Ascended / Sovereign / Infinite / Omniversal) stop losing hunger
+		#and saturation — the food bar is kept topped up each tick, mirroring how
+		#slimes don't need to eat. Disable to restore vanilla hunger behaviour.
+		noHungerAtWishbound = true
+
+	#Hyperbolic Chamber dimension tunables.
+	[Dimensions.HyperbolicChamber]
+		#Multiplier applied to EP gained from kills inside the Hyperbolic Chamber.
+		#3.0 = triple the EP. Set to 1.0 to disable the bonus.
+		#Stacks multiplicatively with Tensura's own gear/alignment EP-gain modifiers —
+		#applied AFTER Tensura's listener computes the base, so 'EP_GAIN' attribute
+		#buffs and gamerule caps still apply normally.
+		# Default: 3.0
+		# Range: 1.0 ~ 100.0
+		epMultiplier = 3.0
+
+#Ultimate Awakening ritual tunables.
+[Awakening]
+	#Real-time minutes a player must wait between successful awakening
+	#rituals. Per-player cooldown — building more altars doesn't bypass it.
+	#0 disables the cooldown entirely.
+	# Default: 120
+	# Range: 0 ~ 1440
+	cooldownMinutes = 120
+	#Max EP needed to awaken an Ultimate.
+	# Default: 5000000.0
+	# Range: 0.0 ~ 1.0E15
+	minMaxEp = 5000000.0
+	#The awakener's Max EP grows by this fraction (0.25 = +25%).
+	# Default: 0.25
+	# Range: 0.0 ~ 100.0
+	awakenerBonus = 0.25
+	#Each witness (players and named mobs nearby) gains this fraction of the awakener's Max EP.
+	# Default: 0.02
+	# Range: 0.0 ~ 10.0
+	witnessBonus = 0.02
+	#How close a witness must stand to the altar (blocks).
+	# Default: 16.0
+	# Range: 0.0 ~ 256.0
+	witnessRadius = 16.0
+	#The One Who Seals: Max EP a Suppression Stone must hold (consumed at the start).
+	# Default: 400000.0
+	# Range: 0.0 ~ 1.0E15
+	sealerStoneEp = 400000.0
+	#The Slayer of Dragons: dragon essences consumed.
+	# Default: 30
+	# Range: 0 ~ 10000
+	dragonEssences = 30
+	#The Evil Majin: Majin Candies that must have been eaten.
+	# Default: 50
+	# Range: 0 ~ 100000
+	majinCandiesEaten = 50
+	#Bosses and named creatures with at least this much Max EP drop a Soul Echo when killed.
+	# Default: 200000.0
+	# Range: 0.0 ~ 1.0E15
+	soulEchoMinEp = 200000.0
+
+#The Codex (Ctrl+L): the in-game wiki.
+[Codex]
+	#Players may switch the Codex to free mode (everything readable, nothing unlocked).
+	allowFreeMode = true
+	#New players start in free mode instead of research mode.
+	defaultFreeMode = false
+	#Meditating on a sealed entry permanently costs this fraction of max aura.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	researchAuraFraction = 0.01
+	#Minimum max aura a meditation costs.
+	# Default: 100.0
+	# Range: 0.0 ~ 1.0E12
+	researchMinCost = 100.0
+	#Minutes of playtime before a player's Codex awakens (with its heartbeat sequence). 0 = open from the start.
+	# Default: 5
+	# Range: 0 ~ 1440
+	unlockMinutes = 5
+
+#Talents (Codex > Talents): permanent perks bought with talent points.
+[Talents]
+	#Talents give their effects. Off = every talent does nothing (levels are kept).
+	enabled = true
+	#Talent points per star in the Constellation of Fate (advancements, evolutions, skills gained or mastered, first boss kills).
+	# Default: 1
+	# Range: 0 ~ 100
+	pointsPerStar = 1
+	#One talent point each time Max EP grows by this fraction over the last point (0.1 = every +10%).
+	# Default: 0.1
+	# Range: 0.0 ~ 10.0
+	epGrowthPerPoint = 0.1
+	#One talent point per this much experience earned (0 = off).
+	# Default: 1000
+	# Range: 0 ~ 1000000
+	xpPerPoint = 1000
+	#Cap on total talent points from experience (0 = no cap). Stops XP farms from maxing the tree; stars and Max EP growth are uncapped.
+	# Default: 300
+	# Range: 0 ~ 1000000
+	xpMaxPoints = 300
+	#Resetting your talents costs this fraction of your Max EP.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	resetCost = 0.1
+
+#Modifiers (Codex > Modifiers): optional challenges a player takes on for a reward.
+#Only the taker is ever affected. The text shown in game describes the default numbers.
+[Modifiers]
+	#Modifiers can be taken. Off = none can be taken (ones already taken keep working until dropped).
+	enabled = true
+	#Modifiers switched off on this server (ids like glass_vessel, wanted). They can't be taken and stop working for anyone who has them.
+	#The gamerule doAscensionModifiers switches all of them off at once.
+	disabled = []
+	#Dropping a modifier costs this fraction of Max EP.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	dropCost = 0.1
+	#Kill EP and Talent XP bonus per point of Strain (0.02 = +2%).
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	strainBonus = 0.02
+	#Glass Vessel: max health lost (0.5 = halved).
+	# Default: 0.5
+	# Range: 0.0 ~ 0.95
+	glassVesselHealthLoss = 0.5
+	#Glass Vessel: damage dealt multiplier.
+	# Default: 1.4
+	# Range: 1.0 ~ 100.0
+	glassVesselDamage = 1.4
+	#Marked: damage taken from monsters multiplier.
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	markedDamageTaken = 1.5
+	#Marked: kill EP multiplier.
+	# Default: 1.1
+	# Range: 1.0 ~ 100.0
+	markedKillEp = 1.1
+	#Dread Presence: extra damage taken for every time your Max EP doubles the attacker's.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	dreadPerDoubling = 0.25
+	#Dread Presence: cap on that extra damage (2.0 = +200%).
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	dreadMax = 2.0
+	#Dread Presence: kill EP multiplier against anything weaker than you.
+	# Default: 1.2
+	# Range: 1.0 ~ 100.0
+	dreadKillEp = 1.2
+	#Open Wounds: share of max health healed per kill.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	openWoundsKillHeal = 0.1
+	#Child of Night: damage, speed and magicule regeneration bonus at night.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	childOfNightBonus = 0.25
+	#Magicule Famine: aura and magicule regeneration lost (0.6 = 60% slower).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	famineRegenLoss = 0.6
+	#Magicule Famine: kill EP multiplier.
+	# Default: 1.3
+	# Range: 1.0 ~ 100.0
+	famineKillEp = 1.3
+	#Fading Mastery: mastery gain multiplier.
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	fadingMasteryGain = 1.5
+	#Fading Mastery: share of max mastery an unused skill loses per in-game hour.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	fadingMasteryLoss = 0.01
+	#Starving Soul: hunger drain multiplier.
+	# Default: 3.0
+	# Range: 1.0 ~ 100.0
+	starvingHunger = 3.0
+	#Starving Soul: share of max magicule restored per hunger point eaten.
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	starvingMagicule = 0.03
+	#Lone Sovereign: bonus to max health, attack, attack speed, armor, max aura and max magicule.
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	loneSovereignStats = 0.2
+	#Lone Sovereign: extra talent points per star.
+	# Default: 2
+	# Range: 0 ~ 100
+	loneSovereignPointsPerStar = 2
+	#Fragile Existence: Max EP lost on death.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	fragileDeathLoss = 0.1
+	#Fragile Existence: mastery gain and talent point income multiplier.
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	fragileGain = 1.25
+	#Echo of Ruin: Max EP left behind in the Echo on death.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	echoLoss = 0.15
+	#Echo of Ruin: defeating the Echo returns its EP times this.
+	# Default: 1.25
+	# Range: 0.0 ~ 100.0
+	echoReward = 1.25
+	#Echo of Ruin: the Echo's health, as a multiple of your max health.
+	# Default: 2.0
+	# Range: 0.1 ~ 1000.0
+	echoHealth = 2.0
+	#Wanted: in-game days between hunters.
+	# Default: 3
+	# Range: 1 ~ 1000
+	wantedDays = 3
+	#Wanted: the hunter's health, as a multiple of your max health.
+	# Default: 4.0
+	# Range: 0.1 ~ 1000.0
+	hunterHealth = 4.0
+	#Wanted: the hunter's attack, as a share of your max health.
+	# Default: 0.12
+	# Range: 0.0 ~ 100.0
+	hunterAttack = 0.12
+	#Wanted: share of Max EP gained for killing the hunter.
+	# Default: 0.05
+	# Range: 0.0 ~ 10.0
+	wantedKillEp = 0.05
+	#Wanted: souls gained for killing the hunter.
+	# Default: 10
+	# Range: 0 ~ 100000
+	wantedKillSouls = 10
+
+#Subordinates (Codex > Subordinates) and the Dominion talents.
+[Subordinates]
+	#Rally all: cooldown (seconds).
+	# Default: 300
+	# Range: 0 ~ 86400
+	rallyCooldownSeconds = 300
+	#Recall: cooldown per subordinate (seconds).
+	# Default: 60
+	# Range: 0 ~ 86400
+	recallCooldownSeconds = 60
+	#Locate: how long it glows (seconds).
+	# Default: 30
+	# Range: 1 ~ 3600
+	locateSeconds = 30
+	#Restore: cost as a share of your max magicule.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	restoreCost = 0.05
+	#Devour: share of the subordinate's Max EP you gain.
+	# Default: 0.05
+	# Range: 0.0 ~ 10.0
+	devourFraction = 0.05
+	#Bond talent: max health and attack bonus for subordinates, per level.
+	# Default: 0.04
+	# Range: 0.0 ~ 10.0
+	bondPerLevel = 0.04
+	#Soul Link talent: share of a hit you take that goes to your strongest nearby subordinate, per level (10 levels).
+	# Default: 0.03
+	# Range: 0.0 ~ 0.1
+	soulLinkPerLevel = 0.03
+
+#The Halo bosses. Health, attack and armor apply to newly spawned ones.
+[Halo]
+	#Halo Vessel: max health (above 1024 needs a mod like AttributeFix).
+	# Default: 12000.0
+	# Range: 1.0 ~ 1.0E9
+	vesselHealth = 12000.0
+	#Halo Vessel: attack damage (Judgement Pulse hits for 2x, Judgement Ray for 3x).
+	# Default: 250.0
+	# Range: 0.0 ~ 1.0E9
+	vesselAttack = 250.0
+	#Halo Vessel: armor.
+	# Default: 25.0
+	# Range: 0.0 ~ 1024.0
+	vesselArmor = 25.0
+	#Halo Vessel: health healed every tick.
+	# Default: 20.0
+	# Range: 0.0 ~ 1.0E9
+	vesselRegenPerTick = 20.0
+	#Halo Vessel: share of the victim's current spiritual health each hit takes.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	vesselSoulBite = 0.05
+	#Halo Vessel: experience points dropped (15345 = 75 levels).
+	# Default: 15345
+	# Range: 0 ~ 10000000
+	vesselXp = 15345
+	#Halo Vessel: shortest gap between Judgement Pulses (ticks; up to 40 more at random).
+	# Default: 100
+	# Range: 10 ~ 72000
+	vesselPulseTicks = 100
+	#Halo Vessel: shortest gap between Judgement Rays (ticks; up to 80 more at random).
+	# Default: 200
+	# Range: 10 ~ 72000
+	vesselRayTicks = 200
+	#Halo Vessel: shortest gap between Grand Judgements (ticks; up to 100 more at random).
+	# Default: 400
+	# Range: 10 ~ 72000
+	vesselGrandTicks = 400
+	#Halo Spirit: max health.
+	# Default: 60.0
+	# Range: 1.0 ~ 1.0E9
+	spiritHealth = 60.0
+	#Halo Spirit: attack damage.
+	# Default: 4.0
+	# Range: 0.0 ~ 1.0E9
+	spiritAttack = 4.0
+	#Halo Spirit: experience points dropped.
+	# Default: 10
+	# Range: 0 ~ 100000
+	spiritXp = 10
+	#Halo Spirit: natural spawns that pass the other checks still only go ahead 1 in this many times.
+	# Default: 4
+	# Range: 1 ~ 1000
+	spiritSpawnRoll = 4
+	#Ringed Conclave: souls to offer before the Halo Vessel is summoned.
+	# Default: 1000
+	# Range: 1 ~ 1000000
+	conclaveSouls = 1000
+	#Ringed Conclave: players with less Max EP than this are thrown away from it and can't use it (0 = anyone may).
+	# Default: 500000.0
+	# Range: 0.0 ~ 1.0E15
+	conclaveMinMaxEp = 500000.0
+	#Ringed Conclave: how close an unworthy player can get before being thrown (blocks).
+	# Default: 6.0
+	# Range: 1.0 ~ 64.0
+	conclaveRepelRadius = 6.0
+	#Ringed Conclave: how hard they are thrown. 2.5 = about 74 blocks out and 29 up; it scales both (they also get 8 seconds of Tensura's Burden).
+	# Default: 2.5
+	# Range: 0.1 ~ 20.0
+	conclaveRepelForce = 2.5

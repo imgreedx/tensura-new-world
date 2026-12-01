@@ -1,0 +1,52 @@
+#The Cost for the Ultimate Skill: Azi Dahaka, Lord of Evil Dragons.
+mpAcquirement = 900000.0
+#Whether Azi Dahaka, Lord of Evil Dragons can be obtained naturally.
+enableUltimateEvolution = true
+#EP devoured from items with Scavenger's Devour to evolve.
+itemEpRequired = 10000000
+#Bosses killed while owning Scavenger to evolve.
+bossKillsRequired = 5
+#Organic Domination: most bonus maximum health it can hold.
+organicMaxHealth = 3000.0
+#Evil Eater: spiritual damage per second to those in the mist.
+evilEaterShp = 50.0
+#Power Absorption: magicule cost.
+absorbCost = 50000.0
+#Power Absorption: cooldown in seconds.
+absorbCooldown = 30
+#Power Absorption: range in blocks.
+absorbRange = 16.0
+#Power Absorption: chance to hit, 0 to 1.
+absorbHitChance = 0.75
+#Power Absorption: fraction of the target's EP taken.
+absorbFraction = 0.05
+#Power Absorption: fraction of the target's EP taken once mastered.
+absorbMastered = 0.1
+#Duplication Mass Production: magicule cost.
+duplicateCost = 50000.0
+#Duplication Mass Production: cooldown in seconds.
+duplicateCooldown = 10
+#Duplication Mass Production: range in blocks.
+duplicateRange = 16.0
+#Duplication Mass Production: targets below this fraction of the user's EP can be killed.
+duplicateEpRatio = 0.1
+#Duplication Mass Production: most Biological Clones at once.
+cloneLimit = 5
+#Infinite Eater: magicule cost.
+eaterCost = 200000.0
+#Infinite Eater: cooldown in seconds.
+eaterCooldown = 120
+#Infinite Eater: reach beyond the user's interaction range, in blocks.
+eaterExtraRange = 2.0
+#Infinite Eater: most EP a target can have, as a multiple of the user's.
+eaterEpRatio = 1.0
+#Evil Dragon Beast Production: magicule cost per beast.
+beastCost = 100000.0
+#Evil Dragon Beast Production: ticks held per beast.
+beastTicks = 60
+#Evil Dragon Beast Production: most beasts at once.
+beastLimit = 6
+#Evil Dragon Beast Production: biological items needed per point of the user's maximum health.
+beastMaterialPerHealth = 0.5
+#Evil Dragon Beast: spiritual health.
+beastSpiritualHealth = 1000.0

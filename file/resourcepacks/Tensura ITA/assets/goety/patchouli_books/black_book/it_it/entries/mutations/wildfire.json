@@ -1,0 +1,34 @@
+{
+  "name": "Wildfire",
+  "icon": "minecraft:blaze_rod",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un po' di prove e di studio, sei riuscito a ricreare una delle più grandi follie dei Nephilim, senza tutta la faccenda del tradimento, ovviamente."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_blazes_to_wildfire"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wildfire",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare il signore dei Blaze cliccandolo con il tasto destro con Blaze Powder o Blaze Rod, e si rigenera da solo se il suo padrone indossa una Nether Robe, proprio come i suoi fratelli minori. È così in sintonia con il fuoco che si rigenera stando sulle fiamme e si cura quando viene colpito da attacchi di fuoco (con qualche... eccezione)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:blazing_helm",
+      "text": "Quando si spengono, questi infuocati sovrani lasciano cadere il loro elmo, capace di elevare un Blaze al loro rango."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blazing_helm": 4
+  }
+}

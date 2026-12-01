@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 9000.0
+#Cooldown in seconds.
+cooldown = 16
+#The damage of the arrow to each enemy it pierces.
+damage = 220.0
+#The range of the arrow in blocks.
+range = 64.0
+#The flight speed of the arrow in blocks per tick.
+speed = 4.0
+#How many enemies one arrow can pierce.
+pierce = 5
+#How close an enemy must be to the arrow's line to be hit, in blocks.
+width = 0.6

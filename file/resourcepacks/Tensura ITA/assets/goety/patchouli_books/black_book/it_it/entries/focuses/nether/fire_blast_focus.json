@@ -1,0 +1,22 @@
+{
+  "name": "Fire Blast Focus",
+  "icon": "goety:fire_blast_focus",
+  "category": "goety:focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sprigioni un'esplosione infuocata nel punto in cui ti trovi, ferendo e incendiando tutte le creature vicine. L'esplosione infligge danni da fuoco e non colpisce né te né i tuoi alleati."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/fire_blast_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() il raggio dell'esplosione aumenta leggermente."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:fire_blast_focus": 1
+  }
+}

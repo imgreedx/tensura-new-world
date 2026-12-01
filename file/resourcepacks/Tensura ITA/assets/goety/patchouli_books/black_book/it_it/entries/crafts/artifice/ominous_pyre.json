@@ -1,0 +1,107 @@
+{
+  "name": "Ominous Pyre",
+  "icon": "goety:ominous_pyre",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La pira spinge i $(l:goety:mutations/illager_servants)Neollager$() fedeli ad addestrarsi. Per farli allenare presso una pira, basta $(l:goety:focuses/command_focus)Comandarli$() / $(l:goety:focuses/order_focus)Ordinarli$() di andarci. Se 'illagerServantAutoTrain' è attivo, basta che siano vicini a una pira. In base a ciò che la circonda, proprio come per gli $(l:rituals/dark_altar)Altari$(), il Neollager si addestrerà in uno specifico sottotipo di Illager. Ogni pira può addestrare al massimo 8 Illager addestrabili."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_pyre"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Pillager",
+      "text": "$(o)Nota: i Neollager diventano Servi Pillager più in fretta$()$(br)Requisiti: $(li)Neollager $(li)2 Hay Bale/Target $(li)2 Carved Pumpkin $(li)16 Wooden Fence $(li)20 Wool"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Imperial Guard",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "$(o)Nota: il proprietario deve aver letto la $(l:goety:rumors/desert)Front Scroll$()$()$(br)Requisiti: $(li)Servo Pillager $(li)4 Ominous Statue $(li)4 Banner $(li)4 Hay Bale/Target $(li)4 Fletching Table $(li)2 Anvil $(li)8 $(l:goety:crafts/stash_urn)Stash Urn$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Piker",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "$(o)Nota: il proprietario deve aver letto la $(l:goety:rumors/desert)Front Scroll$()$()$(br)Requisiti: $(li)Neollager $(li)2 Grindstone $(li)2 Smithing Table $(li)16 Wooden Fence $(li)32 tronchi $(li)4 Barrel $(li)4 letti $(li)2 Anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Signaler",
+      "text": "Requisiti: $(li)Neollager $(li)2 Campfire $(li)4 letti $(li)4 Barrel"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Vindicator",
+      "text": "Requisiti: $(li)Neollager $(li)1 Banner $(li)64 assi di legno $(li)60 blocchi di mattoni qualsiasi $(li)10 muretti $(li)10 recinzioni $(li)2 Furnace $(li)1 Crafting Table"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Vindicator Chef",
+      "text": "Requisiti: $(li)Servo Vindicator $(li)4 Smoker/Furnace $(li)16 Barrel $(li)2 Cake"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Mountaineer",
+      "text": "$(o)Nota: i Vindicator diventano Servi Mountaineer più in fretta$()$(br)Requisiti: $(li)Servo Vindicator $(li)La pira deve trovarsi in un bioma innevato $(li)16 Wooden Fence $(li)20 Wool $(li)8 Barrel $(li)4 Wind Blower alimentati"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Crusher",
+      "text": "Requisiti: $(li)Servo Vindicator $(li)8 Blast Furnace $(li)2 calderoni di lava $(li)2 calderoni d'acqua $(li)4 Anvil $(li)1 Smithing Table"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Royal Guard",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "$(o)Nota: il proprietario deve aver letto la $(l:goety:rumors/desert)Front Scroll$()$()$(br)Requisiti: $(li)Servo Vindicator $(li)4 Ominous Statue $(li)16 tappeti Royal/Frosty $(li)4 Banner $(li)4 Anvil $(li)8 $(l:goety:crafts/stash_urn)Stash Urn$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Evoker",
+      "text": "Requisiti: $(li)Neollager magico $(li)32 Bookshelf/potere d'incantamento $(li)16 candele accese $(li)4 teste $(li)4 vasi di fiori pieni $(li)2 Banner $(li)4 $(l:goety:crafts/stash_urn)Stash Urn$() $(li)1 Lectern"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Enchanter",
+      "text": "Requisiti: $(li)Neollager magico $(li)64 Bookshelf/potere d'incantamento $(li)2 Candlestick/Candelabra accesi $(li)1 Lectern $(li)1 Enchanting Table $(li)4 $(l:goety:crafts/stash_urn)Stash Urn$() $(li)4 Chiseled Bookshelf pieni di Enchanted Book"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Geomancer",
+      "text": "Requisiti: $(li)Neollager magico $(li)16 Block of Amethyst $(li)64 blocchi di Deepslate $(li)16 $(l:goety:crafts/creeper_totem)Creeper Totem$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Iceologer",
+      "text": "Requisiti: $(li)Neollager magico $(li)16 Blue Ice $(li)64 Snow Block $(li)4 $(l:goety:crafts/artifice/freezing_lamp)Freezing Lamp$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Cryologer",
+      "text": "Requisiti: $(li)Servo Iceologer $(li)La pira deve trovarsi in un bioma innevato $(li)16 Bookshelf/potere d'incantamento $(li)32 Powder Snow $(li)16 $(l:goety:crafts/creeper_totem)Creeper Totem$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Wind Caller",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Requisiti: $(li)Neollager magico $(li)64 blocchi di Marble $(li)32 blocchi di Jade $(li)4 Indented Gold Block"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servi Storm Caster",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Requisiti: $(li)Geomancer o Wind Caller $(li)La pira deve essere esposta a un temporale $(li)32 blocchi di rame qualsiasi $(li)64 blocchi di mattoni qualsiasi $(li)4 Lightning Rod"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per interrompere l'addestramento, rimuovi la pira oppure allontanali di oltre 10 blocchi. Se un Illager in addestramento si trova vicino a Illager del tipo che sta diventando, si addestrerà più in fretta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_pyre": 1
+  }
+}

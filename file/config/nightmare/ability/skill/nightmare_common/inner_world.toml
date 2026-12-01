@@ -1,0 +1,10 @@
+#EP requirement for natural learning.
+epAcquirement = 100000.0
+#Minimum base max magicule required to learn.
+mpAcquirement = 1000.0
+#Magicule cost to activate.
+magiculeCost = 0.0
+#Cooldown in seconds after activation.
+cooldown = 10
+#Radius of each inner world in chunks, measured from its spawn. A world border holds it there (6 = 12x12 chunks, 192x192 blocks). 0 removes the limit.
+chunkRadius = 6

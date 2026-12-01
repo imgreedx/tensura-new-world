@@ -1,0 +1,22 @@
+{
+  "name": "Ghost Fire Focus",
+  "icon": "goety:ghost_fire_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le fiamme dei morti sanno essere davvero gelide. Grazie all'ectoplasma sei riuscito a evocare il freddo fuoco dei defunti su un punto o ai piedi dei tuoi nemici."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ghost_fire_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più fiamme gelide, su una griglia 3x3 anziché 2x2."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ghost_fire_focus": 1
+  }
+}

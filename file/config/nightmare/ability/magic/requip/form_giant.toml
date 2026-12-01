@@ -1,0 +1,38 @@
+#Share of The Knight's mastery needed to unlock this form (0 to 1; 1 means fully mastered).
+unlockMastery = 0.6
+#How many times your max health this form can absorb before it shatters.
+sturdiness = 3.5
+#Magicule cost to change into this form.
+enterCost = 2000.0
+#Magicule upkeep per second while worn.
+upkeepPerSecond = 4000.0
+#Multiplier on damage you take while worn.
+incomingDamage = 0.75
+#Multiplier on damage you deal while worn.
+outgoingDamage = 1.35
+#Armor added while worn.
+armor = 14.0
+#Armor toughness added while worn.
+toughness = 5.0
+#Knockback resistance added while worn (0 to 1).
+knockbackResistance = 0.7
+#Attack speed change while worn (0.25 = +25%).
+attackSpeed = -0.1
+#Movement speed change while worn (0.25 = +25%).
+movementSpeed = -0.1
+#Damage of this form's Armor Art.
+artDamage = 280.0
+#Cooldown of this form's Armor Art in seconds. Each form has its own.
+artCooldown = 14
+#Magicule cost of this form's Armor Art.
+artCost = 20000.0
+#Reach of this form's Armor Art in blocks.
+artRange = 40.0
+#Width or radius of this form's Armor Art in blocks.
+artRadius = 5.0
+#Hits, targets or charges of this form's Armor Art.
+artCount = 1
+#Ticks this form's Armor Art stays active, for arts that last (the barrier and the counter stance).
+artDuration = 0
+#Chant time of this form's Armor Art in ticks.
+artCastTicks = 12

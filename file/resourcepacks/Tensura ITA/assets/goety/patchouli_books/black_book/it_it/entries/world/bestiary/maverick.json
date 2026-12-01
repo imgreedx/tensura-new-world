@@ -1,0 +1,21 @@
+{
+  "name": "Maverick",
+  "icon": "goety:wicked_boline",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_maverick",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Più pratici dei loro cugini, applicano effetti di pozione con le loro lame, poi fuggono e bevono una pozione per potenziarsi."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:maverick",
+      "text": "Come le loro cugine Streghe, resistono alla magia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se un Venditore ambulante si trova sotto un blocco di Crying Obsidian, c'è la possibilità che si trasformi in un Maverick."
+    }
+  ]
+}

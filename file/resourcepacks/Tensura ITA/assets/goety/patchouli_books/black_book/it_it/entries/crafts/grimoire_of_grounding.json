@@ -1,0 +1,28 @@
+{
+  "name": "Grimoire of Grounding",
+  "icon": "goety:grimoire_of_grounding",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A volte vuoi che alcuni dei tuoi servi, o delle loro sottospecie per così dire, restino dove sono quando li teletrasporti in massa lanciando da accovacciato il relativo incantesimo di evocazione o tramite altri incantesimi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Registrare la sottospecie significa questo: se aggiungi i Servi Jungle Zombie, lanciando da accovacciato l'incantesimo Rotting evocherai tutte le varianti di Servi Zombie tranne quelli della giungla. "
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:grimoire_of_grounding",
+      "text": "Cliccando col tasto destro in aria vedrai chi hai confinato. Clicca col destro da accovacciato per vedere le specie."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo Call funziona anche se l'evocazione memorizzata è registrata nel grimorio. Con l'incantesimo Troop, invece, solo i singoli registrati non vengono teletrasportati. Il grimorio aggiunge e cancella i servi come fanno gli altri grimori con le creature."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il grimorio impedisce inoltre che i servi temporanei registrati vengano congedati con il tasto 'Congeda servi temporanei'."
+    }
+  ]
+}

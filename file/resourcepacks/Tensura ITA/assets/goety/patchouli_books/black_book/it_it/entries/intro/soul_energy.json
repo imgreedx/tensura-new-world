@@ -1,0 +1,26 @@
+{
+  "name": "Energia delle anime",
+  "icon": "goety:totem_of_roots",
+  "category": "goety:intro",
+  "sortnum": 2,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai studiato il segreto dei poteri magici degli Illager, l'Energia delle anime, e ti sei chiesto come raccoglierla e sfruttarla."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:totem_of_roots",
+      "text": "Con qualche rametto, un Ectoplasm e un po' di Lapis Lazuli sei riuscito a creare il tuo primo Totem!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se uccidi un essere tenendo il Totem nella barra rapida o in uno slot Charm, il Totem si riempie di Energia delle anime. La quantità dipende dalla creatura uccisa, ma visto l'atteggiamento degli Illager verso i Villici, non è difficile capire quale creatura ne contenga di più."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Energia delle anime è ciò che alimenta la loro magia, e sembra avere un legame con l'esperienza. Ma se l'esperienza serve a incantare gli oggetti e a ripararli quando hanno Riparazione, hai capito che l'Energia delle anime si presta a usi ben più esotici."
+    }
+  ]
+}

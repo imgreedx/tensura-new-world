@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 78000.0
+#Cooldown in seconds.
+cooldown = 60
+#The reach at which the fist picks its target, in blocks. Without a target the dome lands in front of the caster.
+reach = 6.0
+#The radius of the lightning dome in blocks.
+radius = 8.0
+#Ticks between the fist slam and the dome crashing down.
+delayTicks = 10
+#Total damage to the target at the centre.
+centerDamage = 750.0
+#Total damage to every other enemy inside the dome.
+damage = 300.0
+#The knockback of the dome.
+knockback = 0.8

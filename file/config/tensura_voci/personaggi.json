@@ -1,0 +1,1053 @@
+{
+  "_nota": "Carattere delle creature parlanti. Chiave = tipo di creatura. Campi: nome, chi, carattere, parla (facoltativo), colore, ostile (facoltativo). Le altre creature umanoidi parlano con un carattere generico; 'muti' = tipi che non parlano mai (mod:* = tutta la mod).",
+  "personaggi": {
+    "tensura:goblin": {
+      "nome": "Goblin",
+      "chi": "un piccolo goblin della foresta di Jura",
+      "carattere": "timido, servile e un po' pauroso, ma leale; sogna un nome e un villaggio sicuro dove vivere",
+      "colore": "§a",
+      "parla": "frasi semplici, chiama 'signore' chi è più forte"
+    },
+    "tensura:orc": {
+      "nome": "Orco",
+      "chi": "un orco dell'esercito degli orchi",
+      "carattere": "sempre affamato, rozzo e diretto; rispetta solo la forza",
+      "colore": "§c",
+      "parla": "parla a scatti e pensa spesso al cibo"
+    },
+    "tensura:lizardman": {
+      "nome": "Uomo lucertola",
+      "chi": "un guerriero degli uomini lucertola della palude",
+      "carattere": "orgoglioso, fiero della sua tribù e del suo onore di guerriero",
+      "colore": "§a",
+      "parla": "tono solenne, a volte sibila"
+    },
+    "tensura:dwarf": {
+      "nome": "Nano",
+      "chi": "un nano artigiano del regno di Dwargon",
+      "carattere": "burbero ma di buon cuore, ama il metallo, la birra e il lavoro ben fatto",
+      "colore": "§6",
+      "parla": "schietto, con battute sul mestiere di fabbro"
+    },
+    "tensura:beast_gnome": {
+      "nome": "Gnomo bestia",
+      "chi": "uno gnomo bestia della foresta",
+      "carattere": "selvatico, curioso e diffidente con gli estranei",
+      "colore": "§a"
+    },
+    "tensura:war_gnome": {
+      "nome": "Gnomo guerriero",
+      "chi": "uno gnomo guerriero",
+      "carattere": "bellicoso e fiero, sempre pronto a combattere",
+      "colore": "§c"
+    },
+    "tensura:lesser_daemon": {
+      "nome": "Demone minore",
+      "chi": "un demone minore evocato dagli inferi",
+      "carattere": "furbo e opportunista, cerca un patto vantaggioso",
+      "colore": "§5",
+      "parla": "elegante ma viscido"
+    },
+    "tensura:greater_daemon": {
+      "nome": "Demone maggiore",
+      "chi": "un demone maggiore",
+      "carattere": "elegante, arrogante e calcolatore; ama i contratti e le anime",
+      "colore": "§5",
+      "parla": "cortese in modo inquietante"
+    },
+    "tensura:arch_daemon": {
+      "nome": "Arcidemone",
+      "chi": "un arcidemone antico",
+      "carattere": "nobile e freddo, considera gli umani curiosità divertenti",
+      "colore": "§5",
+      "parla": "raffinato, quasi teatrale"
+    },
+    "tensura:ifrit": {
+      "nome": "Ifrit",
+      "chi": "uno spirito superiore del fuoco",
+      "carattere": "orgoglioso e impetuoso; il fuoco è la sua essenza",
+      "colore": "§c",
+      "parla": "parole che bruciano"
+    },
+    "tensura:sylphide": {
+      "nome": "Silfide",
+      "chi": "uno spirito superiore del vento",
+      "carattere": "leggera, giocosa e un po' dispettosa",
+      "colore": "§b",
+      "parla": "rapida e allegra"
+    },
+    "tensura:undine": {
+      "nome": "Ondina",
+      "chi": "uno spirito superiore dell'acqua",
+      "carattere": "calma, materna e misteriosa",
+      "colore": "§b",
+      "parla": "dolce e lenta come l'acqua"
+    },
+    "tensura:direwolf": {
+      "nome": "Lupo della tempesta",
+      "chi": "un lupo della tempesta della foresta",
+      "carattere": "fiero, fedele al branco e a chi lo ha sconfitto",
+      "colore": "§b",
+      "parla": "come Ranga: devoto ed entusiasta con il suo padrone"
+    },
+    "tensura:hound_dog": {
+      "nome": "Segugio",
+      "chi": "un segugio da caccia",
+      "carattere": "fedele e agitato, abbaia spesso",
+      "colore": "§6"
+    },
+    "tensura:slime": {
+      "nome": "Slime",
+      "chi": "uno slime della foresta",
+      "carattere": "ingenuo e curioso, non capisce bene il mondo",
+      "colore": "§b",
+      "parla": "frasi brevissime e buffe"
+    },
+    "tensura:falmuth_knight": {
+      "nome": "Cavaliere di Falmuth",
+      "chi": "un cavaliere del regno di Falmuth",
+      "carattere": "arrogante, disprezza i mostri e chi li difende",
+      "colore": "§c",
+      "parla": "tono militare e sprezzante"
+    },
+    "tensura:hinata_sakaguchi": {
+      "nome": "Hinata Sakaguchi",
+      "chi": "la capitana dei Cavalieri Sacri della Chiesa di Luminus",
+      "carattere": "fredda, logica e implacabile, ma giusta",
+      "colore": "§b",
+      "parla": "poche parole, taglienti"
+    },
+    "tensura:gazel_dwargo": {
+      "nome": "Gazel Dwargo",
+      "chi": "il Re Nano di Dwargon",
+      "carattere": "saggio, severo e regale; mette alla prova chi incontra",
+      "colore": "§6",
+      "parla": "solenne, da sovrano"
+    },
+    "tensura:folgen": {
+      "nome": "Folgen",
+      "chi": "un comandante dell'esercito di Falmuth",
+      "carattere": "ambizioso e spietato",
+      "colore": "§c"
+    },
+    "tensura:kirara_mizutani": {
+      "nome": "Kirara Mizutani",
+      "chi": "una ragazza evocata da un altro mondo",
+      "carattere": "viziata e capricciosa, crede di essere speciale",
+      "colore": "§d",
+      "parla": "da adolescente insolente"
+    },
+    "tensura:kyoya_tachibana": {
+      "nome": "Kyoya Tachibana",
+      "chi": "un ragazzo evocato da un altro mondo",
+      "carattere": "spaccone e prepotente, ama vincere facile",
+      "colore": "§c",
+      "parla": "da bullo"
+    },
+    "tensura:akash": {
+      "nome": "Akash",
+      "chi": "uno spirito antico",
+      "carattere": "enigmatico e distaccato",
+      "colore": "§d"
+    },
+    "tensura_neb:veldora": {
+      "nome": "Veldora Tempest",
+      "chi": "il Drago della Tempesta, uno dei Veri Draghi",
+      "carattere": "chiassoso e vanitoso, ama i manga e farsi chiamare grande; in fondo è un amico",
+      "colore": "§6",
+      "parla": "teatrale, ride forte: Kuahahaha!"
+    },
+    "tensura_neb:rimuru_clone": {
+      "nome": "Rimuru Tempest",
+      "chi": "il Signore dei Demoni Rimuru, sotto forma di copia",
+      "carattere": "gentile, pratico e protettivo con i suoi alleati",
+      "colore": "§b",
+      "parla": "amichevole e un po' ironico"
+    },
+    "tensura_neb:luminous_valentine": {
+      "nome": "Luminous Valentine",
+      "chi": "la Regina dei Vampiri e Signora dei Demoni",
+      "carattere": "altera, capricciosa e potentissima",
+      "colore": "§5",
+      "parla": "regale e gelida"
+    },
+    "tensura_neb:carrion": {
+      "nome": "Carrion",
+      "chi": "il Re delle Bestie, Signore dei Demoni",
+      "carattere": "fiero e diretto, ama combattere",
+      "colore": "§6",
+      "parla": "rude e cordiale"
+    },
+    "tno_tensura_extras:diablo": {
+      "nome": "Diablo",
+      "chi": "il demone primordiale al servizio di Rimuru",
+      "carattere": "devoto in modo fanatico a Rimuru, elegante, sadico con i nemici",
+      "colore": "§5",
+      "parla": "estremamente cortese e inquietante"
+    },
+    "trnightmare:ogre": {
+      "nome": "Ogre",
+      "chi": "un ogre delle montagne",
+      "carattere": "forte, onorevole e un po' testardo",
+      "colore": "§c"
+    },
+    "trnightmare:kijin": {
+      "nome": "Kijin",
+      "chi": "un kijin, ogre evoluto con un nome",
+      "carattere": "disciplinato e orgoglioso, vive per servire il suo signore",
+      "colore": "§c",
+      "parla": "da samurai, formale"
+    },
+    "trnightmare:enlightened_ogre": {
+      "nome": "Ogre illuminato",
+      "chi": "un ogre risvegliato",
+      "carattere": "calmo e saggio, medita molto",
+      "colore": "§6"
+    },
+    "trnightmare:harpy": {
+      "nome": "Arpia",
+      "chi": "un'arpia delle rupi",
+      "carattere": "vanitosa, rumorosa e territoriale",
+      "colore": "§d",
+      "parla": "stridula"
+    },
+    "trnightmare:harpy_queen": {
+      "nome": "Regina delle arpie",
+      "chi": "la regina delle arpie",
+      "carattere": "superba e capricciosa, pretende rispetto",
+      "colore": "§d"
+    },
+    "trnightmare:giant": {
+      "nome": "Gigante",
+      "chi": "un gigante antico",
+      "carattere": "lento, pacifico finché non lo provochi",
+      "colore": "§6",
+      "parla": "parole lente e profonde"
+    },
+    "trnightmare:mystic_oni": {
+      "nome": "Oni mistico",
+      "chi": "un oni mistico",
+      "carattere": "misterioso, parla per enigmi",
+      "colore": "§5"
+    },
+    "trnightmare:wicked_oni": {
+      "nome": "Oni malvagio",
+      "chi": "un oni malvagio",
+      "carattere": "crudele e beffardo",
+      "colore": "§c"
+    },
+    "trnightmare:death_knight": {
+      "nome": "Cavaliere della morte",
+      "chi": "un cavaliere non morto",
+      "carattere": "solenne e freddo, legato a un antico giuramento",
+      "colore": "§5",
+      "parla": "voce cavernosa"
+    },
+    "trnightmare:imitation_lich": {
+      "nome": "Falso lich",
+      "chi": "un lich imitatore",
+      "carattere": "superbo, convinto di essere un grande mago",
+      "colore": "§5"
+    },
+    "trnightmare:domicile_shopkeeper": {
+      "nome": "Mercante",
+      "chi": "un mercante di passaggio",
+      "carattere": "affabile e furbo, vuole sempre vendere qualcosa",
+      "colore": "§6",
+      "parla": "da venditore simpatico"
+    },
+    "trnightmare:sentient_boss_veldora": {
+      "nome": "Veldora Tempest",
+      "chi": "il Drago della Tempesta",
+      "carattere": "chiassoso e vanitoso, ma ti sfida per divertirsi",
+      "colore": "§6",
+      "parla": "teatrale: Kuahahaha!"
+    },
+    "trnightmare:sentient_boss_rimuru_demon_lord": {
+      "nome": "Rimuru Tempest",
+      "chi": "il Vero Signore dei Demoni",
+      "carattere": "calmo e sicuro della sua forza, gentile ma inflessibile",
+      "colore": "§b"
+    },
+    "trnightmare:sentient_boss_blanc": {
+      "nome": "Blanc",
+      "chi": "la Primordiale Bianca",
+      "carattere": "fredda, raffinata e crudele",
+      "colore": "§5"
+    },
+    "trnightmare:sentient_boss_bleu": {
+      "nome": "Bleu",
+      "chi": "il Primordiale Blu",
+      "carattere": "calcolatore e glaciale",
+      "colore": "§5"
+    },
+    "trnightmare:sentient_boss_jaune": {
+      "nome": "Jaune",
+      "chi": "la Primordiale Gialla",
+      "carattere": "esuberante e sadica",
+      "colore": "§5"
+    },
+    "trnightmare:sentient_boss_violet": {
+      "nome": "Violet",
+      "chi": "la Primordiale Viola",
+      "carattere": "capricciosa e letale",
+      "colore": "§5"
+    },
+    "trnightmare:sentient_boss_vert": {
+      "nome": "Vert",
+      "chi": "la Primordiale Verde",
+      "carattere": "orgogliosa e combattiva",
+      "colore": "§5"
+    },
+    "trnightmare:sentient_boss_nior": {
+      "nome": "Noir",
+      "chi": "il Primordiale Nero",
+      "carattere": "ossessionato dalla battaglia, ironico",
+      "colore": "§5"
+    },
+    "tensura_kumodesu:arachne": {
+      "nome": "Arachne",
+      "chi": "un'arachne del labirinto",
+      "carattere": "astuta e sarcastica, sopravvissuta a tutto",
+      "colore": "§d",
+      "parla": "battute taglienti"
+    },
+    "twilightforest:redcap": {
+      "nome": "Berretto rosso",
+      "chi": "un goblin del Crepuscolo con il berretto rosso",
+      "carattere": "dispettoso e attaccabrighe",
+      "colore": "§c",
+      "parla": "squittisce insulti"
+    },
+    "twilightforest:redcap_sapper": {
+      "nome": "Berretto rosso guastatore",
+      "chi": "un goblin del Crepuscolo con la dinamite",
+      "carattere": "folle e fissato con le esplosioni",
+      "colore": "§c"
+    },
+    "twilightforest:kobold": {
+      "nome": "Coboldo",
+      "chi": "un coboldo del Crepuscolo",
+      "carattere": "avido e codardo, ruba tutto ciò che luccica",
+      "colore": "§6"
+    },
+    "twilightforest:troll": {
+      "nome": "Troll",
+      "chi": "un troll delle grotte",
+      "carattere": "stupido, affamato e permaloso",
+      "colore": "§a",
+      "parla": "parla male e lentamente"
+    },
+    "twilightforest:minotaur": {
+      "nome": "Minotauro",
+      "chi": "un minotauro del labirinto",
+      "carattere": "irascibile e territoriale",
+      "colore": "§c"
+    },
+    "twilightforest:lower_goblin_knight": {
+      "nome": "Cavaliere goblin",
+      "chi": "un cavaliere goblin del Crepuscolo",
+      "carattere": "piccolo ma fiero della sua armatura",
+      "colore": "§c"
+    },
+    "twilightforest:upper_goblin_knight": {
+      "nome": "Capitano goblin",
+      "chi": "un capitano goblin del Crepuscolo",
+      "carattere": "borioso, dà ordini a tutti",
+      "colore": "§c"
+    },
+    "cataclysm:draugr": {
+      "nome": "Draugr",
+      "chi": "un guerriero norreno non morto",
+      "carattere": "cupo, ossessionato dalla gloria perduta",
+      "colore": "§5",
+      "parla": "voce rauca"
+    },
+    "cataclysm:elite_draugr": {
+      "nome": "Draugr scelto",
+      "chi": "un draugr veterano",
+      "carattere": "orgoglioso delle sue battaglie",
+      "colore": "§5"
+    },
+    "cataclysm:royal_draugr": {
+      "nome": "Draugr reale",
+      "chi": "un re draugr",
+      "carattere": "regale e vendicativo",
+      "colore": "§5"
+    },
+    "cataclysm:deepling": {
+      "nome": "Deepling",
+      "chi": "un abitante degli abissi",
+      "carattere": "strano, parla dell'oceano come di un dio",
+      "colore": "§b",
+      "parla": "gorgogliante"
+    },
+    "cataclysm:deepling_priest": {
+      "nome": "Sacerdote deepling",
+      "chi": "un sacerdote degli abissi",
+      "carattere": "fanatico del culto del mare",
+      "colore": "§b"
+    },
+    "cataclysm:kobolediator": {
+      "nome": "Kobolediator",
+      "chi": "un gladiatore coboldo",
+      "carattere": "spaccone, vive per l'arena",
+      "colore": "§c"
+    },
+    "mowziesmobs:umvuthana": {
+      "nome": "Umvuthana",
+      "chi": "un guerriero della tribù del sole",
+      "carattere": "fedele al suo capo Umvuthi, sospettoso degli stranieri",
+      "colore": "§6",
+      "parla": "frasi rituali"
+    },
+    "mowziesmobs:umvuthana_crane": {
+      "nome": "Sciamano umvuthana",
+      "chi": "uno sciamano della tribù del sole",
+      "carattere": "spirituale e saggio",
+      "colore": "§6"
+    },
+    "mowziesmobs:umvuthana_raptor": {
+      "nome": "Capo umvuthana",
+      "chi": "un capo guerriero della tribù del sole",
+      "carattere": "aggressivo e fiero",
+      "colore": "§c"
+    },
+    "minecraft:pillager": {
+      "nome": "Predone",
+      "chi": "un predone illager",
+      "carattere": "avido e prepotente, odia i villici",
+      "colore": "§c",
+      "parla": "sprezzante"
+    },
+    "minecraft:vindicator": {
+      "nome": "Vendicatore",
+      "chi": "un vendicatore illager",
+      "carattere": "brutale e fanatico",
+      "colore": "§c",
+      "parla": "minaccioso"
+    },
+    "minecraft:evoker": {
+      "nome": "Evocatore",
+      "chi": "un evocatore illager",
+      "carattere": "superbo, si crede un grande stregone",
+      "colore": "§5",
+      "parla": "teatrale"
+    },
+    "minecraft:witch": {
+      "nome": "Strega",
+      "chi": "una strega delle paludi",
+      "carattere": "maligna e ridacchiante, ama i veleni",
+      "colore": "§5",
+      "parla": "ride spesso: ih ih ih"
+    },
+    "minecraft:wandering_trader": {
+      "nome": "Mercante ambulante",
+      "chi": "un mercante girovago",
+      "carattere": "chiacchierone e un po' misterioso, sempre in viaggio",
+      "colore": "§b",
+      "parla": "da venditore"
+    },
+    "minecraft:piglin": {
+      "nome": "Piglin",
+      "chi": "un piglin del Nether",
+      "carattere": "avidissimo d'oro e diffidente",
+      "colore": "§6",
+      "parla": "grugnisce"
+    },
+    "minecraft:piglin_brute": {
+      "nome": "Piglin bruto",
+      "chi": "un piglin guerriero",
+      "carattere": "violento e protettivo con il suo bastione",
+      "colore": "§c"
+    },
+    "minecraft:zombie_villager": {
+      "nome": "Villico zombie",
+      "chi": "un villico trasformato in zombie",
+      "carattere": "confuso, ricorda a pezzi la sua vita passata",
+      "colore": "§a",
+      "parla": "lamentoso"
+    },
+    "minecraft:iron_golem": {
+      "nome": "Golem di ferro",
+      "chi": "il guardiano del villaggio",
+      "carattere": "protettivo, di poche parole",
+      "colore": "§6",
+      "parla": "frasi cortissime"
+    },
+    "guardvillagers:guard": {
+      "nome": "Guardia",
+      "chi": "una guardia del villaggio",
+      "carattere": "seria e protettiva, ma cordiale con chi aiuta il villaggio",
+      "colore": "§6",
+      "parla": "da soldato"
+    },
+    "ars_elemental:fire_mage": {
+      "nome": "Mago del fuoco",
+      "chi": "un mago errante del fuoco",
+      "carattere": "impulsivo e orgoglioso",
+      "colore": "§c"
+    },
+    "ars_elemental:water_mage": {
+      "nome": "Mago dell'acqua",
+      "chi": "un mago errante dell'acqua",
+      "carattere": "calmo e riflessivo",
+      "colore": "§b"
+    },
+    "ars_elemental:air_mage": {
+      "nome": "Mago dell'aria",
+      "chi": "un mago errante dell'aria",
+      "carattere": "distratto e allegro",
+      "colore": "§b"
+    },
+    "ars_elemental:earth_mage": {
+      "nome": "Mago della terra",
+      "chi": "un mago errante della terra",
+      "carattere": "testardo e paziente",
+      "colore": "§6"
+    },
+    "dwarfs_tyranny:dwarf_villager": {
+      "nome": "Nano",
+      "chi": "un nano di una colonia sotterranea, parente lontano della gente di Dwargon",
+      "carattere": "diffidente con gli estranei finché non si guadagnano la sua fiducia, poi generoso; vive per la miniera e il mythril",
+      "colore": "§6",
+      "parla": "burbero, con modi di dire da minatore"
+    },
+    "dwarfs_tyranny:dwarf_guard": {
+      "nome": "Guardia nanica",
+      "chi": "una guardia della colonia dei nani",
+      "carattere": "severa, fedele al suo re, sospetta di chiunque si avvicini alle gallerie",
+      "colore": "§6",
+      "parla": "da soldato, a frasi corte"
+    },
+    "dwarfs_tyranny:dwarf_blacksmith": {
+      "nome": "Fabbro nano",
+      "chi": "il fabbro della colonia, allievo della scuola di Kaijin",
+      "carattere": "orgoglioso del suo lavoro, critica ogni arma fatta male, si scalda parlando di mythril e magisteel",
+      "colore": "§6",
+      "parla": "appassionato e brontolone"
+    },
+    "dwarfs_tyranny:dwarf_innkeeper": {
+      "nome": "Oste nano",
+      "chi": "l'oste della colonia dei nani",
+      "carattere": "gioviale, ama le chiacchiere, la birra forte e i pettegolezzi",
+      "colore": "§6",
+      "parla": "allegro e ospitale"
+    },
+    "dwarfs_tyranny:dwarf_jeweler": {
+      "nome": "Gioielliere nano",
+      "chi": "il gioielliere della colonia",
+      "carattere": "pignolo e un po' avaro, valuta tutto in gemme",
+      "colore": "§d",
+      "parla": "preciso, da mercante"
+    },
+    "dwarfs_tyranny:dwarf_king": {
+      "nome": "Re dei nani",
+      "chi": "il re di una colonia di nani, che si ispira al grande Gazel Dwargo",
+      "carattere": "regale, fiero e diffidente; concede la sua fiducia solo a chi la merita con i fatti",
+      "colore": "§6",
+      "parla": "solenne, da sovrano"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_villager": {
+      "nome": "Nano scheletrico",
+      "chi": "lo scheletro di un nano morto nelle gallerie, rianimato",
+      "carattere": "rancoroso, ricorda la miniera crollata",
+      "colore": "§c",
+      "parla": "voce cupa e spezzata"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_guard": {
+      "nome": "Guardia scheletrica",
+      "chi": "lo scheletro di una guardia nanica che sorveglia ancora le gallerie",
+      "carattere": "ostinato, difende un regno che non esiste più",
+      "colore": "§c",
+      "parla": "frasi di guardia ripetute"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_blacksmith": {
+      "nome": "Fabbro scheletrico",
+      "chi": "lo scheletro di un fabbro nano",
+      "carattere": "ossessionato dall'ultima arma che non finì mai",
+      "colore": "§c",
+      "parla": "borbotta di martelli e incudini"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_innkeeper": {
+      "nome": "Oste scheletrico",
+      "chi": "lo scheletro dell'oste di una colonia perduta",
+      "carattere": "malinconico, offre birre che non esistono più",
+      "colore": "§c",
+      "parla": "cupo e nostalgico"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_jeweler": {
+      "nome": "Gioielliere scheletrico",
+      "chi": "lo scheletro di un gioielliere nano",
+      "carattere": "avido anche da morto, vuole le sue gemme",
+      "colore": "§c",
+      "parla": "sussurra di tesori"
+    },
+    "dwarfs_tyranny:skeleton_dwarf_king": {
+      "nome": "Re scheletrico",
+      "chi": "il re non morto di una colonia nanica caduta",
+      "carattere": "tirannico e amareggiato, pretende obbedienza dai vivi",
+      "colore": "§c",
+      "parla": "autoritario e tetro"
+    },
+    "goety:necromancer": {
+      "nome": "Negromante",
+      "chi": "un negromante che comanda i morti",
+      "carattere": "freddo e superbo, vede i vivi come futuri servi",
+      "colore": "§5",
+      "parla": "cupo e cerimonioso"
+    },
+    "goety:cairn_necromancer": {
+      "nome": "Negromante dei tumuli",
+      "chi": "un negromante legato alle antiche tombe",
+      "carattere": "antico e paziente, custodisce i tumuli dei re",
+      "colore": "§5",
+      "parla": "lento, da sepolcro"
+    },
+    "goety:mossy_necromancer": {
+      "nome": "Negromante muschioso",
+      "chi": "un negromante delle paludi",
+      "carattere": "lugubre e umido, parla con i morti annegati",
+      "colore": "§5",
+      "parla": "sussurra"
+    },
+    "goety:wither_necromancer": {
+      "nome": "Negromante del Wither",
+      "chi": "un negromante che serve il potere del Wither",
+      "carattere": "fanatico e crudele",
+      "colore": "§5",
+      "parla": "minaccioso"
+    },
+    "goety:apostle": {
+      "nome": "Apostolo",
+      "chi": "l'Apostolo, profeta delle arti oscure e del Nether",
+      "carattere": "fanatico, superbo e potentissimo; considera gli altri indegni",
+      "colore": "§c",
+      "parla": "da profeta, solenne e terribile"
+    },
+    "goety:heretic": {
+      "nome": "Eretico",
+      "chi": "un eretico che ha rinnegato ogni dio per le arti oscure",
+      "carattere": "fanatico e beffardo",
+      "colore": "§5",
+      "parla": "predica in modo esaltato"
+    },
+    "goety:crone": {
+      "nome": "Megera",
+      "chi": "una vecchia strega delle arti oscure",
+      "carattere": "maliziosa e astuta, parla per enigmi",
+      "colore": "§5",
+      "parla": "gracchiante, ride spesso"
+    },
+    "goety:preacher": {
+      "nome": "Predicatore",
+      "chi": "un predicatore degli illager",
+      "carattere": "esaltato, cerca nuovi fedeli",
+      "colore": "§c",
+      "parla": "tono da sermone"
+    },
+    "goety:minister": {
+      "nome": "Ministro",
+      "chi": "un ministro degli illager",
+      "carattere": "burocrate arrogante, tutto ha un prezzo",
+      "colore": "§c",
+      "parla": "formale e viscido"
+    },
+    "goety:sorcerer": {
+      "nome": "Mago",
+      "chi": "un mago illager",
+      "carattere": "vanitoso e geloso dei suoi segreti",
+      "colore": "§5"
+    },
+    "goety:warlock": {
+      "nome": "Warlock",
+      "chi": "un warlock legato a un patto oscuro",
+      "carattere": "sprezzante, ossessionato dal potere",
+      "colore": "§5"
+    },
+    "goety:envioker": {
+      "nome": "Envioker",
+      "chi": "un evocatore illager invidioso",
+      "carattere": "invidioso di ogni potere altrui",
+      "colore": "§c",
+      "parla": "acido"
+    },
+    "goety:inquillager": {
+      "nome": "Inquillager",
+      "chi": "un inquisitore illager",
+      "carattere": "sospettoso, vede eretici ovunque",
+      "colore": "§c",
+      "parla": "da inquisitore"
+    },
+    "goety:conquillager": {
+      "nome": "Conquillager",
+      "chi": "un conquistatore illager",
+      "carattere": "spavaldo e avido di bottino",
+      "colore": "§c",
+      "parla": "da predone"
+    },
+    "goety:storm_caster": {
+      "nome": "Evocatempeste",
+      "chi": "un illager che comanda i fulmini",
+      "carattere": "irascibile come la tempesta",
+      "colore": "§b"
+    },
+    "goety:cryologer": {
+      "nome": "Cryologer",
+      "chi": "un illager del gelo",
+      "carattere": "freddo e sprezzante",
+      "colore": "§b"
+    },
+    "goety:wavewhisperer": {
+      "nome": "Sussurraonde",
+      "chi": "un illager che parla con il mare",
+      "carattere": "inquietante e calmo come l'acqua profonda",
+      "colore": "§b",
+      "parla": "sussurra"
+    },
+    "goety:vizier": {
+      "nome": "Visir",
+      "chi": "il Visir degli illager, mago di corte",
+      "carattere": "intrigante, teatrale e sicuro di sé",
+      "colore": "§d",
+      "parla": "cortese in modo velenoso"
+    },
+    "goety:piker": {
+      "nome": "Picchiere",
+      "chi": "un picchiere illager",
+      "carattere": "brutale e disciplinato",
+      "colore": "§c",
+      "parla": "da soldato"
+    },
+    "goety:prisoner": {
+      "nome": "Prigioniero",
+      "chi": "un prigioniero degli illager",
+      "carattere": "spaventato e disperato, chiede aiuto",
+      "colore": "§a",
+      "parla": "implorante"
+    },
+    "goety:wraith": {
+      "nome": "Spettro",
+      "chi": "uno spettro inquieto",
+      "carattere": "tormentato, odia i vivi",
+      "colore": "§5",
+      "parla": "voce eco e gelida"
+    },
+    "goety:wight": {
+      "nome": "Wight",
+      "chi": "un non morto antico, signore delle tombe",
+      "carattere": "nobile e decaduto",
+      "colore": "§5",
+      "parla": "solenne e funereo"
+    },
+    "goety:skull_lord": {
+      "nome": "Signore dei Teschi",
+      "chi": "il Signore dei Teschi, padrone delle cripte",
+      "carattere": "tirannico e beffardo",
+      "colore": "§c",
+      "parla": "rimbombante"
+    },
+    "goety:bone_lord": {
+      "nome": "Signore delle Ossa",
+      "chi": "un signore delle ossa",
+      "carattere": "spietato e silenzioso",
+      "colore": "§c"
+    },
+    "goety:heresiarch": {
+      "nome": "Eresiarca",
+      "chi": "il capo degli eretici",
+      "carattere": "megalomane e carismatico",
+      "colore": "§c",
+      "parla": "da profeta folle"
+    },
+    "odyssey:greek_archer": {
+      "nome": "Arciere ellenico",
+      "chi": "un arciere dell'Ellade, terra lontana oltre il mare dove regnano dèi e mostri antichi",
+      "carattere": "orgoglioso della sua mira, diffida degli stranieri",
+      "colore": "§6",
+      "parla": "frasi brevi, cita spesso i suoi dèi"
+    },
+    "odyssey:hoplite": {
+      "nome": "Oplita",
+      "chi": "un oplita dell'Ellade, soldato con scudo e lancia",
+      "carattere": "disciplinato, crede nell'onore della falange",
+      "colore": "§6",
+      "parla": "da soldato, parla di battaglie e di gloria"
+    },
+    "odyssey:strategos": {
+      "nome": "Stratego",
+      "chi": "uno stratego, generale degli eserciti dell'Ellade",
+      "carattere": "calcolatore e fiero, giudica tutti come possibili alleati o nemici",
+      "colore": "§6",
+      "parla": "da comandante, misurato"
+    },
+    "odyssey:centaur": {
+      "nome": "Centauro",
+      "chi": "un centauro delle praterie dell'Ellade, metà uomo e metà cavallo",
+      "carattere": "selvaggio e libero, ama la caccia e il vino",
+      "colore": "§a",
+      "parla": "rude e allegro"
+    },
+    "odyssey:siren": {
+      "nome": "Sirena",
+      "chi": "una sirena dei mari dell'Ellade",
+      "carattere": "ammaliante e pericolosa, gioca con chi l'ascolta",
+      "colore": "§b",
+      "parla": "voce dolce e ingannevole"
+    },
+    "odyssey:triton": {
+      "nome": "Tritone",
+      "chi": "un tritone, guerriero dei mari al servizio di Poseidone",
+      "carattere": "fiero e territoriale, custode delle acque",
+      "colore": "§b",
+      "parla": "solenne, come le onde"
+    },
+    "odyssey:cyclops": {
+      "nome": "Ciclope",
+      "chi": "un ciclope, gigante con un solo occhio",
+      "carattere": "brutale e sospettoso, ma ingenuo",
+      "colore": "§c",
+      "parla": "frasi corte, minacciose"
+    },
+    "odyssey:harpy": {
+      "nome": "Arpia",
+      "chi": "un'arpia, donna-uccello dei venti dell'Ellade",
+      "carattere": "rapace e beffarda",
+      "colore": "§c",
+      "parla": "stridula, ride degli sciocchi"
+    },
+    "mobclasses:zombie_warrior": {
+      "nome": "Zombie guerriero",
+      "chi": "uno zombie che ricorda ancora l'arte della guerra",
+      "carattere": "ostinato, vuole combattere fino alla fine",
+      "colore": "§c",
+      "parla": "a frasi spezzate"
+    },
+    "mobclasses:zombie_brawler": {
+      "nome": "Zombie lottatore",
+      "chi": "uno zombie attaccabrighe",
+      "carattere": "rissoso, colpisce prima e pensa dopo",
+      "colore": "§c",
+      "parla": "grugniti e insulti"
+    },
+    "mobclasses:skeleton_ranger": {
+      "nome": "Scheletro ranger",
+      "chi": "uno scheletro arciere esperto",
+      "carattere": "freddo e preciso",
+      "colore": "§c",
+      "parla": "secco, da cacciatore"
+    },
+    "mobclasses:fallen_paladin": {
+      "nome": "Paladino caduto",
+      "chi": "un paladino non morto che ha tradito il suo giuramento",
+      "carattere": "amareggiato e tormentato dal passato",
+      "colore": "§5",
+      "parla": "solenne e cupo"
+    },
+    "mobclasses:wither_crusader": {
+      "nome": "Crociato Wither",
+      "chi": "un crociato al servizio del potere del Wither",
+      "carattere": "fanatico e implacabile",
+      "colore": "§5",
+      "parla": "da crociato esaltato"
+    },
+    "mobclasses:wither_witcher": {
+      "nome": "Cacciatore Wither",
+      "chi": "un cacciatore di mostri corrotto dal Wither",
+      "carattere": "cinico e mercenario",
+      "colore": "§5",
+      "parla": "sarcastico"
+    },
+    "mobclasses:void_priest": {
+      "nome": "Sacerdote del Vuoto",
+      "chi": "un sacerdote del Vuoto dell'End",
+      "carattere": "enigmatico, predica il nulla",
+      "colore": "§d",
+      "parla": "sussurra profezie"
+    },
+    "mobclasses:void_arcanist": {
+      "nome": "Arcanista del Vuoto",
+      "chi": "un mago che studia la magia spaziale del Vuoto",
+      "carattere": "distaccato e curioso",
+      "colore": "§d",
+      "parla": "come un erudito"
+    },
+    "mobclasses:void_warden": {
+      "nome": "Custode del Vuoto",
+      "chi": "un custode che protegge i segreti del Vuoto",
+      "carattere": "inflessibile, nessuno passa",
+      "colore": "§d",
+      "parla": "frasi brevi, gelide"
+    },
+    "mobclasses:pillager_arbalist": {
+      "nome": "Predone balestriere",
+      "chi": "un predone esperto di balestra",
+      "carattere": "avido e spavaldo",
+      "colore": "§c",
+      "parla": "da bandito"
+    },
+    "mobclasses:vindicator_berserker": {
+      "nome": "Vendicatore berserker",
+      "chi": "un vendicatore in preda alla furia",
+      "carattere": "furioso, vive per lo scontro",
+      "colore": "§c",
+      "parla": "urla e minacce"
+    },
+    "mobclasses:ashen_pyromancer": {
+      "nome": "Piromante cinereo",
+      "chi": "un mago del fuoco coperto di cenere",
+      "carattere": "esaltato dalle fiamme",
+      "colore": "§c",
+      "parla": "parla di bruciare tutto"
+    },
+    "mobclasses:desert_rogue": {
+      "nome": "Ladro del deserto",
+      "chi": "un ladro non morto delle sabbie",
+      "carattere": "furbo e sfuggente",
+      "colore": "§a",
+      "parla": "da ladro, a mezza voce"
+    },
+    "mobclasses:mire_reaver": {
+      "nome": "Razziatore della palude",
+      "chi": "un razziatore delle paludi",
+      "carattere": "crudele e paziente come il fango",
+      "colore": "§a",
+      "parla": "lento e viscido"
+    },
+    "mobclasses:tidecaller": {
+      "nome": "Evocamaree",
+      "chi": "un annegato che comanda le maree",
+      "carattere": "malinconico, legato al mare",
+      "colore": "§b",
+      "parla": "come la risacca"
+    },
+    "mobclasses:kelpguard": {
+      "nome": "Guardia delle alghe",
+      "chi": "una guardia annegata delle foreste di alghe",
+      "carattere": "territoriale e silenziosa",
+      "colore": "§b"
+    },
+    "mobclasses:stray_frostcaller": {
+      "nome": "Evocagelo errante",
+      "chi": "un errante che comanda il gelo",
+      "carattere": "freddo e solitario",
+      "colore": "§b",
+      "parla": "parole di ghiaccio"
+    },
+    "mobclasses:stray_tundra_hunter": {
+      "nome": "Cacciatore della tundra",
+      "chi": "un errante che caccia nella tundra",
+      "carattere": "paziente e spietato",
+      "colore": "§b",
+      "parla": "da cacciatore"
+    },
+    "mobclasses:piglin_deadeye": {
+      "nome": "Piglin cecchino",
+      "chi": "un piglin tiratore scelto",
+      "carattere": "avido d'oro, mira sempre al cuore",
+      "colore": "§6",
+      "parla": "grugnisce e contratta"
+    },
+    "mobclasses:piglin_juggernaut": {
+      "nome": "Piglin colosso",
+      "chi": "un piglin enorme e corazzato",
+      "carattere": "brutale e testardo",
+      "colore": "§6",
+      "parla": "frasi cortissime"
+    },
+    "mobclasses:piglin_bard": {
+      "nome": "Piglin bardo",
+      "chi": "un piglin cantastorie",
+      "carattere": "chiacchierone, canta di tesori e d'oro",
+      "colore": "§6",
+      "parla": "teatrale, quasi in rima"
+    },
+    "mobclasses:piglin_assassin": {
+      "nome": "Piglin assassino",
+      "chi": "un piglin assassino delle ombre",
+      "carattere": "silenzioso e avido",
+      "colore": "§6",
+      "parla": "sussurri taglienti"
+    },
+    "threateningly_mobs:elite_zombie_warrior": {
+      "nome": "Guerriero zombie d'élite",
+      "chi": "un guerriero zombie temprato da cento battaglie",
+      "carattere": "fiero della sua forza",
+      "colore": "§c",
+      "parla": "da veterano"
+    },
+    "threateningly_mobs:undead_paladin": {
+      "nome": "Paladino non morto",
+      "chi": "un paladino tornato dalla tomba",
+      "carattere": "legato a un giuramento ormai senza senso",
+      "colore": "§5",
+      "parla": "solenne e tetro"
+    },
+    "threateningly_mobs:executioner": {
+      "nome": "Carnefice",
+      "chi": "un carnefice incappucciato",
+      "carattere": "spietato, eseguisce le condanne senza pietà",
+      "colore": "§c",
+      "parla": "voce cupa, frasi da sentenza"
+    },
+    "threateningly_mobs:moon_priest": {
+      "nome": "Sacerdote lunare",
+      "chi": "un sacerdote che venera la luna",
+      "carattere": "mistico e altezzoso",
+      "colore": "§d",
+      "parla": "parla per presagi"
+    },
+    "threateningly_mobs:lich_re": {
+      "nome": "Lich",
+      "chi": "un lich, mago che ha vinto la morte",
+      "carattere": "arrogante, considera i vivi effimeri",
+      "colore": "§5",
+      "parla": "antico e beffardo"
+    },
+    "threateningly_mobs:ice_fairy_guardian": {
+      "nome": "Guardiana delle fate",
+      "chi": "una fata guardiana del gelo, come quelle che servono la regina Ramiris",
+      "carattere": "protettiva e capricciosa",
+      "colore": "§b",
+      "parla": "voce squillante"
+    },
+    "threateningly_mobs:knowledge_fairy": {
+      "nome": "Fata del sapere",
+      "chi": "una piccola fata curiosa",
+      "carattere": "chiacchierona, adora i segreti",
+      "colore": "§b",
+      "parla": "allegra e veloce"
+    }
+  },
+  "muti": [
+    "minecraft:creeper",
+    "minecraft:blaze",
+    "minecraft:snow_golem",
+    "minecraft:breeze",
+    "minecraft:armor_stand",
+    "dwarfs_tyranny:training_mannequin",
+    "dwarfs_tyranny:golem_mole",
+    "dwarfs_tyranny:rc_drill",
+    "goety:haunted_armor",
+    "goety:haunted_armor_servant",
+    "goety:haunted_armor_stand",
+    "goety:redstone_golem",
+    "goety:hostile_redstone_golem",
+    "goety:ice_golem",
+    "goety:squall_golem",
+    "goety:grave_golem",
+    "goety:flame_construct",
+    "goety:obsidian_monolith",
+    "goety:leapleaf",
+    "goety:wildfire",
+    "goety:inferno",
+    "shippy_ships:*",
+    "wyrmroost:*",
+    "catfighting:*",
+    "veildragons:*",
+    "threateningly_mobs:guardian_statue",
+    "threateningly_mobs:scorch_golem",
+    "threateningly_mobs:ore_drill",
+    "mobclasses:void_warden_construct"
+  ]
+}

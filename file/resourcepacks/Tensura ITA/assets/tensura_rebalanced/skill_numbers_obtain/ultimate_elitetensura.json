@@ -1,0 +1,75 @@
+{
+ "ultimateRoutes": {
+  "elitetensura:basiliskskin_ultimate": [
+   "Padroneggia tutte queste abilità richieste: elitetensura:crocodile_skin.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Prezzo nativo di sblocco permanente: 1.000 MP massimi base moltiplicati per mpSkillCost/100. Riduce in modo permanente la capacità BASE di MP massimi e scala la stessa quantità dagli MP attuali; gli MP massimi devono essere strettamente superiori al prezzo scalato. Le istanze in apprendimento con padronanza negativa rimandano questo addebito allo sblocco a padronanza 0.",
+   "Fonte di elitetensura:crocodile_skin: padroneggia Dragon Skin e raggiungi almeno 1.000 EP; viene concessa dalla verifica nativa di acquisizione. Riferimenti esatti ai prerequisiti: tensura:dragon_skin.",
+   "Fonte di tensura:dragon_skin: il Lesser Dragon selezionabile di Nightmare fornisce direttamente la Dragon Skin base di Tensura. Un altro percorso nativo è Lizardman -> Dragonewt -> True Dragonewt. Non dipende dall'inaccessibile Origins True Dragon né dalla razza separata Dragonia. Riferimenti esatti ai prerequisiti: race:trnightmare:lesser_dragon.",
+   "Fonte per race:trnightmare:lesser_dragon: razza iniziale selezionabile con un personaggio nuovo."
+  ],
+  "elitetensura:beelzebuth": [
+   "Padroneggia tutte queste abilità richieste: tensura:gluttony, tensura:merciless.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Nessun addebito sugli MP massimi per lo sblocco nativo (prezzo base di acquisizione 0); restano validi i normali controlli su apprendimento completato e possesso.",
+   "Fonte di tensura:gluttony: possiedi Starved e padroneggia Predator, oppure possiedi Predator avendo Starved padroneggiata. L'acquisizione è gestita in entrambe le conferme di padronanza. Riferimenti esatti ai prerequisiti: tensura:starved, tensura:predator.",
+   "Fonte di tensura:starved: parti come Orc; evolvi in High Orc, poi in Orc Lord. Orc Lord concede Starved anche se il suo peso nei libri è zero. Riferimenti esatti ai prerequisiti: race:tensura:orc_lord.",
+   "Fonte di race:tensura:orc_lord: parti come Orc ed evolvi in High Orc, poi soddisfa il requisito di Orc Lord sul consumo di Royal Blood. Il Royal Blood si trova nel bottino nativo degli Orc reali e di Orc Lord/Disaster; non è un ingrediente riservato agli amministratori. Riferimenti esatti ai prerequisiti: race:tensura:orc.",
+   "Fonte per race:tensura:orc: razza iniziale selezionabile con un personaggio nuovo.",
+   "Fonte per tensura:predator: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:merciless: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "elitetensura:gaia": [
+   "Padroneggia tutte queste abilità richieste: tensura:earth_wall, tensura:stone_shot.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Quando vale la gamerule della nazione e il giocatore ne ha una, il livello della nazione O il numero di chunk rivendicati richiesto è un controllo in più; senza nazione il controllo è superato.",
+   "Nessun addebito sugli MP massimi per lo sblocco nativo (prezzo base di acquisizione 0); restano validi i normali controlli su apprendimento completato e possesso.",
+   "Quando si applica il controllo sulla nazione: livello della nazione >=10 O chunk rivendicati >=32. Un personaggio senza nazione supera questo controllo extra.",
+   "Fonte di tensura:earth_wall: Earth Wall è nei tag installati low_basic_tome_dwarf_trade e common_tome_buried_wizard_tower. Lo scambio nativo del Dwarf Magic Trainer di livello 1 estrae tomi low-basic; usa il tomo ottenuto per almeno 10 tick per apprendere l'abilità indicata, poi completa l'apprendimento e padroneggiala. Il peso zero nell'addon dei libri non elimina questo percorso nativo separato.",
+   "Fonte di tensura:stone_shot: Stone Shot è nei tag installati high_basic_tome_dwarf_trade e uncommon_tome_buried_wizard_tower. Lo scambio nativo del Dwarf Magic Trainer di livello 3 estrae tomi high-basic; usa il tomo per almeno 10 tick, poi completa l'apprendimento e padroneggia l'abilità."
+  ],
+  "elitetensura:hephaestus": [
+   "Padroneggia tutte queste abilità richieste: tensura:godly_craftsman, tensura:creator.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Nessun addebito sugli MP massimi per lo sblocco nativo (prezzo base di acquisizione 0); restano validi i normali controlli su apprendimento completato e possesso.",
+   "Fonte di tensura:godly_craftsman: padroneggia Researcher; ResearcherSkill.onSkillMastered crea Godly Craftsman. Riferimenti esatti ai prerequisiti: tensura:researcher.",
+   "Fonte di tensura:researcher: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:creator: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "elitetensura:ouroboros": [
+   "Padroneggia tutte queste abilità richieste: tensura:survivor, tensura:gourmet.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Nessun addebito sugli MP massimi per lo sblocco nativo (prezzo base di acquisizione 0); restano validi i normali controlli su apprendimento completato e possesso.",
+   "Fonte di tensura:survivor: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte per tensura:gourmet: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1)."
+  ],
+  "elitetensura:raphealskill": [
+   "Padroneggia tutte queste abilità richieste: tensura:great_sage, tensura:godly_craftsman.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Nessun addebito sugli MP massimi per lo sblocco nativo (prezzo base di acquisizione 0); restano validi i normali controlli su apprendimento completato e possesso.",
+   "Fonte di tensura:great_sage: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:godly_craftsman: padroneggia Researcher; ResearcherSkill.onSkillMastered crea Godly Craftsman. Riferimenti esatti ai prerequisiti: tensura:researcher.",
+   "Fonte di tensura:researcher: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "elitetensura:voidsovereign": [
+   "Padroneggia tutte queste abilità richieste: elitetensura:voidedge.",
+   "Almeno 10,000,000 EP forniti al controllo nativo di ottenimento.",
+   "Risveglio da Vero Eroe OPPURE da Vero Signore dei Demoni.",
+   "Con requirementsEnabled=true di Elite, soddisfa tutti i requisiti elencati di padronanza, EP e risveglio. Disattivando quell'impostazione salti questo controllo nativo; restano validi l'interruttore di ogni abilità e la normale transazione di apprendimento.",
+   "Prezzo nativo di sblocco permanente: 50.000 MP massimi base moltiplicati per mpSkillCost/100. Riduce in modo permanente la capacità BASE di MP massimi e scala la stessa quantità dagli MP attuali; gli MP massimi devono essere strettamente superiori al prezzo scalato. Le istanze in apprendimento con padronanza negativa rimandano questo addebito allo sblocco a padronanza 0.",
+   "Fonte per elitetensura:voidedge: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1)."
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Unholy Robe",
+  "icon": "goety:unholy_robe",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Usando il sangue $(l)più puro$() dell'emissario oscuro, $(l)ottenibile solo uccidendolo nel Nether$(), hai realizzato una replica dei suoi abiti. Le vesti ti rendono immune al fuoco e ai Burn Hex, e sia la veste sia il cappello potenziano alcuni incantesimi con il fuoco infernale."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:unholy_fabric"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:unholy_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:unholy_hat"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'Unholy Hat riduce tutti i danni subiti da chi lo indossa quando si trova nel Nether, e impone un limite configurabile ai danni massimi che può subire, proprio come gli Apostoli. Le Unholy Robe conferiscono resistenza ai danni da fuoco infernale."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:unholy_fabric": 1,
+    "goety:unholy_robe": 2,
+    "goety:unholy_hat": 3,
+    "goety:unholy_hat_halo": 3
+  }
+}

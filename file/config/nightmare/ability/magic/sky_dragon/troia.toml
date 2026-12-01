@@ -1,0 +1,16 @@
+#Chant time in ticks.
+castTicks = 10
+#Magicule cost to cast.
+magiculeCost = 10000.0
+#Cooldown in seconds.
+cooldown = 12
+#Share of the target's maximum health restored. 0.3 is 30%.
+healFraction = 0.3
+#Seconds a cast keeps counting toward the target's diminishing returns.
+toleranceSeconds = 60
+#Effectiveness lost by every earlier cast on the same target. 0.25 is 25%.
+tolerancePerCast = 0.25
+#The lowest effectiveness the diminishing returns can reach. 0.25 is 25%.
+minimumEffectiveness = 0.25
+#Whether Troia clears Slowness, Poison, Weakness and Paralysis.
+cleanse = true

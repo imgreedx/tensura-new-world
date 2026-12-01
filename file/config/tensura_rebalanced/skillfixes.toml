@@ -1,0 +1,676 @@
+#Roaring Lion Punch pours a share of your max aura into each punch instead of a flat 1,000 AP
+#(1,500 mastered), so it keeps up with your aura pool. +1 damage per 10 AP poured, as before.
+[roaring_lion_punch]
+	#Turn the scaling on. Off = stock: min(10% of max aura, battlewill_config maxAuraUsed / maxAuraUsedMastered)
+	#and an unclamped knockback.
+	enabled = true
+	#Share of your max aura poured per punch (not mastered). 0.005 = 0.5%. Never below the
+	#battlewill_config maxAuraUsed value, never above absoluteCap.
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	auraFraction = 0.005
+	#Share of your max aura poured per punch once mastered. 0.01 = 1%. Never below the battlewill_config
+	#maxAuraUsedMastered value, never above absoluteCap.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	auraFractionMastered = 0.01
+	#Most AP a single punch can ever pour in (20,000 AP = +2,000 damage).
+	# Default: 20000.0
+	# Range: 0.0 ~ 1.0E9
+	absoluteCap = 20000.0
+	#Largest knockback strength a punch can apply (stock is 0.015 x damage, about 2.4 for a mastered
+	#punch today). 0 = no clamp. Only applies while enabled = true.
+	# Default: 2.5
+	# Range: 0.0 ~ 100.0
+	knockbackCap = 2.5
+
+#Bewilder: Kill takes a share of your thralls' MAX health (so three presses kill, as intended),
+#only touches creatures YOU mind-controlled, and tells you when there are none in range. The Area charm
+#no longer stops at the first creature that resists it. The share itself is killHPMultiplier /
+#killHPResistedMultiplier in config/tensura/ability/skill/unique_config.toml [Bewilder].
+[bewilder]
+	#Master switch for every Bewilder fix below. Off = stock Bewilder (the EP gate in gates.toml still applies).
+	enabled = true
+	#Kill deals killHPMultiplier x the thrall's MAX health instead of its current health.
+	#Off = stock: a share of current health, which can never reach 0.
+	killUsesMaxHealth = true
+	#Kill only counts (and only bills magicules for) creatures whose mind-control owner is you.
+	#Off = stock: every mind-controlled creature in range is billed, even other players' thralls,
+	#although only yours are hurt.
+	killOnlyOwnThralls = true
+	#When Kill finds none of your thralls in range, say so on the action bar. Nothing is spent and no
+	#cooldown starts, as in stock. Off = stock: silent.
+	killFeedback = true
+	#Area charm: a creature that rejects the Mind Control effect is skipped and the rest are still charmed.
+	#Off = stock: the first rejection ends the whole cast (everyone in range was already paid for).
+	areaSkipUnaffected = true
+	#While killUsesMaxHealth is on: a thrall with Spiritual Attack Resistance loses at least killHPMultiplier
+	#of its max health per Kill press - killHPResistedMultiplier is read as the larger of the two, so the
+	#resistance only counts once (through its own damage reduction, about half). This holds even if
+	#unique_config.toml still has the stock killHPResistedMultiplier = 0.15 (then a resisted thrall needed
+	#about 14 presses). Off = the unique_config.toml value as it is.
+	killResistedAtLeastNormal = true
+	#1.5.0 owner ruling: Bewilder never works on players, in any mode and for any caster (player or mob):
+	#the single charm refuses a player for free, the area charm skips (and does not bill) players, and Kill
+	#never hurts a player, even one mind-controlled by another of your skills. Releasing a thrall
+	#(Shift + Target) still works. Independent of "enabled" above. false = stock (players can be charmed).
+	neverTargetPlayers = true
+
+#Ruling 10 fix C - Infinite Regeneration on bosses.
+#Veldora, Velzard, Velgrynd, Milim and Masayuki own Tensura's Infinite Regeneration. Stock, it heals
+#the WHOLE missing health bar every half second (paid in magicules, of which Veldora has ~15 million)
+#and cancels death outright, so no normal damage rate can ever bring such a boss down - only
+#Absolute Severance's max-HP ceiling or a bypass-invulnerability finisher could.
+#With the cap on, each regeneration pulse (every 10 ticks) heals at most the percentage below of the
+#boss's max HP, and the boss can die when its HP reaches 0. Players, and anything a player owns (your
+#own dragon clone, a subordinate), keep the full stock regeneration, and so does a befriended boss
+#(see friendlyBossesLikeOwned). extraCappedBosses adds other bosses (Avalon / Novari, Luminous Valentine).
+[bosses]
+	#Master switch. false = stock Infinite Regeneration (full heal every 10 ticks + death-stop).
+	regenCapEnabled = true
+	#Most a capped boss heals per regeneration pulse (every 10 ticks), in percent of its max HP.
+	#0.2 on a 10,000-HP boss = 20 HP per pulse = 40 HP per second: a strong 1M-EP fighter kills Veldora
+	#in about 2-5 minutes (his armour varies per spawn) and Milim in about 1 minute (measured damage rates).
+	#1.0 = 200 HP per second, which only the very hardest hitters can beat. 0.0 = no healing at all.
+	#Range 0.0 to 100.0 (100.0 = stock amount, but the death-stop below still applies).
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	regenCapPercentPer10Ticks = 0.2
+	#A capped boss heals at most once per 10 game ticks. Infinite Regeneration re-applies its effect every
+	#skill tick (5 s), which can fire an extra pulse 1-9 ticks after the last one; that extra pulse now heals
+	#nothing and costs nothing, so the cap above really is per 10 ticks. false = every pulse is capped on
+	#its own (up to about 10% more healing).
+	onePulsePer10Ticks = true
+	#Apply the same percentage (of max spiritual HP) to the spiritual-HP half of the regeneration.
+	capSpiritualHealth = true
+	#Only regeneration effects at or above this level are capped. 1 = Infinite Regeneration only
+	#(the death-stopping kind). 0 also caps Ultraspeed Regeneration (e.g. Yuuki, who can already die).
+	#Range 0 to 10.
+	# Default: 1
+	# Range: 0 ~ 10
+	minAmplifier = 1
+	#Also cap members of the entity tag #c:bosses (Tensura's Orc Disaster, Charybdis, the greater
+	#spirits, Cataclysm and Iron's bosses, ...). false = trnightmare sentient bosses and extraCappedBosses only.
+	includeCommonBossesTag = false
+	#More bosses, by entity id, whose Infinite Regeneration gets the same cap and death-stop rule (keepDeathStop).
+	#Default: Avalon / Novari (tensuramoreskills, all 22 Nullifications, /summon only) and Luminous Valentine
+	#(tensura_neb, 14 Nullifications, the boss of the Night Rose structure). Both have revives in [boss_revives]
+	#instead of the death-stop. (Avalon / Novari currently refuses every potion effect, so its Infinite
+	#Regeneration never actually runs; the entry is kept in case a later version of the addon fixes that.)
+	#A boss that a player owns (for example a tamed Luminous Valentine) is never capped.
+	#[] = only trnightmare sentient bosses (and the tag #c:bosses when includeCommonBossesTag is on).
+	extraCappedBosses = ["tensuramoreskills:avalon_novari", "tensura_neb:luminous_valentine"]
+	#Keep Infinite Regeneration's death-stop (a lethal hit leaves the boss at 0.01 HP instead) on
+	#capped bosses. With the cap the death-stop fires on every lethal hit, and the capped heal costs
+	#the boss less magicule than it regenerates, so the boss could never die. OFF by default.
+	#Severance and bypass-invulnerability finishers kill through it either way.
+	#Bosses listed in [boss_revives] never keep it while that section is enabled: their paid revives
+	#replace it.
+	keepDeathStop = false
+	#A trnightmare sentient boss that is friendly to players - following or staying for a player, a recruited
+	#Milim / Yuuki / Masayuki ally, a calmed Milim, an ally or player-owned dragon clone - counts as
+	#player-owned: its Infinite Regeneration is not capped, and players' hits on its Nullifications stay fully
+	#cancelled (defence.toml [pve_immunity], ruling 10 fix A), exactly like any player's subordinate.
+	#false: only Tensura / vanilla ownership counts, so an allied Milim is capped and takes 10% through her
+	#Nullifications (the first 1.4.1 build). Default: true.
+	friendlyBossesLikeOwned = true
+
+#Boss revives (pack 1.4.2) - a few paid revives instead of Infinite Regeneration's endless death-stop.
+#Stock, Infinite Regeneration cancels every lethal hit on Veldora, Velzard, Velgrynd, Milim and Masayuki: the
+#boss is left at 0.01 HP and then heals its whole bar for about 600,000 magicules, so it could only die to a
+#bypass-invulnerability finisher or to Severance. 1.4.1 simply switched that death-stop off ([bosses]).
+#Now each boss listed below cancels its death a fixed number of times, and every revive costs it a big chunk
+#of its magicules. A revive: the boss refuses to die, pays the cost, comes back at full health (minus any
+#Severance on it) and full spiritual health, stops burning, and every player within 64 blocks sees
+#'<boss> refuses to fall! (N revives left)' on the action bar. It answers every kind of lethal damage -
+#normal hits, bypass-invulnerability hits, instant kills such as Soul Gluttony, spiritual (soul) deaths and
+#Severance. For a short time after a revive (reviveGraceTicks, 3 seconds by default) nothing can kill the
+#boss again: whatever would kill it in that time is absorbed by the same revive and costs nothing more.
+#The operator /kill command never uses up a revive of the boss it targets and is never absorbed; with
+#[trn_bosses] adminKill on (the default) /kill always removes the boss.
+#There is no revive when the boss has used all of its revives, cannot pay the cost (a percentage cost of a
+#boss whose max magicules were drained to 0 cannot be paid either), or its Severance covers its whole max
+#health: then it dies for real, and its loot and EP are handed out once, on that death.
+#A boss that is friendly to players (following or staying for a player, a recruited ally, a calmed Milim, a
+#player-owned or named boss) keeps the old behaviour and never uses these revives.
+#The count is saved on the boss itself (NeoForgeData.tensura_rebalanced_revives_used), so unloading the
+#chunk or restarting the server does not refill it.
+[boss_revives]
+	#Master switch. false = the 1.4.1 behaviour: no revives, and [bosses] keepDeathStop alone decides whether
+	#Infinite Regeneration may still stop a capped boss's death (default: it may not).
+	enabled = true
+	#Which bosses revive, how many times and at what price: "<entity id>|<revives>|<cost>".
+	#cost is either a flat number of magicules (8000000) or a percentage of the boss's MAX magicules (45%).
+	#A revive only happens while the boss's CURRENT magicules are at least the cost, and it pays exactly the
+	#cost. Example: Veldora has 15-20 million magicules and, while unhurt, regenerates about 0.2% of them per
+	#second (about 37,000). At 8,000,000 per revive he pays for 2 revives from a full pool (only 1 on a weak
+	#spawn), and for a third only if he gets about 2.5-3 minutes to regenerate after the second.
+	#The 45% bosses can pay for 2 revives from a full pool; the third needs 35% of their magicules back.
+	#Add "[<flag>]" right after the id to match only a boss whose NeoForge data has that flag set to true, or
+	#"[!<flag>]" for false / not set. Masayuki's second phase, True Chosen Hero - Rudra, is the same entity:
+	#trnightmare:sentient_boss_masayuuki[trnightmare_masayuuki_phase_two_used].
+	#Add "[phase=<N>]" to match only while the boss is in phase N (bosses that report a phase, such as
+	#Luminous Valentine). A boss with several phases is listed with its LAST phase only, so its own phase
+	#changes stay exactly as they are. Avalon / Novari (tensuramoreskills) is deliberately NOT listed: its
+	#Infinite Regeneration never takes effect (it refuses every potion effect), so it already dies normally and
+	#revives would only add lives; "tensuramoreskills:avalon_novari[phase=5]|2|45%" would give it two.
+	#Luminous Valentine (tensura_neb; she guards the Night Rose boss structure) rises into her second phase as
+	#before and revives only in that phase; an instant kill in her first phase still kills her outright, as before.
+	#An entry with a [flag] or [phase=N] is checked before a plain entry for the same id (so phase 1
+	#Masayuki, not listed, has no revives; he keeps trnightmare's own 50% chance to rise again as Rudra).
+	#Revives 0 = no revives, and no death-stop either. A boss that is not listed (for example the Veldora,
+	#Velzard and Velgrynd dragon clones) has no revives; while its regeneration is capped ([bosses]) it has no
+	#death-stop. Any living entity id works; players never revive.
+	#A cost of 0 (flat or 0%) makes the revives free. Any other percentage needs max magicules above 0.
+	#Range: revives 0 to 100, phase 0 to 1000, cost 0% to 100% or a flat amount of 0 or more.
+	bosses = ["trnightmare:sentient_boss_veldora|3|8000000", "trnightmare:sentient_boss_velzard|3|45%", "trnightmare:sentient_boss_velgrynd|3|45%", "trnightmare:sentient_boss_milim_wrath|2|45%", "trnightmare:sentient_boss_masayuuki[trnightmare_masayuuki_phase_two_used]|1|45%", "tensura_neb:luminous_valentine[phase=2]|2|45%"]
+	#A revive also removes the permanent max-health cuts that trnightmare's Susanoo (True Chaotic Fate and Minus
+	#Break) and nuclear damage leave on the boss, so it really comes back with its whole health bar.
+	#false = those cuts stay: a boss whose max health Susanoo cut down to 1 comes back with 1 HP, and every
+	#further Fate hit costs it another revive. (On players the pack already makes these cuts temporary and
+	#capped: [trn_ultimates] playerMaxHealthLoss.) Default: true
+	restoreMaxHealthCuts = true
+	#How long one revive protects the boss, in server ticks (20 ticks = 1 second). After a paid revive,
+	#anything that would kill that boss again within this many ticks - a lethal hit, an instant kill, a soul
+	#death - is absorbed by the same revive: the boss does not die, keeps its health (at least 1) and pays
+	#nothing more. Hits that do not kill still do their damage. This stops an instant kill that repeats
+	#(holding Soul Gluttony kills again every half second) from using up all revives in one second.
+	#The operator /kill command is never absorbed.
+	#0 = only the tick of the revive itself. Range 0 to 200. Default: 60 (3 seconds).
+	# Default: 60
+	# Range: 0 ~ 200
+	reviveGraceTicks = 60
+
+#Boss regeneration tiers (pack 1.5.0) - how much a capped boss heals depends on how strong it is.
+#[bosses] caps the Infinite Regeneration of Veldora, Velzard, Velgrynd, Milim and Masayuki, and of the
+#bosses in [bosses] extraCappedBosses (Luminous Valentine, Avalon / Novari), to a small heal every 10
+#ticks. With the tiers on, the bosses that hold (nearly) every Nullification in the game heal at the
+#lower 'strong' rate below, and every other capped boss keeps [bosses] regenCapPercentPer10Ticks (the
+#'normal' rate, 0.2 by default).
+#Default split: Veldora (22 Nullifications), Velzard (22), Masayuki / Rudra (23) and Luminous Valentine
+#(14) are strong: 0.1% of max HP per pulse = 10 HP per pulse on a 10,000-HP boss (20 HP per second).
+#Velgrynd (2) and Milim (4) stay normal: 0.2% = 20 HP per pulse (40 HP per second). Avalon / Novari (22)
+#would be strong too, but its Infinite Regeneration never runs (it refuses every potion effect).
+#To keep Luminous Valentine at the normal rate, add "tensura_neb:luminous_valentine" to normalTierBosses.
+#A boss's Nullifications are counted once, at its first capped heal, and saved on the boss
+#(NeoForgeData.tensura_rebalanced_nullifications): sealing or removing its Nullifications during the
+#fight does not move it to the faster tier. The threshold and the lists are read live.
+[boss_regen_tiers]
+	#Master switch. false = the 1.4.2 behaviour: every capped boss heals [bosses] regenCapPercentPer10Ticks.
+	enabled = true
+	#Most a STRONG capped boss heals per regeneration pulse (every 10 ticks), in percent of its max HP.
+	#0.1 on a 10,000-HP boss = 10 HP per pulse = 20 HP per second. The same percentage (of max spiritual HP)
+	#applies to its spiritual-HP half when [bosses] capSpiritualHealth is on.
+	#Range 0.0 to 100.0.
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	strongPercentPer10Ticks = 0.1
+	#A capped boss holding at least this many Nullification skills (Tensura resist skills of the
+	#Nullification kind, e.g. Pain Nullification, Holy Attack Nullification) is strong.
+	#0 = the count rule is off: only strongTierBosses below makes a boss strong.
+	#Range 0 to 64.
+	# Default: 10
+	# Range: 0 ~ 64
+	strongTierMinNullifications = 10
+	#Bosses that are ALWAYS strong, whatever they hold: entity ids such as "trnightmare:sentient_boss_velgrynd".
+	#Add "[<flag>]" right after the id to match only a boss whose NeoForge data has that flag set to true, or
+	#"[!<flag>]" for false / not set (the same syntax as [boss_revives]), for example
+	#"trnightmare:sentient_boss_masayuuki[trnightmare_masayuuki_phase_two_used]" = Rudra only.
+	#Add "[phase=<N>]" to match only while the boss is in phase N (bosses that report a phase, such as
+	#Luminous Valentine: "tensura_neb:luminous_valentine[phase=2]" = her second phase only).
+	#Only bosses that [bosses] caps are affected.
+	strongTierBosses = []
+	#Bosses that are ALWAYS normal (0.2% by default), whatever they hold. Same syntax as strongTierBosses;
+	#a boss listed in both is normal.
+	normalTierBosses = []
+
+#Boss targeting (pack 1.5.0) - who bosses (and other mobs) may pick as a target.
+#Stock, trnightmare's sentient bosses (Veldora, Milim, the Primordials, Gii, Yuuki, ...) pick the 'most
+#threatening' living thing within 36 blocks every few ticks, and that pick ignores game mode and whether
+#the other one is a boss too: they chased creative and spectator players, and two bosses that met fought
+#each other to the death (bosses score highest, so they preferred each other over players).
+#Other boss mods' bosses also attacked sentient bosses. With this section on, no mob picks a creative or
+#spectator player, and a wild boss never picks another wild boss - it picks the best target it IS allowed to
+#have instead. A boss that belongs to a player (tamed, summoned, charmed, a player's own clone) or is
+#friendly (following or staying for a player, a recruited ally, a calmed Milim) is not wild: it may defend
+#its player against a wild boss, and that wild boss may fight back.
+[boss_targeting]
+	#Master switch. false = stock targeting for everything in this section.
+	enabled = true
+	#Creative and spectator players are never picked as a target, and a mob that is already after a player
+	#drops that player the moment they switch to creative or spectator (the vanilla rule, which trnightmare's
+	#boss AI and some other AIs skipped).
+	ignoreCreativeAndSpectators = true
+	#The creative/spectator rule above covers every mob. false = it covers bosses only (the boss list below).
+	creativeRuleAllMobs = true
+	#A wild boss never picks another wild boss as its target (not through its own AI, not through retaliation,
+	#not through a skill or another mod setting its target).
+	bossesIgnoreBosses = true
+	#A friendly boss (following or staying for a player, a Yuuki/Masayuki/Milim ally, a calmed Milim, a player's
+	#own dragon clone) counts as the player's side: it may fight wild bosses and they may fight it.
+	#false = only bosses a player OWNS (tamed, summoned, charmed, named) are exempt; a merely friendly boss is
+	#treated as wild.
+	friendlyBossesExempt = true
+	#Damage one wild boss (or its projectiles) deals to another wild boss is cancelled, so area attacks and
+	#stray hits cannot make two bosses kill each other either. Damage from a boss's summons is not blocked.
+	blockBossOnBossDamage = true
+	#Everything in the common entity tag #c:bosses counts as a boss (the Wither, the Ender Dragon, Tensura's
+	#Ifrit, Charybdis, Orc Lord and the other big Tensura bosses, Cataclysm's and Iron's Spells' bosses, Luminous
+	#Valentine, ...). trnightmare's sentient bosses and dragon clones and every boss tracked in world.toml
+	#[boss_tracking] always count.
+	useCommonBossesTag = true
+	#More entity ids that count as bosses (bosses with a boss bar that are in none of the lists above).
+	additionalBosses = ["tensura:supermassive_slime", "elitetensura:lich_boss", "elitetensura:gravebound_colossus", "tensuramoreskills:feldway", "tensuramoreskills:feldway_awakening", "tensuramoreskills:feldway_awakened", "tensuramoreskills:michael_manas", "tensuramoreskills:avalon_novari", "tensuramoreskills:avalon_novari_transition", "tensuramoreskills:beretta", "mysticism:memoires", "nightmareutils:shinro_nakuba_maximum", "tensura_kumodesu:queen_taratect", "iceandfire:dread_queen"]
+	#trnightmare's 'passive' and 'neutral' sentient bosses (the True Dragons Veldora, Velzard and Velgrynd;
+	#Yuuki, Masayuki, Agera, Frey, Kokuyou, Lucius, Raymond, Mariabell, Arios, Glenda, ...) really are passive
+	#until something attacks them: their target pick only accepts what their own behaviour allows (for these
+	#two behaviours: nothing, unless the boss's own rules say otherwise - Milim still rampages) plus whoever
+	#attacked them last. Stock, they attacked any player or mob that came within 36 blocks.
+	#false = stock target pick (the creative and boss rules above still apply).
+	passiveUntilAttacked = true
+	#Which trnightmare boss behaviours passiveUntilAttacked covers (passive, neutral, hostile, holy, demonic).
+	passiveBehaviours = ["passive", "neutral"]
+	#How long a passive boss remembers who attacked it: for this many seconds after the last attack it may pick
+	#that attacker again (a boss already fighting keeps its target; this only matters for picking one).
+	# Default: 30
+	# Range: 1 ~ 3600
+	attackerMemorySeconds = 30
+	#A sentient boss without a target looks for one (a scan of every living thing within 36 blocks) every 7
+	#ticks, like a boss that has one, instead of every tick - unless something attacked it recently, so it still
+	#answers an attack at once. With the rules above, a boss near mobs or players it may not pick (a passive
+	#boss near a village, a boss near a creative player or another boss) stays without a target, and stock would
+	#then repeat that scan every tick for as long as it idles there. At most 6 ticks (0.3 s) later to pick a
+	#first target. false = stock cadence.
+	throttleIdleThreatScan = true
+
+#Azathoth, God of The Void (trnightmare). Stops Void God from killing creative players, its own
+#caster's friends and pets, and from one-shotting players.
+#"Protected" below means: players in creative or spectator mode; the caster itself; the caster's
+#own subordinates, tamed pets and summons; the caster's FTB Teams party members and FTB allies
+#(and their pets); anyone on the caster's scoreboard team; and every player while the server's
+#PvP setting is off and the caster is a player (or a player's summon).
+#Survival enemies with PvP on, wild mobs and bosses are still hit exactly as before.
+[void_god]
+	#Soul Gluttony (Azathoth and Nodens) never instantly kills a PLAYER any more. A player it would have
+	#executed takes the skill's normal devour damage instead (450 soul + 150 void per bite).
+	#Mobs keep the instant kill, including the author's rule that any target holding an Ultimate skill is
+	#devoured outright whatever its EP.
+	#false = stock trnightmare: players below 60% of the caster's EP, or holding any Ultimate, die at once.
+	#Default: true
+	soulGluttonyNoPlayerInstakill = true
+
+#Possession (pack 1.5.0) - the creature you possess turns back when you leave it, and no empty 'shell of you'
+#is left behind. Covers every body-takeover skill: Possession, Possession Magic, Dragon Possession, Goddess
+#Incarnation and Divine Wisdom Core's hijack (they all run Tensura's possess / leave-body code).
+#Stock, taking over a creature killed it on the spot (its loot dropped), and leaving it spawned a static clone
+#with your skin, the creature's stats and ALL the gear you were wearing. The first such clone ever made became
+#your permanent 'original body'; later ones despawned after 5 minutes, but their timer restarted on every
+#chunk reload or server restart, so they piled up. Every key below off = that stock behaviour.
+[possession]
+	#No possession skill can take over a player, or a player's left-behind body, at all (Possession, Possession
+	#Magic, Dragon Possession, Goddess Incarnation, Divine Wisdom Core's hijack; also in creative). Stock allowed
+	#it on a weakened survival player and copied the victim's race skills. You can still step back into your own
+	#body. Default: true
+	refusePlayers = true
+
+#Tensura skills whose magicule cost was never charged, charged twice, or charged for a cast that did nothing.
+#Every cost here is the skill's own value from config/tensura/ability/**: cost reductions apply, creative players
+#pay nothing, and a player who cannot pay gets the usual 'lack magicule' message and nothing happens.
+[tensura_costs]
+	#Cooldown in seconds after a completed Curse cast (stock has none, so the 20-second damage mist could be
+	#stacked as fast as you could cast). 0 = none. Needs chargeFreeSpells = true. Range 0 to 3600.
+	# Default: 10
+	# Range: 0 ~ 3600
+	curseCooldown = 10
+	#Cooldown in seconds after a successful Antidote. 0 = none. Needs chargeFreeSpells = true. Range 0 to 3600.
+	# Default: 3
+	# Range: 0 ~ 3600
+	antidoteCooldown = 3
+	#Cooldown in seconds after a completed Float cast. 0 = none. Needs chargeFreeSpells = true. Range 0 to 3600.
+	# Default: 3
+	# Range: 0 ~ 3600
+	floatCooldown = 3
+	#Cooldown in seconds after a completed Burden cast. 0 = none. Needs chargeFreeSpells = true. Range 0 to 3600.
+	# Default: 2
+	# Range: 0 ~ 3600
+	burdenCooldown = 2
+
+#Other Tensura skill bugs: buffs that stayed after running out of energy, landmines that never expire,
+#Degenerate's free boss execute + skill plunder, and the mastered Titanification / Giantification that never grew.
+[tensura_misc]
+	#Degenerate: Synthesise (mode 1) refuses bosses (the c:bosses tag, Ender Dragon, Wither, trnightmare
+	#sentient bosses) and targets whose max EP is above synthesiseEpRatio x yours, with a 'too strong' line.
+	#Stock one-shot any spiritual target at 25% HP or less, bosses included (Iron's Dead King, Ifrit,
+	#Sylphide ...). Off = stock.
+	synthesiseGate = true
+	#Synthesise EP gate: the target's max EP may be at most this many times yours. Default 1.0. Range 0.0 to 1000.0.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	synthesiseEpRatio = 1.0
+	#Degenerate: Synthesise no longer takes Unique or Ultimate skills from its victim (it still takes the
+	#others, and still honours #tensura:no_plundering and #tensura:no_skill_plunder). Stock took every Unique
+	#(for example Chef from Iron's Dead King). Off = stock.
+	synthesiseNoUniques = true
+
+#trnightmare intrinsic, extra and Laguna skills that do not do what they say. Off = stock trnightmare.
+[trn_skills]
+	#Calamity Chi Release: cap the flat attack bonus it takes from your current aura at calamityChiMaxAttack.
+	#Stock: 1% / 2% of current aura, i.e. +6,000 / +12,000 attack at 600,000 aura (the attribute cap).
+	#Default: true
+	calamityChiCap = true
+	#Largest attack bonus Calamity Chi can give while calamityChiCap is on. Default: 1000.0 (range 0 - 10000).
+	# Default: 1000.0
+	# Range: 0.0 ~ 10000.0
+	calamityChiMaxAttack = 1000.0
+	#Limit Energy Engine refill to 100% of max magicule. Independent of the bugfix restoring selectable modes.
+	handOfCreationEnergyCap = false
+
+#trnightmare spells. Off = stock trnightmare.
+[trn_magic]
+	#Largest block-breaking explosion Nuclear Flame's projectile may make on impact. Stock: 16 x charge, up to
+	#power 128 (a server-stalling crater). -1 = stock (no cap). Default: 8.0 (range -1 - 128).
+	# Default: 8.0
+	# Range: -1.0 ~ 128.0
+	nuclearFlameMaxExplosion = 8.0
+
+#trnightmare unique and ultimate skills. Off = stock trnightmare.
+[trn_ultimates]
+	#Max-HP / max-spiritual-HP cuts on PLAYERS from nuclear damage (Belial, White Flare, Nuclear Flame, ...),
+	#Susanoo's True Chaotic Fate / Minus Break and Dark Melt Slash are temporary (gone after a relog or
+	#death) and never take more than playerMaxHealthLossCap of the player's max. Mobs keep the stock
+	#permanent cut. Stock: the cut on players is permanent (only death resets it) and unlimited.
+	#Default: true
+	playerMaxHealthLoss = true
+	#Largest share of a player's max HP (or max spiritual HP) one of these cuts may remove while
+	#playerMaxHealthLoss is on. 0.5 = half. 1.0 = no cap (still temporary). Default: 0.5 (range 0 - 1).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	playerMaxHealthLossCap = 0.5
+
+#trnightmare sentient bosses and boss-made weapons. Off = stock trnightmare.
+[trn_bosses]
+	#Remove trnightmare's per-hit damage caps on its sentient bosses: 500 per hit on Veldora, Velzard, Velgrynd,
+	#Milim, Masayuki / Rudra, Gii (Primordial Rouge), the Ancient Daemon and the Primordial Daemon, and 750 per
+	#hit on every sentient boss (Yuuki, Frey, Kokuyou, the coloured Primordials, the dragon clones, ...), on the
+	#incoming hit and again on the final health damage.
+	#Still applied: vanilla invulnerability frames (after a hit, a boss only takes the part of the next 10 ticks'
+	#hits that is bigger than it) and trnightmare's Ultimate Authority rule - a boss holding ultimate skills takes
+	#x0.66 (one ultimate, e.g. Veldora), x0.33 (two, e.g. Velzard) or nothing (three or more) from an attacker
+	#who holds no ultimate skill. Instant kills (Soul Gluttony, Azazel's Requiem, Agni's Blast Blow, ...) then
+	#really kill; a boss with [boss_revives] revives left spends one instead. false = the author's 500 / 750 caps
+	#(1.4.1). Default: true
+	removeHitCaps = true
+
+#trstarlight Unleashed Dead End: each hit with a Dead End Rainbow weapon also lowers the target's MAX spiritual
+#health, and the loss adds up hit after hit with no limit (the unmastered 2,500 cap was checked before the
+#old loss was added, so it never held). The extra spiritual damage per hit is unchanged.
+[unleashed_dead_end]
+	#Cap the total loss (see maxReductionFraction; unmastered it is also never more than the addon's own
+	#cookDamageCapUnmastered, 2,500). false = stock. Default: true
+	enabled = true
+	#Most of a target's max spiritual health the loss can take, as a fraction (0.5 = half). It never takes the
+	#last point. Range 0.0 to 1.0. Default: 0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	maxReductionFraction = 0.5
+	#Only with enabled = true: on PLAYERS the loss is temporary - it is not saved, so it ends when the player
+	#logs out, dies or the server restarts (stock saved it on the player until death). A loss saved before this
+	#fix is removed when the player logs in. Mobs keep theirs until they die. Default: true
+	transientOnPlayers = true
+
+#ascension Timeless Mage. Zoltraak (mode 1, hold) hurts whatever you look at within 30 blocks every half
+#second: 10 x its max HP when your max EP is at least 1.5 x its max EP, otherwise 10% of its max HP.
+#Stock, it also killed creative players, pets and allies, forced the kill through every immunity,
+#cost nothing and left one beam behind per cast forever. These switches fix that; the damage itself is
+#the addon's own (config/tensura/ascension-skills.toml [Skills.timeless_mage]).
+[timeless_mage]
+	#Share of your max magicule Zoltraak costs per second while its beam is hitting something: half of it on each
+	#damage pulse (two a second) that has a target; holding it at nothing is free (creative mode pays nothing).
+	#Running out ends the hold with Tensura's 'not enough magicule' line. 0.02 = 2% (10,000 MP/s, 5,000 per
+	#pulse at 500,000 max MP), the same rate the addon charges for Eye of Mind's Ray of Death (rayMagiculePerSec).
+	#0 = stock (free). Range 0.0 ~ 1.0. Default: 0.02
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	zoltraakMagiculePerSecond = 0.02
+
+#ascension Evil Majin (mode 1, every creature within 12 blocks) and Bubble Majin (mode 1, the creature you
+#look at) turn creatures into Majin Candy: the creature is deleted outright (no death, no drops) and the
+#candy carries 5% / 3% of its EP and its skills. Stock, that included your own pets and subordinates,
+#other players' named pets, villagers and armor stands, and Unique skills.
+[majin_candy]
+	#Bosses (#c:bosses, the Ender Dragon, the Wither) are never turned into candy. false = stock (a boss at
+	#1/5 of your current EP is deleted). Default: true
+	bossExempt = true
+	#A creature is candied only if its MAX EP is at most this share of your MAX EP (0.5 = you need twice its
+	#EP, the addon's own ratio, but measured on max EP so draining it first does not help). This is on top of
+	#the addon's own current-EP check. 0 = off (stock). Range 0.0 ~ 1000000.0. Default: 0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 1000000.0
+	maxTargetEpRatio = 0.5
+	#The candy carries only Common, Extra and Intrinsic skills, never a #tensura:no_plundering skill (Evil
+	#Majin used to pack Uniques and resistances too; Bubble Majin already skipped Uniques). false = stock.
+	#Default: true
+	plunderableSkillsOnly = true
+
+#ascension The One Who Seals. Suppress while sneaking moves 20% (30% mastered) of the looked-at creature's
+#base max aura and max magicule into a Suppression Stone that you eat for PERMANENT max EP. Stock it had no
+#EP gate and no boss check: two free presses took 1,020,000 EP off one boss. Enough is Enough deletes a
+#random skill from whatever you look at, co-op players included, and hands you a Skill Stone.
+[one_who_seals]
+	#Suppress on another creature refuses: protected targets (creative/spectator players, your own pets and
+	#subordinates, allies, party), anything somebody owns, villagers and armor stands, bosses (#c:bosses, the
+	#Ender Dragon, the Wither) and creatures above 1/suppressEpRatio of your max EP. A refused press costs
+	#nothing, starts no cooldown and never seals your own EP instead. Suppressing yourself is unchanged.
+	#false = stock. Default: true
+	suppressGate = true
+	#Your max EP must be at least this many times the target's max EP (5.0 = the addon's own Seal threshold,
+	#sealEpThreshold). Only used while suppressGate is on. Range 1.0 ~ 1000000.0. Default: 5.0
+	# Default: 5.0
+	# Range: 1.0 ~ 1000000.0
+	suppressEpRatio = 5.0
+	#Most EP (max aura + max magicule together) one Suppress can take from another creature into a stone; the
+	#creature loses the same smaller amount. 0 = no cap. Only used while suppressGate is on; suppressing
+	#yourself is never capped. Range 0.0 ~ 1.0E12. Default: 20000
+	# Default: 20000.0
+	# Range: 0.0 ~ 1.0E12
+	suppressMaxStoneEp = 20000.0
+
+#ascension Deus Sanguis. Health Drain (mode 2, hold) takes 10% (20% mastered) of the CURRENT health of
+#everything within 6 blocks every second and heals you by the total. Stock it was free, could be held for
+#an hour and drained your own pets, allies and friendly players too.
+[deus_sanguis]
+	#Share of your max magicule each Health Drain pulse that hits something (one pulse per second of holding, the
+	#first when the hold starts) costs; a pulse with nothing within 6 blocks is free. Running out ends the hold.
+	#Creative mode pays nothing. 0.02 = 2% (10,000 MP per pulse at 500,000 max MP). 0 = stock (free).
+	#Range 0.0 ~ 1.0. Default: 0.02
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	drainMagiculePerSecond = 0.02
+	#Longest Health Drain hold in ticks (200 = 10 seconds, 10 pulses). The skill's cooldown was already
+	#started when you pressed. 0 = stock (ManasCore's default hold limit, 72,000 ticks = 1 hour).
+	#Range 0 ~ 72000. Default: 200
+	# Default: 200
+	# Range: 0 ~ 72000
+	drainMaxHoldTicks = 200
+
+#Phaser (mysticism): the Intangibility cooldown now follows the MODE you press, not the ability slot it sits in.
+#Before 1.4.1, Phaser on your third slot locked every Phaser mode for 30 s after any press, and on the other
+#slots Intangibility had no cooldown at all. The on/off switch and the length (30 s) are in antiskill.toml
+#[addon_fixes] phaserRefreshFix / phaserCooldownSeconds.
+[phaser_cooldown]
+	#true: the cooldown starts only when a press really makes you intangible. A press that does nothing
+	#(Phaser not mastered yet, or refused by Phaser's own overuse limit) starts no cooldown.
+	#false: every Intangibility press starts the cooldown, even one that did nothing.
+	cooldownOnlyWhenApplied = true
+	#true: when an active Intangibility wears off, mysticism's own shorter cooldown (intangibilityActiveCooldown,
+	#15 s) no longer replaces a longer one that is still running, so antiskill.toml phaserCooldownSeconds (30 s)
+	#really counts from the press. false: the effect's end resets the cooldown to 15 s, so Phaser is ready
+	#again about 16.5 s after the press (the 1.3.x behaviour). Only applies while phaserRefreshFix is on.
+	keepCooldownOnExpiry = true
+
+#Reaper's Infinite Eater against a target the EP gate (gates.toml [reaper]) finds too strong: the press
+#now only wounds it. Before 1.4.1 the full 'first eat' steal still ran behind the gate, draining the
+#target's max EP (often killing it) and adding the stolen amount to your max magicules.
+[reaper_gate]
+	#true: a gated press deals reaperFallbackFraction x the target's max health and nothing else - the
+	#target's max EP is not drained, your max magicules do not grow, and its kind is not marked as eaten
+	#(so a later real eat of that kind still counts). The magicule cost, the ordinary refund, mastery and
+	#the cooldown are unchanged. false: the 1.1.0-1.4.0 behaviour (the wound plus the whole steal).
+	gatedNoSteal = true
+	#true: the action bar says the target was only wounded, instead of 'Their Existence is greater than
+	#yours.' while it still took damage. Only used while gatedNoSteal is true.
+	reducedMessage = true
+
+#Greed's Death Wish against a target the EP gate (gates.toml [greed]) finds too strong: the finished
+#channel only wounds it (fallbackFraction x its max health) instead of executing it.
+[greed_gate]
+	#true: the action bar says Death Wish only wounded the target and by how much (the same kind of line
+	#Reaper's Infinite Eater shows). false: the 1.1.0-1.4.0 line 'Their Existence is greater than yours.'
+	reducedMessage = true
+
+#Superseded skills (gates.toml [supersedes]): pressing a superseded skill normally activates its successor.
+#This decides what happens when you press a mode the successor does not have.
+[supersede_modes]
+	#true: the superseded skill fires that mode itself, as if it were not superseded.
+	#false: the 1.3.x behaviour - the press tries to start the successor at its first mode, which Tensura
+	#always refuses, so nothing happens and nothing is spent. None of the pack's own supersede rows reach this
+	#case; it only matters for rows added in gates.toml [supersedes] additional.
+	passUnmatchedModes = true
+
+#On/off switches for three older tensura_rebalanced fixes that shipped without one (1.1.0-1.3.1).
+#The defaults keep what those versions did; false gives the addon's own behaviour back.
+[legacy_switches]
+	#traddon Devastator, End of Days (its second mode): put the skill on cooldown after each cast.
+	#false = stock: no cooldown at all (the addon has no cooldown setting for this mode).
+	devastatorEndOfDaysCooldown = true
+	#Length of that cooldown in seconds. 0 = no cooldown. Range 0 to 3600.
+	# Default: 30
+	# Range: 0 ~ 3600
+	devastatorEndOfDaysCooldownSeconds = 30
+	#tensuramoreoverlord Undead races (Undead, Skeleton, Zombie, Ghoul, Wight, Death Knight, Overlord, ...):
+	#monsters hurt and hunt you normally. false = stock: every monster (and anything named zombie, skeleton,
+	#ghost, wight, ...) deals 0 damage to you, and monsters within 48 blocks forget you as a target.
+	overlordUndeadNoMonsterImmunity = true
+
+#The Random button of the race screen (pack 1.5.0).
+#Stock, Random only rolls the races of reincarnation_config.toml randomRaces, so the 7 Ascension races
+#(Angel, Frog, Monkey, Whisper Djinn, Fledgling Bloodfiend, Gazer, Zombie), which Ascension adds to the
+#list you pick from, could never be rolled.
+[random_race_pool]
+	#Master switch. false = stock: Random rolls randomRaces only.
+	enabled = true
+	#Races Random may also roll. A race is added only while the race screen lets you pick it by hand (so a race
+	#Ascension has switched off in ascension-races.toml, or one blocked in gates.toml [pool_filter], is never
+	#rolled) and only once (a race already in the random list keeps its single chance). Every race in the
+	#final list has the same chance: with the 47 random races of this pack and the 7 below, 1 in 54 each.
+	#It applies to every race screen that shows these races, including the ones Reincarnation opens.
+	extraRandomRaces = ["ascension:angel", "ascension:frog", "ascension:monkey", "ascension:whisper_djinn", "ascension:fledgling_bloodfiend", "ascension:gazer", "ascension:zombie"]
+
+#Retired skills: every skill listed in config/skill_blacklist.json (tensura_skill_disabled).
+#Players never obtain them (every route is refused: books, commands, rolls, evolutions, copies). Bosses and
+#wild mobs keep the retired skills their mod authors gave them. In creative mode their skill books are not
+#listed (creative tabs, creative search, JEI), and every retired skill carries a "(Retired)" name tag.
+#The gates below read skill_blacklist.json live (so /skillblacklist add/remove changes them at once); the
+#"(Retired)" name tag is a fixed language entry of this mod and only changes with a new release.
+[retired_skills]
+	#Which non-player creatures may still learn a retired skill.
+	#"unowned" = creatures without a player owner (bosses, wild mobs; an allied trnightmare boss counts as
+	#           unowned). Your subordinates, pets, summons, clones, charmed mobs and Naberius shades may not.
+	#"all"     = every non-player creature.
+	#"none"    = nobody (the 1.4.1 behaviour: bosses lose retired skills that reach them through a normal
+	#           learn, e.g. Rudra's Michael and Uriel). Default "unowned".
+	mobsMayLearn = "unowned"
+	#When a player is refused a retired skill, say so on the action bar (at most once per skill every 5 s).
+	#false = silent, as before (a skill book simply stays unused, a command says the player "already has" it).
+	refusalMessage = true
+	#Also refuse a retired skill that would reach a player through ManasCore's event-less write
+	#(SkillStorage.updateSkill: restore and sync paths of other mods, which the blacklist cannot see). Updates
+	#of a skill the player already holds are not touched. false = stock.
+	blockPlayerUpdateGrants = true
+	#Every N seconds, remove any retired skill a player still holds (old saves, a route that slipped
+	#through). The blacklist mod itself only checks at login, respawn and dimension change. 0 = off (stock).
+	# Default: 10
+	# Range: 0 ~ 600
+	periodicStripSeconds = 10
+	#Remove retired skills from the starting-Unique rolls (character creation, reset scroll, /tensura reset,
+	#Nirvana, Subspace). A roll that landed on a retired skill was refused and left the character without a
+	#Unique. gates.toml [pool_filter] already removes trnightmare:imitator by its own list; this makes every
+	#retired skill drop out automatically. false = stock.
+	filterReincarnationPools = true
+	#CLIENT: hide skill books that are retired, disabled by an addon, gated off by this world's rules, or
+	#behind known broken/retired prerequisite routes. Applies to every creative tab and creative search.
+	#Availability is supplied by the server; character EP, mastery and exclusive ownership do not hide
+	#otherwise reachable rewards. false = stock book listings. Read by each client from its own file.
+	hideFromCreative = true
+	#CLIENT: a skill book of a retired skill shows a red "Retired - cannot be learned" line. false = no line.
+	bookTooltip = true
+	#1.5.0 (live fix): refuse a retired skill BEFORE any other mod reacts to the learn attempt. Stock order lets
+	#mysticism take the Soul Energy of a retired Unique first (up to 400,000 per try; a refused skill book is kept,
+	#so every retry paid again) and only then the blacklist refuses it. Same outcome, nothing is charged.
+	#Creatures that mobsMayLearn allows are not affected. false = the old order (Soul Energy is lost).
+	refuseBeforeCharges = true
+
+#Tensura area skills that hit the caster's own pets, subordinates and allies, or creative / spectator players.
+#'Protected' below means: creative or spectator players, your own pets / subordinates / summons, your allies
+#(team, FTB party and allies), and other players while the server's PvP is off. Enemies and bosses are still hit.
+[tensura_targeting]
+	#1.5.0: Megiddo Auto Target lenses cast by a PLAYER never pick a player as a target, and their beams pass
+	#through players standing on the beam line. This is the default for every player; each player can flip
+	#their own setting (see megiddoPlayerToggle). Villagers are still targeted (megiddoSkipVillagers), mobs'
+	#Megiddo is unchanged, and Single Target stays manual aiming. false = stock (PvP enemies can be targeted).
+	megiddoAutoNeverTargetsPlayers = false
+	#1.5.0: a player flips their own "spare players" setting by pressing Megiddo on Auto Target while one of
+	#their Auto lenses is up and the Auto cooldown is over (that press does nothing in stock). The choice is
+	#kept through death; the action bar confirms it. false = everyone uses megiddoAutoNeverTargetsPlayers.
+	megiddoPlayerToggle = true
+
+#tensuramoreskills Naberius (Shade). Costs, cooldowns and damage stay the addon's own toml values.
+[naberius]
+	#1.5.0 owner ruling: may Naberius archive the skills of a PLAYER it killed? The archive then teaches them
+	#to the Manifest clone and to Hinata Fusion. false (default) = a killed player is recorded without skills,
+	#and skills already stored in older player entries are never taught. Killed mobs are unchanged.
+	#true = stock.
+	archivePlayerSkills = false
+
+[new_content_balance]
+	# Default: 100
+	# Range: 40 ~ 10000
+	systemLevelCap = 100
+	#Monarch needs levels 101-200 to finish its native mastery progression.
+	# Default: 200
+	# Range: 101 ~ 10000
+	monarchLevelCap = 200
+	# Default: 12
+	# Range: 1 ~ 100
+	necromancerArmySize = 12
+	# Default: 24
+	# Range: 1 ~ 500
+	monarchArmySize = 24
+	#Maximum added fraction of each base attribute from System stat points.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	systemStatBonusCap = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	fortuneFlatMasteryBonusCap = 1.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	bloodMeleeLifestealCap = 0.25
+	# Default: 1.0
+	# Range: 0.0 ~ 29.0
+	truthMasteryMultiplierBonusCap = 1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 3.0
+	bestiaLearningMasteryBonusCap = 0.5
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	bestiaCriticalChanceCap = 20.0
+	# Default: 2.0
+	# Range: 1.0 ~ 6.0
+	livyatanWaterDamageMultiplierCap = 2.0
+	#Multiplier on Thrower's configured air/item damage bonus; other skills using its projectile factory are unchanged.
+	# Default: 1.2
+	# Range: 1.0 ~ 2.0
+	throwerDamageMultiplier = 1.2
+	#Jackpot and Reversed Curse cannot reset cooldown-reset modes, including one another.
+	protectResetCooldowns = true

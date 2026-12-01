@@ -1,0 +1,73 @@
+[BurningBreath]
+	#The Cost of Burning Breath per second.
+	magiculeCost = 3500.0
+	#The range of Burning Breath (in blocks).
+	range = 40.0
+	#The hit radius of Burning Breath (in blocks).
+	hitRadius = 1.0
+	#Ticks between each hit of Burning Breath.
+	hitInterval = 10
+	#The Fire Damage per second of Burning Breath.
+	firePerSecond = 300.0
+	#The Heat Damage per second of Burning Breath.
+	heatPerSecond = 200.0
+	#The duration Burning Breath sets targets on fire (in seconds).
+	igniteSeconds = 3.0
+	#Ticks Burning Breath must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+
+[BloodyLava]
+	#The starting radius of Bloody Lava (in blocks).
+	minRadius = 2.0
+	#The max radius of Bloody Lava (in blocks, 63 at most).
+	maxRadius = 14.0
+	#The Cost of Bloody Lava per second.
+	baseCost = 45000.0
+	#Ticks between each Cost increase of Bloody Lava while embraced.
+	escalationTicks = 100
+	#The Cost multiplier of each increase of Bloody Lava while embraced.
+	escalationMultiplier = 4.0
+	#The Heat Damage per second of Bloody Lava.
+	heatDamage = 300.0
+	#The Damage multiplier of Bloody Lava against targets on the floor while embraced.
+	floorDamageMultiplier = 2.0
+	#The Fire Damage of Bloody Lava's geysers.
+	geyserDamage = 150.0
+	#The height of Bloody Lava's geysers (in blocks).
+	geyserHeight = 9.0
+	#Ticks between each wave of Bloody Lava's geysers.
+	geyserInterval = 8
+	#The duration Bloody Lava's geysers set targets on fire (in seconds).
+	geyserIgniteSeconds = 4.0
+	#Ticks Bloody Lava must be held to gain a mastery point.
+	masteryIntervalTicks = 100
+
+[BurningEmbrace]
+	#The Cost of Burning Embrace.
+	magiculeCost = 0.0
+	#The radius of ground Burning Embrace sears (in blocks).
+	searRadius = 4.5
+
+[CardinalCage]
+	#The radius of Cardinal Cage (in blocks).
+	radius = 5.0
+	#The Cost of Cardinal Cage.
+	castCost = 4250000.0
+	#The Cost of Cardinal Cage per second.
+	upkeepPerSecond = 160000.0
+	#The range of Cardinal Cage (in blocks).
+	targetRange = 40.0
+	#The Fire Damage of each burst of Cardinal Cage.
+	burstDamage = 300.0
+	#The Fire Damage of Cardinal Cage's wall.
+	wallDamage = 250.0
+	#Ticks between each hit of Cardinal Cage's wall.
+	wallCooldownTicks = 10
+	#The Fire Damage of Cardinal Cage's eruption.
+	finalFireDamage = 1000.0
+	#The Heat Damage of Cardinal Cage's eruption.
+	finalHeatDamage = 1000.0
+	#Ticks before Cardinal Cage erupts on its own.
+	eruptAfterTicks = 100
+	#Ticks before Cardinal Cage can be erupted early.
+	minEruptAgeTicks = 12

@@ -1,0 +1,206 @@
+#N1 - boss nullification bypass (balancepatchpart2 Part 5.3).
+#Mobs whose entity type is in the tag tensura_rebalanced:nullification_breaker get
+#resistance-bypass level 1 (a Nullification drops to Resistance numbers); mobs in
+#tensura_rebalanced:nullification_piercer get level 2 (the Nullification is ignored).
+#The tags ship inside the companion jar and can be overridden by a datapack.
+[boss_bypass]
+	#Master switch for the N1 handler.
+	enabled = true
+	#Only raise the bypass level when the victim is a player.
+	#false also makes tagged bosses pierce other mobs' nullifications.
+	playerVictimsOnly = true
+	#Also match the direct entity of the damage source (a boss's projectile, its summoned
+	#beam entity, ...) against the tags, not only the attacker that owns it.
+	matchDirectEntity = true
+	#Bypass level granted by the nullification_breaker tag. 1.0 = Nullification acts as a Resistance.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	breakerLevel = 1.0
+	#Bypass level granted by the nullification_piercer tag. 2.0 = Nullification ignored entirely.
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	piercerLevel = 2.0
+
+#N2 - what awakening does NOT convert (balancepatchpart2 Part 5.3).
+#Awakening (True Demon Lord / True Hero) turns every fully learned Resistance into its
+#Nullification. Physical Attack Nullification is the catch-all that makes an awakened
+#player immune to most of the game, so by default it is not handed out for free.
+#Physical Nullification earned any other way - Demon Slime, True Dragon, skill books -
+#is untouched: only the awakening conversion is filtered.
+[awakening_conversion]
+	#Master switch for the N2 filter.
+	enabled = true
+	#Resistance skill ids that awakening must not convert.
+	#Add "tensura:spiritual_attack_resistance" to also keep Spiritual Attack Nullification
+	#off the free bundle (the doc lists it as optional).
+	skippedResistances = ["tensura:physical_attack_resistance"]
+
+#N3 - Tensura magic is not a physical attack (balancepatchpart2 Part 5.3).
+#TensuraDamageHelper.isPhysicalAttack is a default-true catch-all, so Physical Attack
+#Nullification currently eats Iron's Spells damage. With this on, anything the pack
+#treats as Tensura magic stops counting as physical.
+[magic_is_not_physical]
+	#Master switch for the N3 mixin.
+	enabled = true
+
+#N4 - spiritual-HP damage respects the bypass level and the PvP rule.
+#TensuraDamageHelper.directSpiritualHurt hard-returns 'immune' whenever Spiritual Attack
+#Nullification is toggled, so it never consults the bypass level, the config or the PvP
+#rule. With this on it follows the same table as every other nullification.
+[spiritual_hurt]
+	#Master switch for the N4 mixin.
+	enabled = true
+
+#P2-47 - what resistance-bypass level 1 is worth in PvP (balancepatchpart2 Part 4.4).
+#Cook, Commander, Mathematician and Sniper each add a free hard-coded +1 resistance
+#degradation to everything their holder does, which turns a defender's 10% into 50%:
+#a silent 5x PvP multiplier. PvE is untouched - Gazel and Hinata keep their 50%.
+[pvp_bypass]
+	#Master switch. false = level 1 means 50% in PvP too, as in the base mod.
+	enabled = true
+	#Damage multiplier when a player attacks a player whose Nullification is demoted by
+	#bypass level 1. 0.25 = 25%. The base mod uses resistanceDamageMultiplier (0.5).
+	#Level 2 (Law Manipulation, Anti-Skill) is unaffected and still deals full damage.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	level1Multiplier = 0.25
+
+#D4 - only the strongest matching defence applies per hit (balancepatch3 Part 5).
+#ManasCore asks every learned skill in turn, so overlapping skills multiply: fire hits
+#Flame + Heat + Thermal Fluctuation for 0.5^3 = 12.5% with Resistances and 0.1^3 = 0.1%
+#in PvP with Nullifications, not the 50% / 10% the rules promise. With both switches on,
+#exactly one defence skill applies per hit - the one that would reduce the damage most.
+#Turning one off leaves that category stacking the way the base mod does.
+[strongest_only]
+	#Collapse overlapping Nullifications to the strongest one.
+	nullifications = true
+	#Collapse overlapping Resistances to the strongest one.
+	resistances = true
+
+#D1 - switch awakening nullifications on automatically (balancepatch3 Part 5).
+#They arrive switched OFF in the base mod, so most players silently keep taking 50%.
+#Switching them on is only safe together with N1 and N2: without those two an awakened
+#player is immune to most of the pack. This feature refuses to act while
+#boss_bypass.enabled or awakening_conversion.enabled is false, and logs a warning.
+[auto_enable_nullifications]
+	#Switch each nullification granted by awakening on as it is granted.
+	enabled = true
+	#Tell the player in chat which nullifications were switched on.
+	announce = true
+
+#BP4-1 - post-awakening conversion on completion (tensurabalancepatch4 Part 1).
+#Awakening converts every fully learned Resistance into its Nullification, once, and
+#nothing converts one afterwards. The optimal play was therefore to refuse to awaken until
+#every trainable Resistance was finished. With this on, an awakened player's Resistance
+#converts the moment it finishes learning instead, arriving switched on, with the same
+#exclusions and the same permanent 1,000 max-magicule cost as at awakening.
+#Magic Resistance and Holy Attack Resistance are excluded automatically - they have no
+#Nullification form - and so are temporary (borrowed) Resistances.
+[post_awakening_conversion]
+	#Master switch for BP4-1.
+	enabled = true
+	#Resistance skill ids this rule must not convert.
+	#Deliberately a SEPARATE list from awakening_conversion.skippedResistances, so you can hand
+	#out Physical Attack Nullification at awakening but not later, or the reverse.
+	#The default matches N2: Physical Attack is the isPhysicalAttack catch-all that made an
+	#awakened player unkillable, so it is not handed out for free here either.
+	skippedResistances = ["tensura:physical_attack_resistance"]
+	#Switch the new Nullification on as it is granted, the way D1 does at awakening.
+	#false grants it switched off, which most players never notice.
+	autoEnable = true
+	#Tell the player in chat what converted and what it cost in max magicule.
+	announce = true
+	#Only convert for a player who has awakened (True Demon Lord or True Hero).
+	#false would convert for everyone and delete awakening's whole reward. Do not.
+	requireAwakened = true
+	#One-shot catch-up, run once per character on login.
+	#A character who awakened before this feature shipped gets nothing from the live rule,
+	#because their Resistances finished in the past. With this on, the first login after
+	#awakening converts every already-finished, eligible Resistance in one pass and says so in
+	#chat. Each still costs 1,000 max magicule, so a character with many finished Resistances
+	#can pay a large lump sum; conversions stop cleanly when max magicule runs out.
+	catchUpOnLogin = true
+
+#BP4-2(a) - skill menu clean-up (tensurabalancepatch4 Part 1).
+#A Resistance is never removed when its Nullification arrives - removing a starting
+#Resistance resets it to the learning state instead of deleting it - so the menu lists both.
+#This hides the Resistance row while its OWN Nullification is held and switched on. It is a
+#client-side display filter only, re-evaluated while the menu is open, so the Resistance
+#reappears the instant the Nullification is switched off, lost or disabled by gamerule.
+[skill_list]
+	#Hide a Resistance in the skill list while its own Nullification is held and switched on.
+	#false lists both, with the INACTIVE label the 1.2.0 description layer already adds.
+	hideResistanceWhenNullificationOn = true
+
+#BP4-9 - clean up ascension's leftover Iron's Spellbooks race bonuses.
+#ascension writes its Iron's spell-power bonuses as PERMANENT attribute modifiers, and
+#with enableIronsSpellbooksCompat = false in config/tensura/ascension-common.toml its own
+#removal pass never runs: it returns early before it gets there. Existing characters
+#therefore keep the bonuses forever - up to a x44 on spell damage - while new ones get
+#none. This strips both modifier ids from all 21 Iron's attributes once per character, at
+#login. It is a no-op for a character that has none, and it never runs twice.
+#Safe to leave on even with the ascension flag back ON: the compat rewrites its modifiers
+#on the next race set, so the worst case is one wasted scan.
+[irons_cleanup]
+	#Master switch for the one-shot login cleanup.
+	enabled = true
+
+#BP4-9 - Iron's Spellbooks schools count as Tensura elements.
+#Tensura's element helpers all answer 'no' for anything flagged as Tensura magic, and the
+#bridge flags every Iron's spell that way, so Fire Resistance, Fire Nullification, Heat,
+#Cold and every 'increases fire damage' passive in the pack have never applied to an
+#Iron's spell in either direction. With this on:
+#  fire_magic / fire_field  -> flame and heat
+#  ice_magic                -> cold and water
+#  lightning_magic          -> lightning
+#  ender_magic / dragon_breath_pool -> spatial
+#and the attacker's matching Tensura boost attribute is applied to the damage, so Flame
+#Manipulation is worth x1.5 on a Firebolt and Flame Domination x2.0.
+#This cuts both ways by design: it is a buff to a Tensura fire build casting Iron's fire,
+#and a buff to any player defending against Iron's own fire-casting mobs.
+#Holy and poison are deliberately untouched - they already work. Blood, eldritch,
+#evocation and nature stay pure magic, because Tensura has no matching element.
+[irons_elements]
+	#Master switch for both halves (the element helpers and the damage boost).
+	enabled = true
+	#Iron's fire school and fire fields count as flame and heat damage.
+	fire = true
+	#Iron's ice school counts as cold and water damage.
+	ice = true
+	#Iron's lightning school counts as lightning damage.
+	lightning = true
+	#Iron's ender school and dragon breath pools count as spatial damage.
+	ender = true
+
+#BP4-9 / B3 - ascension's Iron's race multipliers apply additively.
+#They are written as ADD_MULTIPLIED_BASE, which compounds against the ADD_VALUE spell
+#power that Apotheosis / irons_apothic affixes put on gear: a +0.5 fire-power affix turns
+#a x10 race bonus into 16.5 rather than 11.5. This makes them ADD_VALUE instead.
+#With enableIronsSpellbooksCompat = false this changes nothing at all - it is insurance
+#for anyone who turns that flag back on. Has no effect if ascension is not installed.
+[irons_multi_additive]
+	#Master switch for the B3 operation swap.
+	enabled = true
+
+#Ruling 10 fix A (1.4.1) - how a MOB's Nullification treats a player's attack.
+#Until 1.4.0 a mob or boss that owns a matching Nullification (Veldora owns all 22, Milim owns
+#Physical and Spiritual) was completely immune to every player attack without a bypass level,
+#because the pack's PvE-immunity rule was written for player defenders and also caught mobs.
+#With "reduced", a hit from a PLAYER - or from something a player owns: a named subordinate, a
+#summon, a charmed mob, a tamed pet - deals the Nullification multiplier instead (10%, the value
+#in config/tensura/ability/skill/resistance_config.toml).
+#Unchanged either way: a player's own Nullifications (full immunity against mobs, bosses and the
+#environment, 10% in PvP), another player's subordinates and pets (full immunity), mob-vs-mob,
+#environment damage, and every bypass level (level 1 = Resistance numbers, level 2 = full damage).
+[pve_immunity]
+	#"reduced" = player-side hits on a mob's Nullification deal the multiplier below (default).
+	#"immune"  = the 1.1.0-1.4.0 behaviour: a mob's Nullification is a full cancel outside PvP.
+	mobVictimsFromPlayers = "reduced"
+	#Damage multiplier for those hits. -1.0 = use resistance_config nullificationDamageMultiplier
+	#(0.1 shipped). 0.0 to 1.0 = use this value instead. Range -1.0 to 1.0.
+	# Default: -1.0
+	# Range: -1.0 ~ 1.0
+	mobVictimMultiplier = -1.0
+	#Also apply it to spiritual-HP damage (skills that hurt the soul directly, e.g. Musician's
+	#Requiem) against a mob's Spiritual Attack Nullification. false = those stay a full cancel.
+	spiritualPath = true

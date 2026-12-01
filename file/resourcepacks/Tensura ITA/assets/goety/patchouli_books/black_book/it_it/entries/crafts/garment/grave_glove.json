@@ -1,0 +1,18 @@
+{
+  "name": "Grave Glove",
+  "icon": "goety:grave_glove",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le falci sono divertenti, ma sono lentissime da maneggiare e questo le rende armi poco valide. Usando i resti dei morti e la Necrurgia, hai creato dei guanti che ti permettono di maneggiare le falci con più efficienza, aumentando la velocità d'attacco del 50%%."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grave_glove"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_glove": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Postazione di lavoro",
+  "icon": "goety:witch_pole",
+  "category": "goety:brewing",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ci sono modi per migliorare la tua postazione e consumare meno energia! Primo, assicurati di preparare gli Infusi in una palude! È una terra bella umida e piena di insetti meravigliosi!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:witch_pole",
+      "text": "Un Witch's Pole riduce l'energia necessaria per preparare un Infuso se piazzato entro 8 blocchi da un Witch's Cauldron. Solo fino a 3 pali danno l'effetto. Se usi un Taglock Kit o una Waystone sul calderone, ciascun palo aumenterà anche la portata del calderone! Ma guarda un po', con 3 pali l'Infuso può atterrare ovunque! Purché quell'ovunque sia nella stessa dimensione, s'intende."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:cat{variant:all_black}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ti sei mai chiesto perché a volte abbiamo dei gatti neri intorno? A parte la compagnia, avere un gatto nero vicino a un Witch's Cauldron aggiunge il 25%% di probabilità di ottenere un Infuso in più!"
+    }
+  ]
+}

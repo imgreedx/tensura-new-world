@@ -1,0 +1,79 @@
+#EP obtainment cost (intrinsic skill parity).
+epAcquirement = 10000.0
+researchHitsToLearn = 100
+destroyChance = 0.15
+understandingCooldownTicks = 600
+#Ray trace reach for Analysis when the main hand is empty.
+reachDistance = 6.0
+#Fraction of the paid max magicules returned when a bound item is dissolved.
+refundFraction = 0.5
+softMagiculeThreshold = 4096
+#Cooldown in Minecraft ticks after a completed Analysis.
+analysisCooldownTicks = 40
+#Each point of Analysis Level shortens the Analysis channel by this fraction of its base time.
+analysisSpeedPerLevel = 0.25
+#Analysis channel time is multiplied by this when the skill is mastered.
+masteredAnalysisTimeMultiplier = 0.75
+#Manifestation magicule cost is multiplied by this when the skill is mastered.
+masteredCostMultiplier = 0.75
+#Highest tier paid from current magicules. Tiers above it cost base max magicules and the created items become bound.
+softTier = "REFINED"
+#Highest tier Material Creation can analyze and manifest.
+maxTier = "LEGENDARY"
+untaggedFallback = "RARITY"
+#Tier used for items without a material_tier tag: FORBIDDEN, or RARITY to price them from the item's rarity.
+untaggedTier = "FORBIDDEN"
+#Items that can hold more EP than this are Forbidden. 0 or less turns the limit off. Read from each item's gear_existence data, where a missing maxEP means 2,000,000.
+maxItemEP = 1000000.0
+#Also forbid items that can evolve into something over maxItemEP, such as Adamantite gear evolving into Hihiirokane.
+maxItemEPCountsEvolutions = true
+
+[Common]
+	#Magicule cost to manifest one item of this tier.
+	magiculeCost = 10.0
+	#Base Analysis channel time in ticks.
+	analysisTicks = 20
+	#Minimum Analysis Level needed to analyze this tier.
+	minAnalysisLevel = 0
+	#Whether a successful Analysis consumes the sample.
+	consumeSample = false
+
+[Refined]
+	#Magicule cost to manifest one item of this tier.
+	magiculeCost = 250.0
+	#Base Analysis channel time in ticks.
+	analysisTicks = 40
+	#Minimum Analysis Level needed to analyze this tier.
+	minAnalysisLevel = 0
+	#Whether a successful Analysis consumes the sample.
+	consumeSample = false
+
+[Rare]
+	#Magicule cost to manifest one item of this tier.
+	magiculeCost = 5000.0
+	#Base Analysis channel time in ticks.
+	analysisTicks = 80
+	#Minimum Analysis Level needed to analyze this tier.
+	minAnalysisLevel = 1
+	#Whether a successful Analysis consumes the sample.
+	consumeSample = false
+
+[Magic]
+	#Magicule cost to manifest one item of this tier.
+	magiculeCost = 50000.0
+	#Base Analysis channel time in ticks.
+	analysisTicks = 160
+	#Minimum Analysis Level needed to analyze this tier.
+	minAnalysisLevel = 2
+	#Whether a successful Analysis consumes the sample.
+	consumeSample = true
+
+[Legendary]
+	#Magicule cost to manifest one item of this tier.
+	magiculeCost = 500000.0
+	#Base Analysis channel time in ticks.
+	analysisTicks = 320
+	#Minimum Analysis Level needed to analyze this tier.
+	minAnalysisLevel = 5
+	#Whether a successful Analysis consumes the sample.
+	consumeSample = true

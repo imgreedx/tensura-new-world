@@ -1,0 +1,18 @@
+#Magicule cost to cast.
+magiculeCost = 1200.0
+#Cooldown in seconds.
+cooldown = 2
+#The reach of the claw in blocks.
+reach = 4.5
+#The half-angle of the claw's sweep in degrees.
+sweepAngle = 40.0
+#The damage of the claw.
+damage = 100.0
+#The damage of the claw when mastered.
+masteredDamage = 150.0
+#Seconds a Holy Mark lasts.
+markSeconds = 10
+#How far a marked target can stray from its marker in blocks before it is pulled back.
+leashDistance = 6.0
+#Strength of the pull back toward the marker.
+leashPull = 0.35

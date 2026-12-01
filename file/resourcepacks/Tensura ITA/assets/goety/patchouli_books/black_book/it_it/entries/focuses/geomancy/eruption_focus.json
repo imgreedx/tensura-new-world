@@ -1,0 +1,22 @@
+{
+  "name": "Eruption Focus",
+  "icon": "goety:eruption_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il focus ti permette di evocare un piccolo vulcano che erutta in cielo diverse rocce piroclastiche; queste ricadono tutto intorno ed esplodono, ferendo e stordendo, si spera, i tuoi nemici."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/eruption_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() evocherai tre piccoli vulcani anziché uno."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:eruption_focus": 1
+  }
+}

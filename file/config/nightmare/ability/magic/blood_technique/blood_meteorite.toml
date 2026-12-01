@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 42000.0
+#Health cost, paid as blood.
+healthCost = 15.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the meteor can be aimed, in blocks.
+range = 40.0
+#Ticks the meteor takes to fall.
+fallTicks = 24
+#Impact damage.
+damage = 500.0
+#Impact radius in blocks.
+radius = 6.0
+#Impact knockback strength.
+knockback = 1.2
+#Radius of the blood pool left behind, in blocks.
+poolRadius = 6.0
+#Seconds the blood pool lasts.
+poolSeconds = 8
+#Slowness amplifier the pool applies (1 = Slowness II). Negative disables it.
+poolSlownessAmplifier = 1
+#Seconds of Bleeding the pool keeps refreshing on enemies standing in it.
+poolBleedSeconds = 3

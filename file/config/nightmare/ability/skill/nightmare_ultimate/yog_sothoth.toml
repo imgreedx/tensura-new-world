@@ -1,0 +1,66 @@
+#Magicule cost to acquire Yog-Sothoth.
+mpAcquirement = 1101000.0
+#Max mastery.
+maxMastery = 25000
+#Minimum Time Traveler toggle activations required (> this value).
+timeTravelerActivationMin = 25
+#Whether Yog-Sothoth evolution is allowed. If false, Time Traveler cannot evolve into Yog-Sothoth.
+enableUltimateEvolution = true
+#Absolute Coating attack damage bonus.
+coatingDamage = 200.0
+#Absolute Coating attack damage bonus when mastered.
+coatingDamageMastered = 250.0
+#Severance Blade amplifier (effect level = value - 1).
+coatingAmplifier = 1
+#Severance Blade amplifier when mastered.
+coatingAmplifierMastered = 1
+#Seize: fraction of target max MP stolen per proc (0.015 = 1.5%). Uses percentage drain like Usurper.
+seizeMpFraction = 0.015
+#Absolute End damage.
+absoluteEndDamage = 300.0
+#Absolute End damage when mastered.
+absoluteEndDamageMastered = 400.0
+#Absolute End projectile size.
+absoluteEndSize = 8.0
+#Absolute End projectile size when mastered.
+absoluteEndSizeMastered = 12.0
+#Absolute End cooldown (seconds).
+absoluteEndCooldown = 3
+#Infinity Prison base MP cost.
+imprisonBaseCost = 150000.0
+#Infinity Prison additional cost as fraction of target EP.
+imprisonTargetEpFraction = 0.1
+#Infinity Prison range.
+imprisonRange = 16.0
+#Infinity Prison duration (seconds).
+imprisonDuration = 300
+#Infinity Prison duration when mastered (seconds).
+imprisonDurationMastered = 600
+#Infinity Prison cooldown (seconds).
+imprisonCooldown = 20
+#Infinity Prison miss cooldown (seconds).
+imprisonMissCooldown = 20
+#Infinity Prison miss cooldown when mastered (seconds).
+imprisonMissCooldownMastered = 10
+#MP drained from imprisoned targets per prison tick pulse.
+imprisonDrainPerPulse = 100.0
+#Time Leap death rewind HP fraction healed.
+timeLeapDeathHealHpFraction = 0.1
+#Cooldown applied to all modes after Time Leap death rewind (seconds).
+timeLeapDeathCooldownSeconds = 500
+#Reverse Fate learn points.
+reverseFateLearnPoints = 500.0
+#Reverse Fate radius.
+reverseFateRadius = 60.0
+#Reverse Fate cooldown after rewind (seconds).
+reverseFateCooldownSeconds = 180
+#Time Stop learn points.
+timeStopLearnPoints = 100.0
+#Time Stop duration ticks (10s = 200).
+timeStopDurationTicks = 200
+#Time Stop duration ticks when mastered (15s = 300).
+timeStopDurationTicksMastered = 300
+#Time Stop MP cost.
+timeStopMagiculeCost = 950000.0
+#Time Stop cooldown (seconds).
+timeStopCooldownSeconds = 120

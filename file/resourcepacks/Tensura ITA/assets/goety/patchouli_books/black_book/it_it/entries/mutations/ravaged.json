@@ -1,0 +1,30 @@
+{
+  "name": "Devastato",
+  "icon": "goety:savage_tooth",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I segreti della creazione dei Devastatori ti sono stati svelati. Come sospettavi da tempo, i Devastatori nascono da comuni Villici attraverso la magia. La trasformazione però non è istantanea: il Villico diventa prima quello che viene chiamato un Devastato, e dovrà divorare grandi quantità di carne prima di trasformarsi in un Devastatore completo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_ravaged"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi nutrire il Devastato lanciandogli Rotten Flesh, oppure aizzandolo contro un Villico (o, sorprendentemente, un Illager) e lasciando che lo uccida. Com'era prevedibile, i Villici forniscono più carne di chiunque altro. Una volta trasformato, il Devastatore avrà bisogno di una sella speciale che non solo lo renderà cavalcabile, ma anche più forte."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ravaged",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Devastatori adulti possono far parte di una $(l:goety:mutations/illager_servants)banda di razziatori$(), ma non possono guidarla."
+    }
+  ]
+}

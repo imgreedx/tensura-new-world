@@ -1,0 +1,31 @@
+{
+  "name": "Mosche della carogna",
+  "icon": "minecraft:rotten_flesh",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alcune mosche, nutrendosi della carne putrefatta dei morti, vengono impregnate di energia necrotica e diventano più grosse e feroci."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando uccidono una creatura generano larve giganti (anche più d'una, se la vittima aveva abbastanza salute massima), che condividono la loro durata residua, se ne hanno una, e che a loro volta diventano Mosche della carogna quando uccidono una creatura. Puoi richiamarne uno sciame con un $(l:focuses/wild/carrion_focus)Carrion Focus$(), oppure con un rituale che ne evoca una senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_carrion_fly_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:carrion_fly"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:carrion_maggot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alle difficoltà più alte, chissà perché, riescono ad attraversare i muri. Clicca con il tasto destro su una Mosca della carogna fedele tenendo della carne per curarla; sulle Larve della carogna, invece, le farà imbozzolare prima di trasformarsi in Mosca della carogna."
+    }
+  ]
+}

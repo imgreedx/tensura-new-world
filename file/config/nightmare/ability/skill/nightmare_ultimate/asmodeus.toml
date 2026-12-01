@@ -1,0 +1,77 @@
+#The Cost for the Ultimate Skill: Asmodeus.
+mpAcquirement = 1200000.0
+#The Cost of Re-Birth.
+magiculeCostRebirth = 0.0
+#The Cost of Seduction.
+magiculeCostSeduction = 750.0
+#The Cost of Embracing Drain.
+magiculeCostEmbracingDrain = 500.0
+#The Cost of Arousal.
+magiculeCostArousal = 2500.0
+#The Cost of Death Blessing.
+magiculeCostDeathBlessing = 25000.0
+#The Cost of Memory End Requiem.
+magiculeCostMemoryEndRequiem = 125000.0
+#The Cooldown of Re-Birth.
+cooldownRebirth = 0
+#The Cooldown of Seduction.
+cooldownSeduction = 40
+#The Cooldown of Embracing Drain.
+cooldownEmbracingDrain = 60
+#The Cooldown of Arousal.
+cooldownArousal = 10
+#The Cooldown for Death Blessing.
+cooldownDeathBlessing = 60
+#The Cooldown for Memory End Requiem.
+cooldownMemoryEndRequiem = 3
+#The Lifesteal Percentage of Asmodeus' Consumption.
+consumptionHealPercent = 10.0
+#The EP Threshold to that Asmodeus is immune to Draining.
+slfImmunityThreshold = 0.75
+#The amount of Drain Reduction that Asmodeus has..
+slfReductionFactor = 0.5
+#The option to turn off Asmodeus' Drain Immunity.
+slfCancelBelowThreshold = true
+#The Percent SHP Damage per second of Asmodeus.
+seductionPercentDamage = 0.01
+#The SHP Threshold in which the target is charmed.
+seductionCharmThreshold = 0.3
+#The max duration to hold Asmodeus.
+seductionMaxHoldTime = 200
+#The duration of Seduction's Charm.
+seductionCharmDuration = 60
+#The range of Embrace.
+embraceRange = 3.0
+#The duration of Embrace.
+embraceDuration = 100
+#Magicule cost per HP healed when Arousal is mastered.
+magiculeCostArousalMastered = 20.0
+#Cooldown of Arousal when mastered (in ticks).
+cooldownArousalMastered = 100
+deathBlessTime = 200
+#Radius of Death Blessing's effect.
+deathBlessRadius = 6.0
+#Range used to detect targets for Death Blessing.
+deathBlessRange = 10.0
+#EP threshold #1 for Memory End Requiem (targetEP < ownerEP * threshold).
+requiemThreshold1 = 0.3
+#Drain percent applied when threshold #1 is met.
+requiemDrain1 = 0.8
+#EP threshold #2 for Memory End Requiem.
+requiemThreshold2 = 0.5
+#Drain percent applied when threshold #2 is met.
+requiemDrain2 = 0.6
+#EP threshold #3 for Memory End Requiem.
+requiemThreshold3 = 0.7
+#Drain percent applied when threshold #3 is met.
+requiemDrain3 = 0.4
+#Drain percent applied when target has no Ultimate Skill and is below threshold #2.
+requiemNoUltimateDrain = 0.99
+#Cooldown of Memory End Requiem (in ticks).
+requiemCooldown = 400
+#Number of subordinates required to evolve Lust into Asmodeus.
+AsmodeusSubordinates = 25
+#Number of animals the player must breed to evolve Lust into Asmodeus.
+AsmodeusAnimalsBreed = 100
+#Whether Asmodeus evolution is allowed. If false, Lust cannot evolve into Asmodeus.
+enableUltimateEvolution = true

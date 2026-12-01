@@ -1,0 +1,22 @@
+{
+  "name": "Graverobber's Shovel",
+  "icon": "goety:graverobber_shovel",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una pala adatta a becchini e profanatori di tombe: rompe 2 blocchi invece di uno quando scavi blocchi come la terra, così puoi dissotterrare tombe al volo. Il nome deriva dal 10%% di probabilità di riportare alla luce dei resti quando scavi blocchi come terra o sabbia."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:graverobber_shovel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La pala si ripara sull'incudine con un $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:graverobber_shovel": 1
+  }
+}

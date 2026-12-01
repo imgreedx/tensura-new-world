@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 80
+#Magicule cost to cast.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 120
+#The range to the aimed point in blocks.
+aimRange = 40.0
+#The reach of the branches and canopy in blocks.
+radius = 16.0
+#Ticks the tree stands.
+durationTicks = 400
+#Share of each enemy's current magicules drained every second.
+drainFraction = 0.03
+#Health restored to each ally in range every second.
+allyHealPerSecond = 4.0
+#Extra spell cost for enemies inside the canopy, as a share. 0.25 is +25%.
+spellCostIncrease = 0.25
+#Share of max health restored to allies by the closing burst.
+burstHealFraction = 0.3

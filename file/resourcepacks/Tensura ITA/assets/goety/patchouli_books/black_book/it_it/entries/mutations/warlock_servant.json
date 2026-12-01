@@ -1,0 +1,24 @@
+{
+  "name": "Servo stregone",
+  "icon": "goety:warlock_sash",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Avere come servo un traditore del proprio giuramento potrebbe far storcere il naso a qualcuno, ma in ogni caso hai scoperto come riuscirci. Con l'aria infernale del Nether puoi trasformare un Villico in uno Stregone fedele."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_warlock"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:warlock_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche commerciare con il tuo Servo stregone dandogli uno Smeraldo, senza bisogno di indossare l'abbigliamento adatto. Puoi commerciare anche con altri Servi stregoni, purché tu sia alleato del loro padrone (se ne hanno uno) e indossi l'abbigliamento adatto."
+    }
+  ]
+}

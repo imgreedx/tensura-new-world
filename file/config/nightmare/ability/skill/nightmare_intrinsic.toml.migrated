@@ -1,0 +1,1044 @@
+[Hellblaze]
+	#EP / magicule obtainment cost to learn Hellblaze.
+	epAcquirement = 1000.0
+	#Magicule cost per black-burn proc while toggled (on hit).
+	toggleOnHitMagiculeCost = 5.0
+	#Black burn duration on hit (ticks).
+	blackBurnDurationTicks = 200
+	#Black burn amplifier when not mastered.
+	blackBurnLevel = 0
+	#Black burn amplifier when mastered.
+	blackBurnLevelMastered = 1
+	#Learn point threshold for Hell Flare mode.
+	hellFlareLearnThreshold = 100
+	#Mastery point threshold for Hell Flare.
+	hellFlareMasteryThreshold = 200
+	#Cooldown (ticks) while gaining learn points on Hell Flare.
+	hellFlareLearnCooldownTicks = 10
+	#Cooldown (ticks) between Hell Flare casts while building mastery.
+	hellFlareSpamCooldownTicks = 1
+	#Cooldown (ticks) for Limited Hell Flare.
+	limitedHellFlareCooldownTicks = 2
+
+	[Hellblaze.breath]
+		#Current MP (magicule) cost to use this mode or segment.
+		magiculeCost = 50.0
+		#Duration in ticks (effects, zones, projectiles) when applicable.
+		durationTicks = 0
+		#Effect amplifier level (0 = I) when applicable.
+		level = 0
+		#Cooldown in ticks after this mode activates.
+		cooldownTicks = 0
+		#Primary damage when this mode deals damage.
+		damage = 10.0
+		#Damage when mastered; if 0, 'damage' is used for both.
+		damageMastered = 20.0
+		#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+		scalar = 0.0
+		#Second scalar (e.g. secondary radius) when applicable.
+		scalar2 = 0.0
+
+	[Hellblaze.ball]
+		#Current MP (magicule) cost to use this mode or segment.
+		magiculeCost = 100.0
+		#Duration in ticks (effects, zones, projectiles) when applicable.
+		durationTicks = 0
+		#Effect amplifier level (0 = I) when applicable.
+		level = 0
+		#Cooldown in ticks after this mode activates.
+		cooldownTicks = 0
+		#Primary damage when this mode deals damage.
+		damage = 50.0
+		#Damage when mastered; if 0, 'damage' is used for both.
+		damageMastered = 0.0
+		#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+		scalar = 1.0
+		#Second scalar (e.g. secondary radius) when applicable.
+		scalar2 = 0.0
+
+	[Hellblaze.hellFlareArea]
+		#Current MP (magicule) cost to use this mode or segment.
+		magiculeCost = 0.0
+		#Duration in ticks (effects, zones, projectiles) when applicable.
+		durationTicks = 60
+		#Effect amplifier level (0 = I) when applicable.
+		level = 0
+		#Cooldown in ticks after this mode activates.
+		cooldownTicks = 0
+		#Primary damage when this mode deals damage.
+		damage = 750.0
+		#Damage when mastered; if 0, 'damage' is used for both.
+		damageMastered = 0.0
+		#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+		scalar = 15.0
+		#Second scalar (e.g. secondary radius) when applicable.
+		scalar2 = 0.0
+
+	[Hellblaze.limitedHellFlare]
+		#Current MP (magicule) cost to use this mode or segment.
+		magiculeCost = 0.0
+		#Duration in ticks (effects, zones, projectiles) when applicable.
+		durationTicks = 60
+		#Effect amplifier level (0 = I) when applicable.
+		level = 0
+		#Cooldown in ticks after this mode activates.
+		cooldownTicks = 0
+		#Primary damage when this mode deals damage.
+		damage = 2500.0
+		#Damage when mastered; if 0, 'damage' is used for both.
+		damageMastered = 0.0
+		#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+		scalar = 2.5
+		#Second scalar (e.g. secondary radius) when applicable.
+		scalar2 = 0.0
+
+	[Hellblaze.hellFlarePlasma]
+		#Current MP (magicule) cost to use this mode or segment.
+		magiculeCost = 0.0
+		#Duration in ticks (effects, zones, projectiles) when applicable.
+		durationTicks = 0
+		#Effect amplifier level (0 = I) when applicable.
+		level = 0
+		#Cooldown in ticks after this mode activates.
+		cooldownTicks = 0
+		#Primary damage when this mode deals damage.
+		damage = 50.0
+		#Damage when mastered; if 0, 'damage' is used for both.
+		damageMastered = 125.0
+		#Extra scalar: explosion radius, AoE radius, etc. when applicable.
+		scalar = 0.0
+		#Second scalar (e.g. secondary radius) when applicable.
+		scalar2 = 0.0
+
+[GiantDance]
+	#Magicule cost to transform.
+	magiculeCost = 5000.0
+	#Giant Dance effect duration (ticks) when not mastered.
+	effectDurationTicks = 3600
+	#Giant Dance effect duration (ticks) when mastered.
+	effectDurationMasteredTicks = 7200
+	#Cooldown (ticks) after removing the transformation early.
+	removeEarlyCooldownTicks = 600
+	#Cooldown (ticks) after applying transformation.
+	applyCooldownTicks = 780
+	#Cooldown (ticks) after applying transformation when mastered.
+	applyCooldownMasteredTicks = 960
+	#Mob effect amplifier for Giant Dance (usually 0).
+	effectLevel = 0
+
+[HeavyMetal]
+	#Magicule cost to transform.
+	magiculeCost = 5000.0
+	#Heavy Metal effect duration (ticks) when not mastered.
+	effectDurationTicks = 3600
+	#Heavy Metal effect duration (ticks) when mastered.
+	effectDurationMasteredTicks = 7200
+	#Cooldown (ticks) after removing the transformation early.
+	removeEarlyCooldownTicks = 600
+	#Cooldown (ticks) after applying transformation.
+	applyCooldownTicks = 780
+	#Cooldown (ticks) after applying transformation when mastered.
+	applyCooldownMasteredTicks = 960
+	#Heavy Metal mob effect amplifier.
+	effectLevel = 0
+	#Resistance amplifier when not mastered (0 = I).
+	resistanceLevelNormal = 0
+	#Resistance amplifier when mastered.
+	resistanceLevelMastered = 2
+
+[AssaultMode]
+	#EP obtainment cost.
+	epAcquirement = 20000.0
+	#Cooldown (ticks) after activating burst.
+	applyCooldownTicks = 1200
+	#Effect duration (ticks) when not mastered.
+	effectDurationTicks = 3600
+	#Effect duration (ticks) when mastered.
+	effectDurationMasteredTicks = 7200
+	#Mob effect amplifier for burst state.
+	effectAmplifier = 1
+	#Grant mastery every N ticks while active.
+	masteryPointEveryTicks = 6
+
+[Apotheosis]
+	#EP obtainment cost.
+	epAcquirement = 20000.0
+	#Cooldown (ticks) after activating burst.
+	applyCooldownTicks = 1200
+	#Effect duration (ticks) when not mastered.
+	effectDurationTicks = 3600
+	#Effect duration (ticks) when mastered.
+	effectDurationMasteredTicks = 7200
+	#Mob effect amplifier for burst state.
+	effectAmplifier = 1
+	#Grant mastery every N ticks while active.
+	masteryPointEveryTicks = 6
+
+[DarkMagicRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[HolyMagicRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[SteelKiRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[WaterKiRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[PoisonKiRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[FireKiRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[SaintChiRelease]
+	#Multiplier on matching elemental damage while released.
+	elementDamageMultiplier = 2.0
+	#Flat bonus when battlewill + released (not mastered).
+	battlewillFlatBonus = 200.0
+	#Flat bonus when battlewill + released (mastered).
+	battlewillFlatBonusMastered = 400.0
+	#Durability break uses max(1, damage / this).
+	durabilityFromDamageDivisor = 6.0
+	#Multiplier after divisor for durability loss.
+	durabilityBreakBaseMultiplier = 4
+	#Extra durability multiplier when mastered (multiplicative).
+	durabilityMasterMultiplier = 2
+	#Skip durability break if stack custom EP is at least this.
+	itemEpBypassThreshold = 1000000.0
+
+[DemonicPower]
+	#Learning / obtainment cost.
+	epAcquirement = 30.0
+	#Minimum EP to meet requirement.
+	meetEpThreshold = 20000.0
+	#Magicule cost per tick / toggle use.
+	magiculeCost = 30.0
+	#Strengthen duration (ticks) while toggled drain path.
+	strengthenTickDuration = 240
+	#Strengthen amplifier while toggled.
+	strengthenTickAmplifier = 2
+	#Strengthen duration (ticks) on press when not mastered.
+	pressDurationNormal = 1200
+	#Strengthen duration (ticks) on press when mastered.
+	pressDurationMastered = 2400
+	#Strengthen amplifier on press when not mastered.
+	pressAmplifierNormal = 2
+	#Strengthen amplifier on press when mastered.
+	pressAmplifierMastered = 4
+	#Strip strengthen on toggle off if amplifier at most this.
+	toggleOffStripMaxAmplifier = 2
+
+[MagicRegeneration]
+	#Learning cost.
+	epAcquirement = 30.0
+	#Minimum EP for requirement.
+	meetEpThreshold = 20000.0
+	#Magicule restored when not mastered.
+	regenAmount = 1.0E7
+	#Magicule restored when mastered.
+	regenAmountMastered = 5.0E8
+	#Cooldown (ticks) after use.
+	cooldownTicks = 1800
+
+[MagicalEye]
+	#EP obtainment cost.
+	epAcquirement = 20000.0
+	#Learning cost.
+	learningCost = 1000.0
+	#Dodge chance when not mastered (0–1).
+	dodgeChanceNormal = 0.5
+	#Dodge chance when mastered.
+	dodgeChanceMastered = 0.7
+	#Incoming damage multiplier when not mastered (retain this fraction).
+	takenDamageMultiplierNormal = 0.7
+	#Incoming damage multiplier when mastered.
+	takenDamageMultiplierMastered = 0.5
+	#Critical chance attribute bonus when not mastered.
+	criticalChanceBonusNormal = 33
+	#Critical chance attribute bonus when mastered.
+	criticalChanceBonusMastered = 50
+	#Future Vision duration (ticks) when not mastered.
+	futureVisionDurationNormal = 200
+	#Future Vision duration (ticks) when mastered.
+	futureVisionDurationMastered = 400
+	#Analysis level when not mastered.
+	analysisLevelNormal = 1
+	#Analysis level when mastered.
+	analysisLevelMastered = 2
+	#Analysis distance when not mastered.
+	analysisDistanceNormal = 5
+	#Analysis distance when mastered.
+	analysisDistanceMastered = 10
+	#Mastery tick interval while analyzing.
+	masteryTickInterval = 6
+	#Minimum analysis distance for canTick check.
+	canTickMinAnalysisDistance = 5.0
+
+[BlackFlameThunder]
+	#EP obtainment cost.
+	epAcquirement = 500.0
+	#Learning cost.
+	learningCost = 500.0
+	#Max mastery.
+	maxMastery = 5000
+	#Physical hit damage multiplier while toggled (non-fire).
+	physicalHitMultiplier = 1.5
+	#Fire ticks applied on physical proc.
+	igniteTicks = 60
+	#Multiplier for fire/lightning/light while flame+thunder.
+	elementalBoostMultiplier = 10.0
+	#Magicule cost per on-touch proc.
+	touchOnHitMagiculeCost = 5.0
+	#Black burn duration (ticks).
+	blackBurnDurationTicks = 200
+	#Black burn amplifier when not mastered.
+	blackBurnLevelNormal = 1
+	#Black burn amplifier when mastered.
+	blackBurnLevelMastered = 2
+
+[SteelDragonArmor]
+	#Armor bonus when not mastered.
+	armorNormal = 50
+	#Armor bonus when mastered.
+	armorMastered = 100
+	#Toughness when not mastered.
+	toughnessNormal = 8.0
+	#Toughness when mastered.
+	toughnessMastered = 16.0
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 10
+
+[WaterDragonArmor]
+	#Armor bonus when not mastered.
+	armorNormal = 50
+	#Armor bonus when mastered.
+	armorMastered = 100
+	#Toughness when not mastered.
+	toughnessNormal = 8.0
+	#Toughness when mastered.
+	toughnessMastered = 16.0
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 10
+
+[FireDragonArmor]
+	#Armor bonus when not mastered.
+	armorNormal = 50
+	#Armor bonus when mastered.
+	armorMastered = 100
+	#Toughness when not mastered.
+	toughnessNormal = 8.0
+	#Toughness when mastered.
+	toughnessMastered = 16.0
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 10
+
+[PoisonDragonArmor]
+	#Armor bonus when not mastered.
+	armorNormal = 50
+	#Armor bonus when mastered.
+	armorMastered = 100
+	#Toughness when not mastered.
+	toughnessNormal = 8.0
+	#Toughness when mastered.
+	toughnessMastered = 16.0
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 10
+
+[HellblazeDragonArmor]
+	#Learning cost.
+	epAcquirement = 25000.0
+	#Armor when not mastered.
+	armorNormal = 40
+	#Armor when mastered.
+	armorMastered = 80
+	#Toughness when not mastered.
+	toughnessNormal = 50.0
+	#Toughness when mastered.
+	toughnessMastered = 500.0
+	#Attack damage bonus when not mastered.
+	attackBonusNormal = 30.0
+	#Attack damage bonus when mastered.
+	attackBonusMastered = 300.0
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 10
+
+[LockSkill]
+	#Learning cost.
+	epAcquirement = 30.0
+	#Minimum EP with plunder gamerule.
+	meetEpThreshold = 10000.0
+	#Magicule cost.
+	magiculeCost = 30.0
+
+[HiddenVoid]
+	#Held tick interval for magicule check.
+	heldMagiculeCheckInterval = 20
+	#Presence concealment duration (ticks) per refresh.
+	concealmentDurationTicks = 5
+	#Concealment amplifier.
+	concealmentAmplifier = 1
+	#Magicule spent at each held check.
+	magiculeCostPerCheck = 100.0
+
+[ChaosStrikes]
+	#EP obtainment cost.
+	epAcquirement = 5000.0
+	#Max extra damage from EP scaling.
+	maxScaledDamage = 500.0
+	#Target EP reference for scaling.
+	scalingReferenceEp = 5000000.0
+	#Hits per toggle cycle.
+	hitsPerCycle = 3
+	#Minimum magicule spent per proc.
+	procMagiculeMin = 5000.0
+	#Magicule cost divisor from base magicule.
+	procMagiculeFromBaseDivisor = 100.0
+	#Maximum magicule spent per proc.
+	procMagiculeMax = 1000000.0
+
+[AnchorWave]
+	#Magicule cost to cast.
+	castMagiculeCost = 50000.0
+	#Effect radius (blocks).
+	radius = 20.0
+	#Spatial blockade duration (ticks) on entities.
+	blockadeDurationTicks = 1200
+	#Cooldown (ticks) after cast.
+	cooldownTicks = 60
+
+[DarkChiRelease]
+	#Armor from aura multiplier when not mastered.
+	armorFromAuraMultiplierNormal = 0.01
+	#Armor from aura multiplier when mastered.
+	armorFromAuraMultiplierMastered = 0.015
+	#Aura drain per tick when mastered.
+	auraDrainMastered = 0.5
+	#Aura drain per tick when not mastered.
+	auraDrainNormal = 1.0
+	#Targeting range for soul strike.
+	soulStrikeRange = 8.0
+	#Execute when target EP below this fraction of max.
+	executeEpFraction = 0.3
+	#Non-execute damage as fraction of target max health.
+	pierceDamageHealthFraction = 1.2
+	#Cooldown (ticks) when not mastered.
+	cooldownTicksNormal = 300
+	#Cooldown (ticks) when mastered.
+	cooldownTicksMastered = 200
+	#Aura spent on each soul strike.
+	soulStrikeAuraCost = 2000.0
+
+	[DarkChiRelease.equipmentBreak]
+		#Multiplier on matching elemental damage while released.
+		elementDamageMultiplier = 2.0
+		#Flat bonus when battlewill + released (not mastered).
+		battlewillFlatBonus = 200.0
+		#Flat bonus when battlewill + released (mastered).
+		battlewillFlatBonusMastered = 400.0
+		#Durability break uses max(1, damage / this).
+		durabilityFromDamageDivisor = 6.0
+		#Multiplier after divisor for durability loss.
+		durabilityBreakBaseMultiplier = 4
+		#Extra durability multiplier when mastered (multiplicative).
+		durabilityMasterMultiplier = 2
+		#Skip durability break if stack custom EP is at least this.
+		itemEpBypassThreshold = 1000000.0
+
+[CalamityChiRelease]
+	#Attack bonus from aura fraction when not mastered.
+	attackFromAuraFractionNormal = 0.01
+	#Attack bonus from aura fraction when mastered.
+	attackFromAuraFractionMastered = 0.02
+	#Aura drain per tick when not mastered.
+	auraDrainNormal = 2.0
+	#Aura drain per tick when mastered.
+	auraDrainMastered = 1.0
+	#Heal on damage dealt: aura * this when not mastered.
+	onDamageHealAuraFractionNormal = 0.02
+	#Heal on damage dealt when mastered.
+	onDamageHealAuraFractionMastered = 0.04
+	#Mastery tick interval.
+	masteryTickInterval = 6
+
+[SaintChiExtras]
+	#Flat aura added per tick (scaled by mastered 2x on regen line).
+	auraTickBase = 5.0
+	#Multiplier on aura for passive regen component.
+	auraPassiveRegenFraction = 0.01
+	#Master doubles passive regen.
+	masterDoublesPassiveRegen = true
+	#SHP heal from aura fraction press when not mastered.
+	pressShpFromAuraNormal = 0.02
+	#SHP heal from aura fraction when mastered.
+	pressShpFromAuraMastered = 0.03
+	#HP heal from aura fraction when not mastered.
+	pressHpFromAuraNormal = 0.01
+	#HP heal from aura fraction when mastered.
+	pressHpFromAuraMastered = 0.02
+	#Ally radius for press heal.
+	pressAllyRadius = 10.0
+	#Cooldown ticks when not mastered.
+	pressCooldownNormal = 80
+	#Cooldown ticks when mastered.
+	pressCooldownMastered = 40
+	#Mastery tick interval while toggled.
+	masteryTickInterval = 6
+	#Aura spent on each press heal.
+	pressAuraCost = 1000.0
+
+[DreamManipulation]
+	#Magicule cost while channeling.
+	magiculeCost = 5000.0
+	#Particle burst every N held ticks (server).
+	particleIntervalTicks = 10
+	#Particles per burst.
+	particleCount = 8
+	#Mastery point every N held ticks (after first tick).
+	masteryIntervalTicks = 100
+	#Heal / MP-AP regen / drowsiness stack tick interval.
+	channelTickInterval = 20
+	#Flat HP heal each channel tick.
+	hpHealFlat = 10.0
+	#Extra HP heal as fraction of max health when mastered (each channel tick).
+	hpHealMaxHealthFractionMastered = 0.01
+	#Flat SHP heal each channel tick.
+	shpHealFlat = 10.0
+	#Extra SHP heal as fraction of max SHP when mastered (each channel tick).
+	shpHealMaxFractionMastered = 0.01
+	#Regen rate passed to mpRegen / apRegen helpers.
+	mpApRegenRate = 20.0
+	#Drowsiness application radius when not mastered.
+	debuffRadiusNormal = 5.0
+	#Drowsiness application radius when mastered.
+	debuffRadiusMastered = 10.0
+	#Initial drowsiness duration (ticks) when not mastered.
+	drowsinessDurationTicksNormal = 200
+	#Initial drowsiness duration (ticks) when mastered.
+	drowsinessDurationTicksMastered = 400
+	#Ticks added to existing drowsiness each channel tick.
+	drowsinessExtendTicks = 20
+
+[CNPCLock]
+	#Learning cost.
+	learningCost = 30.0
+	#Magicule cost.
+	magiculeCost = 30.0
+	#Minimum EP when plunder gamerule is on.
+	meetEpThreshold = 1.0E15
+
+[Avalon]
+	#Magicule Acquirement Cost.
+	mpAcquirement = 10000.0
+	#Dodge chance for Non-Magical attacks out of 100.
+	dodgeChance = 50.0
+	#Dodge chance for Projectile attacks out of 100.
+	projectileChance = 50.0
+
+[Ideal]
+	#Magicule Acquirement Cost.
+	mpAcquirement = 10000.0
+	#Critical Attack Chance.
+	critChance = 60.0
+	#Level of Luck granted passively by ideal.
+	luckMultiplier = 1
+
+[MaterialCreation]
+	#EP obtainment cost (intrinsic skill parity).
+	epAcquirement = 10000.0
+	#Total research points needed on one item/block identity before it is learned (Understanding mode).
+	researchHitsToLearn = 100
+	#Chance to destroy the researched stack or block each pulse.
+	destroyChance = 0.15
+	#Cooldown in Minecraft ticks after each Understanding pulse (skill UI uses seconds → stored value / 20).
+	understandingCooldownTicks = 600
+	#Ray trace reach for Analysis when the main hand is empty.
+	reachDistance = 6.0
+	#Fraction of the paid max magicules returned when a bound item is dissolved.
+	refundFraction = 0.5
+	#EMC at or below this value spends current magicules only and is not daemon-bound.
+	softMagiculeThreshold = 4096
+	#Cooldown in Minecraft ticks after a completed Analysis.
+	analysisCooldownTicks = 40
+	#Each point of Analysis Level shortens the Analysis channel by this fraction of its base time.
+	analysisSpeedPerLevel = 0.25
+	#Analysis channel time is multiplied by this when the skill is mastered.
+	masteredAnalysisTimeMultiplier = 0.75
+	#Manifestation magicule cost is multiplied by this when the skill is mastered.
+	masteredCostMultiplier = 0.75
+	#Highest tier paid from current magicules. Tiers above it cost base max magicules and the created items become bound.
+	softTier = "REFINED"
+	#Highest tier Material Creation can analyze and manifest.
+	maxTier = "LEGENDARY"
+	#Tier used for items without a material_tier tag: RARITY (from the item's rarity) or FORBIDDEN.
+	untaggedFallback = "RARITY"
+
+	[MaterialCreation.Common]
+		#Magicule cost to manifest one item of this tier.
+		magiculeCost = 10.0
+		#Base Analysis channel time in ticks.
+		analysisTicks = 20
+		#Minimum Analysis Level needed to analyze this tier.
+		minAnalysisLevel = 0
+		#Whether a successful Analysis consumes the sample.
+		consumeSample = false
+
+	[MaterialCreation.Refined]
+		#Magicule cost to manifest one item of this tier.
+		magiculeCost = 250.0
+		#Base Analysis channel time in ticks.
+		analysisTicks = 40
+		#Minimum Analysis Level needed to analyze this tier.
+		minAnalysisLevel = 0
+		#Whether a successful Analysis consumes the sample.
+		consumeSample = false
+
+	[MaterialCreation.Rare]
+		#Magicule cost to manifest one item of this tier.
+		magiculeCost = 5000.0
+		#Base Analysis channel time in ticks.
+		analysisTicks = 80
+		#Minimum Analysis Level needed to analyze this tier.
+		minAnalysisLevel = 1
+		#Whether a successful Analysis consumes the sample.
+		consumeSample = false
+
+	[MaterialCreation.Magic]
+		#Magicule cost to manifest one item of this tier.
+		magiculeCost = 50000.0
+		#Base Analysis channel time in ticks.
+		analysisTicks = 160
+		#Minimum Analysis Level needed to analyze this tier.
+		minAnalysisLevel = 2
+		#Whether a successful Analysis consumes the sample.
+		consumeSample = true
+
+	[MaterialCreation.Legendary]
+		#Magicule cost to manifest one item of this tier.
+		magiculeCost = 500000.0
+		#Base Analysis channel time in ticks.
+		analysisTicks = 320
+		#Minimum Analysis Level needed to analyze this tier.
+		minAnalysisLevel = 5
+		#Whether a successful Analysis consumes the sample.
+		consumeSample = true
+
+[ConceptualExistence]
+	#Targeting range for Unity possession on non-player bodies.
+	unityRange = 12.0
+	#Targeting range for binding to a player host.
+	hostRange = 32.0
+	#Resistance multiplier passed to Tensura possession checks for Unity.
+	unityResistanceMultiplier = 0.5
+	#Health multiplier passed to Tensura possession checks for Unity.
+	unityHpMultiplier = 0.35
+	#Spiritual-health multiplier passed to Tensura possession checks for Unity.
+	unityShpMultiplier = 0.35
+	#EP multiplier passed to Tensura possession checks for Unity.
+	unityEpMultiplier = 0.5
+	#Maximum attack copied into a borrowed Unity body.
+	unityMaxAttack = 5000.0
+	#Maximum health copied into a borrowed Unity body.
+	unityMaxHealth = 5000.0
+	#Minimum Unity possession duration in minutes before mastery.
+	unityMinMinutes = 5
+	#Maximum Unity possession duration in minutes before mastery.
+	unityMaxMinutes = 20
+	#Minimum Unity possession duration in minutes after mastery.
+	unityMinMinutesMastered = 10
+	#Maximum Unity possession duration in minutes after mastery.
+	unityMaxMinutesMastered = 40
+	#Minimum magicule transferred per second while Optimize Energy is channeled.
+	optimizeMinimumMagiculePerSecond = 100.0
+	#Additional percent of the user's max magicule transferred per second while Optimize Energy is channeled.
+	optimizeMagiculePercentPerSecond = 0.01
+
+[DivineWisdomCore]
+	#Percent of max magicule drained every 5s while unbound (informational body).
+	informationalDrainPercent = 0.01
+	#Passive mastery speed bonus while Divine Wisdom Core is active.
+	passiveMasteryBonus = 14.0
+	#Passive learning speed bonus while Divine Wisdom Core is active.
+	passiveLearningBonus = 14.0
+	#Mastery speed granted to the host while attached.
+	hostMasteryBonus = 14.0
+	#Learning speed granted to the host while attached.
+	hostLearningBonus = 14.0
+	#Cast speed multiplier bonus for the host (chant speed attribute).
+	hostCastSpeedBonus = 0.4
+	hijackResistanceMultiplier = 0.5
+	hijackHpMultiplier = 0.35
+	hijackShpMultiplier = 0.35
+	hijackEpMultiplier = 0.5
+	hijackMaxAttack = 5000.0
+	hijackMaxHealth = 5000.0
+	hijackRange = 12.0
+	hijackMinMinutes = 5
+	hijackMaxHours = 5
+	bodyDespawnTicks = 6000
+	hostRange = 32.0
+	#Cooldown (seconds) after locking an ego boost before you can pick again.
+	egoBoostCooldownSeconds = 300
+	#Minimum MP transferred per second while Energy Optimization is set to Magicule.
+	energyOptimizationMinimumMagiculePerSecond = 500.0
+	#Percent of max MP transferred per second while Energy Optimization is set to Magicule.
+	energyOptimizationMagiculePercentPerSecond = 0.01
+	#Minimum AP transferred per second while Energy Optimization is set to Aura.
+	energyOptimizationMinimumAuraPerSecond = 100.0
+	#Percent of max AP transferred per second while Energy Optimization is set to Aura.
+	energyOptimizationAuraPercentPerSecond = 0.01
+	#Holy Power (Spiritrons) generated per second while Energy Optimization is set to Holy Power.
+	energyOptimizationSpiritronsPerSecond = 50
+	#Nihility generated per second while Energy Optimization is set to Nihility.
+	energyOptimizationNihilityPerSecond = 100.0
+	#Unique/Ultimate skill IDs that cannot be boosted via ego/host locks (blacklist). Example: tensura:water_blade
+	egoBoostBlacklist = ["tensura:water_blade"]
+
+[DragonFactorHaki]
+	#EP required for Factor Bonus effects.
+	factorBonusEpThreshold = 1200000.0
+	#Max EP counted for Earth HP scaling.
+	earthFactorBonusMaxEp = 2000000.0
+	#Elemental Boon flat damage for non-corrosion elements.
+	boonFlatDamage = 50.0
+	#Flat bonus applied to Blood Ray and Blood Drain damage for Vampiric Factor.
+	bloodFactorFlatBonus = 75.0
+	#Elemental Boon multiplier for Corrosion.
+	boonCorrosionMultiplier = 3.0
+	#Infinite Regeneration lock cooldown ticks applied by Corrosion Factor Bonus.
+	corrosionRegenLockTicks = 200
+	#Fire Factor Bonus durability damage multiplier.
+	fireDurabilityDamageMultiplier = 4
+	#Water Factor Bonus: MAGIC_COST_MULTIPLIER additive multiplier.
+	waterMagicCostMultiplier = -0.5
+	#Earth Factor Bonus HP per 100k EP over threshold.
+	earthHpPer100k = 50.0
+	#Wind Factor Bonus auto-melee dodge chance bonus.
+	windMeleeDodgeBonus = 35.0
+	#Wind Factor Bonus auto-projectile dodge chance bonus.
+	windProjectileDodgeBonus = 35.0
+	#Wind Factor Bonus dodge negate bonus.
+	windDodgeNegateBonus = 35.0
+	#Light Factor Bonus magicule regeneration bonus.
+	lightMagiculeRegenBonus = 4.0
+	#Darkness Factor Bonus spiritual resistance/nullification degradation value.
+	darknessSpiritualResistDegradation = 1.0
+	#Corrosion mastery Factor Bonus corrosion resistance/nullification degradation value.
+	corrosionResistDegradation = 1.0
+	#Random roll weight for Ender.
+	enderWeight = 10
+	#Random roll weight for Nether.
+	netherWeight = 10
+	#Random roll weight for Holy.
+	holyWeight = 10
+	#Random roll weight for Daemonic.
+	daemonicWeight = 10
+	#Elemental Guard damage multiplier for matching element.
+	guardDamageMultiplier = 0.5
+	#Dragon Haki Release pulse interval ticks.
+	releasePulseIntervalTicks = 20
+	#Dragon Haki Release target search radius.
+	releaseRadius = 5.0
+	#EP difference step fraction for Dragon Haki Release (0.2 = per 20%).
+	releaseEpDifferenceStepFraction = 0.2
+	#Element damage added by Dragon Haki Release per EP step.
+	releaseDamagePerStep = 25.0
+	#Confusion duration from Dragon Haki Release.
+	releaseConfusionDurationTicks = 60
+	#Max confusion amplifier from Dragon Haki Release.
+	releaseConfusionMaxAmplifier = 3
+	#Space Factor Bonus aura interval ticks.
+	spaceAuraIntervalTicks = 20
+	#Space Factor Bonus aura range.
+	spaceAuraRadius = 6.0
+	#Space Factor Bonus applies blockade when target EP is below this owner fraction.
+	spaceAuraTargetEpFraction = 0.5
+	#Space Factor Bonus spatial blockade duration ticks.
+	spaceAuraDurationTicks = 60
+	#Random roll weight for Fire.
+	fireWeight = 30
+	#Random roll weight for Water.
+	waterWeight = 30
+	#Random roll weight for Earth.
+	earthWeight = 30
+	#Random roll weight for Wind.
+	windWeight = 30
+	#Random roll weight for Space.
+	spaceWeight = 15
+	#Random roll weight for Light.
+	lightWeight = 10
+	#Random roll weight for Darkness.
+	darknessWeight = 10
+
+[DragonPossession]
+	#EP cost to acquire Dragon Possession.
+	epAcquirement = 1000.0
+
+[AquaticRegeneration]
+	#Base Magicule Cost to activate.
+	magiculeCost = 100.0
+	#The level of the self-regeneration effect.
+	regenLevel = 3
+	#The level of the self-regeneration effect when mastered.
+	regenLevelMastered = 4
+
+[Dragonification]
+	#The attack damage buff the user gains when activated.
+	damage = 60.0
+	#The armor buff the user gains when activated.
+	armor = 20.0
+	#The maximum size change in block when activated.
+	maxSize = 6
+	#The minimum size change in block when activated with Mastery.
+	minSize = 0
+	#The interaction range multiplier to apply with size when activated.
+	rangeMultiplier = 1.75
+	#The duration in second that Dragonification lasts once activated.
+	duration = 120
+	#The cooldown in second once the effect runs out or deactivated.
+	cooldown = 300
+	#Whether the user can fly while transformed.
+	flight = true
+	#Whether the user regenerates while transformed.
+	regeneration = true
+	#Ticks between regeneration pulses while transformed.
+	regenerationInterval = 20
+	#Share of max health restored each regeneration pulse while transformed (0.04 = 4%).
+	regenerationPercent = 0.04
+	#Flat health restored each regeneration pulse while transformed, on top of the percentage.
+	regenerationFlat = 4.0
+	#Regeneration multiplier while the user is in water or rain.
+	waterRegenerationMultiplier = 2.0
+
+[SoulDetermination]
+	#The Cooldown of Save in seconds.
+	saveCooldownSeconds = 5
+	#The Cooldown of Load in seconds.
+	loadCooldownSeconds = 60
+	#The Flame Damage of Slash.
+	slashDamage = 100.0
+	#The Cooldown of Slash in seconds.
+	slashCooldownSeconds = 4
+	#The Cost of Slash.
+	slashMagiculeCost = 100.0
+	#The speed of Slash.
+	slashSpeed = 5.0
+	#Kills needed to actually die with Determination.
+	killsToDie = 5
+	#The time kills are counted for after the first refused death in seconds.
+	windowSeconds = 120
+	#The duration of immortality after reviving in seconds.
+	immortalSeconds = 10
+	#The duration of the damage boost after reviving in seconds.
+	damageBoostSeconds = 4
+	#The damage multiplier of the damage boost.
+	damageBoostMultiplier = 4.0
+	#The duration the killing damage type is resisted in seconds.
+	resistSeconds = 120
+	#Percent of damage taken from a resisted damage type. 0.1 = 10%
+	resistDamageTaken = 0.1
+	#Percent of health restored when there is no save. 0.5 = 50%
+	noSaveHealthFraction = 0.5
+
+[PatienceSoul]
+	#Percent of HP and SHP damage taken while enduring. 0.05 = 5%
+	endureDamageTaken = 0.05
+	#The Water Damage of the blast.
+	blastDamage = 200.0
+	#The speed of the blast (blocks per tick).
+	blastSpeed = 0.45
+	#The radius of the blast in blocks.
+	blastRadius = 1.75
+	#The duration of the blast in ticks.
+	blastLifetimeTicks = 80
+	#Magicule cost of the blast.
+	blastMagiculeCost = 200.0
+	#The Cooldown of the blast in seconds.
+	blastCooldownSeconds = 3
+
+[BraverySoul]
+	#The damage multiplier while moving.
+	movingDamageMultiplier = 2.0
+	#The damage taken multiplier while standing still.
+	stillDamageTakenMultiplier = 2.0
+	#The amount of punches in a barrage.
+	barragePunches = 20
+	#Ticks between punches of a barrage.
+	punchIntervalTicks = 2
+	#The SHP Damage of each punch.
+	punchSpiritualDamage = 20.0
+	#The speed of each punch (blocks per tick).
+	punchSpeed = 1.6
+	#The range of the barrage in blocks.
+	targetRange = 40.0
+	#The duration of Spiritual Anti-Heal in ticks.
+	antiHealTicks = 200
+	#Magicule cost of a barrage.
+	barrageMagiculeCost = 400.0
+	#The Cooldown of the barrage in seconds.
+	barrageCooldownSeconds = 10
+
+[IntegritySoul]
+	#The radius of the jamming field.
+	jammingRadius = 80.0
+	#The duration of the jamming effects in ticks.
+	jammingEffectTicks = 40
+	#Ticks between jamming field refreshes.
+	jammingRefreshTicks = 10
+	#The Gravity Boost multiplier while toggled.
+	gravityBoostMultiplier = 4.0
+
+[PerseveranceSoul]
+	#The duration of Restricted in ticks.
+	restrictedTicks = 200
+	#Damage multiplier against Restricted targets.
+	restrictedDamageMultiplier = 2.0
+	#The max movement speed of Restricted targets.
+	movementSpeedCap = 0.4
+	#The length of Restricted's freeze cycle in ticks.
+	freezeCycleTicks = 40
+	#Ticks a Restricted target is frozen each cycle.
+	freezeTicks = 20
+
+[KindnessSoul]
+	#Magicules lost per damage blocked by the shield.
+	mpPerDamage = 25.0
+	#Magicules lost per spiritual damage blocked by the shield.
+	mpPerSpiritualDamage = 100.0
+	#Percent of max magicules the shield drains per second. 0.01 = 1%
+	shieldDrainPerSecond = 0.01
+	#The size of the shield in blocks.
+	shieldSize = 3.0
+	#The Cooldown of the shield after it breaks in seconds.
+	shieldBreakCooldown = 5
+	#The size of the guardian aura in blocks.
+	auraSize = 50.0
+	#The duration of immortality from a death save in seconds.
+	deathSaveImmortalSeconds = 5
+	#Percent of max aura and magicules restored by a death save. 0.5 = 50%
+	deathSaveEpRestore = 0.5
+	#The time before used damage types reset in seconds.
+	deathTypeReset = 1200
+
+[JusticeSoul]
+	#Magicule cost of the revolver and Verdict.
+	magiculeCostWeapon = 100.0
+	#Magicule cost per revolver shot.
+	magiculeCostShot = 100.0
+	#Magic damage per revolver shot.
+	magicDamage = 150.0
+	#Magic damage per revolver shot when mastered.
+	magicDamageMastered = 300.0
+	#The Spatial Damage of the beam.
+	spatialDamage = 50.0
+	#The Cooldown of the revolver in ticks.
+	shotCooldownTicks = 40
+	#The Cooldown of the revolver when mastered in ticks.
+	shotCooldownTicksMastered = 0
+	#The range of the beam in blocks.
+	beamRange = 64.0
+	#The range of Verdict in blocks.
+	verdictTargetRange = 48.0
+	#The Magic Damage of Verdict.
+	verdictMagicDamage = 200.0
+	#The burst radius of Verdict in blocks.
+	verdictBurstRadius = 6.0
+	#The Cooldown of Verdict in seconds.
+	verdictCooldown = 2
+	#The Cooldown of Verdict when mastered in seconds.
+	verdictCooldownMastered = 1
+	#Melee dodge chance while toggled.
+	meleeDodge = 20.0
+	#Projectile dodge chance while toggled.
+	projectileDodge = 20.0
+	#Dodge negation chance while toggled.
+	dodgeNegation = 75.0
+	#Presence Sense level while toggled.
+	presenceSense = 3.0
+	#Space Attack Boost multiplier while toggled.
+	spaceBoost = 3.0
+	#The level of Warp Shot.
+	warpShot = 1.0
+	#The range of Warp Shot in blocks.
+	warpShotDistance = 64.0
+	#Magicule cost of Warp Shot.
+	magiculeCostWarpShot = 50.0

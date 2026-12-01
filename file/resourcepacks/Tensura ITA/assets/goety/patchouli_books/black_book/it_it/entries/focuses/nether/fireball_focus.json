@@ -1,0 +1,20 @@
+{
+  "name": "Fireball Focus",
+  "icon": "goety:fireball_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il potere dei Blaze è ora sulla punta delle tue dita. Niente più Dispenser e Fire Charge: adesso il Dispenser sei tu!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/fireball_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() scaglierai due palle di fuoco in più."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "percorso_amuleti"
+	group: "5A6F0000000000FF"
+	icon: {
+		id: "amuletmod:lightning_amulet"
+	}
+	id: "5A6F160000000000"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70020100000008"]
+			id: "5A6F160000000001"
+			rewards: [{
+				id: "5A6F160000000003"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F160000000002"
+				item: { count: 1, id: "amuletmod:jewelers_bench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F160000000001"]
+			id: "5A6F160000000004"
+			rewards: [{
+				id: "5A6F160000000006"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F160000000005"
+				item: { count: 1, id: "amuletmod:iron_amulet_chain" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F160000000004"]
+			id: "5A6F160000000007"
+			rewards: [{
+				id: "5A6F160000000009"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5A6F160000000008"
+				item: { count: 1, id: "amuletmod:lightning_stone" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F160000000007"]
+			id: "5A6F16000000000A"
+			rewards: [{
+				id: "5A6F16000000000C"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F16000000000B"
+				item: { count: 1, id: "amuletmod:lightning_amulet" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F16000000000A"]
+			id: "5A6F16000000000D"
+			rewards: [{
+				id: "5A6F16000000000F"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F16000000000E"
+				item: { count: 1, id: "amuletmod:gold_amulet_chain" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F16000000000D"]
+			id: "5A6F160000000010"
+			rewards: [{
+				id: "5A6F160000000012"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F160000000011"
+				item: { count: 1, id: "amuletmod:geomancy_stone" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A6F160000000010"]
+			id: "5A6F160000000013"
+			rewards: [{
+				id: "5A6F160000000015"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F160000000014"
+				item: { count: 1, id: "amuletmod:aegis_amulet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F160000000013"]
+			id: "5A6F160000000016"
+			rewards: [{
+				id: "5A6F160000000018"
+				type: "xp"
+				xp: 2
+			}]
+			tasks: [{
+				id: "5A6F160000000017"
+				item: { count: 1, id: "amuletmod:shulker_amulet_chain" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F160000000016"]
+			id: "5A6F160000000019"
+			rewards: [{
+				id: "5A6F16000000001B"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F16000000001A"
+				item: { count: 1, id: "amuletmod:sovereign_amulet" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F160000000019"]
+			id: "5A6F16000000001C"
+			rewards: [{
+				id: "5A6F16000000001E"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F16000000001D"
+				item: { count: 1, id: "amuletmod:runic_obelisk" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A6F16000000001C"]
+			id: "5A6F16000000001F"
+			rewards: [{
+				id: "5A6F160000000021"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [{
+				id: "5A6F160000000020"
+				item: { count: 1, id: "amuletmod:paragon_amulet" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.75d
+		}
+	]
+}

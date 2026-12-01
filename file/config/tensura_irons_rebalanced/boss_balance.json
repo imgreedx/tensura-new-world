@@ -1,0 +1,19 @@
+{
+  "_readme": "Final encounter HP composes with native phases and existing profile multipliers. Restart to load edits; increment revision for EP/skill migration. Existing resource and HP fractions are preserved. Zero EP/attack leaves the native/profile value unchanged. Requires Tensura Rebalance Core 1.1+.",
+  "mobs": {
+    "irons_spellbooks:dead_king": {
+      "revision": 1,
+      "health": 1000,
+      "ep": 225000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "irons_spellbooks:fire_boss": {
+      "revision": 1,
+      "health": 1000,
+      "ep": 275000,
+      "attackFloor": 0,
+      "skills": []
+    }
+  }
+}

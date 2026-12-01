@@ -1,0 +1,93 @@
+{
+  "name": "Illager vincolati",
+  "icon": "minecraft:totem_of_undying",
+  "category": "goety:summons",
+  "advancement": "goety:goety/kill_a_evoker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un Vendicatore può risorgere come Zombi e un Predone come Scheletro, ma per creare una vera versione non morta dei potenti Evocatori e degli altri incantatori Illager bisogna essere più... spirituali."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_evoker"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A differenza degli altri due, gli Evocatori vincolati possono fluttuare sopra il terreno e non risentono della gravità. Nonostante l'aspetto spettrale, non possono attraversare i muri e le armi comuni li feriscono lo stesso."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_evoker"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_geomancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Non più legati al suolo, questi incantatori non morti conservano comunque il loro dominio sulla terra."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_geomancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_iceologer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gli Iceologer vincolati sono gelidi come lo erano in vita ma, stavolta, i loro blocchi di ghiaccio cadono sulla testa di qualcun altro anziché sulla tua."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_iceologer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_cryologer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Piagnucolosi come in vita, i Cryologer non morti fanno piovere grandine ed erigono muri contro i loro nemici. Chissà perché, nonostante gli occhi lucidi, sembrano meno infelici e più indifferenti alla loro sorte rispetto agli altri illager vincolati."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_cryologer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_wind_caller",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questi Illager conservano il potere sul vento anche nella morte, con un piacevole vantaggio: ora sanno volare davvero, invece di planare lentamente a terra."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_wind_caller"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_storm_caster"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nemmeno la morte può placare la tempesta dentro questi predoni, e sono ben felici di scatenarla sui loro nemici."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_storm_caster"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare queste anime vincolate cliccandole con il tasto destro tenendo dell'Ectoplasm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dato che conservano le loro facoltà mentali, puoi affidare a queste anime il tuo $(l:goety:mutations/illager_servants#banner)stendardo personale$() e lasciare che guidino anche i tuoi $(l:goety:mutations/illager_servants)servi Illager$()."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Terminale finale",
+  "icon": "goety:void_spawner",
+  "category": "goety:world",
+  "advancement": "minecraft:story/enter_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nell'End si trova una struttura che custodisce tesori e segreti di ogni tipo. Si dice che sia sorvegliata da una sottospecie di Enderman, gli Enderling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Esplorando la struttura troverai delle Void Key e delle arene con dei Void Frame. Usando le chiavi sui telai evocherai una creatura potente che, una volta uccisa, lascia cadere un Void Shard. La struttura contiene anche dei forzieri che si aprono con le chiavi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In cima al terminale si trova un Void Shrine. Bisogna inserirvi quattro Void Shard per evocare un guerriero possente. Sconfitto il guerriero, sul Void Shrine comparirà un oggetto in grado di svelare un segreto mostruoso."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/end/final_terminal"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Leapleaves",
+  "icon": "minecraft:jungle_leaves",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una possente creatura simile a una scimmia, fatta di radici e foglie, che salta in alto e piomba con violenza sui nemici del suo evocatore."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:leapleaf",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:leapleaf",
+      "text": "Clicca con il tasto destro le Overgrown Roots al centro con un Animation Core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare la creatura cliccandola con il tasto destro con della Bone Meal."
+    }
+  ]
+}

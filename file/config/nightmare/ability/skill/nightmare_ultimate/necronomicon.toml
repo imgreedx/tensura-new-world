@@ -1,0 +1,54 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 300000.0
+#EP percentage targets must be below to use Dominate Death
+dominatePercentage = 90.0
+#Dominate Death Duration in minutes, halved if resisted.
+dominateDuration = 30
+#Cooldown for Dominate Death
+dominateCooldown = 120
+#EP percentage players must be below for Release Death to kill them (no Spiritual Attack Resistance)
+releasePlayer = 50.0
+#EP percentage players must be below for Release Death to kill them (with Spiritual Attack Resistance)
+releasePlayerResist = 75.0
+#Cooldown for Release Death
+releaseCooldown = 30
+#Souls required for Death Knight (Create Undeath)
+knightSouls = 500
+#Souls required for Imitation Lich (Create Undeath)
+lichSouls = 1000
+#Souls required for Death Reaper (Create Undeath)
+reaperSouls = 3000
+#Cooldown for Create UnDeath
+createCooldown = 30
+#Number of Spells Necronomicon can cast at one time
+necroMultiCasting = 2
+#Learning point boost
+learningPoint = 14
+#Mastery point gain
+masteryPoint = 14
+#Human Kills required for Necronomicon
+necroKills = 45000
+#Aspectual Magics required for Necronomicon
+necroMagics = 20
+#Alignment Changes required for Necronomicon
+necroAlignChanges = 50
+#Legion Changes required for Necronomicon
+necroLegionChanges = 50
+#Whether Necronomicon evolution is allowed.
+enableUltimateEvolution = true
+#Radius in blocks Dominate Death reaches.
+dominateRadius = 32.0
+#Ticks Dominate Death must be held before it takes hold.
+dominateHoldTicks = 200
+#Soul Points gained for every undead mob Release Death converts.
+releaseSoulsPerUndead = 10
+#Extra Soul Points gained per 1,000 EP of each undead Release Death converts.
+releaseSoulsPerThousandEP = 1
+#Soul Points gained for every player Release Death converts.
+releaseSoulsPerPlayer = 100
+#Ticks Create Undeath must be held before the undead rises.
+createHoldTicks = 60
+#Ally Boost level Immortal Army gives undead subordinates.
+immortalArmyLevel = 3
+#Ally Boost level Immortal Army gives undead subordinates once Necronomicon is mastered.
+immortalArmyMasteredLevel = 6

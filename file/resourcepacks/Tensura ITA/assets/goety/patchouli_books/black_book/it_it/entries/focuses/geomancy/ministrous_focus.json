@@ -1,0 +1,19 @@
+{
+  "name": "Ministrous Focus",
+  "icon": "goety:ministrous_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo evoca una $(l:summons/ministrosities)Stone Ministrosity$(), un semplice golem che si muove rapido per azzannare i tuoi nemici."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/ministrous_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() evocherai altre Ministrosity. Se lo lanci indossando le $(l:crafts/garment/geo_robe)Geo Robes$() evocherai invece delle Redstone Ministrosity."
+    }
+  ]
+}

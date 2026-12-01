@@ -1,0 +1,105 @@
+#The Cost for the Ultimate Skill: Persephone, Lord of Midsummer.
+mpAcquirement = 600000.0
+#Whether Persephone, Lord of Midsummer can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Concerto into Persephone, Lord of Midsummer.
+minEp = 400000.0
+#Whether evolving needs a True Demon Lord or True Hero awakening.
+requireAwakening = true
+#Total Encore earned from ally critical hits (with Concerto) to evolve.
+encoreEarned = 1000
+#Concertos played to the end or closed by Sweet Dream Encore, without being broken, to evolve.
+concertsFinished = 20
+#Enemies hit by Sweet Dream Encore to evolve.
+sweetDreamHits = 200
+
+[vibes]
+	#Most Vibes the holder can store.
+	cap = 50.0
+	#Vibes gained when an ally in range lands a hit, heals, or gains a shield.
+	perHit = 1.0
+	perHeal = 1.0
+	perShield = 1.0
+	#Fewest ticks between two Vibes gains from the same ally for the same kind of action.
+	allyCooldownTicks = 10
+	#Smallest single heal (in health points) that counts as a heal given, so natural regeneration does not count.
+	healThreshold = 2.0
+	#Smallest absorption increase (in health points) that counts as a shield applied.
+	shieldThreshold = 1.0
+	#Whether the holder's own hits and heals build Vibes too.
+	holderCounts = true
+	#Seconds without combat or Vibes gains before Vibes start fading, and Vibes lost per second after that.
+	decayDelaySeconds = 20
+	decayPerSecond = 1.0
+
+[songbirds]
+	#Vibes needed to summon Bessie, Drummie and Paddie.
+	bessieAt = 6.0
+	drummieAt = 12.0
+	paddieAt = 18.0
+	#Each Songbird's max health as a share of the holder's max health.
+	bessieHealth = 0.7
+	drummieHealth = 0.5
+	paddieHealth = 0.5
+	#Wind damage of a Songbird's call as a share of its own max health.
+	damageScale = 0.15
+	#Ticks between two calls of the same Songbird, and the farthest target it calls at.
+	attackIntervalTicks = 30
+	attackRange = 14.0
+	#Radius of Drummie's drumbeat around its target and the share of damage the others in it take.
+	drummieSplashRadius = 3.0
+	drummieSplashShare = 0.6
+	#Push of Paddie's wave.
+	paddieKnockback = 0.6
+	#Seconds before a Songbird that was knocked out can return.
+	resummonSeconds = 20
+	#Blocks a Songbird may stray from the holder before it flies straight back to her.
+	leashRange = 24.0
+
+[fever]
+	#Radius in blocks of the Fever zone around the holder.
+	radius = 10.0
+	#Armour enemies in the zone lose: a base share plus a share per current Vibe, capped.
+	armorBase = 0.1
+	armorPerVibe = 0.005
+	armorCap = 0.6
+	#Extra share of damage the Songbirds deal during Fever.
+	songbirdDamageBonus = 0.3
+	#Crowd-control effects cleansed from allies in the zone, which the holder also ignores during Fever.
+	cleansedEffects = ["minecraft:slowness", "minecraft:mining_fatigue", "minecraft:blindness", "minecraft:nausea", "minecraft:darkness", "minecraft:levitation", "tensura:paralysis", "tensura:petrification", "tensura:sleep", "tensura:drowsiness", "tensura:webbed", "tensura:burden", "tensura:chill", "tensura:frost", "tensura:fear", "tensura:confusion", "tensura:hypnosis", "tensura:mind_control", "tensura:movement_interference", "tensura:spatial_blockade", "tensura:infinite_imprisonment", "tensura:silence", "tensura:oppression", "tensura:flashed_blindness", "tensura:true_blindness"]
+
+[melody]
+	#Seconds out of combat before the next mode used starts a melody.
+	calmSeconds = 30
+	#Extra share of damage allies deal during the melody, and how many seconds it lasts.
+	damageBonus = 0.3
+	seconds = 10
+
+[midsummer]
+	#Magicule cost and cooldown in seconds.
+	cost = 3000.0
+	cooldownSeconds = 20
+	#Vibes granted, and the share of Bessie's max health restored when she is already out.
+	vibes = 6.0
+	bessieHeal = 0.5
+
+[leap]
+	#Magicule cost, cooldown in seconds and reach in blocks.
+	cost = 8000.0
+	cooldownSeconds = 90
+	range = 24.0
+	#Share of the ally's max magicule and max aura restored.
+	energyRestore = 0.12
+	#Seconds the ally stays a Special Guest, and the extra Vibes each of their hits grants.
+	guestSeconds = 20
+	guestBonusVibes = 2.0
+
+[soundwave]
+	#Magicule cost and cooldown in seconds.
+	cost = 1500.0
+	cooldownSeconds = 3
+	#Wind damage as a share of the holder's max health.
+	healthScale = 0.25
+	#Reach in blocks and travel speed in blocks per tick.
+	range = 32.0
+	speed = 1.6

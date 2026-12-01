@@ -1,0 +1,24 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura cost of the draw, paid on release.
+auraCost = 8000.0
+#Ticks of charge needed for a full draw.
+maxChargeTicks = 30
+#Movement speed penalty while charging (fraction).
+chargeSlow = 0.6
+#Maximum dash distance in blocks.
+dashRange = 8.0
+#Half-width of the slash line in blocks.
+hitRadius = 1.4
+#Base aura damage of a full draw.
+baseDamage = 80.0
+#Attack Damage multiplier added to the base damage.
+attackMultiplier = 1.5
+#Fraction of the damage dealt with no charge.
+minChargeFraction = 0.4
+#Critical multiplier of a full draw.
+fullChargeCrit = 1.5
+#Damage multiplier against targets caught mid-swing or using an item.
+counterMultiplier = 1.3
+#Cooldown in seconds.
+cooldownSeconds = 8

@@ -1,0 +1,71 @@
+#Anti-Skill rework - answers doc section 4.2 (a)-(d) and 4.4 (e)-(f).
+[anti_skill]
+	#Master switch. False restores stock Anti-Skill behaviour entirely.
+	enabled = true
+	#(a) Anti-Skill no longer cancels a hit that TensuraDamageHelper.isPhysicalAttack accepts,
+	#even when the hit carries a skill marker (Martial Master's dash, Shadow Striker, Five/Eight Petals).
+	letPhysicalThrough = true
+	#(a) Anti-Skill no longer cancels damage whose ability instance is a Battlewill art.
+	letBattlewillThrough = true
+	#(a)/(b) Skill ids whose damage Anti-Skill never cancels. Default: Traveler (Stardust Arrow and Rain).
+	passThroughSkillIds = ["tensura:traveler"]
+	#(b) Damage type ids Anti-Skill never cancels, on top of the #tensura:bypass_anti_skill tag.
+	#Default: tensura:fear, so Haki's fear ticks land. Empty this if the datapack ships the tag entry instead.
+	passThroughDamageTypeIds = ["tensura:fear"]
+	#(c) The offence - resistance and nullification bypass, spirit-body damage, Titanification and spike
+	#shattering - applies only to a bare-handed direct hit. Weapons, arrows, spells, fields and summons
+	#go back to normal resistance rules. This is the change that matters most.
+	touchOnlyOffence = true
+	#(c) Barriers only shatter on a hit from a holder whose hands are empty.
+	#Note: RangedBarrierEntity.shouldInstaBreak receives no DamageSource, so this can only check the hands.
+	touchOnlyBarrierBreak = true
+	#(d) A holder's Physical Attack Resistance and Nullification stop applying. Suppressed, not deleted:
+	#deleting a starting resistance resets it to the learning state and racial copies come back.
+	suppressPhysicalDefence = true
+	#(d) The resistance skill ids suppressed for an Anti-Skill holder.
+	suppressedSkillIds = ["tensura:physical_attack_resistance", "tensura:physical_attack_nullification"]
+	#(d) Also refuse to learn or be granted those skills while holding Anti-Skill, so the max-MP
+	#acquisition cost is never charged for something that would do nothing.
+	refuseLearningSuppressed = true
+	#(f) Seconds before the same holder can re-apply the 5 s Anti-Skill touch effect to the same target.
+	#0 disables the cooldown (stock behaviour: every punch reapplies it).
+	# Default: 10
+	# Range: 0 ~ 600
+	touchEffectCooldownSeconds = 10
+
+#Fixes for addon skills that have no config lever of their own.
+[addon_fixes]
+	#P2-83. trnightmare Witch's Greed: its immunity duration equals its cooldown, so uptime is 100%.
+	witchesGreedCooldownFix = true
+	#P2-83. Cooldown in seconds forced onto Witch's Greed after each activation.
+	# Default: 90
+	# Range: 0 ~ 3600
+	witchesGreedCooldownSeconds = 90
+	#P2-90. traddon Devastator End of Days: cap the percent-of-max-spiritual-HP damage model.
+	devastatorCapEnabled = true
+	#P2-90. Hard ceiling, as a fraction of the victim's max spiritual HP, on one End of Days hit.
+	#The stock model is 2.0 / 0.5 / 0.1 by tier; 0.35 keeps the top tier meaningful without a delete button.
+	# Default: 0.35
+	# Range: 0.0 ~ 2.0
+	devastatorMaxSpiritualHpFraction = 0.35
+	#P2-86 (Designer half). trnightmare's shared skill-recycle refund raises MAX magicule uncapped,
+	#once per skill recycled. Used by Designer, Astaroth, Astarte and hand-of-creation.
+	#This drops the GainType.MAX half and keeps the ordinary refund.
+	recycleRefundNoMaxGain = true
+	#P2-88. mysticism Phaser: intangibility can be refreshed for free once it is active.
+	phaserRefreshFix = true
+	#P2-88. Cooldown in seconds forced onto each Phaser intangibility activation.
+	# Default: 30
+	# Range: 0 ~ 3600
+	phaserCooldownSeconds = 30
+	#P2-89. mysticism Butcher applies Rupturing (5% max HP per second) on the 10th melee hit with
+	#duration -1, i.e. forever, for a target with no regeneration skill.
+	butcherBleedFix = true
+	#P2-89. Longest Rupturing duration Butcher's auto-bleed may apply, in seconds.
+	# Default: 30
+	# Range: 1 ~ 3600
+	butcherBleedMaxSeconds = 30
+	#1.3.1. For skills listed in config/skill_blacklist.json: foxablaze's Beelzebub fusion no longer
+	#announces a fusion the blacklist will refuse, and the Veldora boss's 'Analyze Veldora' request
+	#no longer claims to grant trnightmare's retired Veldora. No effect on ids that are not blacklisted.
+	retiredSkillGuards = true

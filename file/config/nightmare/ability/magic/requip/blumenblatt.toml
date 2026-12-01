@@ -1,0 +1,26 @@
+#Chant time in ticks.
+castTicks = 50
+#Magicule cost.
+magiculeCost = 52500.0
+#Cooldown in seconds.
+cooldown = 60
+#How far away the storm can be aimed, in blocks.
+aimRange = 40.0
+#Radius of the storm in blocks.
+radius = 10.0
+#Number of spectral blades in the storm.
+blades = 40
+#Ticks over which the blades are launched.
+durationTicks = 80
+#Ticks each blade takes to spiral down.
+fallTicks = 12
+#Height in blocks the blades fall from.
+dropHeight = 14.0
+#Damage of each blade.
+damage = 40.0
+#Horizontal radius in blocks around a blade's landing point that it strikes.
+bladeHitRadius = 1.75
+#The most blades that can strike a single target in one storm.
+maxHitsPerTarget = 8
+#Chance from 0 to 1 that a blade aims at an enemy inside the storm instead of a random point.
+seekChance = 0.6

@@ -1,0 +1,40 @@
+#Whether Azrael can be obtained via evolution.
+enableUltimateEvolution = false
+#Magicule acquirement cost.
+mpAcquirement = 950000.0
+#Danger Detection melee/projectile dodge chance bonus.
+dangerDetectionDodge = 30.0
+#Danger Detection critical attack chance bonus.
+dangerDetectionCrit = 50.0
+#Hostility Erasure damage multiplier while peaceful.
+hostilityDamageMultiplier = 0.01
+#Hostility Erasure pacify radius.
+hostilityPacifyRadius = 32.0
+#Retribution Salvation proc chance.
+retributionChance = 0.3
+#Retribution Salvation proc chance when mastered.
+retributionChanceMastered = 0.6
+#Retribution Salvation duration in ticks.
+salvationDurationTicks = 600
+#Retribution Salvation stack cap.
+salvationCap = 8
+#Retribution Salvation stack cap when mastered.
+salvationCapMastered = 12
+#Retribution spiritual damage dealt per Salvation level.
+retributionDamagePerLevel = 250.0
+#Retribution burst radius.
+retributionRadius = 128.0
+#Purgatory target search radius.
+purgatoryRadius = 128.0
+#Purgatory slash range.
+purgatorySlashRange = 12.0
+#Purgatory slash interval in ticks while channeling.
+purgatorySlashIntervalTicks = 5
+#Purgatory slash attack damage multiplier.
+purgatoryAttackMultiplier = 2.0
+#Purgatory execution threshold as a fraction of the user's EP.
+purgatoryExecuteEpRatio = 0.5
+#Polar Star revival cooldown in Tensura seconds.
+polarStarCooldownSeconds = 120
+#Maximum HP/SHP restoration ratio for Polar Star revival.
+polarStarRestoreCap = 0.5

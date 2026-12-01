@@ -1,0 +1,43 @@
+{
+  "name": "Gli inconvenienti dell'essere un Lich",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:intro",
+  "advancement": "goety:goety/become_lich",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sei finalmente diventato il non morto definitivo. Come avrai intuito, ne erediti sia la forza sia le debolezze. Tanto per cominciare, la tua fame non sale né scende più. Quando vieni ferito, consumi l'Energia delle anime nel tuo Totem per guarire ogni ferita (a meno che tu non stia andando a fuoco)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Secondo: non puoi ricevere gli effetti Veleno, Rigenerazione, Fame e Saturazione. Bruci alla luce del sole se non hai qualcosa in testa, e subisci più danni dall'incantesimo Anatema. Inoltre i Villici ti odiano, a meno che tu non ne abbia curati parecchi dalla condizione di Zombi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il lato positivo: la maggior parte dei non morti smette di attaccarti, non puoi più annegare e puoi startene al sole tutto il giorno, purché indossi un elmo o abbia Resistenza al fuoco! Essere un non morto significa anche che le Pozioni di danno ti curano e le Pozioni di cura ti feriscono, proprio come i tuoi fratelli non morti."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le resurrezioni dell'$(l:crafts/artifice/arca)Arca$() si attivano a prescindere da quanta Energia delle anime contenga. Tuttavia, se l'Energia delle anime è inferiore alla quantità normalmente necessaria per riportarti in vita, o se la tua Arca è stata distrutta, alla morte perderai la tua condizione di Lich."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche riprendere il tuo aspetto da vivo premendo il tasto Forma di Lich (predefinito: N). Non inganna nessuno, chissà perché, ma almeno ti restituisce il tuo vecchio aspetto."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Cambiare colore",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Puoi cambiare il colore della tua Forma di Lich cliccando con il tasto destro su un Haunted Mirror con un colorante in mano. Per rimuovere il colore personalizzato, clicca con il tasto destro sullo specchio con un secchio d'acqua."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Gambe",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Puoi anche aggiungere o togliere le gambe cliccando con il tasto destro sull'Haunted Mirror con un Bone."
+    }
+  ]
+}

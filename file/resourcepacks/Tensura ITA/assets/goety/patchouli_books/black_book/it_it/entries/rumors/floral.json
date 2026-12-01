@@ -1,0 +1,17 @@
+{
+  "name": "Scoperta nella giungla",
+  "icon": "minecraft:jungle_wood",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito parlare di strane pergamene rinvenute nelle $(l)strutture ricoperte di muschio$() delle $(l)Giungle$(), pergamene che narrano di qualche rito magico."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_floral_scroll",
+      "text": "Si dice che queste pergamene si trovino nei $(l)templi della giungla$()"
+    }
+  ]
+}

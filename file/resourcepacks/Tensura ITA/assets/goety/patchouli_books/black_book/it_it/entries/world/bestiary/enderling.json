@@ -1,0 +1,41 @@
+{
+  "name": "Enderling",
+  "icon": "minecraft:ender_pearl",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_an_enderling",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Varie sottospecie di Enderman: queste strane creature sembrano difendere qualcosa nell'End, e sono più ostili dei loro cugini principali."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Condividono molti tratti, come la vulnerabilità all'acqua, ma sembrano tollerare di più gli Endermite e si teletrasportano meno spesso. Alcuni spariscono per un po' dopo essersi teletrasportati, per poi ricomparire e confondere i nemici."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:watchling",
+      "text": "Purtroppo, per qualche ragione arcana, il libro non riesce a mostrare bene i loro occhi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Considerati i più inquietanti a vedersi, i Watchling preferiscono difendere la loro casa nei modi più semplici: menando colpi e schiacciando i nemici con le loro grosse braccia."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:blastling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I più resistenti tra gli Enderling, queste entità infuocate sparano raffiche di melma rovente contro i nemici; ma se un avversario si avvicina troppo o li ferisce, interrompono l'attacco e per un po' scappano o si teletrasportano via."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:snareling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Simili ai Ragni tessitori, queste creature cercano di intrappolare i nemici nella loro melma simile a ragnatela, prima di attaccarli con le braccia a girandola. A differenza dei loro simili, questi strani esseri non spariscono per un po' quando si teletrasportano: preferiscono svanire in un istante."
+    }
+  ]
+}

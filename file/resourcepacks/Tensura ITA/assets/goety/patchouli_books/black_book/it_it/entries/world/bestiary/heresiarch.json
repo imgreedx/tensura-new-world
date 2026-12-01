@@ -1,0 +1,25 @@
+{
+  "name": "Eresiarchi",
+  "icon": "goety:malefic_helm",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_heresiarch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi sacerdoti empi guidano una congrega di adoratori della Grande Fiamma. La loro conoscenza del regno oscuro gli conferisce poteri infernali."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heresiarch",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:malefic_helm",
+      "text": "Alla morte lasciano cadere il loro elmo d'osso con le corna, che conferisce alcuni vantaggi a chi lo indossa, finché non si rompe. Tra questi, fa sì che gli Eretici e i Maverick appena convertiti si mettano al tuo servizio, e rende Streghe, Stregoni, Reprobi e altri Cultisti neutrali nei confronti di chi lo porta. Si ripara con le Bone. Viste le dimensioni, non si può indossare come Curio."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:malefic_helm": 2
+  }
+}

@@ -1,0 +1,14 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 10000.0
+#Cooldown in seconds.
+cooldown = 30
+#How far away the ally can be, in blocks.
+range = 16.0
+#How far back injuries can be reverted, in ticks.
+windowTicks = 200
+#Seconds of reverted time paid for by one Reserve second.
+secondsPerReserve = 2.0
+#How long a non-player ally near a Chronoanastasis caster keeps its injury history recorded, in ticks.
+watchTicks = 600

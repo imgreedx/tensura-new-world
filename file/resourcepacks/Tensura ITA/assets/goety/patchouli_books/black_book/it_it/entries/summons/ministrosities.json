@@ -1,0 +1,35 @@
+{
+  "name": "Ministruosità",
+  "icon": "minecraft:stone",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un minuscolo golem che non solo corre di qua e di là tutto eccitato, ma fa anche a brandelli i nemici con le sue fauci di pietra."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_ministrosity_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stone_ministrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare queste creature con un $(l:focuses/geomancy/ministrous_focus)Ministrous Focus$(). Puoi curarle cliccandole con il tasto destro con della Stone."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_redstone_ministrosity_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_ministrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se evocate indossando una $(l:crafts/garment/geo_robe)Geo Robe$() o con un rituale, queste ministruosità sono più forti delle loro controparti di pietra e immuni al fuoco."
+    }
+  ]
+}

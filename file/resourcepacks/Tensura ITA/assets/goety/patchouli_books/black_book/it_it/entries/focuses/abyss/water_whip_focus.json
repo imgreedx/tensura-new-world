@@ -1,0 +1,23 @@
+{
+  "name": "Water Whip Focus",
+  "icon": "goety:water_whip_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo fa scaturire un possente tentacolo dalla mano di chi lo lancia, che sferza i nemici di fronte a lui, anche se solo a breve distanza."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/water_whip_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con l'$(l:crafts/staff/abyss_staff)Abyss Staff$() un secondo tentacolo verrà evocato dopo che il primo avrà colpito un bersaglio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ispirato da un suggerimento di @rangoonruler"
+    }
+  ]
+}

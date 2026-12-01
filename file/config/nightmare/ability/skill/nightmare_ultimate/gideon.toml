@@ -1,0 +1,64 @@
+#The Cost for the Ultimate Skill: Gideon, Queen of the Earth.
+mpAcquirement = 600000.0
+#Whether Gideon, Queen of the Earth can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Creation into Gideon, Queen of the Earth.
+minEp = 400000.0
+#Whether evolving needs a True Demon Lord or True Hero awakening.
+requireAwakening = false
+#Enemies hit by Double Hammer (slam or shockwave, with Creation) to evolve.
+hammerHits = 300
+#Enemies swallowed by Sand Whirl (with Creation) to evolve.
+swallowed = 50
+#Enemies hit by Rush Rock or Jet Hammer (with Creation) to evolve.
+rockHits = 200
+#Power multiplier on every Gideon technique once the skill is mastered.
+masteredPower = 1.5
+#Earth Authority: earth damage multiplier. Never stacks with Earth Manipulation or Earth Domination; the highest one applies.
+earthAuthorityMultiplier = 4.5
+#Earth Authority: whether it degrades earth nullification/resistance like an Earth Domination.
+earthAuthorityDegrade = true
+#Earth Authority: minimum max EP before it degrades resistances (0 = always).
+earthAuthorityDegradeMinEp = 0.0
+#Creation techniques (Double Hammer, Sand Whirl, Rush Rock, Jet Hammer): damage multiplier over Creation's values. Their damage also counts as earth.
+creationPower = 3.0
+#Creation techniques: radius and reach multiplier over Creation's values.
+creationArea = 1.5
+#Creation techniques: magicule cost multiplier over Creation's values.
+creationCost = 10.0
+#Creation techniques: cooldown multiplier over Creation's values.
+creationCooldown = 0.75
+#Rush Rock: extra rocks per cast over Creation's.
+creationExtraRocks = 6
+#Stone Guard: multiplier on Creation's reach, melee and fall-reduction bonuses (knockback resistance caps at 1).
+stoneGuardScale = 1.5
+#Serpent's Envy: multiplier on Creation's higher-EP bonus, its cap and the power of each stack.
+envyScale = 1.5
+#Mother Catastrophe: magicule cost and cooldown in seconds.
+catastropheCost = 80000.0
+catastropheCooldown = 30
+#Mother Catastrophe: range in blocks to the target area, and the eruption radius.
+catastropheRange = 40.0
+catastropheRadius = 9.0
+#Mother Catastrophe: ticks of warning tremor before the ground erupts.
+catastropheWarnTicks = 30
+#Mother Catastrophe: earth damage at the centre, share of it dealt at the edge, and upward launch speed.
+catastropheDamage = 900.0
+catastropheEdgeShare = 0.6
+catastropheLaunch = 1.6
+#Mother Catastrophe: whether it blasts a crater into the ground (also needs the skill-grief gamerule), its radius and depth in blocks.
+catastropheCrater = true
+craterRadius = 6
+craterDepth = 3
+#Mother Catastrophe: seconds before the crater's blocks grow back (0 = the crater stays).
+craterRestoreSeconds = 30
+#Ground Gladius: magicule cost and cooldown in seconds.
+gladiusCost = 30000.0
+gladiusCooldown = 8
+#Ground Gladius: length of the line of blades in blocks, blocks it races forward each tick, and half-width it strikes.
+gladiusLength = 28.0
+gladiusSpeed = 1.5
+gladiusWidth = 1.75
+#Ground Gladius: earth damage to each one it impales, and upward launch speed.
+gladiusDamage = 450.0
+gladiusLaunch = 1.0

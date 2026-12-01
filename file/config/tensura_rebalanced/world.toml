@@ -1,0 +1,85 @@
+#World bosses: keeping a sighting alive long enough to be a sighting.
+[boss_sighting]
+	#Master switch. false disables persistence and broadcasts together.
+	enabled = true
+	#Entity type ids this section applies to.
+	#Kept from 1.2.0 for compatibility. Anything listed here that boss_tracking.trackedBosses
+	#does not already cover is tracked as a group of its own with a cap of 1. The real list is
+	#boss_tracking.trackedBosses, which is where the Primordials live.
+	bossEntityIds = ["trnightmare:sentient_boss_veldora", "trnightmare:sentient_boss_velzard", "trnightmare:sentient_boss_velgrynd"]
+	#Master switch for setPersistenceRequired(). WHICH bosses it applies to is the per-entry
+	#persist flag in boss_tracking.trackedBosses (True Dragons yes, Primordials no); false here
+	#turns persistence off for all of them at once.
+	#The one-at-a-time cap in [boss_tracking] is what stops persistent bosses accumulating.
+	persistBosses = true
+	#DEPRECATED and no longer read. 1.2.0 capped how many LOADED entities of one type we would
+	#keep alive; a boss parked in an unloaded chunk was invisible to it. Replaced by the
+	#persistent registry cap in [boss_tracking] (trackedBosses' per-entry cap), which counts
+	#bosses that exist anywhere in the world. The key is still defined so an existing
+	#world.toml loads without complaint.
+	# Default: 1
+	# Range: 0 ~ 64
+	maxPersistentPerType = 1
+	#Announce the first appearance of a tracked boss to every player on the server.
+	#Announced once per entity - a chunk reload does not re-announce it.
+	broadcastSightings = true
+	#Round the announced X/Z in the CHAT message to the nearest multiple of this many blocks.
+	#1 = exact coordinates. The map marker has its own rounding (markerRounding).
+	# Default: 100
+	# Range: 1 ~ 10000
+	broadcastRounding = 100
+
+#The tracked-boss registry: one persistent record per living tracked boss, a hard cap on how
+#many of each may exist at once, and a waypoint on every player's map while one is alive.
+#The registry is saved in the world (data/tensura_rebalanced_bosses.dat), so it survives a
+#restart and counts bosses sitting in unloaded chunks.
+[boss_tracking]
+	#Master switch for the registry, the cap and the map markers.
+	enabled = true
+	#One entry per entity type, written as  <entity id>|<group>|<cap>|<persist> . cap defaults to
+	#1 and persist defaults to true if omitted.
+	#Every type in the same GROUP shares one cap: with the defaults there may be one Veldora, one
+	#Velzard, one Velgrynd and ONE Primordial of any colour in the world at a time. A boss that
+	#would push its group over the cap is discarded at spawn time and logged.
+	#Set a cap of 0 to track a type for the map/broadcast without ever capping it.
+	#persist=true marks the boss setPersistenceRequired() so it waits for you - right for the True
+	#Dragons, which replace a natural spawn and would otherwise evaporate at 128 blocks.
+	#persist=false leaves vanilla despawn alone - right for the Primordials, which are hostile and
+	#meant to be fought or fled on the spot. A despawn removes its marker, announces the loss and
+	#frees the group's cap, exactly as a death does.
+	trackedBosses = ["trnightmare:sentient_boss_veldora|veldora|1|true", "trnightmare:sentient_boss_velzard|velzard|1|true", "trnightmare:sentient_boss_velgrynd|velgrynd|1|true", "trnightmare:sentient_boss_vert|primordial|1|false", "trnightmare:sentient_boss_bleu|primordial|1|false", "trnightmare:sentient_boss_jaune|primordial|1|false", "trnightmare:sentient_boss_blanc|primordial|1|false", "trnightmare:sentient_boss_violet|primordial|1|false", "trnightmare:sentient_boss_noir|primordial|1|false", "trnightmare:sentient_boss_gii_crimson|primordial|1|false", "trnightmare:sentient_boss_primordial_daemon|primordial|1|false"]
+	#true gives every member of the 'primordial' group its own group (and so its own cap), so one
+	#of each colour may exist at once instead of one in total.
+	perColourPrimordials = false
+	#false keeps the registry, the markers and the broadcasts but stops discarding over-cap
+	#spawns. Useful for finding out whether the cap is the thing eating a spawn.
+	enforceCap = true
+	#Push a waypoint for every living tracked boss to every player's map (FTB Chunks).
+	#Players need to do nothing; the waypoints are transient, so they are never written into a
+	#player's own waypoint file and can never be left behind.
+	mapMarkers = true
+	#Round the map marker's X/Z to the nearest multiple of this many blocks. 1 = exact. Y is
+	#always exact. Raise it to make the marker an area to search rather than a beeline.
+	# Default: 1
+	# Range: 1 ~ 10000
+	markerRounding = 1
+	#Marker colour per group, written as  <group>|RRGGBB .
+	groupColors = ["veldora|55FFFF", "velzard|AADDFF", "velgrynd|FF5555", "primordial|AA00AA"]
+	#Marker colour, RRGGBB, for a group groupColors does not name.
+	defaultMarkerColor = "FFAA00"
+	#How often the server re-reads each tracked boss's position and re-syncs the markers.
+	#Only bosses in loaded chunks can move, so this is cheap.
+	# Default: 60
+	# Range: 5 ~ 3600
+	updateIntervalSeconds = 60
+	#How long a registry entry may go without finding its entity - while the entity's chunk is
+	#LOADED, so we know it is really gone and not just unloaded - before the entry is dropped,
+	#its marker removed and, if broadcastDeaths is on, its loss announced. This is the self-heal
+	#for an entity removed without a death event (a /kill of an unloaded boss, a crash, an
+	#addon discarding it). Clock is only running while the chunk is loaded, so a boss in an
+	#unloaded chunk is never forgotten.
+	# Default: 120
+	# Range: 10 ~ 3600
+	graceSeconds = 120
+	#Announce a tracked boss's death, and its loss to the grace timer, in chat.
+	broadcastDeaths = true

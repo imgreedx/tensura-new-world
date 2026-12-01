@@ -1,0 +1,135 @@
+{
+ "trnightmare:conceptual_existence": {
+  "activation": "2 modes",
+  "summary": "Blocca il tuo ego sull'abilità del tuo ospite, oppure entra nel mondo interiore di un ospite.",
+  "text": "Un concetto che ha preso forma, legato a un ospite.",
+  "modes": [
+   {
+    "n": "Ego Boost",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "d": "Mira al tuo ospite entro 32 blocchi e blocca il tuo ego su una delle sue abilità uniche o supreme. Ricarica di 300 s."
+   },
+   {
+    "n": "Enter Mind",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "d": "Entra nel mondo interiore di una creatura che possiedi in modo permanente, entro 32 blocchi. Premi di nuovo per uscire."
+   }
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify conceptual_existence_*: nessun ospite -> 'Ego Boost requires Host mode' / 'Enter Mind requires a valid host target'; ospite senza unique -> 'Host has no unique or ultimate skill'; ospite con tensura:great_sage -> aperto DivineWisdomCoreEgoBoostMenu, tryApplyEgoBoost = true, 'Ego locked to Great Sage', ricarica di Ego Boost 300; Enter Mind su quell'ospite -> 'requires permanent ownership'. ConceptualExistenceSkill.java, DivineWisdomCoreHelper.java; nightmare_intrinsic.toml [DivineWisdomCore] hostRange 32 egoBoostCooldownSeconds 300"
+ },
+ "trnightmare:goddess_incarnation": {
+  "activation": "Press",
+  "summary": "Lascia il tuo corpo come spirito, poi possiedi la creatura che miri.",
+  "text": "Manifesta il potere sacro del clan della Dea.",
+  "facts": [
+   [
+    "Use",
+    "Nel tuo corpo: lo lasci come spirito. Da spirito: possiedi la creatura che miri entro {cfg:intrinsic.Possession.range|int} blocchi; premi di nuovo per uscirne"
+   ],
+   [
+    "Hosts",
+    "Qualsiasi creatura controllabile mentalmente, anche a salute piena; mai i giocatori"
+   ],
+   [
+    "Body",
+    "Prendi salute e attacco dell'ospite, fino a {cfg:intrinsic.Possession.maxHealth|int} HP e {cfg:intrinsic.Possession.maxAttack|int} di attacco"
+   ],
+   [
+    "Leaving",
+    "La creatura torna illesa nel proprio corpo"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify2 goddess_incarnation_possess: spirito + vindicatore mirato a salute piena (24 HP) a 3 blocchi -> HP di chi lancia 24/24, attacco 5, vindicatore rimosso; pressione successiva -> 'host returns to its own body', vindicatore di nuovo presente con 24 HP, chi lancia torna spirito; nessun MP/AP, nessuna ricarica. GoddessIncarnationSkill.java (chiama PossessionSkill.possess senza i controlli su HP/EP), ripristino della possessione 1.5.0; intrinsic_config.toml [Possession]"
+ },
+ "trnightmare:heavy_metal": {
+  "activation": "Press",
+  "summary": "Il corpo di un Giant diventa metallo vivo per 3 minuti; quando finisce arriva un pesante crollo.",
+  "text": "Indurisci il corpo in metallo vivo: colpisci più forte, incassi i colpi e non arretri.",
+  "facts": [
+   [
+    "Use",
+    "Premi (solo linea Giant); premi di nuovo per terminarla prima"
+   ],
+   [
+    "Cost",
+    "[mp]5,000 Magicule[/]"
+   ],
+   [
+    "Corpo di metallo",
+    "+10 attacco, +30 armatura e nessun contraccolpo per 180 s (360 s con padronanza), più Resistenza I (III con padronanza)"
+   ],
+   [
+    "Quando finisce",
+    "[bad]Perdi metà delle Magicule e dell'Aura attuali e subisci Debolezza II, Fragilità II e Paralisi II per 600 s[/]"
+   ],
+   [
+    "Cooldown",
+    "39 s (48 s con padronanza); 30 s se la termini prima"
+   ]
+  ],
+  "warn": [
+   "Il crollo di 10 minuti arriva quando il corpo di metallo finisce, anche se lo termini prima: non farlo durante uno scontro."
+  ],
+  "verified": "companion",
+  "evidence": "correzione finale dal vivo 2026-09-26 (comp-final2, final_hm_heavy_metal HM1/HM2 ON): la pressione di un Lesser Giant -5.000 MP; 40 tick dopo metal_mode 0/3560 + Resistenza 0/3560, armatura 5 -> 35.1, attacco 53 -> 63; un mob_attack fisso da 10 danni ne infliggeva 5.962 prima e 1.590 con il corpo di metallo (1.987 con la sola armatura); interromperla prima ha dimezzato gli MP 499.034 -> 249.517 e gli AP 600.000 -> 300.000 e ha dato Debolezza / Fragilità / Paralisi amplificatore 1 per 12.000 tick. Versione originale (interruttore spento, stessa prova): il corpo di metallo finisce al primo tick e il crollo arriva subito. Correzione finale 2026-09-26: HeavyMetalEffect.applyEffectTick originale restituisce false (1.21: l'effetto viene rimosso al primo tick; runtime-data dal vivo sk_verify2 heavy_metal_timeline: metal_mode sparito un tick dopo la pressione, MP 45.000 -> 22.555, Debolezza/Fragilità/Paralisi 12.000 tick); il companion [trn_skills] heavyMetalLasts (MixinHeavyMetalEffectKeep) lo mantiene. HeavyMetalEffect.java:26-28 (+10 attacco, +30.1 armatura, +5000.1 resistenza al contraccolpo), :46-62 (fine: Magicule e Aura dimezzati, Debolezza 1 / Fragilità 1 / Paralisi 1 per 12.000 tick); HeavyMetalSkill.java:52-104; nightmare_intrinsic.toml [HeavyMetal] magiculeCost 5000, effectDurationTicks 3600 / 7200, applyCooldownTicks 780 / 960, removeEarlyCooldownTicks 600, resistanceLevelNormal 0 / Mastered 2"
+ },
+ "trnightmare:material_creation": {
+  "activation": "2 modes",
+  "summary": "Studia gli oggetti, poi trasmutali.",
+  "text": "L'arte di un demone: scopri di cosa è fatta la materia, poi creala con il tuo potere.",
+  "modes": [
+   {
+    "n": "Understanding",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "d": "Studia un oggetto con un valore EMC per poterlo creare in seguito."
+   },
+   {
+    "n": "Transmutation",
+    "trig": "Press",
+    "cost": "[mp]Magicule massime[/]",
+    "d": "Apri il tavolo di trasmutazione e crea gli oggetti che hai studiato."
+   }
+  ],
+  "warn": [
+   "La trasmutazione spende le tue Magicule MASSIME, non la riserva attuale. È un costo permanente."
+  ],
+  "verified": "config",
+  "evidence": "trnightmare MaterialCreationSkill (config dei dati di razza)"
+ },
+ "trnightmare:size_condense": {
+  "activation": "2 modes",
+  "summary": "Rimpicciolisciti alla taglia normale del giocatore (o al 75%); premi di nuovo per tornare come prima.",
+  "text": "Giganti e draghi possono comprimere la loro mole in un corpo più maneggevole.",
+  "modes": [
+   {
+    "n": "Taglia normale del giocatore",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "d": "Rimpicciolisciti alla taglia normale del giocatore (100%). Premi di nuovo per tornare alla tua taglia piena."
+   },
+   {
+    "n": "Taglia al 75% del giocatore",
+    "trig": "Press",
+    "cost": "[good]free[/]",
+    "d": "Accovacciati e premi per rimpicciolirti al 75% della taglia del giocatore. Senza accovacciarti entrambe le modalità danno il 100%."
+   }
+  ],
+  "facts": [
+   [
+    "Cooldown",
+    "[good]none[/]"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify size_condense_cycle (Lesser Giant, scala 1.5): premi -> 1.0, premi -> 1.5 rilasciata, accovacciati+premi in modalità 1 -> 0.75, premi -> 1.0, premi -> rilasciata; nessun costo, nessuna ricarica. SizeCondenseSkill.java (costanti)"
+ }
+}

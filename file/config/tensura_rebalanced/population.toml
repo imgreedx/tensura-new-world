@@ -1,0 +1,22 @@
+#Enable natural hostile population control. No existing mobs are removed.
+enabled = true
+#Base MONSTER cap; vanilla is 70. Multiplayer still scales with spawnable chunks and local caps.
+# Default: 70
+# Range: 1 ~ 500
+hostile-cap = 70
+#Target game seconds to admit 90% of a cleared cap in the Overworld during daytime. Valid natural spawn positions are still required.
+# Default: 90
+# Range: 1 ~ 3600
+day-refill-90-seconds = 90
+#Nighttime equivalent. Timing follows server ticks, not wall time or time-set commands.
+# Default: 70
+# Range: 1 ~ 3600
+night-refill-90-seconds = 70
+#Maximum ordinary natural vanilla share of the earned local monster budget where the Overworld player biome or candidate spawn biome has a reviewed common modded roster. The existing 0.6 vanilla biome-weight multiplier is retained. Event/spawner/boss spawns are unaffected; 1.0 disables the share limit.
+# Default: 0.4
+# Range: 0.0 ~ 1.0
+maximum-vanilla-share = 0.4
+#Moderately flatten only the explicitly listed common Overworld hostiles while preserving their exact combined weight. Vanilla's existing 0.6 multiplier stays unchanged; unlisted stronger/special mobs, rare entries and bosses are preserved.
+diversity-enabled = true
+#Reviewed ordinary Tensura mobs only. Entries with weight below 10 in a biome and c:bosses are protected even when listed. New modded mobs are never enrolled automatically.
+common-mob-ids = ["tensura:leech_lizard", "tensura:direwolf", "tensura:hound_dog", "tensura:slime", "tensura:barghest", "tensura:giant_ant"]

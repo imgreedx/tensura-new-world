@@ -1,0 +1,10 @@
+#Chant time in ticks.
+castTicks = 5
+#Magicule cost to cast.
+magiculeCost = 20000.0
+#Cooldown in seconds.
+cooldown = 60
+#How far an ally can be, in blocks. With no ally in sight it seals the caster.
+range = 16.0
+#How long the seal lasts, in ticks.
+durationTicks = 120

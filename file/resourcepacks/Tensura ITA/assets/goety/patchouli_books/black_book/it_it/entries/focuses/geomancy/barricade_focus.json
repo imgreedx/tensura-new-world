@@ -1,0 +1,22 @@
+{
+  "name": "Barricade Focus",
+  "icon": "goety:barricade_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con il potere di questo focus puoi tormentare i tuoi nemici evocando davanti a loro dei Totemic Wall, disposti in fila, in quadrato o a caso; oppure, se lanci l'incantesimo da accovacciato, puoi far comparire intorno a loro una o più Totemic Bomb. Se non sei accovacciato e non stai mirando a un nemico, evocherai sempre una fila di Totemic Wall."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/barricade_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/geo_staff)Geo Staff$() aumenta la probabilità di evocare quattro Totemic Bomb anziché una."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:barricade_focus": 1
+  }
+}

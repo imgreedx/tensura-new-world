@@ -1,0 +1,23 @@
+{
+  "name": "Vanguard Focus",
+  "icon": "goety:vanguard_focus",
+  "category": "goety:focuses/necromancy",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con questo focus hai scoperto come evocare guardie fedeli dall'oltretomba. Hai la sensazione che l'incantesimo sia stato rubato a un antico re e adattato ai tuoi scopi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/vanguard_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più vanguard alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:vanguard_focus": 1
+  }
+}

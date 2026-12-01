@@ -1,0 +1,34 @@
+{
+  "name": "Ministri",
+  "icon": "goety:ominous_orb",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_minister",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Illager di rango e prestigio superiori agli Evocatori. Anzi, con ogni probabilità sono i capi della tribù Illager a cui appartengono. I Ministri sono famigerati per aver saccheggiato intere civiltà e per la loro abilità oratoria, che usano per rinvigorire gli altri Illager o per deridere ferocemente i nemici."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:minister"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_orb",
+      "title": "Minister's Staff",
+      "text": "Si dice che il Bastone che impugnano sia ispirato a quello di un regno senza nome, oppure che sia stato depredato da lì e modificato; la sua sfera irradia una magia potente. I Ministri sono anche bravi a parare i colpi con il bastone, anche se, per loro sfortuna, non è resistente come un normale scudo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_shard",
+      "text": "Forse esiste un modo per depredare il bastone, o almeno la sua sfera, senza mandarlo in frantumi. In ogni caso, con quel che ne resta potresti riuscire a ricostruirlo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous_orb"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_shard": 2
+  }
+}

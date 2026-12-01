@@ -1,0 +1,42 @@
+#Magicule cost to acquire a True Dragon ultimate (unused — granted via Inner World bond).
+mpAcquirement = 1000000.0
+#Base seconds to hold summon before human-form clone appears.
+baseSummonHoldSeconds = 60
+#Seconds removed from summon hold per 100 skill mastery.
+summonHoldReductionPer100Mastery = 10
+#Chance at 500+ rapport to learn the Lord ultimate while holding the intrinsic.
+ultimateLearnChance = 0.05
+#Storm Lord in-slot damage multiplier (1.5 = +50%).
+stormDamageMultiplier = 1.5
+#Scorch Lord in-slot damage multiplier (1.5 = +50%).
+scorchDamageMultiplier = 1.5
+#Frost Lord in-slot cold damage multiplier (2.5 = +150%).
+frostDamageMultiplier = 2.5
+#Earth Lord in-slot earth damage multiplier (1.75 = +75%).
+earthDamageMultiplier = 1.75
+#Earth Lord in-slot gravity damage multiplier (1.75 = +75%).
+gravityDamageMultiplier = 1.75
+#Anti-Skill mastery gained per rapport point above the rapport when Anti was first learned.
+antiMasteryPerRelation = 1.0
+#Dragon body form max HP (replaces base max health while active).
+dragonBodyHp = 1400.0
+#Dragon body form max spiritual HP (replaces base while active).
+dragonBodyShp = 8560.0
+#Dragon body form attack damage (replaces base while active).
+dragonBodyAttack = 21.0
+#Dragon body form armor (replaces base while active).
+dragonBodyArmor = 75.0
+#Whether True Dragon can be obtained naturally
+enableUltimateEvolution = true
+#The Cost of Storm, Scorch and Frost Break.
+breakMagiculeCost = 1500000.0
+#The Damage of Storm, Scorch and Frost Break.
+breakDamage = 1000.0
+#The range of Storm, Scorch and Frost Break in blocks.
+breakRange = 64.0
+#The hit radius of Storm, Scorch and Frost Break in blocks.
+breakRadius = 1.75
+#The Cooldown of Storm, Scorch and Frost Break in seconds.
+breakCooldown = 20
+#Velihility's multiplier on the user's space damage while in slot.
+voidDamageMultiplier = 1.75

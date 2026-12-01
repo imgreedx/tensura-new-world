@@ -1,0 +1,32 @@
+{
+  "name": "Sarcophagus",
+  "icon": "goety:shade_sarcophagus",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I sarcofagi funzionano come i letti, ma invece di dormire durante la notte, ci dormi durante il giorno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:shade/shade_sarcophagus",
+      "recipe2": "goety:stone_sarcophagus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:deepslate_sarcophagus",
+      "recipe2": "goety:sandstone_sarcophagus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous/ominous_sarcophagus",
+      "recipe2": "goety:crypt_sarcophagus"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:white_wool",
+      "title": "Imbottitura",
+      "text": "Puoi anche imbottire il sarcofago cliccandoci col tasto destro con della lana, così da renderlo più comodo. Puoi cambiare il colore dell'imbottitura cliccando col destro sul sarcofago con una tintura, o toglierla usando le cesoie."
+    }
+  ]
+}

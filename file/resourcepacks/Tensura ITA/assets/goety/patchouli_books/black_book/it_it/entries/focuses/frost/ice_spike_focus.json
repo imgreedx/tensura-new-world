@@ -1,0 +1,19 @@
+{
+  "name": "Ice Spike Focus",
+  "icon": "goety:ice_spike_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Scaglia uno spuntone di ghiaccio lungo la linea di vista di chi lo lancia. Le creature colpite subiranno Freezing per un tempo da 1 a 3 secondi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/ice_spike_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/frost_staff)Frost Staff$() scaglierai invece una Ice Spear, una variante più grande che trapassa i nemici."
+    }
+  ]
+}

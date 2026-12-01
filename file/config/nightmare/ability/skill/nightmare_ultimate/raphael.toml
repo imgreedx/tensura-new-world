@@ -1,0 +1,67 @@
+#The Magicule cost to acquire the Ultimate Skill: Raphael.
+mpAcquirement = 250000.0
+#Chant speed multiplier while Raphael is toggled on.
+chantSpeed = 4.0
+#Additional learning point gain while Raphael is toggled on.
+learningPoint = 24.0
+#Additional mastery point gain while Raphael is toggled on.
+masteryPoint = 24.0
+#Analysis level granted when not mastered.
+analysisLevel = 10
+#Analysis level granted when mastered.
+analysisLevelMastered = 30
+#Analysis radius when not mastered.
+analysisRadius = 16.0
+#Analysis radius when mastered.
+analysisRadiusMastered = 32.0
+#Copy range for living entities.
+copyRange = 15.0
+#Copy range for magic circles.
+copyRangeMagic = 30.0
+#Copy chance (%) when not mastered.
+copyChance = 50.0
+#Copy chance (%) when mastered.
+copyChanceMastered = 90.0
+#Cooldown on successful copy (seconds). Manas skill cooldowns decrement once per skill tick (not each Minecraft tick).
+copyCooldownSuccess = 25
+#Cooldown on failed copy (seconds). Same units as copyCooldownSuccess.
+copyCooldownFail = 10
+#Raphael Chance to Negate Dodge.
+negateDodge = 100
+#Maximum distance to target a Body Double for Integration.
+integrationRange = 20.0
+#Radius for Raphael's scanning ability.
+scanRadius = 24.0
+#Duration of glowing applied during scanning.
+scanGlowDuration = 60
+#Chance (0.0–1.0) to gain mastery when conversing with Raphael.
+converseMasteryChance = 0.25
+#Amount of Sociality gained per conversation.
+socialityGain = 1
+#Sociality required before Raphael's Ego can be named.
+socialityNamingThreshold = 100
+conversePassiveChance = 0.02
+#Cooldown between Alteration evolutionary syntheses (seconds). Skill UI cooldowns use seconds because they decrement on skill ticks, not every Minecraft tick.
+alterationCooldownSeconds = 300
+#Minimum time between social-point gains from Recon talk / Integrate bundle (seconds of in-game time; uses game ticks internally).
+reconSocialCooldownSeconds = 600
+#EP required for Body Double naming
+egoNamingEpRequired = 5000000
+#Social points needed before Raphael's ego can receive a name.
+socialPointsToName = 50
+#Social points gained on successful Alteration evolution.
+socialGainAlteration = 5
+#Social points gained from Raphael conversational lines (shift Recon when off cooldown part).
+socialGainTalk = 1
+#Social points gained from Integrate + Recon bundle when cooldown allows.
+socialGainReconIntegrate = 3
+#Skills mastered to obtain Raphael. You also need Sage and Chant Annul
+raphaelSkillMastered = 35
+#Raid Victories to obtain Raphael.
+raphaelRaidCount = 10
+#Subordinates to obtain Raphael.
+raphaelSubordinateCount = 15
+#Whether Raphael evolution is allowed.
+enableUltimateEvolution = true
+#Maximum number of signatures Reconnaissance lists, highest threat first.
+reconMaxEntries = 8

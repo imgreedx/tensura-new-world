@@ -1,0 +1,22 @@
+{
+  "name": "Osseous Focus",
+  "icon": "goety:osseous_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gli scheletri sanno essere una vera seccatura per chi non ha la pazienza di portarsi dietro uno Shield. Ora hai il potere di evocarne uno e comandarlo, per trasformare gli altri in puntaspilli."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/osseous_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più scheletri alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:osseous_focus": 1
+  }
+}

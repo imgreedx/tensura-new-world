@@ -1,0 +1,32 @@
+{
+  "base_weight": 6,
+  "size": {
+    "mean": 30.0,
+    "std_dev": 6.0
+  },
+  "zones": [
+    "ocean",
+    "deep_ocean"
+  ],
+  "biome_weights": [
+    {
+      "biome": [
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "multiplier": 2.5
+    },
+    {
+      "biome": "#c:is_snowy",
+      "multiplier": 1.5,
+      "tier": "secondary"
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:ambusher"
+}

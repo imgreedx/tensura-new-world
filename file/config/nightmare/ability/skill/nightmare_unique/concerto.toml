@@ -1,0 +1,60 @@
+#Magicules spent to obtain Concerto.
+epAcquirement = 60000.0
+#Radius in blocks within which allies hear the song.
+range = 24.0
+#Radius in blocks at which a song set with /trnightmare song set can be heard.
+songRange = 48.0
+
+[resonance]
+	#Critical damage multiplier added to every ally in range while Resonance is toggled on.
+	critBonus = 0.5
+
+[encore]
+	#Most Encore the holder can store, and Encore gained each time an ally in range lands a critical hit.
+	cap = 100.0
+	gainPerCrit = 5.0
+	#Fewest ticks between two Encore gains.
+	gainIntervalTicks = 2
+
+[aria]
+	#Magicule cost, cooldown in seconds and seconds the song's buff lasts.
+	cost = 2000.0
+	cooldownSeconds = 40
+	seconds = 20
+	#Share of extra damage dealt by allies under the song.
+	damageBonus = 0.3
+
+[hum]
+	#Magicule cost, cooldown in seconds and seconds the bolster lasts.
+	cost = 1500.0
+	cooldownSeconds = 45
+	seconds = 20
+	#Share of incoming damage bolstered allies ignore.
+	damageReduction = 0.2
+	#Absorption granted to each bolstered ally, as a share of their max health.
+	absorption = 0.2
+
+[concerto]
+	#Magicule cost, cooldown in seconds after the Concerto ends, and how many seconds it lasts.
+	cost = 5000.0
+	cooldownSeconds = 30
+	seconds = 12
+	#Ticks the holder spends rising on the stage, and the upward speed while rising.
+	riseTicks = 20
+	riseSpeed = 0.15
+	#Share of the holder's attack damage added to each ally's attack damage.
+	attackShare = 1.0
+	#Share of every ally's skill cooldowns cut when they join the Concerto.
+	cooldownCut = 0.5
+	#Share of the holder's max health a single hit must deal to break the song.
+	breakThreshold = 0.25
+
+[sweetDream]
+	#Radius in blocks and strength of the closing blast's push.
+	radius = 10.0
+	knockback = 2.5
+	#Flat damage of the blast, plus this many times the holder's attack damage.
+	damage = 40.0
+	attackScale = 2.0
+	#Share of the Encore cap refunded when the Concerto is closed early.
+	refund = 0.5

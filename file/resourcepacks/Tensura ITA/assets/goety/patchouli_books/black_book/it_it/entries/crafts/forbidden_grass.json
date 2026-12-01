@@ -1,0 +1,18 @@
+{
+  "name": "Forbidden Grass",
+  "icon": "goety:forbidden_grass",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/gain_fragment",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Forbidden Grass Block richiama le creature della notte che vagano nel bioma in cui viene piazzato. I mob vi compaiono più in fretta, ma seguono comunque le normali regole di generazione, come il livello di luce. Il blocco brucia alla luce del sole e prende fuoco dai blocchi adiacenti, tornando a essere Dirt."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:forbidden_grass",
+      "text": "Se non lo raccogli con Tocco di velluto, il blocco cadrà come Dirt."
+    }
+  ]
+}

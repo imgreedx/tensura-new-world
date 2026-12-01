@@ -1,0 +1,77 @@
+#Magicules spent to obtain Triskelion.
+epAcquirement = 80000.0
+#Power multiplier on every Triskelion heal and on Purification once the skill is mastered.
+masteredPower = 1.5
+#When true, regaining full mastery of Triskelion within one life cycle (after a reincarnation) lays the goddess's curse on its holder for a while.
+eternalReincarnationCurse = false
+
+[goddessEyes]
+	#Seconds between projectiles foreseen and side-stepped while Triskelion is toggled on, and the side-step speed.
+	foresightCooldownSeconds = 60
+	sidestep = 0.6
+	#Range in blocks within which creatures hunting the holder are marked, and range of the looked-at creature's reading.
+	markRange = 24.0
+	focusRange = 32.0
+
+[ark]
+	#Share of Ark magic costs (magicules and spiritrons) a Triskelion holder pays.
+	costShare = 0.7
+	#Ark: share of each caught ally's max health restored by the blast.
+	blastHealShare = 0.25
+	#Holy Chest: share of max spiritual health restored each second of the seal to the caster and allies near the caster, and that radius.
+	chestSpiritualShare = 0.03
+	chestRadius = 8.0
+	#Saint's Coat: range in blocks to the looked-at ally who is wrapped too, and seconds the coat lingers on that ally.
+	coatRange = 16.0
+	coatLingerSeconds = 20
+
+[benediction]
+	#Magicules drained each second while channelling, and range in blocks to the looked-at ally.
+	costPerSecond = 400.0
+	range = 16.0
+	#Share of the target's max health healed each second at the start of the channel, and the extra multiplier reached after rampSeconds of channelling.
+	healShare = 0.04
+	rampBonus = 3.0
+	rampSeconds = 5
+	#Seconds of cooldown once the channel ends.
+	cooldownSeconds = 2
+
+[purification]
+	#Magicule cost, cooldown in seconds, beam range and beam radius in blocks.
+	cost = 2500.0
+	cooldownSeconds = 8
+	range = 32.0
+	radius = 1.2
+	#Damage to demons, undead and Majin, and damage to everything else.
+	unholyDamage = 120.0
+	otherDamage = 1.0
+
+[sanctuary]
+	#Magicule cost, cooldown in seconds, seconds the dome lasts and its radius in blocks.
+	cost = 6000.0
+	cooldownSeconds = 60
+	seconds = 20
+	radius = 8.0
+	#Share of max health and of max spiritual health restored each second to allies inside.
+	healShare = 0.02
+	spiritualShare = 0.02
+	#Weakness and Slowness amplifiers laid on demons and undead inside.
+	weaknessAmplifier = 1
+	slownessAmplifier = 1
+	#Share of damage dealt by demons and undead standing inside the dome that is taken away.
+	unholyDamageCut = 0.4
+	#Velocity multiplier applied to a hostile projectile when it crosses into the dome.
+	projectileSlow = 0.15
+
+[mercy]
+	#Seconds before Mercy's Hand can save someone again, range in blocks from the holder, and ticks of protection inside the golden shell.
+	cooldownSeconds = 600
+	range = 16.0
+	shellTicks = 60
+
+[rebirth]
+	#After a reincarnation, the number of stages the saved mastery returns in and the seconds between stages.
+	stages = 4
+	stageSeconds = 600
+	#Seconds the Eternal Reincarnation curse lasts once triggered.
+	curseSeconds = 600

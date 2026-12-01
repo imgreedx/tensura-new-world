@@ -1,0 +1,31 @@
+# Temporary combined rebalance switches. All are enabled by default.
+# Restart Minecraft/server after changing these values; use matching values on clients.
+# A false module keeps its helper APIs available but does not load its hooks or resources.
+# core is the master switch: core = false disables every rebalance component.
+# A component whose target mod is not installed is skipped automatically; leave its switch as it is.
+
+[mods]
+tensura = true
+core = true
+trnightmare = true
+elitetensura = true
+ascension = true
+mysticism = true
+tensuramoreskills = true
+foxablazeultimate = true
+trstarlight = true
+traddon = true
+tensuramoreoverlord = true
+tennogamenolife = true
+mortal_cultivation = true
+blensura = true
+greatsage = false
+stextras = true
+tensura_kumodesu = true
+tensura_neb = true
+tensurabarriers = true
+tr_unique_monsters = true
+trorigins = true
+cataclysm = true
+iceandfire = true
+irons_spellbooks = true

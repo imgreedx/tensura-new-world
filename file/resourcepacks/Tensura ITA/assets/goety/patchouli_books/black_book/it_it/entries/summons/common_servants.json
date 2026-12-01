@@ -1,0 +1,21 @@
+{
+  "name": "Caratteristiche dei servi",
+  "icon": "goety:zombie_servant_spawn_egg",
+  "category": "goety:summons",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I servi evocati con Rituali o Incantesimi tendono ad avere alcune caratteristiche in comune. Tanto per cominciare, attaccano ogni genere di creatura ostile, non si attaccano tra loro se hanno lo stesso evocatore, hanno una durata limitata e ogni evocatore può averne solo un certo numero."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tuttavia, certi tipi di servi durano per sempre se il loro evocatore indossa la corona corrispondente, e possono usare l'Energia delle anime dell'evocatore per curarsi (purché non stiano bruciando) se questi indossa la veste corrispondente o, nel caso dei servi non morti, il Necro Cape. I Servi non morti bruciano alla luce del sole se non portano un elmo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I servi possono teletrasportarsi dal loro evocatore se questi ha il Focus corrispondente nella bacchetta e lancia l'incantesimo da accovacciato. Se il servo evocato non è un Vessatore, colpendolo con una $(l:intro/dark_wand)bacchetta$()/bastone (o, se attivato nella configurazione, cliccandolo con il tasto destro) potrai fargli seguire l'evocatore, vagare per la zona o restare fermo."
+    }
+  ]
+}

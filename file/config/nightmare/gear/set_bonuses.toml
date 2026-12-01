@@ -1,0 +1,190 @@
+#Master switch. False turns off every full-set bonus from Armory and Regalia gear.
+enabled = true
+#Whether full sets grant their potion effects (Crusader, Hellforged, Valkyrie, Archmage, Onmyoji, Shogun, Samurai, Montsuki).
+potionEffects = true
+#Archmage: chant speed added.
+archmageChantSpeed = 0.2
+#Witch's: illusion boost added. Tensura uses it to lengthen illusion magic (Flame Wall, Mirage, Confusion...), not to raise damage.
+witchIllusionBoost = 0.25
+#Witch's: damage taken multiplier against Tensura magic damage.
+witchMagicTaken = 0.75
+#Thornrose: max health multiplier bonus (0.2 = +20%).
+thornroseMaxHealth = 0.2
+#Thornrose: ticks the random curse lasts on whoever hits you.
+thornroseCurseTicks = 100
+#Priest's: damage taken multiplier against holy damage.
+priestHolyTaken = 0.85
+#Priest's: damage taken multiplier against spiritual damage.
+priestSpiritualTaken = 0.85
+#Kannushi / Miko: damage taken multiplier against spiritual damage.
+kannushiSpiritualTaken = 0.75
+#Kannushi / Miko: damage taken multiplier against darkness damage.
+kannushiDarknessTaken = 0.75
+#Runeforged: knockback resistance added.
+runeforgedKnockbackResistance = 0.2
+#Runeforged: damage taken multiplier against physical and projectile damage.
+runeforgedPhysicalTaken = 0.5
+#Moonsilver: auto melee dodge chance added.
+moonsilverMeleeDodge = 15.0
+#Moonsilver: auto projectile dodge chance added.
+moonsilverProjectileDodge = 15.0
+#Moonsilver: dodge negation chance added.
+moonsilverDodgeNegation = 25.0
+#Moonsilver: damage taken multiplier from attackers weak to holy exposure.
+moonsilverHolyWeakTaken = 0.68
+#Moonsilver: damage dealt multiplier against targets weak to holy exposure.
+moonsilverHolyWeakDealt = 1.5
+#Seraphic: damage taken multiplier against everything.
+seraphicTaken = 0.9
+#Seraphic: share of melee damage dealt again as holy damage.
+seraphicHolyEcho = 0.05
+#Voidsteel: damage taken multiplier against void damage.
+voidsteelVoidTaken = 0.8
+#Voidsteel: share of melee damage dealt again as void damage.
+voidsteelVoidEcho = 0.1
+#Gintoki: dodge negation chance added.
+gintokiDodgeNegation = 100.0
+#Shinmon Benimaru: damage dealt multiplier for fire damage.
+benimaruFireFireDealt = 1.5
+#Shinmon Benimaru: damage taken multiplier against fire damage.
+benimaruFireFireTaken = 0.2
+#Benimaru: dodge negation chance added.
+benimaruDodgeNegation = 50.0
+#Benimaru: chance (0-1) for a melee hit to be empowered.
+benimaruEmpoweredChance = 0.3
+#Benimaru: damage multiplier of an empowered melee hit.
+benimaruEmpoweredDamage = 1.5
+#Tsunade: magicule cost multiplier for Self, Ultraspeed and Infinite Regeneration.
+tsunadeRegenerationCost = 0.75
+#Utahime: chant speed added.
+utahimeChantSpeed = 1.0
+#Nezuko: share of damage dealt healed back.
+nezukoLifesteal = 0.1
+#Inuyasha: damage taken multiplier against spiritual damage.
+inuyashaSpiritualTaken = 0.5
+#Inuyasha: minimum resistance bypass level of your attacks (2 bypasses nullifications).
+inuyashaBypassLevel = 2.0
+#Sesshomaru: dodge negation chance added.
+sesshomaruDodgeNegation = 50.0
+#Pendragon: attack damage added (0.2 = +20%).
+pendragonAttackDamage = 0.2
+#Albedo: armor added.
+albedoArmor = 10.0
+#Ainz Ooal Gown: attack damage added (0.15 = +15%).
+ainzAttackDamage = 0.15
+#Ainz Ooal Gown: armor added.
+ainzArmor = 15.0
+#Ainz's Robes: chant speed added.
+ainzRobesChantSpeed = 1.0
+#Raven: chant speed added.
+ravenChantSpeed = 0.5
+#Alucard: share of max health added.
+alucardMaxHealth = 0.2
+#Phainon: share of attack damage added.
+phainonAttackDamage = 0.2
+#Ichigo: share of attack damage added.
+ichigoAttackDamage = 0.2
+#Mococo: share of movement speed added.
+mococoMovementSpeed = 0.2
+#Fuwawa: share of max health added.
+fuwawaMaxHealth = 0.2
+#Koseki Bijou: armor toughness added.
+kosekiBijouToughness = 8.0
+#Lelouch: chant speed added.
+lelouchChantSpeed = 0.5
+#Himeko: share of attack damage added.
+himekoAttackDamage = 0.2
+#Aventurine: luck added.
+aventurineLuck = 3.0
+#Silver Wolf: dodge negation chance added.
+silverWolfDodgeNegation = 50.0
+#Zhongli: flat armor added.
+zhongliArmor = 15.0
+#Reinhard: share of attack speed added.
+reinhardAttackSpeed = 0.2
+#Hatsune Miku: share of movement speed added.
+mikuMovementSpeed = 0.15
+#Luffy: share of attack damage added.
+luffyAttackDamage = 0.1
+#Gojo: auto melee and projectile dodge chance added.
+gojoDodge = 20.0
+#Sans: auto melee and projectile dodge chance added.
+sansDodge = 30.0
+#Natsu: share of attack damage added.
+natsuAttackDamage = 0.15
+#Tohru: share of max health added.
+tohruMaxHealth = 0.2
+#Sailor Senshi: chant speed added.
+sailorSenshiChantSpeed = 0.5
+#Butler and Maid: share of attack speed added.
+butlerAttackSpeed = 0.2
+#Mal Crowett: chant speed added.
+malCrowettChantSpeed = 0.5
+#Velverosa: share of attack damage added.
+velverosaAttackDamage = 0.2
+#C.C.: share of max health added.
+ccMaxHealth = 0.2
+#Asuna: share of attack speed added.
+asunaAttackSpeed = 0.2
+#Ultima: chant speed added.
+ultimaChantSpeed = 0.5
+#Carrera: share of attack damage added.
+carreraAttackDamage = 0.2
+#Testarossa: share of movement speed added.
+testarossaMovementSpeed = 0.2
+#Guy Crimson: chant speed added.
+guyChantSpeed = 0.5
+#Velzard: share of max health added.
+velzardMaxHealth = 0.2
+#Veldora: share of movement speed added.
+veldoraMovementSpeed = 0.2
+#Rain and Misery: share of attack speed added.
+rainAttackSpeed = 0.2
+#Milim: share of attack damage added.
+milimAttackDamage = 0.2
+#Diablo: chant speed added.
+diabloChantSpeed = 0.5
+#Shion: share of attack damage added.
+shionAttackDamage = 0.2
+#Souei: share of movement speed added.
+soueiMovementSpeed = 0.2
+#Hakurou: share of attack speed added.
+hakurouAttackSpeed = 0.2
+#Yuuki: share of max health added.
+yuukiMaxHealth = 0.2
+#Hinata: share of attack speed added.
+hinataAttackSpeed = 0.2
+#Shizu: chant speed added.
+shizuChantSpeed = 0.5
+#Chloe: share of movement speed added.
+chloeMovementSpeed = 0.2
+#Ramiris: chant speed added.
+ramirisChantSpeed = 0.5
+#Leon: share of max health added.
+leonMaxHealth = 0.2
+#Luminous: chant speed added.
+luminousChantSpeed = 0.5
+#Hakos Baelz: luck added.
+hakosBaelzLuck = 3.0
+#Yasuo: share of attack speed added.
+yasuoAttackSpeed = 0.2
+#Frieren: chant speed added.
+frierenChantSpeed = 0.5
+#Fern: chant speed added.
+fernChantSpeed = 0.5
+#Maomao: max health multiplier added.
+maomaoMaxHealth = 0.1
+#Firefly: movement speed multiplier added.
+fireflySpeed = 0.1
+#Sparxie: luck added.
+sparxieLuck = 2.0
+#Sparkle: attack speed multiplier added.
+sparkleAttackSpeed = 0.1
+#Robin: attack damage multiplier added.
+robinAttack = 0.1
+#Megumin: chant speed added.
+meguminChantSpeed = 0.5
+#Hermes Trismegistus: armor added.
+hermesArmor = 20.0
+#Hermes Trismegistus: armor toughness added.
+hermesToughness = 8.0

@@ -1,0 +1,28 @@
+{
+  "name": "Necrotic Candlestick",
+  "icon": "goety:necrotic_gold_candlestick",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_necro_brazier",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai infuso in un candelabro grandi quantità di energie necrotiche, facendolo ardere di sinistre fiamme verdi una volta acceso. Le fiamme sembrano proteggere dal sole, ma non dal fuoco, i non morti, o per qualche ragione esseri come te, entro 8 blocchi, permettendo loro di muoversi alla luce del giorno senza bruciare."
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:necrotic_gold_candlestick"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se sia il candelabro sia i non morti entro 8 blocchi non sono esposti al sole, perché sotto un soffitto o perché è notte, si cureranno lentamente finché resta acceso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Basato su un suggerimento di @kiko5836"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necrotic_gold_candlestick": 1
+  }
+}

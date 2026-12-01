@@ -1,0 +1,24 @@
+{
+  "name": "Rituale della vegetazione",
+  "icon": "minecraft:jungle_leaves",
+  "category": "goety:rituals",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requisiti: $(li)Altare in un bioma di Giungla $(br)$(l)OPPURE$()$() $(li)32 foglie di qualsiasi tipo $(li)16 Overgrown Roots $(li)16 blocchi muschiosi di qualsiasi tipo"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/overgrown_ritual.png"
+      ],
+      "border": true,
+      "text": "Un esempio di come disporre il rituale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con questo rituale le forze selvagge della natura, della crescita e della vita possono essere incanalate e corrotte per fini oscuri."
+    }
+  ]
+}

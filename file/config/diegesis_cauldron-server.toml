@@ -1,0 +1,12 @@
+#Turn the in-world station off: the Alchemist Cauldron then works only as Iron's Spells 'n Spellbooks made it.
+enabled = true
+#Kept for older config files: since 1.0.4 the station opens on a right click with an empty MAIN hand whatever this says;
+#the off hand never stops it (Iron's own use of items in the main hand stays untouched).
+require_empty_hand = true
+#Send the boil progress of each ingredient to the people at the station (the progress bars and the chime).
+progress_sync = true
+#AUTO (default): the rod stirs by itself while Iron's boils something (101 ticks, Iron's own timing); you may take the
+#rod and stir harder (only a look). MANUAL: the boil only moves on while somebody at the station holds the rod and stirs;
+#it waits otherwise (also for hoppers: nothing brews unless stirred).
+#Allowed Values: AUTO, MANUAL
+stir_mode = "AUTO"

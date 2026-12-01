@@ -1,0 +1,88 @@
+#Hell-Moth Empress max health.
+empressHealth = 14000.0
+#Hell-Moth Empress max spiritual health.
+empressSpiritualHealth = 16000.0
+#Hell-Moth Empress attack damage; every move scales from it.
+empressAttack = 220.0
+#Hell-Moth Empress armour.
+empressArmor = 80.0
+#Health fraction (0..1) at which the Empress moults into her second form.
+empressMoultHealth = 0.5
+#Most Hell Caterpillars from her broods alive at once.
+empressMaxBrood = 8
+#Hell Caterpillars hatched from each brood sac.
+empressBroodPerSac = 2
+#Health of a silk cocoon.
+cocoonHealth = 160.0
+#Ticks a silk cocoon holds its victim before it rots open on its own.
+cocoonTicks = 140
+#Damage multiplier on a cocoon when its own captive strikes it from inside.
+cocoonStruggle = 3.0
+#Shed husk max health.
+huskHealth = 2400.0
+#Ticks between the shed husk's silk spits.
+huskSpitInterval = 90
+#Grandmaw max health.
+grandmawHealth = 17000.0
+#Grandmaw max spiritual health.
+grandmawSpiritualHealth = 18000.0
+#Grandmaw attack damage; every move scales from it.
+grandmawAttack = 260.0
+#Grandmaw armour.
+grandmawArmor = 90.0
+#Health fraction (0..1) at which the red-sand storm rises.
+grandmawStormHealth = 0.5
+#How far from where she was placed (in blocks) Grandmaw roams.
+grandmawArena = 28.0
+#Tensura Megalodons circling her in the first phase.
+grandmawEscorts = 2
+#Tensura Megalodons circling her once the storm rises.
+grandmawStormEscorts = 4
+#Damage multiplier on hits to her fin while she is under the sand.
+grandmawFinDamageTaken = 0.6
+#Garrow max health.
+garrowHealth = 15000.0
+#Garrow max spiritual health.
+garrowSpiritualHealth = 16000.0
+#Garrow attack damage; every move scales from it.
+garrowAttack = 240.0
+#Garrow armour.
+garrowArmor = 85.0
+#Health fraction (0..1) at which Garrow starts devouring his pack.
+garrowDevourHealth = 0.5
+#Tensura Hound Dogs in his pack.
+garrowPackSize = 4
+#Hound Dogs he makes sure are alive to devour when his second phase starts.
+garrowFeastSize = 3
+#Most hounds he can devour.
+garrowMaxDevoured = 6
+#Movement speed bonus (fraction) per Speed trait.
+garrowSpeedTrait = 0.15
+#Armour bonus per Armour trait.
+garrowArmorTrait = 15.0
+#Size bonus (fraction) per devoured hound.
+garrowGrowth = 0.1
+#Nameless Duke max health.
+dukeHealth = 24000.0
+#Nameless Duke max spiritual health.
+dukeSpiritualHealth = 34000.0
+#Nameless Duke attack damage; every move scales from it.
+dukeAttack = 450.0
+#Nameless Duke armour.
+dukeArmor = 95.0
+#Health of the borrowed armour shell that must break before the Duke can be hurt.
+dukeShellHealth = 12000.0
+#Fraction of each hit the armour shell takes.
+dukeShellDamageTaken = 0.75
+#Health fraction (0..1) in the lineage phase at which the Duke reveals its true form.
+dukeTrueFormHealth = 0.5
+#Ticks each daemon lineage colour lasts in the second phase.
+dukeLineageTicks = 240
+#Attack bonus (fraction) per name the Duke has taken.
+dukeNameAttack = 0.15
+#Health fraction (0..1) the Duke regains for each name it takes.
+dukeNameHeal = 0.08
+#Most names the Duke can hold.
+dukeMaxNames = 7
+#Most summoned daemons alive at once.
+dukeMaxDaemons = 4

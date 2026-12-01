@@ -1,0 +1,130 @@
+#Magicules needed to acquire Zinthos.
+magiculeAcquirement = 50000.0
+#Damage multiplier once Zinthos is mastered.
+masteredMultiplier = 1.25
+#Power added by the first word of the chant, Azarath.
+chantAzarath = 0.15
+#Power added by the second word of the chant, Metrion.
+chantMetrion = 0.3
+#Power added by the third word of the chant, Zinthos, which also empowers the spell.
+chantZinthos = 0.75
+#Seconds without a landed spell before the chant resets.
+chantResetSeconds = 10
+#Share of max health a single hit must deal to reset the chant and interrupt Meditate.
+heavyHitShare = 0.15
+#Composure lost per 1% of max health taken in one hit.
+composureLossPerPercent = 1.0
+#Share of max health a hit must deal before it costs Composure.
+composureMinHitShare = 0.05
+#Composure regained per second out of combat.
+composureRegenPerSecond = 2.0
+#Seconds after being hit before Composure starts to recover.
+composureRegenDelaySeconds = 5
+#Below this Composure, black energy bursts out at random.
+burstThreshold = 30.0
+#Damage of a low Composure burst.
+burstDamage = 20.0
+#Radius of a low Composure burst in blocks.
+burstRadius = 4.0
+#Shortest gap between bursts in seconds.
+burstMinSeconds = 3
+#Longest gap between bursts in seconds.
+burstMaxSeconds = 6
+#If true, bursts break nearby glass and light sources. Respects the mobGriefing gamerule and land claims.
+burstBreaksBlocks = true
+#Most blocks one burst can break.
+burstMaxBlocks = 3
+#Seconds Rage lasts once Composure hits 0.
+rageSeconds = 15
+#Damage of each Rage tendril strike.
+rageTendrilDamage = 25.0
+#Ticks between Rage tendril strikes.
+rageTendrilIntervalTicks = 10
+#Radius of the Rage tendrils in blocks.
+rageRadius = 8.0
+#Multiplier on all other damage you deal during Rage.
+rageDamageMultiplier = 1.5
+#Seconds you can't cast Zinthos after Rage ends.
+drainedSeconds = 30
+#Composure you come back to after Rage.
+composureAfterRage = 50.0
+#Magicule cost of Black Grasp.
+graspCost = 800.0
+#Cooldown of Black Grasp in seconds.
+graspCooldownSeconds = 6
+#Reach of Black Grasp in blocks.
+graspRange = 24.0
+#Distance in front of you that grabbed things are held at.
+graspHoldDistance = 5.0
+#Longest you can hold something in ticks. Targets with more EP than you break free proportionally sooner.
+graspMaxHoldTicks = 100
+#Damage a thrown mob takes, and deals to anything it hits.
+graspDamage = 60.0
+#Damage of a thrown block.
+graspBlockDamage = 40.0
+#Radius of the empowered Black Grasp slam in blocks.
+graspSlamRadius = 5.0
+#Speed of thrown things in blocks per tick.
+graspThrowSpeed = 1.8
+#If true, lifting a block removes it from the world instead of throwing a temporary copy. Respects land claims.
+graspBreaksTerrain = false
+#Magicule cost of Dark Wall.
+wallCost = 1000.0
+#Cooldown of Dark Wall in seconds.
+wallCooldownSeconds = 10
+#Damage Dark Wall can block before it breaks.
+wallBlock = 200.0
+#Most damage Dark Wall can return.
+wallReturnCap = 150.0
+#Damage counted for each projectile Dark Wall catches.
+wallProjectileValue = 15.0
+#Longest Dark Wall can be held in ticks.
+wallMaxHoldTicks = 160
+#Half width of the wall in blocks.
+wallRadius = 2.5
+#Radius of the empowered dome in blocks.
+domeRadius = 4.0
+#Reach of the returned damage in blocks.
+wallReturnRange = 16.0
+#Magicule cost of Raven Bolt.
+ravenCost = 400.0
+#Cooldown of Raven Bolt in seconds.
+ravenCooldownSeconds = 3
+#Damage of Raven Bolt.
+ravenDamage = 45.0
+#Damage of each raven in the empowered flock, before the chant bonus.
+flockDamage = 20.0
+#Ravens in the empowered flock.
+flockCount = 5
+#Reach of Raven Bolt in blocks.
+ravenRange = 40.0
+#Radius around the aim point the flock hunts in, in blocks.
+flockRadius = 16.0
+#Speed of a raven in blocks per tick.
+ravenSpeed = 1.6
+#Share of raven damage also dealt to Spirit HP.
+ravenSpiritualShare = 0.3
+#Magicule cost of Shadow Sink.
+sinkCost = 600.0
+#Cooldown of Shadow Sink in seconds.
+sinkCooldownSeconds = 8
+#Reach of Shadow Sink in blocks.
+sinkRange = 24.0
+#Damage of the burst when you come up.
+sinkBurstDamage = 30.0
+#Radius of the burst in blocks.
+sinkBurstRadius = 3.0
+#Damage per second of the empowered pool.
+poolDamage = 25.0
+#Seconds the empowered pool lasts.
+poolSeconds = 5
+#Radius of the empowered pool in blocks.
+poolRadius = 4.0
+#Seconds of holding Meditate for a full meditation, which starts the chant on Zinthos.
+meditateSeconds = 10
+#Composure regained per second of Meditate.
+meditateComposurePerSecond = 10.0
+#Share of max magicules regained per second of Meditate.
+meditateMagiculeShare = 0.02
+#Cooldown of Meditate in seconds.
+meditateCooldownSeconds = 15

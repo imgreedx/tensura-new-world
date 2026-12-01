@@ -1,0 +1,22 @@
+{
+  "name": "Illusive Robe",
+  "icon": "goety:illusion_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con gli Occult Fabric puoi creare un completo di Illusive Robe che ti rende immune alla Cecità e, quando la subiresti, ti rende invisibile, così che mob e altri come te faticheranno parecchio a individuarti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:illusion_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La veste potenzia anche l'incantesimo Mirror: gli attacchi dei tuoi Doppelganger feriranno davvero i loro bersagli, anche se non di molto."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:illusion_robe_mirror": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ring of the Dragon",
+  "icon": "goety:ring_of_the_dragon",
+  "category": "goety:crafts/garment",
+  "advancement": "minecraft:end/dragon_breath",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quando indossi il Ring of the Dragon e ti teletrasporti con incantesimi, Ender Pearl o Chorus Fruit, scateni un'esplosione nel punto in cui ti trovavi prima, dopodiché l'anello entra in una breve ricarica."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_the_dragon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'anello può essere incantato con Radius per aumentare la portata dell'esplosione."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_the_dragon": 1
+  }
+}

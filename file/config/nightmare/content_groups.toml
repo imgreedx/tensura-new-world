@@ -1,0 +1,42 @@
+#Nightmare's own non-canon unique and ultimate skills that aren't from another series, plus the Wood spells. Canon Tensura skills stay on either way.
+FanonSkills = true
+#Nightmare's own non-canon races (chimeras, dragons, scholars, axolotls, salamanders, doppelgangers, Next Generation) and their racial skills.
+FanonRaces = true
+#Fairy Tail: Dragon, God and Devil Slayer magic, Arcane slayers, Maker, Requip, Take Over, Fairy spells, Acnologia, Dragon Lords, slayer tomes and lacrimas.
+FairyTailContent = true
+#The Seven Deadly Sins: clan races, Commandments, Infinity, Balin, Sacred Treasures, Graces, Merlin, Ark, Demon arts and the 7DS bosses.
+SevenDeadlySinsContent = true
+#One Piece: Devil Fruits and their powers.
+OnePieceContent = true
+#Overlord: Great Tomb spells, weapons and outfits.
+OverlordContent = true
+#Fate: Trace, Draco, Gilgamesh, Babylon, Noble Phantasms, Pendragon and Artoria gear.
+FateContent = true
+#Honkai: Star Rail: Concerto, the Deliverer line, Coreflames, weapons and outfits.
+StarRailContent = true
+#Undertale: Karma line, Chromas line, Asriel, the soul traits and related gear.
+UndertaleContent = true
+#Jujutsu Kaisen: Boundless, Projection Sorcery, the Blood Manipulation spells and related outfits.
+JujutsuKaisenContent = true
+#A Certain Magical Index / Railgun: Electromaster, Accelerator, Meltdowner and their Level 5 forms.
+ToaruContent = true
+#Re:Zero: Witch Factors, Gift, Sword Saint line and Reinhard's gear.
+ReZeroContent = true
+#Frieren: Frieren's spells, staffs and outfits.
+FrierenContent = true
+#Naruto: the Otsutsuki race and related outfits.
+NarutoContent = true
+#Fire Force: Sun Wheel and Shinmon Benimaru's outfit.
+FireForceContent = true
+#Black Clover: Yami's Dark Magic and Julius's Time Magic spells.
+BlackCloverContent = true
+#Soul Eater: the Meister, Weapon and Soul Witch races.
+SoulEaterContent = true
+#Everything from other series: RWBY, Hellsing, Genshin, Hololive, KonoSuba, JoJo, Mushoku Tensei, Elden Ring and Dark Souls spells, and the smaller crossover outfits and skills.
+OtherCrossoverContent = true
+#Take disabled skills away from players when they log in. When off, disabled skills stay learned but can't be used or ticked.
+removeDisabledSkills = true
+#Extra skill, item, entity or race ids to disable no matter which groups are on. Format: modid:id
+extraDisabled = []
+#Ids that stay enabled even when their group is off. Format: modid:id
+alwaysEnabled = []

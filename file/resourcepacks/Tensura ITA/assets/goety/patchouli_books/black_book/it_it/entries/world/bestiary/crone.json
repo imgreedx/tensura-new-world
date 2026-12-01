@@ -1,0 +1,26 @@
+{
+  "name": "Megere",
+  "icon": "goety:crone_hat",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_crone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Più vecchie e più sagge, ma non meno malvagie: Streghe che hanno creato e usano intrugli ben più potenti di quelli delle loro sorelle minori. Si dice che i loro cappelli aiutino a ottenere intrugli in più."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crone",
+      "scale": 0.5,
+      "text": "Infligge danni quando viene colpita."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:crone_hat",
+      "text": "Il cappello di una Megera è un oggetto potente: chi lo indossa ha il 25%% di probabilità di non consumare una Pozione e il 10%% di non consumare un Intruglio. Dà anche la possibilità di imbottigliare fino a tre intrugli extra se chi lo porta indossa una Witch Robe, invece di due con un normale Witch Hat."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:crone_hat": 2
+  }
+}

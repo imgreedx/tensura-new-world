@@ -1,0 +1,18 @@
+{
+  "base_weight": 15,
+  "size": {
+    "mean": 8.0,
+    "std_dev": 2.0
+  },
+  "zones": [
+    "river",
+    "cave"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_river",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:skittish"
+}

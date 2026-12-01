@@ -1,0 +1,23 @@
+{
+  "base_weight": 2,
+  "size": {
+    "mean": 35.0,
+    "std_dev": 8.0
+  },
+  "zones": [
+    "high_altitude"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#minecraft:is_end",
+      "multiplier": 5.0
+    }
+  ],
+  "time_weights": [
+    {
+      "time": "night",
+      "multiplier": 1.5
+    }
+  ],
+  "temperament": "fishtastic:ghost"
+}

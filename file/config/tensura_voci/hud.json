@@ -1,0 +1,13 @@
+{
+  "_nota": "Riquadro delle missioni dei villici (in alto a sinistra). Il file si rilegge da solo dopo il salvataggio, anche a gioco aperto.",
+  "_aiuto_1": "abbassa_missioni_villici: true = il riquadro scende sotto le barre di Tensura (vita, vita spirituale, magicule, aura). false = come la mod originale.",
+  "_aiuto_2": "altezza_automatica: true = misura da solo dove finiscono le barre di Tensura (anche se cambi la scala del HUD di Tensura).",
+  "_aiuto_3": "spazio_sotto_barre: spazio in pixel della GUI tra le barre e il riquadro (modo automatico). Più alto = più in basso.",
+  "_aiuto_4": "offset_fisso: di quanti pixel scende il riquadro se altezza_automatica è false (o se Tensura non ha ancora disegnato le barre). Il riquadro parte da 8, quindi 64 lo porta a 72.",
+  "_aiuto_5": "anche_a_destra: true = sposta il riquadro anche quando questTrackerPosition è top_right e le barre di Tensura sono a destra.",
+  "abbassa_missioni_villici": true,
+  "altezza_automatica": true,
+  "spazio_sotto_barre": 4,
+  "offset_fisso": 64,
+  "anche_a_destra": false
+}

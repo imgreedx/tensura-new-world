@@ -1,0 +1,24 @@
+{
+  "name": "Servo reprobo",
+  "icon": "minecraft:crimson_planks",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Di recente hai notato che i Venditori ambulanti si trasformano quando vengono colpiti da un fulmine, e ti sei chiesto se potessi ricavare un servo dai Reprobi come hai fatto con le Streghe. Dopo un po' hai scoperto che un po' di Energia delle anime, un Magic Emerald e un Mystic Core bastano a trasformare un mercante maldestro in un Reprobo fedele."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_trader_to_reprobate"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reprobate_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi anche commerciare con il tuo Servo reprobo dandogli uno Smeraldo, senza bisogno di indossare l'abbigliamento adatto. Puoi commerciare anche con altri Servi reprobi, purché tu sia alleato del loro padrone (se ne hanno uno) e indossi l'abbigliamento adatto."
+    }
+  ]
+}

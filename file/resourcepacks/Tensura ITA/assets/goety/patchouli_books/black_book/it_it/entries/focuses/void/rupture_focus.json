@@ -1,0 +1,23 @@
+{
+  "name": "Rupture Focus",
+  "icon": "goety:rupture_focus",
+  "category": "goety:focuses/void",
+  "advancement": "minecraft:end/kill_dragon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con abbastanza Energia delle anime, il focus apre uno squarcio nel mondo che dà direttamente sul vuoto: risucchia tutte le creature non alleate vicine, ferendole mentre vengono trascinate dentro, e poi si richiude in un'esplosione devastante."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/rupture_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() l'esplosione dello squarcio applicherà l'effetto Void Touched."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:rupture_focus": 1
+  }
+}

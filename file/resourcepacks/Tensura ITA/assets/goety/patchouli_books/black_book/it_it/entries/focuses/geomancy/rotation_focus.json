@@ -1,0 +1,15 @@
+{
+  "name": "Rotation Focus",
+  "icon": "goety:rotation_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un semplice focus che ruota un blocco, cambiandone orientamento e direzione."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/rotation_focus"
+    }
+  ]
+}

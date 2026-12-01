@@ -1,0 +1,333 @@
+{
+ "nightmareutils:block_break_test": {
+  "overview": [
+   "Rompi blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "nightmareutils skill mode nightmareutils block break square": {
+    "text": [
+     "Rompi blocchi a forma di quadrato davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break circle": {
+    "text": [
+     "Rompi blocchi a forma di cerchio davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break cube": {
+    "text": [
+     "Rompi blocchi a forma di cubo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break rectangle": {
+    "text": [
+     "Rompi blocchi a forma di rettangolo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break spiderweb": {
+    "text": [
+     "Rompi blocchi a forma di ragnatela davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break slash": {
+    "text": [
+     "Rompi blocchi a forma di fendente davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break ring": {
+    "text": [
+     "Rompe i blocchi ad anello davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break diamond": {
+    "text": [
+     "Rompe blocchi a forma di rombo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break hollow sphere": {
+    "text": [
+     "Rompe blocchi a forma di sfera cava davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break star": {
+    "text": [
+     "Rompe i blocchi davanti a te a forma di stella."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break lemniscate": {
+    "text": [
+     "Distrugge i blocchi davanti a te a forma di lemniscata."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block break wave": {
+    "text": [
+     "Distrugge i blocchi davanti a te a forma d'onda."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "nightmareutils:block_place_test": {
+  "overview": [
+   "Piazza blocchi nella forma geometrica scelta. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "nightmareutils skill mode nightmareutils block place square": {
+    "text": [
+     "Piazza blocchi a forma di quadrato davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place circle": {
+    "text": [
+     "Piazza blocchi a forma di cerchio davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place cube": {
+    "text": [
+     "Piazza blocchi a forma di cubo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place rectangle": {
+    "text": [
+     "Piazza blocchi a forma di rettangolo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place spiderweb": {
+    "text": [
+     "Piazza blocchi a forma di ragnatela davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place slash": {
+    "text": [
+     "Piazza blocchi a forma di fendente davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place schematic": {
+    "text": [
+     "Piazza il progetto della casa salvato."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place ring": {
+    "text": [
+     "Piazza blocchi ad anello davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place diamond": {
+    "text": [
+     "Piazza blocchi a forma di rombo davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place sphere": {
+    "text": [
+     "Piazza blocchi a forma di sfera davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place star": {
+    "text": [
+     "Piazza blocchi a forma di stella davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place lemniscate": {
+    "text": [
+     "Piazza blocchi a forma di lemniscata davanti a te."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils block place wave": {
+    "text": [
+     "Piazza blocchi a forma d'onda davanti a te."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "nightmareutils:charm_test": {
+  "overview": [
+   "Questa abilità di prova non ha un'azione di fascino implementata in questa versione. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:mimicry_test": {
+  "overview": [
+   "Analizza e imita creature, razze o aspetti dei giocatori. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "nightmareutils skill mode nightmareutils mimicry mode entity": {
+    "text": [
+     "Scegli una forma di creatura analizzata da imitare."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils mimicry mode race": {
+    "text": [
+     "Scegli una forma di razza disponibile da imitare."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils mimicry mode player": {
+    "text": [
+     "Scegli l'aspetto di un giocatore da imitare."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils mimicry mode analysis": {
+    "text": [
+     "Analizza il bersaglio vivente che stai guardando."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "nightmareutils:particle_shape_test": {
+  "overview": [
+   "Disegna una forma a scelta con particelle di fiamma. Funziona solo se il server abilita le abilità di test con la regola di gioco."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "nightmareutils skill mode nightmareutils particle dynamic ring": {
+    "text": [
+     "Disegna particelle di fiamma ad anello dinamico."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle square": {
+    "text": [
+     "Disegna particelle di fiamma a forma di quadrato."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle slash": {
+    "text": [
+     "Disegna particelle di fiamma a forma di fendente."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle spiral": {
+    "text": [
+     "Disegna particelle di fiamma a spirale."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle ring": {
+    "text": [
+     "Disegna particelle di fiamma ad anello."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle rose": {
+    "text": [
+     "Disegna particelle di fiamma a forma di rosa."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle double helix": {
+    "text": [
+     "Disegna particelle di fiamma a doppia elica."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle lissajous": {
+    "text": [
+     "Disegna particelle di fiamma secondo una curva di Lissajous."
+    ],
+    "mastery": []
+   },
+   "nightmareutils skill mode nightmareutils particle torus knot": {
+    "text": [
+     "Disegna particelle di fiamma a forma di nodo torico."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "nightmareutils:possession_copy_test": {
+  "overview": [
+   "Tenta una possessione copiando i tratti fisici e le abilità idonee. Funziona solo se le abilità di prova sono attivate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:possession_test": {
+  "overview": [
+   "Prova a possedere il bersaglio vivente che stai mirando. Funziona solo se il server ha attivato le abilità di test con la regola di gioco."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:programmable_menu_test": {
+  "overview": [
+   "Apri il menu programmabile per il bersaglio selezionato. Funziona solo se le abilità di prova sono abilitate dalla regola di gioco del server."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:sentient": {
+  "overview": [
+   "Dai a un mob il sistema di abilità Sentient usato dal comportamento dei boss del pack."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:sentientdisintegrate": {
+  "overview": [
+   "Usa l'abilità Disintegration del boss senziente."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "nightmareutils:spectator_test": {
+  "overview": [
+   "Entra in modalità Spettatore o segui la creatura che stai mirando; usala di nuovo per tornare in Sopravvivenza. Funziona solo se il server abilita le abilità di test con la regola di gioco."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ }
+}

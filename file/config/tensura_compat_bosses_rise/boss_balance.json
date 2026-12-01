@@ -1,0 +1,42 @@
+{
+  "_readme": "Final encounter HP composes with native phases and existing profile multipliers. Restart to load edits; increment revision for EP/skill migration. Existing resource and HP fractions are preserved. Zero EP/attack leaves the native/profile value unchanged. Requires Tensura Rebalance Core 1.1+.",
+  "mobs": {
+    "block_factorys_bosses:sandworm": {
+      "revision": 1,
+      "health": 1200,
+      "ep": 0,
+      "attackFloor": 0,
+      "skills": [
+        "tensura:light_attack_resistance"
+      ]
+    },
+    "block_factorys_bosses:yeti": {
+      "revision": 1,
+      "health": 1600,
+      "ep": 0,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "block_factorys_bosses:underworld_knight": {
+      "revision": 1,
+      "health": 2200,
+      "ep": 0,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "block_factorys_bosses:infernal_dragon": {
+      "revision": 1,
+      "health": 2600,
+      "ep": 0,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "block_factorys_bosses:kraken": {
+      "revision": 1,
+      "health": 3200,
+      "ep": 0,
+      "attackFloor": 0,
+      "skills": []
+    }
+  }
+}

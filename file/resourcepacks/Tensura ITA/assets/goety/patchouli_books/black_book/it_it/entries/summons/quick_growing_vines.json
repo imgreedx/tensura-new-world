@@ -1,0 +1,47 @@
+{
+  "name": "Rampicanti a crescita rapida",
+  "icon": "minecraft:vine",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Questi rampicanti spessi e senzienti possono sbarrare la strada a qualsiasi creatura provi a passare."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:quick_growing_vine{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se evocati o piantati sott'acqua, invece di diventare rampicanti crescono come alghe acquatiche."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:quick_growing_kelp{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mostruose e velenose, queste creature vegetali scagliano aculei velenosi contro i nemici del loro padrone."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:poison_quill_vine{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come i loro cugini più semplici, se evochi queste piante velenose sott'acqua ne comparirà una variante acquatica; a differenza delle controparti di terraferma, però, i loro aculei non risentono dell'acqua."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:poison_anemone{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi curare queste piante usandoci sopra della Bone Meal. Se sono già in piena salute, potrebbero invece generare un nuovo seme."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Ring of Wrecking",
+  "icon": "goety:ring_of_wrecking",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "C'è chi gode nel collezionare trofei dai nemici abbattuti, e chi invece non trova affatto divertente ritrovarsi l'inventario pieno di armature, attrezzi e armi danneggiati da buttare per fare spazio."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_wrecking"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per fortuna, questo anello fa andare in pezzi quegli oggetti non impilabili prima ancora che entrino nel tuo inventario. Non funziona però sulle creature come te, e gli oggetti dati ai tuoi servi non si romperanno se li congedi personalmente."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_wrecking": 1
+  }
+}

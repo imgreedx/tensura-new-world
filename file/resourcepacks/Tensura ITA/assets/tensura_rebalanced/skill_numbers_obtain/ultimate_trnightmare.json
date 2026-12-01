@@ -1,0 +1,915 @@
+{
+ "ultimateRoutes": {
+  "trnightmare:abaddon": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Uccidi almeno 5,000 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Porta con te 25 x tensura:daemon_essence (non vengono consumati).",
+   "Padroneggia almeno 30 incantesimi.",
+   "Padroneggia almeno 5 abilità di Spirito combattivo.",
+   "Padroneggia tensura:spatial_domination.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Padroneggia trnightmare:breaker.",
+   "Devi avere almeno 750.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 750,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:breaker. I predecessori impressi bloccano il passaggio.",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di trnightmare:breaker: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:acnologia_lord_of_ancient_times": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Sei grimori completati superano il controllo di apprendimento, ma l'unica verifica di acquisizione iniziale richiede auto_evolve=true. Non è registrata alcuna lista manuale né altra assegnazione naturale.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:agni": [
+   "Usa il menu di evoluzione manuale di Nightmare. Possiedi Raguel esatta e permanente con il percorso verificato a parte: Pride Observation, poi supporto di Nodens, poi alterazione, poi Skill Storage; Raguel non deve essere padroneggiata. Padroneggia Flame Manipulation, Flame Domination e Heat Wave.",
+   "Uno spirito di fuoco normale ottenuto con la preghiera dà Flame Manipulation; padroneggiarla dà Heat Wave, e la concessione di Flame Domination alla padronanza richiede almeno 400.000 EP base (la sua verifica di acquisizione separata usa EP>400.000 stretto).",
+   "Mentre possiedi Raguel, clicca col destro e consuma 10 Polvere di blaze tramite il vero gestore dell'oggetto Agni. Quando evolvi devi essere nel Nether, avere MP massimi >=5.000.000 e Raguel non impressa. Il menu consuma Raguel esatta e crea Agni a padronanza -100.",
+   "Completa 100 punti di apprendimento, poi paga 5.000.000 MP massimi permanenti moltiplicati per mpSkillCost/100 (di base 100%); gli MP massimi devono essere strettamente superiori al prezzo. Agni consente questo completamento a padronanza negativa con Nightmare=true anche se le abilità God e l'evoluzione automatica restano spente.",
+   "Riferimenti esatti ai prerequisiti (possesso, padronanza e alternative seguono le condizioni sopra): trnightmare:raguel, tensura:flame_manipulation, tensura:flame_domination, tensura:heat_wave.",
+   "Fonte per trnightmare:raguel: segui il percorso di sblocco completo di trnightmare:raguel in questa tabella.",
+   "Fonte di tensura:flame_manipulation: ottieni un Lesser Flame Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:flame_domination: padroneggia la Flame Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte per tensura:heat_wave: richiede una revisione esplicita del percorso."
+  ],
+  "trnightmare:akashic_records": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Richiede Astral Light esatta padroneggiata, ma il contatore che la sblocca è irraggiungibile con l'elenco consentito attuale di Creator. Veldanava possiede Akashic ma non ha IA, è invulnerabile ed è escluso dalla copia visiva di Pride; il saccheggio o la copia normale rifiutano il tag no_plundering. Shub mantenuta può solo archiviare Ultimate già possedute e non può sintetizzarne o copiarne una su di sé, quindi non fornisce un primo seme.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:alternative": [
+   "Parti come Body Double configurato. Evolvi in Parallel Existence a 20.000 EP base, poi in Einherjar a 90.000 EP base. L'evoluzione in Manas richiede 100 punti requisito: il risveglio come Vero Signore dei Demoni/Vero Eroe, avere un nome e avere un corpo fisico valgono 50 ciascuno. Ne bastano due; avere un nome serve in più per l'abilità innata Divine Wisdom Core, quindi scegli il nome più il risveglio o il corpo fisico.",
+   "Usa il potenziamento dell'ego di Divine Wisdom Core su un ospite vicino che ha mantenuto tensuramoreskills:michael_angel_of_locks. Il risolutore nativo del percorso dell'ego riconosce la sottostringa michael; non viene riaperto nessun Michael duplicato disattivato.",
+   "Dopo aver bloccato il percorso Michael, punta la modalità di conferimento Alternative su un alleato vivo diverso dall'ospite dell'ego. Gli dà una Alternative proxy temporanea con una modalità casuale da 0 a 6, a padronanza 0 di base e removeTime=-2; la ricarica del conferimento è di 5 secondi.",
+   "Per un giocatore che la riceve è un percorso cooperativo: un altro partecipante idoneo, Manas o ospite, deve conferirla. Non è una ricompensa Ultimate casuale e permanente a sé stante.",
+   "Riferimenti esatti ai prerequisiti (possesso, padronanza e alternative seguono le condizioni sopra): trnightmare:divine_wisdom_core, tensuramoreskills:michael_angel_of_locks.",
+   "Fonte di trnightmare:divine_wisdom_core: è un'abilità innata della razza Manas indicata; segui la catena di razze predecessore qui sotto.",
+   "Fonte di race:trnightmare:body_double: parti con la razza selezionabile Body Double, evolvi passando per Parallel Existence ed Einherjar fino a Manas, e completa il requisito di assegnazione del nome.",
+   "Fonte di tensuramoreskills:michael_angel_of_locks: segui il percorso di sblocco completo di tensuramoreskills:michael_angel_of_locks in questa tabella."
+  ],
+  "trnightmare:amaterasu": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:commander.",
+   "Dai un nome ad almeno 20 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Salute attuale al massimo al 60% del massimo.",
+   "Padroneggia tensura:flame_domination.",
+   "Padroneggia tensura:spatial_domination.",
+   "Devi avere almeno 350.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 350,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:commander. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:commander: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:flame_domination: padroneggia la Flame Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:flame_manipulation: ottieni un Lesser Flame Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto."
+  ],
+  "trnightmare:amatsumara": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:godly_craftsman.",
+   "Padroneggia tensura:law_manipulation.",
+   "Incidi almeno 100 tipi di oggetti diversi con Godly Craftsman (si ottiene padroneggiando Researcher).",
+   "MP massimi >= 600,000.",
+   "Devi avere almeno 600.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 600,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:godly_craftsman. I predecessori impressi bloccano il passaggio.",
+   "Usa il vero menu di incantamento di Godly Craftsman per finalizzare un risultato di incantesimo o componente modificato su 100 tipi di oggetto diversi nel registro. Il contatore considera ogni tipo di oggetto una volta sola; incidere più volte lo stesso tipo non fa avanzare questa tappa. Gli incantesimi normali si possono applicare a qualsiasi tipo di oggetto, quindi non è limitato a varianti di armature o attrezzi.",
+   "Fonte per tensura:godly_craftsman: si ottiene quando padroneggi il suo predecessore qui sotto.",
+   "Fonte di tensura:researcher: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:law_manipulation: padroneggia Mana Manipulation, raggiungi 800.000 EP e padroneggia almeno 30 abilità magiche.",
+   "Fonte per tensura:mana_manipulation: padroneggia Molecular Manipulation e Magic Jamming, poi supera 200,000 EP.",
+   "Fonte di tensura:molecular_manipulation: padroneggia 2 abilità permanenti #tensura:elemental_manipulation; Water Manipulation e Wind Manipulation si ottengono concretamente pregando gli spiriti.",
+   "Fonte di tensura:water_manipulation: ottieni un Lesser Water Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:wind_manipulation: ottieni un Lesser Wind Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:magic_jamming: una Harpy iniziale la riceve come abilità innata di razza. Per un percorso Astral Human/Esper, anche il Megalodon naturale la possiede nei dati nativi dell'entità; Usurper mantenuta (iniziale o da libro) può rubare questa Extra a quel mostro non protetto.",
+   "Fonte di tensura:usurper: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:artist": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il menu manuale richiede una UltimateSkill di Nightmare, ma Artist è un'abilità ordinaria; inoltre Imitator, richiesta, è ritirata.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:asmodeus": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:lust.",
+   "Dai un nome ad almeno 25 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Fai riprodurre animali almeno 100 volte.",
+   "Devi avere almeno 1.200.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,200,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Un'evoluzione riuscita consuma esattamente questi ID predecessori: tensura:lust. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:lust: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:astaroth": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:astarte.",
+   "Padroneggia trnightmare:belphegor.",
+   "Ricicla con Astarte Recycle almeno 10 ID distinti di abilità permanenti apprese e idonee.",
+   "Accumula almeno 100,000 MP temporanei con Belphegor True Sleep.",
+   "Devi avere almeno 3.900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 3,900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:astarte, trnightmare:belphegor. I predecessori impressi bloccano il passaggio.",
+   "Ricicla 10 ID diversi di abilità permanenti apprese e idonee con il vero menu Recycle di Astarte. Tieni premuta la modalità 3 True Sleep di Belphegor per accumulare 100.000 MP temporanei; con i valori predefiniti aggiunge 200 MP temporanei al secondo, al costo di 10 MP attuali al secondo. Se ti mancano, apprendere Astaroth apprende anche Hand of Creation e Hand of Destruction a 50.000 MP massimi permanenti ciascuna: fino a 100.000 in più oltre al prezzo base di 3.900.000.",
+   "Fonte per trnightmare:astarte: segui il percorso di sblocco completo di trnightmare:astarte in questa tabella.",
+   "Fonte per trnightmare:belphegor: segui il percorso di sblocco completo di trnightmare:belphegor in questa tabella."
+  ],
+  "trnightmare:astarte": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:designer.",
+   "Padroneggia almeno 100 abilità.",
+   "Uccidi almeno 500 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Devi avere almeno 1.900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:designer. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:designer: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:astraea": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:gift.",
+   "Uccidi almeno 500 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Padroneggia almeno 50 abilità.",
+   "Vinci almeno 50 raid.",
+   "Dai un nome ad almeno 50 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Devi avere almeno 750.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 750,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:gift. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:gift: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:astral_light": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il contatore sale solo quando Creator padroneggiata crea esattamente tensura:anti_skill. L'elenco consentito attuale di Creator esclude Anti Skill, quindi le 11 creazioni richieste non possono avvenire. L'alternativa esatta, Mammon di Nightmare, è già ritirata. Nessun percorso attivo di creazione, dono o copia da PNG fornisce un primo seme di Astral Light; Veldanava registrato possiede solo Akashic, non ha IA ed è escluso dalla copia visiva di Pride. La copia normale rifiuta i loro tag no_plundering.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:azathoth": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Richiede esattamente gli ID disattivati di Raphael Wisdom e Beelzebuth di Nightmare. I controlli nativi non accettano le varianti mantenute di altri addon.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:azazel": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:seeker.",
+   "Padroneggia trnightmare:tempter.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Dai un nome ad almeno 25 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Padroneggia almeno 50 incantesimi di magia elementale.",
+   "Vinci almeno 10 raid.",
+   "MP massimi >= 940,000.",
+   "Devi avere almeno 940.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 940,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:seeker, trnightmare:tempter. I predecessori impressi bloccano il passaggio.",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:seeker: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di trnightmare:tempter: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:azrael": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. enableUltimateEvolution=false già impostato; va lasciato così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:balin": [
+   "Usa il menu di evoluzione manuale di Nightmare con le Nightmare Ultimates e l'evoluzione di Balin attive. L'evoluzione automatica non è necessaria per questo percorso manuale.",
+   "Padroneggia trnightmare:coffin_of_darkness, porta con te una Hihiirokane Short Sword e accumula almeno 25.000 punti anima. La spada viene controllata ma non consumata.",
+   "Quando parte il controllo nativo di apprendimento di Balin non devi possedere altre Ultimate. Devi avere MP massimi strettamente sopra il suo prezzo permanente di acquisizione configurato (di base 2.500.000 MP, scalati dalla regola del server sul costo di acquisizione).",
+   "L'evoluzione consuma Coffin of Darkness. Un predecessore impresso blocca il passaggio."
+  ],
+  "trnightmare:beelzebub": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:gourmet.",
+   "Padroneggia tensura:guardian.",
+   "Possiedi almeno 25 entità viventi sottoposte entro 128 blocchi.",
+   "MP massimi >= 120,000.",
+   "Devi avere almeno 120.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 120,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:gourmet, tensura:guardian. I predecessori impressi bloccano il passaggio.",
+   "Fonte per tensura:gourmet: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:guardian: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 4)."
+  ],
+  "trnightmare:beelzebuth": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:belial": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:freezing_flame.",
+   "Padroneggia almeno 5 abilità con il tag #tensura:flame_skills.",
+   "Padroneggia tensura:spatial_domination.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Uccidi almeno 4,500 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Dai un nome ad almeno 15 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Devi avere almeno 900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:freezing_flame. I predecessori impressi bloccano il passaggio.",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di trnightmare:freezing_flame: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:belphegor": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Accumula almeno 25,000 Magicule tenendo Sloth Rest con gli MP attuali al massimo.",
+   "Padroneggia tensura:sloth.",
+   "Accumula almeno 12,000 tick fermo su un letto e trovati ora immobile su un letto.",
+   "Uccidi almeno 1,000 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Devi avere almeno 1.000.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,000,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Un'evoluzione riuscita consuma esattamente questi ID predecessori: tensura:sloth. I predecessori impressi bloccano il passaggio.",
+   "Tieni premuta la modalità 3 di Sloth Rest con gli MP attuali pieni per immagazzinare almeno 25.000 magicule. Ogni 20 tick tenuti immagazzina i magicule della zona moltiplicati per il moltiplicatore di rigenerazione dei magicule, quindi usa una zona con magicule positivi. Accumula 12.000 tick fermo su un letto (10 minuti in totale), poi resta fermo su un letto quando evolvi; scendere dal letto mette in pausa il conteggio, non lo azzera.",
+   "Fonte di tensura:sloth: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:cthugha": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il menu manuale rifiuta la sua classe ordinaria Raguel/Endorse e l'evoluzione automatica è spenta. L'assegnazione alternativa al 20% alla morte richiede di uccidere davvero il boss Masayuuki, ma nel pack Masayuuki non compare in sopravvivenza. L'amicizia con Velgrynd richiede invece Uriel esatta, ritirata, e dà Cthugha solo al PNG, con Shub ritirata al giocatore.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:cthulhu": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:gabriel.",
+   "Padroneggia trnightmare:leviathan.",
+   "Uccidi almeno 15,000 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Subisci InsanityIV o superiore (amplificatore >= 3).",
+   "Devi avere almeno 3.000.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Il menu crea un'istanza in apprendimento a padronanza -1.0 senza addebito iniziale di MP. Completa 1.0 punti di apprendimento, poi paga 3.000.000 MP massimi permanenti moltiplicati per mpSkillCost/100 (di base 100%). Gli MP massimi devono essere strettamente superiori a quel prezzo; il prezzo iniziale zero non rende gratuita l'abilità completata.",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:gabriel, trnightmare:leviathan. I predecessori impressi bloccano il passaggio.",
+   "Fonte per trnightmare:gabriel: segui il percorso di sblocco completo di trnightmare:gabriel in questa tabella.",
+   "Fonte per trnightmare:leviathan: segui il percorso di sblocco completo di trnightmare:leviathan in questa tabella."
+  ],
+  "trnightmare:envy_manas": [
+   "Ottieni l'ego envy corrispondente su tensura:envy, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:leviathan; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:leviathan: segui il percorso di sblocco completo di trnightmare:leviathan in questa tabella.",
+   "Fonte di tensura:envy: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:faust": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:investigator.",
+   "Indaga a fondo almeno 10 bersagli diversi con trnightmare:investigator (ognuno deve arrivare al livello di indagine 10 usando davvero la modalità Investigation tenuta premuta).",
+   "Devi avere almeno 750.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 750,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:investigator. I predecessori impressi bloccano il passaggio.",
+   "Indaga a fondo 10 bersagli vivi con UUID diversi usando la modalità 1 Investigation di Investigator. Tieni il bersaglio entro 5 blocchi, tieni premuto senza accovacciarti e porta ciascuno al livello di indagine 10. Ogni 200 tick tenuti (10 secondi) c'è 1 probabilità su 3 di aggiungere un livello; ogni bersaglio conta una volta sola, quando arriva a 10. Faust usa lo stesso vero contatore di Investigation sulla propria istanza.",
+   "Fonte di trnightmare:investigator: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:gabriel": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:cadence.",
+   "Vinci almeno 10 raid.",
+   "Usa con successo Cadence Time Freeze almeno 50 volte.",
+   "Devi avere almeno 1.500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Il menu crea un'istanza in apprendimento a padronanza -1.0 senza addebito iniziale di MP. Completa 1.0 punti di apprendimento, poi paga 1.500.000 MP massimi permanenti moltiplicati per mpSkillCost/100 (di base 100%). Gli MP massimi devono essere strettamente superiori a quel prezzo; il prezzo iniziale zero non rende gratuita l'abilità completata.",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:cadence. I predecessori impressi bloccano il passaggio.",
+   "Apprendi normalmente la modalità 3 Time Freeze di Cadence, equipaggiala e attiva con successo 50 impulsi di Time Freeze. Ogni impulso registra la tappa di progressione; vale la normale ricarica di 120 secondi e non serve un bersaglio.",
+   "Fonte di trnightmare:cadence: padroneggia trnightmare:stasis e abbi MP massimi >=170.000 (il controllo usa davvero MAX_MAGICULE, nonostante il campo di configurazione si chiami epAcquirement). La padronanza iniziale di apprendimento è -1; resta valida la normale transazione di apprendimento a pagamento.",
+   "Fonte di trnightmare:stasis: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:galatine": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:sunshine.",
+   "Completa il risveglio da Vero Eroe.",
+   "Appartieni a una razza riconosciuta come divina.",
+   "EP massimi >= 3,000,000.",
+   "Ottieni il merito dell'uccisione di almeno 1 Vero Signore dei Demoni (un giocatore risvegliato o il boss Gii/Milim configurato).",
+   "Devi avere almeno 4.500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 4,500,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:sunshine. I predecessori impressi bloccano il passaggio.",
+   "Il contatore delle uccisioni del Vero Signore dei Demoni accetta giocatori risvegliati come vittime o gli ID di entità configurati: sentient_boss_gii_crimson e sentient_boss_milim_wrath. Le rarità di sostituzione naturale nel pack sono 8.000 (daemon, poi Gii) e 400 (otherworlder, poi Milim), quindi non è un bersaglio riservato agli operatori.",
+   "Fonte di trnightmare:sunshine: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 4)."
+  ],
+  "trnightmare:gilgamesh_god_of_myth": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:gilgamesh_lord_of_treasures, posseduta ora o registrata nella cronologia delle evoluzioni.",
+   "Padroneggia trnightmare:gilgamesh_king_of_uruk.",
+   "MP massimi >= 2,000,000.",
+   "Devi avere almeno 2.000.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 2,000,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:gilgamesh_lord_of_treasures, trnightmare:gilgamesh_king_of_uruk. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:gilgamesh_king_of_uruk: segui il percorso di sblocco completo di trnightmare:gilgamesh_king_of_uruk in questa tabella.",
+   "Fonte di trnightmare:gilgamesh_lord_of_treasures: segui il percorso di sblocco completo di trnightmare:gilgamesh_lord_of_treasures in questa tabella."
+  ],
+  "trnightmare:gilgamesh_king_of_uruk": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:gilgamesh_lord_of_treasures.",
+   "EP massimi >= 12,000,000.",
+   "Spirito della LUCE a livello >= 4.",
+   "Porta con te 4 x tensura:orichalcum_block (non vengono consumati).",
+   "Porta con te 1 x tensura:hihiirokane_helmet (non vengono consumati).",
+   "Porta con te 1 x tensura:hihiirokane_chestplate (non vengono consumati).",
+   "Porta con te 1 x tensura:hihiirokane_leggings (non vengono consumati).",
+   "Porta con te 1 x tensura:hihiirokane_boots (non vengono consumati).",
+   "Porta con te 1 x tensura:tempest_scale_shield (non vengono consumati).",
+   "MP massimi >= 1,200,000.",
+   "Devi avere almeno 1.200.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,200,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Fonte di trnightmare:gilgamesh_lord_of_treasures: segui il percorso di sblocco completo di trnightmare:gilgamesh_lord_of_treasures in questa tabella."
+  ],
+  "trnightmare:gilgamesh_lord_of_treasures": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:babylon.",
+   "EP massimi >= 2,000,000.",
+   "Possiedi almeno 6 spiriti elementali a livello superiore 3 o più.",
+   "MP massimi >= 800,000.",
+   "Devi avere almeno 800.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 800,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:babylon. I predecessori impressi bloccano il passaggio.",
+   "Fonte per trnightmare:babylon: si trova nel pool attivo dei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:gluttony_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il predecessore/ospite richiesto, trnightmare:beelzebuth, non è disponibile: È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:greedy_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il predecessore/ospite richiesto, trnightmare:mammon, non è disponibile: È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:grimoire": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Accumula almeno 15,000 uccisioni native di umanoidi.",
+   "Padroneggia almeno 20 incantesimi.",
+   "Padroneggia tensura:thought_acceleration.",
+   "Padroneggia tensura:universal_perception.",
+   "Padroneggia tensura:demon_lord_haki.",
+   "Padroneggia tensura:analytical_appraisal.",
+   "Devi avere almeno 300.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 300,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Fonte per tensura:analytical_appraisal: supera 20,000 EP o padroneggia Analyze per attivare l'ottenimento nativo.",
+   "Fonte per tensura:demon_lord_haki: abbi un allineamento adatto a un Signore dei Demoni, possiedi Haki e supera 200,000 EP.",
+   "Fonte per tensura:haki: padroneggia Coercion e supera 100,000 EP.",
+   "Fonte per tensura:coercion: porta gli EP sopra 5,000 (strettamente).",
+   "Fonte per tensura:thought_acceleration: supera 8,000 EP per attivare l'ottenimento nativo.",
+   "Fonte per tensura:universal_perception: padroneggia Magic Sense e apprendi del tutto Sense Heat Source e Sense Soundwave.",
+   "Fonte di tensura:magic_sense: si ottiene quando apprendi Danger Sense, oppure con il suo percorso nativo legato a oscurità/cecità.",
+   "Fonte per tensura:danger_sense: porta gli EP sopra 0 (strettamente).",
+   "Fonte di tensura:sense_heat_source: apprendi in modo permanente Echo Endures dai libri casuali attivi con peso positivo; quando la apprendi ti concede questo senso.",
+   "Fonte per trstarlight:echo_endures: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1).",
+   "Fonte per tensura:sense_soundwave: padroneggia Danger Sense possedendo Magic Sense."
+  ],
+  "trnightmare:hamiel": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:haniel.",
+   "Vinci almeno 12 raid.",
+   "Padroneggia trnightmare:day_night_inversion.",
+   "Trovati nel bioma tensura:ancient_forest.",
+   "Devi avere almeno 900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:haniel. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:day_night_inversion: apprendila dal suo tomo nativo, scambiandolo con il Dwarf Magic Trainer o trovandolo tra i tomi delle torri dello stregone in rovina indicati nelle prove.",
+   "Fonte per trnightmare:haniel: segui il percorso di sblocco completo di trnightmare:haniel in questa tabella."
+  ],
+  "trnightmare:haniel": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:glorious.",
+   "Vinci almeno 6 raid.",
+   "Armatura almeno a 100.0.",
+   "Devi avere almeno 750.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 750,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:glorious. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:glorious: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:hastur": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia almeno 35 abilità.",
+   "Dai un nome ad almeno 30 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Padroneggia tensura:thought_acceleration.",
+   "Padroneggia tensura:universal_perception.",
+   "Padroneggia tensura:demon_lord_haki.",
+   "Padroneggia tensura:weather_domination.",
+   "Padroneggia tensura:sound_domination.",
+   "Padroneggia tensura:wind_domination.",
+   "Padroneggia tensura:spatial_domination.",
+   "Padroneggia tensura:voice_cannon.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Devi avere almeno 550.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 550,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Fonte per tensura:demon_lord_haki: abbi un allineamento adatto a un Signore dei Demoni, possiedi Haki e supera 200,000 EP.",
+   "Fonte per tensura:haki: padroneggia Coercion e supera 100,000 EP.",
+   "Fonte per tensura:coercion: porta gli EP sopra 5,000 (strettamente).",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:sound_domination: padroneggia la Sound Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:sound_manipulation: padroneggia almeno 3 abilità permanenti #tensura:wind_skills o #tensura:sound_skills. Voice Cannon, Wind Manipulation e Sense Soundwave sono un trio concretamente ottenibile.",
+   "Fonte per tensura:voice_cannon: padroneggia Coercion e supera 10,000 EP.",
+   "Fonte di tensura:wind_manipulation: ottieni un Lesser Wind Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte per tensura:sense_soundwave: padroneggia Danger Sense possedendo Magic Sense.",
+   "Fonte per tensura:danger_sense: porta gli EP sopra 0 (strettamente).",
+   "Fonte di tensura:magic_sense: si ottiene quando apprendi Danger Sense, oppure con il suo percorso nativo legato a oscurità/cecità.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte per tensura:thought_acceleration: supera 8,000 EP per attivare l'ottenimento nativo.",
+   "Fonte per tensura:universal_perception: padroneggia Magic Sense e apprendi del tutto Sense Heat Source e Sense Soundwave.",
+   "Fonte di tensura:sense_heat_source: apprendi in modo permanente Echo Endures dai libri casuali attivi con peso positivo; quando la apprendi ti concede questo senso.",
+   "Fonte per trstarlight:echo_endures: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:weather_domination: padroneggia la Weather Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte per tensura:weather_manipulation: padroneggia Water Manipulation, Wind Manipulation e Lightning Manipulation.",
+   "Fonte di tensura:water_manipulation: ottieni un Lesser Water Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:lightning_manipulation: ottieni un Lesser Wind Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:wind_domination: padroneggia la Wind Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000."
+  ],
+  "trnightmare:hive_king": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. L'acquisizione ha una lista di requisiti, ma l'abilità non ha alcun effetto attivo o passivo né un gestore esterno. Dal codice risulta un segnaposto.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:hopeful_manas": [
+   "Ottieni l'ego hopeful corrispondente su tensura:unyielding, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:sariel; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:sariel: segui il percorso di sblocco completo di trnightmare:sariel in questa tabella.",
+   "Fonte di tensura:unyielding: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:joyful_manas": [
+   "Ottieni l'ego joyful corrispondente su trnightmare:endorse, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Possiedi Raguel esatta e permanente tramite il percorso verificato osservazione/alterazione/Skill Storage; l'evoluzione ordinaria difettosa e il suo controllo irraggiungibile sulle cure non servono.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Raguel si ottiene in modo permanente con il percorso verificato a parte: Pride Observation, poi supporto di Nodens, poi alterazione, poi Skill Storage. La sua evoluzione ordinaria difettosa non serve.",
+   "L'ego Joyful può restare legato a Endorse normale (da libro con peso positivo o iniziale). ManasUtils individua il bersaglio Joyful dal nome in base alla personalità più Raguel posseduta, indipendentemente da quale abilità ospita l'ego; l'assegnazione del nome a pagamento concede poi Joyful Manas. In un pack nuovo il nome è costato davvero 2.900.000 MP massimi permanenti. Concede padronanza appresa >=0, quindi il controllo canLearnSkill ereditato da Raguel sulla padronanza negativa non blocca questo percorso.",
+   "Riferimenti esatti ai prerequisiti (possesso, padronanza e alternative seguono le condizioni sopra): trnightmare:raguel, trnightmare:endorse.",
+   "Fonte per trnightmare:raguel: segui il percorso di sblocco completo di trnightmare:raguel in questa tabella.",
+   "Fonte di trnightmare:endorse: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:justice_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il predecessore/ospite richiesto, trnightmare:michael, non è disponibile: È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:leviathan": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:envy.",
+   "Vinci almeno 5 raid.",
+   "Devi avere almeno 1.500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,500,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Un'evoluzione riuscita consuma esattamente questi ID predecessori: tensura:envy. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:envy: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:lilith": [
+   "Usa il menu di evoluzione manuale di Nightmare con le Nightmare Ultimates e l'evoluzione di Lilith attive. L'evoluzione automatica non è necessaria per questo percorso manuale.",
+   "Padroneggia trnightmare:elegy E tensura:ranged_barrier E tensura:multilayer_barrier E tensura:reinforced_barrier. Raggiungi almeno 2.000 nell'attributo Barriera.",
+   "Devi avere MP massimi strettamente sopra il suo prezzo permanente di acquisizione configurato (di base 2.000.000 MP, scalati dalla regola del server sul costo di acquisizione). L'evoluzione consuma le abilità predecessore registrate; i predecessori impressi bloccano il passaggio."
+  ],
+  "trnightmare:livyatan": [
+   "Usa il menu di evoluzione manuale di Nightmare con le Nightmare Ultimates e l'evoluzione di Livyatan attive. L'evoluzione automatica non è necessaria per questo percorso manuale.",
+   "Padroneggia trnightmare:deluge E tensura:mana_manipulation E tensura:law_manipulation. Raggiungi almeno 2.000.000 EP massimi.",
+   "Devi avere MP massimi strettamente sopra il suo prezzo permanente di acquisizione configurato (di base 1.800.000 MP, scalati dalla regola del server sul costo di acquisizione). L'evoluzione consuma Deluge; un predecessore impresso blocca il passaggio."
+  ],
+  "trnightmare:lucifer": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Possiedi tensura:pride con padronanza appresa >= 0.",
+   "Padroneggia almeno 100 abilità.",
+   "Salute attuale al massimo al 40% del massimo.",
+   "Devi avere almeno 1.700.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,700,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Un'evoluzione riuscita consuma esattamente questi ID predecessori: tensura:pride. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:pride: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:lust_manas": [
+   "Ottieni l'ego lust corrispondente su tensura:lust, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:asmodeus; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:asmodeus: segui il percorso di sblocco completo di trnightmare:asmodeus in questa tabella.",
+   "Fonte di tensura:lust: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:mammon": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:merlin": [
+   "Aldan è registrata come trnightmare:merlin. Usa il suo menu di evoluzione manuale di Nightmare con le Nightmare Ultimates e l'evoluzione di Merlin attive.",
+   "Padroneggia trnightmare:infinity; apprendi tensura:sage E trnightmare:forbidden_knowledge. Padroneggia almeno 20 incantesimi e conserva almeno 10 incantesimi copiati in Infinity (la configurazione del server può cambiare entrambi i numeri).",
+   "Devi avere MP massimi strettamente sopra il prezzo permanente di acquisizione configurato. L'evoluzione consuma Infinity; un predecessore impresso blocca il passaggio. L'evoluzione automatica non è necessaria per il percorso manuale."
+  ],
+  "trnightmare:metatron": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:saint.",
+   "Vinci almeno 7 raid.",
+   "Padroneggia almeno 5 incantesimi sacri.",
+   "Devi avere almeno 950.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 950,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:saint. I predecessori impressi bloccano il passaggio.",
+   "Fonte di trnightmare:saint: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 4)."
+  ],
+  "trnightmare:michael": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:mood_maker": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. La lista manuale richiede destinyChangeUses>100 su Tuner, ma né Tuner né gli addon installati aggiornano mai quel contatore. Il percorso automatico legge lo stesso dato mancante ed è spento di base. Nessun PNG o percorso di creazione attivo fornisce Mood Maker; Alteration richiede esattamente Azathoth, non disponibile, e il Raphael diverso mantenuto non supera il controllo di classe di Raphael di Nightmare.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:necronomicon": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Accumula almeno 45,000 uccisioni native di umanoidi.",
+   "Padroneggia trnightmare:holy_demonic_inversion.",
+   "Padroneggia almeno 20 incantesimi.",
+   "Usa la modalità 1 Legion di Holy Demonic Inversion almeno 51 volte.",
+   "Usa la modalità 0 Alignment di Holy Demonic Inversion almeno 51 volte.",
+   "Padroneggia tensura:thought_acceleration.",
+   "Padroneggia tensura:universal_perception.",
+   "Padroneggia tensura:demon_lord_haki.",
+   "Padroneggia tensura:analytical_appraisal.",
+   "Devi avere almeno 300.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 300,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:holy_demonic_inversion. I predecessori impressi bloccano il passaggio.",
+   "Usa la modalità 0 di Holy Demonic Inversion almeno 51 volte per i cambi di Alignment e la modalità 1 almeno 51 volte per i cambi di Legion. Ogni pressione riuscita fa salire il proprio contatore, anche quando non c'è nessun sottoposto da convertire.",
+   "Fonte per tensura:analytical_appraisal: supera 20,000 EP o padroneggia Analyze per attivare l'ottenimento nativo.",
+   "Fonte per tensura:demon_lord_haki: abbi un allineamento adatto a un Signore dei Demoni, possiedi Haki e supera 200,000 EP.",
+   "Fonte per tensura:haki: padroneggia Coercion e supera 100,000 EP.",
+   "Fonte per tensura:coercion: porta gli EP sopra 5,000 (strettamente).",
+   "Fonte per tensura:thought_acceleration: supera 8,000 EP per attivare l'ottenimento nativo.",
+   "Fonte per tensura:universal_perception: padroneggia Magic Sense e apprendi del tutto Sense Heat Source e Sense Soundwave.",
+   "Fonte di tensura:magic_sense: si ottiene quando apprendi Danger Sense, oppure con il suo percorso nativo legato a oscurità/cecità.",
+   "Fonte per tensura:danger_sense: porta gli EP sopra 0 (strettamente).",
+   "Fonte di tensura:sense_heat_source: apprendi in modo permanente Echo Endures dai libri casuali attivi con peso positivo; quando la apprendi ti concede questo senso.",
+   "Fonte per trstarlight:echo_endures: si trova nel pool attivo dei libri di abilità casuali (peso configurato 1).",
+   "Fonte per tensura:sense_soundwave: padroneggia Danger Sense possedendo Magic Sense.",
+   "Fonte di trnightmare:holy_demonic_inversion: padroneggia Day/Night Inversion, che si apprende dal tomo nativo del Dwarf Magic Trainer o della torre dello stregone.",
+   "Fonte di trnightmare:day_night_inversion: apprendila dal suo tomo nativo, scambiandolo con il Dwarf Magic Trainer o trovandolo tra i tomi delle torri dello stregone in rovina indicati nelle prove."
+  ],
+  "trnightmare:nodens": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Possiedi trnightmare:lucifer con padronanza appresa >= 0.",
+   "EP massimi >= 40,000,000.",
+   "Padroneggia almeno 150 abilità.",
+   "Lucifer deve analizzare almeno 8 sottomodalità Ultimate; non servono ID di abilità distinti.",
+   "MP massimi >= 3,400,000.",
+   "Devi avere almeno 3.400.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 3,400,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:lucifer. I predecessori impressi bloccano il passaggio.",
+   "Una vera fonte delle modalità Ultimate analizzate è Pride Manas Observation: mantieni Lucifer padroneggiata, il suo ego Pride corrispondente sviluppato e con nome, e Pride Manas; tieni premuto Observation entro 15 blocchi mentre un altro partecipante attiva le sue Ultimate padroneggiate ottenute normalmente. Il listener ACTIVATE_SKILL installato copia ogni modalità mancante di una Unique/Ultimate padroneggiata. Sandalphon Judgment ne fornisce 5 e Asmodeus 6, oltre le 8 richieste. Chi le attiva deve usare una preimpostazione di abilità attiva; i normali wrapper onPressed diretti dei PNG non generano questo evento.",
+   "Quando la apprendi ricevi Ultimate Arroganz, il cui trasferimento nativo delle copie chiama il normale learnSubSkill per ogni sottomodalità di Lucifer salvata più le due modalità base di Lucifer. Ognuna fa pagare di nuovo il proprio prezzo permanente in MP massimi. Nel caso di prova nativo con 11 sottomodalità, le modalità copiate costano 9.7 M più 3.4 M per le modalità di Lucifer, per un totale di 16.5 M con i 3.4 M base di Nodens. Il totale varia con le modalità copiate salvate; tieni abbastanza capacità per il prezzo base e ogni modalità trasferita.",
+   "Fonte per trnightmare:lucifer: segui il percorso di sblocco completo di trnightmare:lucifer in questa tabella."
+  ],
+  "trnightmare:nun_manas": [
+   "Ottieni l'ego nun corrispondente su trnightmare:saint, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:metatron; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:metatron: segui il percorso di sblocco completo di trnightmare:metatron in questa tabella.",
+   "Fonte di trnightmare:saint: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 4)."
+  ],
+  "trnightmare:nyarlathotep": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:faust.",
+   "EP massimi >= 30,000,000.",
+   "Padroneggia tensura:spatial_domination.",
+   "Padroneggia tensura:lightning_domination.",
+   "Padroneggia tensura:wind_domination.",
+   "Padroneggia tensura:water_domination.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Padroneggia tensura:body_double.",
+   "Indaga a fondo almeno 30 bersagli diversi con trnightmare:faust (ognuno deve arrivare al livello di indagine 10 usando davvero la modalità Investigation tenuta premuta).",
+   "Devi avere almeno 1.550.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,550,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:faust. I predecessori impressi bloccano il passaggio.",
+   "Indaga a fondo 30 bersagli vivi con UUID diversi usando la modalità 1 Investigation di Faust. Tieni il bersaglio entro 5 blocchi, tieni premuto senza accovacciarti e porta ciascuno al livello di indagine 10. Ogni 200 tick tenuti (10 secondi) c'è 1 probabilità su 3 di aggiungere un livello; ogni bersaglio conta una volta sola, quando arriva a 10. Faust usa lo stesso vero contatore di Investigation sulla propria istanza.",
+   "Apprendere Nyarlathotep insegna anche Spacetime Manipulation per 1,000 MP massimi permanenti, se ti manca.",
+   "Fonte per tensura:body_double: raggiungi 100,000 EP e padroneggia Doppelganger oppure sconfiggi un boss Ifrit.",
+   "Fonte di tensura:doppelganger: apprendila dal suo tomo nativo, scambiandolo con il Dwarf Magic Trainer o trovandolo tra i tomi delle torri dello stregone in rovina indicati nelle prove.",
+   "Fonte di tensura:lightning_domination: padroneggia la Lightning Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:lightning_manipulation: ottieni un Lesser Wind Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:water_domination: padroneggia la Water Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:water_manipulation: ottieni un Lesser Water Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte di tensura:wind_domination: padroneggia la Wind Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:wind_manipulation: ottieni un Lesser Wind Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte per trnightmare:faust: segui il percorso di sblocco completo di trnightmare:faust in questa tabella."
+  ],
+  "trnightmare:paladin_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il predecessore/ospite richiesto, trnightmare:uriel_lord_of_vow, non è disponibile: È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:patient_manas": [
+   "Ottieni l'ego patient corrispondente su trnightmare:cadence, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:gabriel; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:gabriel: segui il percorso di sblocco completo di trnightmare:gabriel in questa tabella.",
+   "Fonte di trnightmare:cadence: padroneggia trnightmare:stasis e abbi MP massimi >=170.000 (il controllo usa davvero MAX_MAGICULE, nonostante il campo di configurazione si chiami epAcquirement). La padronanza iniziale di apprendimento è -1; resta valida la normale transazione di apprendimento a pagamento.",
+   "Fonte di trnightmare:stasis: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:pazuzu": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Deal Maker è disattivata, e Pazuzu è un'abilità ordinaria, quindi il menu manuale la rifiuta; il percorso automatico richiede auto_evolve=true.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:pride_manas": [
+   "Ottieni l'ego pride corrispondente su tensura:pride, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:lucifer; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:lucifer: segui il percorso di sblocco completo di trnightmare:lucifer in questa tabella.",
+   "Fonte di tensura:pride: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:raguel": [
+   "Ottieni Lucifer e il suo Pride Manas corrispondente. Mira a sentient_boss_velgrynd, che compare naturalmente, entro 64 blocchi tenendo premuto Pride Observation per 20 tick; la mappatura visiva installata fornisce Raguel esatta e ne copia le modalità, aggirando i tag di saccheggio altrimenti restrittivi.",
+   "Ottieni Nodens con il vero percorso delle 8 sottomodalità Ultimate analizzate. Quando la apprendi ricevi Ultimate Arroganz e Skill Storage; la prima trasferisce le modalità copiate di Lucifer prima che Lucifer venga consumata.",
+   "Usa la modalità 1 di Extra Ultimate Arroganz per aprire il vero menu di alterazione, seleziona Raguel copiata e conferma. Il Mixin installato sul client invia RequestNodensSkillMenuPacket(modalità 4), la cui normale risposta del server applica l'alterazione a 2 volte il prezzo di acquisizione predefinito di Raguel: 1.800.000 MP attuali, con il nuovo prezzo base di 900.000. Raguel viene salvata nella memoria di Skill Storage concessa.",
+   "Apri Skill Storage e usa il vero pulsante CREATE su Raguel. Ottieni Raguel permanente (removeTime=-1) a padronanza 0 con NoMagiculeCost, senza un secondo prezzo in MP massimi né il flag proxy senza padronanza. Non viene riaperto nessun duplicato disattivato.",
+   "Il vecchio percorso di evoluzione ordinario resta difettoso: Raguel deriva da EndorseSkill e non da UltimateSkill di Nightmare, quindi il menu di evoluzione manuale la rifiuta; inoltre la condizione sulle cure cita una statistica non registrata. Il percorso verificato osservazione/alterazione/magazzino è indipendente.",
+   "Riferimenti esatti ai prerequisiti (possesso, padronanza e alternative seguono le condizioni sopra): trnightmare:lucifer, trnightmare:pride_manas, trnightmare:nodens.",
+   "Fonte per trnightmare:lucifer: segui il percorso di sblocco completo di trnightmare:lucifer in questa tabella.",
+   "Fonte per trnightmare:pride_manas: segui il percorso di sblocco completo di trnightmare:pride_manas in questa tabella.",
+   "Fonte per trnightmare:nodens: segui il percorso di sblocco completo di trnightmare:nodens in questa tabella."
+  ],
+  "trnightmare:raphael_knowledge": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:raphael_wisdom": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:raziel": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. enableUltimateEvolution=false già impostato; va lasciato così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:samael": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:deadly_poison.",
+   "Padroneggia tensura:spatial_domination.",
+   "Padroneggia tensura:multilayer_barrier.",
+   "Padroneggia tensura:spatial_motion.",
+   "Uccidi almeno 1,500 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Raggiungi il 100% di Lethal Dose in 25 passaggi distinti da sotto 100 a 100.",
+   "MP massimi >= 900,000.",
+   "Devi avere almeno 900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:deadly_poison. I predecessori impressi bloccano il passaggio.",
+   "Raggiungi il 100% di Lethal Dose 25 volte distinte con Deadly Poison. Tieni premuta la modalità 1 di Poison Refinement per accumulare la dose (2.5% al secondo, 5% con padronanza; 80 MP al secondo), poi usa la modalità 2 di Deadly Domain al 100% per riportarla a 0 prima del ciclo successivo. Conta solo il passaggio da sotto 100 a 100; restare a 100 non aggiunge altro. Se ti manca, apprendere Samael apprende anche Spacetime Manipulation per 1.000 MP massimi permanenti.",
+   "Fonte per tensura:multilayer_barrier: si ottiene padroneggiando Ranged Barrier.",
+   "Fonte per tensura:ranged_barrier: uccidi almeno una volta l'Ifrit nativo e abbi EP >= 80,000.",
+   "Fonte di tensura:spatial_domination: padroneggia la Spatial Manipulation corrispondente e porta gli EP strettamente sopra 400.000; la conferma della padronanza può concederla anche con EP base >=400.000.",
+   "Fonte di tensura:spatial_manipulation: ottieni un Lesser Space Spirit con la normale preghiera agli spiriti o tramite contratto.",
+   "Fonte per tensura:spatial_motion: si ottiene padroneggiando la magia Warp Portal.",
+   "Fonte di tensura:warp_portal: apprendila dal suo tomo nativo, scambiandolo con il Dwarf Magic Trainer o trovandolo tra i tomi delle torri dello stregone in rovina indicati nelle prove.",
+   "Fonte di trnightmare:deadly_poison: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:sandalphon_judgment": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Vinci almeno 15 raid.",
+   "Padroneggia almeno 25 abilità.",
+   "Padroneggia tensura:murderer.",
+   "Devi avere almeno 500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 500,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:murderer. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:murderer: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:sandalphon_punishment": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Variante interna di Sandalphon Judgment: non ha un'acquisizione propria, una lista manuale, un peso positivo nei libri di studio, un'abilità innata di razza, una ricompensa di missione né un'assegnazione normale.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:sariel": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:unyielding.",
+   "Vinci almeno 10 raid.",
+   "Dai un nome ad almeno 25 entità (il controllo reale usa la statistica cumulativa delle entità nominate).",
+   "Uccidi almeno 100 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Devi avere almeno 500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 500,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:unyielding. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:unyielding: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:satanael": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:secretive_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. enableUltimateEvolution=false già impostato; va lasciato così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:shub_niggurath": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:sloth_manas": [
+   "Ottieni l'ego sloth corrispondente su tensura:sloth, se l'attuale whitelist degli ego lo consente; padroneggiare o usare un'abilità adatta tira la probabilità di ego configurata, e può concederlo anche il percorso con l'oggetto essenza relativo.",
+   "Evolvi mantenendo esattamente l'ospite trnightmare:belphegor; l'assistente di evoluzione trasferisce il suo ego dal predecessore all'ospite.",
+   "Sviluppa l'ego attraverso le sue vere fasi sociali e di crescita fino a manasReady o fase confermata >=4. Un tentativo di fase fallito dimezza i punti sociali; i tentativi hanno una ricarica di 12 minuti.",
+   "Dai un nome all'ego pronto con il normale procedimento di assegnazione del nome. La tassa predefinita per il nome, in MP massimi permanenti, è 2 volte il maggiore tra 1.000.000 e il prezzo di acquisizione dell'abilità che ospita quell'ego. La prima volta che apprendi il Manas risultante paghi anche il suo normale prezzo di acquisizione. Servono sia la personalità dell'ego corrispondente sia l'ospite esatto posseduto.",
+   "Il Manas eredita padronanza e nome dell'ospite. Non è una ricompensa indipendente dei libri casuali e non sostituisce un ospite non disponibile con la variante di un altro addon.",
+   "Fonte per trnightmare:belphegor: segui il percorso di sblocco completo di trnightmare:belphegor in questa tabella.",
+   "Fonte di tensura:sloth: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:surya": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia trnightmare:metatron.",
+   "Vinci almeno 15 raid.",
+   "Padroneggia almeno 5 incantesimi sacri.",
+   "Spendi almeno 10,000 Spiritrons in totale tramite costi reali delle abilità.",
+   "Devi avere almeno 1.500.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,500,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:metatron. I predecessori impressi bloccano il passaggio.",
+   "Spendi in totale 10.000 Spiritron con abilità che costano davvero Spiritron. Metatron genera Spiritron finché gli MP attuali raggiungono la soglia configurata; la sua Disintegration tenuta premuta, rilasciata dopo più di 5 secondi su un bersaglio entro 20 blocchi, consuma Spiritron tramite il vero contatore della statistica. Il requisito misura gli Spiritron spesi, non quante volte lanci l'incantesimo.",
+   "Fonte per trnightmare:metatron: segui il percorso di sblocco completo di trnightmare:metatron in questa tabella."
+  ],
+  "trnightmare:susanoo": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:cook.",
+   "Uccidi almeno 350 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Padroneggia almeno 45 abilità.",
+   "Devi avere almeno 600.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 600,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Un'evoluzione riuscita consuma esattamente questi ID predecessori: tensura:cook. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:cook: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:tantalus": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:villain.",
+   "EP attuali >= 2,000,000.",
+   "Accumula almeno 2,500 uccisioni native di umani.",
+   "Ottieni No Remorse uccidendo (con accredito) una vittima con FearV o superiore.",
+   "Ottieni No Love uccidendo (con accredito) un tuo sottoposto o alleato con EP massimi > 1,000,000.",
+   "Ottieni No Shame uccidendo (con accredito) una vittima che ha insieme Debolezza, Cecità e Nausea.",
+   "Devi avere almeno 600.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Il menu crea un'istanza in apprendimento a padronanza -100.0 senza addebito iniziale di MP. Completa 100.0 punti di apprendimento, poi paga 600.000 MP massimi permanenti moltiplicati per mpSkillCost/100 (di base 100%). Gli MP massimi devono essere strettamente superiori a quel prezzo; il prezzo iniziale zero non rende gratuita l'abilità completata.",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:villain. I predecessori impressi bloccano il passaggio.",
+   "Mentre possiedi in modo permanente Villain appresa (padronanza >=0) ed EP massimi >=2.000.000, ottieni tutte e tre le tappe di uccisione di giocatori accreditate prima di rinascere: No Remorse uccidendo un bersaglio con Paura V o superiore; No Love uccidendo un tuo sottoposto o alleato con EP massimi strettamente sopra 1.000.000; No Shame uccidendo un bersaglio che ha insieme Debolezza, Cecità e Nausea. Una sola vittima può soddisfare più condizioni. La rinascita del giocatore azzera tutti e tre i contatori. Un Giocatore alleato che collabora in PvP consentito evita il blocco degli attacchi ai PNG posseduti. Padroneggia Villain a parte prima dell'evoluzione finale.",
+   "Fonte di tensura:villain: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:tenebrosum": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Richiede esattamente trnightmare:shub_niggurath, che resta disattivata. Un altro Shub-Niggurath mantenuto nel pack non soddisfa il controllo.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:true_hero": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:chosen_one.",
+   "Completa il risveglio da Vero Eroe.",
+   "EP massimi >= 5,000,000.",
+   "Completa tutte e 3 le fasi native del Coraggio del Vero Eroe.",
+   "Completa la fase nativa di True Love su un server dedicato; in giocatore singolo integrato questo controllo viene superato in automatico.",
+   "MP massimi >= 900,000.",
+   "Devi avere almeno 900.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 900,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:chosen_one. I predecessori impressi bloccano il passaggio.",
+   "Il Coraggio si registra mentre possiedi Chosen One padroneggiata con EP massimi >=5.000.000. Dopo 25 vittorie nei raid, subisci un colpo da un attaccante vivo con EP massimi almeno doppi dei tuoi (Coraggio 1). Con la salute all'80% o meno, infliggi danni positivi a un bersaglio del genere (Coraggio 2). Resta entro 30 blocchi dal bersaglio registrato per 60 tick/3 secondi per arrivare a Coraggio 3; superare i 30 blocchi azzera il timer, mentre se il bersaglio sparisce o muore la fase si completa comunque.",
+   "Sui server multigiocatore, True Love richiede in più Coraggio 3 e almeno 50 eventi cumulativi di assegnazione del nome: uccidi direttamente, entro 8 blocchi, un Giocatore distinto il cui nome di esistenza non vuoto e il cui UUID del proprietario permanente lo identificano come tuo sottoposto con nome, e che non sia in no_ep_plunder. Usa il PvP normale consentito, fuori dallo spawn protetto e dai duelli, senza protezione dai danni tra compagni. Il possesso di un giocatore usa il suo UUID per il combattimento, quindi dargli un nome non attiva il blocco dei danni ai PNG posseduti. In giocatore singolo integrato questo controllo di True Love viene saltato.",
+   "Fonte di tensura:chosen_one: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:tsukiyomi": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Padroneggia tensura:shadow_striker.",
+   "Salute attuale al massimo al 50% del massimo.",
+   "Uccidi almeno 500 mob (statistica vanilla delle uccisioni totali di mob).",
+   "Devi avere almeno 600.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 600,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: tensura:shadow_striker. I predecessori impressi bloccano il passaggio.",
+   "Fonte di tensura:shadow_striker: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 2)."
+  ],
+  "trnightmare:ultimate_arroganz": [
+   "Ottieni Nodens con il suo percorso esatto Lucifer/manuale. Nodens.onLearnSkill concede direttamente Ultimate Arroganz con NoMagiculeCost=true. È la vera fonte di questa abilità di supporto, non un'estrazione indipendente da libro Ultimate.",
+   "Riferimenti esatti richiesti (possesso, padronanza e alternative seguono le condizioni qui sopra): trnightmare:nodens.",
+   "Fonte per trnightmare:nodens: segui il percorso di sblocco completo di trnightmare:nodens in questa tabella."
+  ],
+  "trnightmare:uriel_lord_of_oath": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:uriel_lord_of_vow": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:veldora_lord_of_storms": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:velgaia_lord_of_earth": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Velgaia non ha un boss, un seme né un'immagine mentale iniziale. L'insegnamento richiede reputazione Inner World >=500, ma senza l'immagine mentale la sua modalità di interazione resta nascosta. I comandi da operatore sulle relazioni coi draghi non valgono.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:velgrynd_lord_of_scorch": [
+   "Ottieni Inner World con EP>100.000 e MP massimi base >=1.000; il completamento normale costa 1.000 MP massimi permanenti e richiede di averne strettamente di più. Poi uccidi Velgrynd, che compare naturalmente, per il suo seme di drago (25% di probabilità). Il pack attiva la sua rara comparsa al posto del Leech Lizard (rarità 12.000).",
+   "Consuma il suo seme esatto avendo capacità libera per immagini mentali e il possesso mondiale del seme non rivendicato. Solo i tre semi registrati di tempesta, gelo e arsura creano immagini mentali.",
+   "Sviluppa il rapporto con il drago in Inner World con offerte, chat e prove fino a reputazione >=500; apprendi l'abilità innata nativa che insegna (Acceleration per Velgrynd, Cessation per Velzard).",
+   "Ogni tentativo di insegnamento valido ha il 5% di probabilità. L'insegnamento apprende la Ultimate a padronanza 0 e concede Pseudo Dragon Body. Costa 1.000.000 MP massimi permanenti moltiplicati per mpSkillCost/100; parti con strettamente più di quel prezzo. L'evoluzione automatica non serve."
+  ],
+  "trnightmare:velzard_lord_of_frost": [
+   "Ottieni Inner World con EP>100.000 e MP massimi base >=1.000; il completamento normale costa 1.000 MP massimi permanenti e richiede di averne strettamente di più. Poi uccidi Velzard, che compare naturalmente, per il suo seme di drago (25% di probabilità). Il pack attiva la sua rara comparsa al posto del Leech Lizard (rarità 12.000).",
+   "Consuma il suo seme esatto avendo capacità libera per immagini mentali e il possesso mondiale del seme non rivendicato. Solo i tre semi registrati di tempesta, gelo e arsura creano immagini mentali.",
+   "Sviluppa il rapporto con il drago in Inner World con offerte, chat e prove fino a reputazione >=500; apprendi l'abilità innata nativa che insegna (Acceleration per Velgrynd, Cessation per Velzard).",
+   "Ogni tentativo di insegnamento valido ha il 5% di probabilità. L'insegnamento apprende la Ultimate a padronanza 0 e concede Pseudo Dragon Body. Costa 1.000.000 MP massimi permanenti moltiplicati per mpSkillCost/100; parti con strettamente più di quel prezzo. L'evoluzione automatica non serve."
+  ],
+  "trnightmare:wise_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Entrambi gli ospiti alternativi nativi, trnightmare:raphael_knowledge e trnightmare:raphael_wisdom, restano disattivati; le varianti di Raphael mantenute nel pack non vengono accettate.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:wrath_manas": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Il predecessore/ospite richiesto, trnightmare:satanael, non è disponibile: È nella blacklist globale dei duplicati e delle abilità ritirate; va lasciata così.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:yaoyorozu": [
+   "Usa il menu di evoluzione manuale di Nightmare con Nightmare Ultimates ed evoluzione Yaoyorozu attivi.",
+   "Apprendi tensura:analyst E trnightmare:manufacturer; padroneggia almeno 100 abilità E almeno 40 incantesimi; registra almeno 3 vittorie nei raid. La lista manuale registrata non richiede la padronanza delle due abilità predecessore.",
+   "Devi avere MP massimi strettamente sopra il prezzo permanente di acquisizione configurato (di base 2.000.000 MP, scalati dalla regola del server sul costo di acquisizione). L'evoluzione consuma entrambi i predecessori; i predecessori impressi bloccano il passaggio.",
+   "La conferma automatica cerca tensura:manufacturer, che non è il Manufacturer registrato di Nightmare. Usa il percorso manuale registrato; un nome visualizzato uguale non ripara quella conferma."
+  ],
+  "trnightmare:yog-sotohort": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. I tre flag richiesti vengono letti dall'NBT persistente del giocatore, mentre la cattura di Yog Sothoth li salva solo sull'istanza dell'abilità. Il test nativo di scrittura e controllo riproduce l'incongruenza.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:yog_sothoth": [
+   "Usa il menu registrato di evoluzione manuale di Nightmare con nightmare_ultimates=true; l'evoluzione automatica non serve per un'implementazione valida di UltimateSkill di Nightmare.",
+   "Possiedi trnightmare:time_traveler permanente e appresa del tutto. Time Traveler non richiede la padronanza completa; padroneggia le altre tre abilità predecessore elencate.",
+   "Padroneggia tensura:usurper.",
+   "Padroneggia tensura:infinity_prison.",
+   "Padroneggia tensura:absolute_severance.",
+   "Accumula almeno 26 salvataggi/riavvolgimenti reali di Time Traveler tramite i suoi normali callback.",
+   "Devi avere almeno 1.101.000 MP massimi per il controllo di capacità comune alle evoluzioni. Se il prezzo permanente in MP massimi non è zero, l'apprendimento normale richiede di superarlo strettamente.",
+   "Padronanza iniziale 0.0; paghi 1,101,000 MP massimi permanenti, moltiplicati per mpSkillCost/100 (predefinito 100%).",
+   "Se l'evoluzione riesce, consuma esattamente questi ID predecessori: trnightmare:time_traveler, tensura:usurper, tensura:infinity_prison, tensura:absolute_severance. I predecessori impressi bloccano il passaggio.",
+   "Accumula 26 attivazioni di salvataggio/riavvolgimento di Time Traveler. La sua normale chiamata onTick crea di tanto in tanto un salvataggio automatico dopo un intervallo interno di 120 chiamate; conta le chiamate, non 120 tick di Minecraft. Anche Reverse Fate riuscito o i riavvolgimenti alla morte fanno salire lo stesso contatore. Se ti manca, apprendere Yog Sothoth apprende anche Spacetime Manipulation per 1.000 MP massimi permanenti.",
+   "Fonte di tensura:absolute_severance: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:infinity_prison: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di tensura:usurper: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1).",
+   "Fonte di trnightmare:time_traveler: può uscire tra le abilità iniziali di un nuovo personaggio. Si trova anche nei libri di abilità casuali (peso configurato 1)."
+  ],
+  "trnightmare:zehirete": [
+   "Impostazione del pack: questa Ultimate non si può sbloccare in sopravvivenza. Richiede Hero Banner Blessing. L'unico modo normale di ottenerla è BossRewards uccidendo esattamente sentient_boss_masayuuki mentre possiedi Gift/Astraea; il pack registra Masayuuki ma non prevede generazione naturale, evocazione, dati di comparsa in biomi o strutture né altra fonte. Aggiungere il prerequisito a mano non dimostra che esista un percorso in sopravvivenza.",
+   "Un'abilità con nome simile di un altro addon è un'abilità diversa; non soddisfa i prerequisiti per ID esatto di questa abilità."
+  ],
+  "trnightmare:accelerator_level_5": [
+   "(Padroneggiare trnightmare:accelerator E Sbloccare il livello 5 nell'albero di progressione accelerator E Registrare almeno 1.000 riflessi di accelerator E Registrare almeno 50 uccisioni con i riflessi di accelerator E Registrare almeno 1 limiti di accelerator superati da vivo E Avere almeno 400.000 EP massimi E Essere un Vero Eroe O un Vero Signore dei Demoni E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:accelerator) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:asriel_dreemurr": [
+   "Evolvi Plant dopo aver raccolto le sette anime richieste, raggiunto lo stato di risveglio richiesto e registrato di base 250 uccisioni di Majin Plant. Il prezzo permanente di acquisizione configurato è 5.000.000 MP massimi. Anima e stato di risveglio richiesti li stabilisce la lista nativa dal vivo."
+  ],
+  "trnightmare:azi_dahaka": [
+   "(Padroneggiare trnightmare:scavenger E Registrare almeno 10.000.000 EP da oggetti con azi E Registrare almeno 5 boss uccisi con azi E ((Impostazione del server: evoluzione Ultimate attiva E ultimate di nightmare) E (padronanza (0) sotto 0 O Escluso: altra ultimate)) E MP massimi permanenti strettamente sopra 900.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:camael": [
+   "(Completare l'apprendimento di tensura:severer (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:absolute_severance (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:law_manipulation (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:spatial_motion (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:steel_strength (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:haki (padronanza almeno 0; non serve la padronanza completa) E ((Impostazione del server: evoluzione Ultimate attiva E ultimate di nightmare) E (padronanza (0) sotto 0 O Escluso: altra ultimate)) E MP massimi permanenti strettamente sopra 2.600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:chastiefol_true_form": [
+   "(Padroneggiare trnightmare:chastiefol E Registrare almeno 300 uccisioni con chastiefol E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E int (0) almeno 20 E Avere almeno 400.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:chastiefol) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:fortuna": [
+   "(Padroneggiare tensura:mathematician E Padroneggiare tensura:spatial_domination E Padroneggiare tensura:sacred_haki E Registrare almeno 1.000 schivate di fortuna E Risvegliarsi come Vero Eroe E Avere almeno 2.000.000 EP massimi E ((Impostazione del server: evoluzione Ultimate attiva E ultimate di nightmare) E (padronanza (0) sotto 0 O Escluso: altra ultimate)) E MP massimi permanenti strettamente sopra 400.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:gideon": [
+   "(Padroneggiare trnightmare:creation E Registrare almeno 300 colpi di martello di creation E Registrare almeno 50 nemici inghiottiti con creation E Registrare almeno 200 colpi di roccia di creation E Avere almeno 400.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:creation) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:grace_flash": [
+   "Devi essere di una di queste razze: trnightmare:lesser_goddess, trnightmare:medium_class_goddess, trnightmare:higher_class_goddess, trnightmare:archangel, trnightmare:princess_of_goddess, trnightmare:daughter_of_light, trnightmare:divine_soldier, trnightmare:lance_corporal, trnightmare:wingless_goddess, trnightmare:nameless_goddess, trnightmare:accursed_goddess, trnightmare:brother_of_chaos; apri l'albero di progressione Goddess Clan e sblocca Grace: Flash. Costo del nodo: 500.000 MP, 64 x trnightmare:holy_essence, 4 x trnightmare:elder_essence."
+  ],
+  "trnightmare:grace_ocean": [
+   "Devi essere di una di queste razze: trnightmare:lesser_goddess, trnightmare:medium_class_goddess, trnightmare:higher_class_goddess, trnightmare:archangel, trnightmare:princess_of_goddess, trnightmare:daughter_of_light, trnightmare:divine_soldier, trnightmare:lance_corporal, trnightmare:wingless_goddess, trnightmare:nameless_goddess, trnightmare:accursed_goddess, trnightmare:brother_of_chaos; apri l'albero di progressione Goddess Clan e sblocca Grace: Ocean. Costo del nodo: 500.000 MP, 64 x trnightmare:holy_essence, 4 x trnightmare:elder_essence."
+  ],
+  "trnightmare:grace_sunshine": [
+   "Devi essere di una di queste razze: trnightmare:lesser_goddess, trnightmare:medium_class_goddess, trnightmare:higher_class_goddess, trnightmare:archangel, trnightmare:princess_of_goddess, trnightmare:daughter_of_light, trnightmare:divine_soldier, trnightmare:lance_corporal, trnightmare:wingless_goddess, trnightmare:nameless_goddess, trnightmare:accursed_goddess, trnightmare:brother_of_chaos; apri l'albero di progressione Goddess Clan e sblocca Grace: Sunshine. Costo del nodo: 500.000 MP, 64 x trnightmare:holy_essence, 4 x trnightmare:elder_essence."
+  ],
+  "trnightmare:grace_tornado": [
+   "Devi essere di una di queste razze: trnightmare:lesser_goddess, trnightmare:medium_class_goddess, trnightmare:higher_class_goddess, trnightmare:archangel, trnightmare:princess_of_goddess, trnightmare:daughter_of_light, trnightmare:divine_soldier, trnightmare:lance_corporal, trnightmare:wingless_goddess, trnightmare:nameless_goddess, trnightmare:accursed_goddess, trnightmare:brother_of_chaos; apri l'albero di progressione Goddess Clan e sblocca Grace: Tornado. Costo del nodo: 500.000 MP, 64 x trnightmare:holy_essence, 4 x trnightmare:elder_essence."
+  ],
+  "trnightmare:king_in_yellow": [
+   "(Padroneggiare tensura:demon_marionette E Padroneggiare tensura:spatial_domination E Padroneggiare tensura:body_double E Padroneggiare tensura:multilayer_barrier E Padroneggiare tensura:thought_acceleration E Padroneggiare tensura:law_manipulation E Avere almeno 25 sottoposti E Padroneggiare almeno 35 abilità E Non possedere altre Ultimate oltre ai predecessori accettati da questa evoluzione E (ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E MP massimi permanenti strettamente sopra 666.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:luzbel": [
+   "I dati nativi di evoluzione controllati non mostrano una lista esatta di requisiti per questa abilità. Fai riferimento alla sua progressione nativa di abilità o razza e alle assegnazioni da script. La sola presenza nel registro non la rende una ricompensa iniziale casuale; libri di abilità e bottino naturale hanno regole a parte."
+  ],
+  "trnightmare:maat": [
+   "(Padroneggiare trnightmare:karma E Sbloccare megalovania nell'albero di progressione karma E Registrare almeno 200 uccisioni bad time di karma E Registrare almeno 50 abbattimenti slam di karma E Registrare almeno 1 bad time di karma superati da vivo E Avere almeno 400.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:karma) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:meltdowner_level_5": [
+   "(Padroneggiare trnightmare:meltdowner E Sbloccare il livello 5 nell'albero di progressione meltdowner E Registrare almeno 300 uccisioni col raggio di meltdowner E Registrare almeno 25 uccisioni col muro di meltdowner E Registrare almeno 1 surriscaldamenti di meltdowner superati da vivo E Avere almeno 400.000 EP massimi E Essere un Vero Eroe O un Vero Signore dei Demoni E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:meltdowner) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:pelios": [
+   "(Padroneggiare trnightmare:chromas E Sbloccare polychromatism nell'albero di progressione chromas E Registrare almeno 100 usi del rosso di chromas E Registrare almeno 100 usi dell'arancione di chromas E Registrare almeno 100 usi del giallo di chromas E Registrare almeno 100 usi del verde di chromas E Registrare almeno 100 usi del ciano di chromas E Registrare almeno 100 usi del blu di chromas E Registrare almeno 100 usi del viola di chromas E Registrare almeno 25 uccisioni policromatiche di chromas E Avere almeno 400.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:chromas) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:persephone": [
+   "(Padroneggiare trnightmare:concerto E Registrare almeno 1.000 bis ottenuti con concerto E Registrare almeno 20 concerti completati con concerto E Registrare almeno 200 colpi sweet dream di concerto E Avere almeno 400.000 EP massimi E Essere un Vero Eroe O un Vero Signore dei Demoni E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:concerto) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:phaethon": [
+   "(Padroneggiare trnightmare:deliverer E Registrare almeno 6 coreflame assorbite E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:deliverer) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:prometheus": [
+   "(Padroneggiare trnightmare:phaethon E Registrare almeno 12 coreflame assorbite E Registrare almeno 1 finali del boss khaslana E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:phaethon) E MP massimi permanenti strettamente sopra 1.200.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:qeteb": [
+   "I dati nativi di evoluzione controllati non mostrano una lista esatta di requisiti per questa abilità. Fai riferimento alla sua progressione nativa di abilità o razza e alle assegnazioni da script. La sola presenza nel registro non la rende una ricompensa iniziale casuale; libri di abilità e bottino naturale hanno regole a parte."
+  ],
+  "trnightmare:railgun_level_5": [
+   "(Padroneggiare trnightmare:electromaster E Sbloccare il livello 5 nell'albero di progressione electromaster E Registrare almeno 500 colpi di railgun E Registrare almeno 1 grandi uccisioni col railgun E Avere almeno 400.000 EP massimi E Essere un Vero Eroe O un Vero Signore dei Demoni E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:electromaster) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:solomon": [
+   "(Completare l'apprendimento di trnightmare:lemegeton (padronanza almeno 0; non serve la padronanza completa) E Padroneggiare almeno 40 incantesimi E Padroneggiare tensura:spatial_domination E Padroneggiare tensura:multilayer_barrier E Padroneggiare tensura:law_manipulation E Portare con sé 125 Soul Essence (0 in inventario) E Portare con sé 125 Daemon Essence (0 in inventario) E Portare con sé 27 Elder Essence (0 in inventario) E Portare con sé 7 Grimoire (Special A) (0 in inventario) E Avere almeno 12.000.000 EP massimi E Completare l'apprendimento di tensura:sage (padronanza almeno 0; non serve la padronanza completa) E (ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E MP massimi permanenti strettamente sopra 3.500.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:synthetic_mammon": [
+   "I dati nativi di evoluzione controllati non mostrano una lista esatta di requisiti per questa abilità. Fai riferimento alla sua progressione nativa di abilità o razza e alle assegnazioni da script. La sola presenza nel registro non la rende una ricompensa iniziale casuale; libri di abilità e bottino naturale hanno regole a parte."
+  ],
+  "trnightmare:trebes": [
+   "(Padroneggiare trnightmare:snatch E Registrare almeno 100 organi rubati con snatch E Registrare almeno 50 oggetti rubati con snatch E Registrare almeno 500.000 fisico drenato con snatch E Registrare almeno 10 sopravvivenze a salute bassa con snatch E Avere almeno 400.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E Apprendere in modo permanente trnightmare:snatch) E MP massimi permanenti strettamente sopra 600.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:velihility_lord_of_voids": [
+   "I dati nativi di evoluzione controllati non mostrano una lista esatta di requisiti per questa abilità. Fai riferimento alla sua progressione nativa di abilità o razza e alle assegnazioni da script. La sola presenza nel registro non la rende una ricompensa iniziale casuale; libri di abilità e bottino naturale hanno regole a parte."
+  ],
+  "trnightmare:vidar": [
+   "(Completare l'apprendimento di trnightmare:reprisal (padronanza almeno 0; non serve la padronanza completa) E Completare l'apprendimento di tensura:seer (padronanza almeno 0; non serve la padronanza completa) E Avere almeno 5.000.000 EP massimi E ((ultimate di nightmare E Impostazione del server: evoluzione Ultimate attiva) E (Apprendere in modo permanente trnightmare:reprisal E Apprendere in modo permanente tensura:seer)) E MP massimi permanenti strettamente sopra 1.000.000 per il prezzo configurato dell'evoluzione)"
+  ],
+  "trnightmare:world_map": [
+   "Possiedi Traveler e soddisfa le sue condizioni native di evoluzione: di base percorri 20.000 blocchi nell'Overworld e 10.000 nel Nether. L'evoluzione Ultimate di Nightmare deve essere attiva. Il prezzo permanente di acquisizione configurato è 510.000 MP massimi; fa fede la lista nativa dal vivo."
+  ]
+ }
+}

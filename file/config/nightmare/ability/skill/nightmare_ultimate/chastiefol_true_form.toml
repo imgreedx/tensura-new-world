@@ -1,0 +1,192 @@
+#The Cost for the Ultimate Skill: Chastiefol, True Form.
+mpAcquirement = 600000.0
+#Whether Chastiefol: True Form can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Chastiefol into Chastiefol: True Form.
+minEp = 400000.0
+#Whether evolving needs a True Demon Lord or True Hero awakening.
+requireAwakening = false
+#Races that may evolve Chastiefol into its True Form. Leave empty to allow any race.
+allowedRaces = []
+#Races that bear Sacred Treasure Release without any burden.
+burdenFreeRaces = ["trnightmare:true_fairy_king"]
+#Kills dealt by Chastiefol (any form) to evolve.
+chastiefolKills = 300
+#Uses of each of Chastiefol's forms to evolve. Forms your Fairy rank cannot wield yet are skipped.
+formUses = 20
+#Power multiplier on every Chastiefol form once Chastiefol: True Form is mastered.
+masteredPower = 1.25
+#Sacred Treasure Release: magicule cost.
+releaseCost = 20000.0
+#Sacred Treasure Release: seconds it lasts before the body gives out. 0 keeps it until you end it.
+releaseSeconds = 60
+#Sacred Treasure Release: seconds it lasts for a burden-free race. 0 keeps it until you end it.
+burdenFreeReleaseSeconds = 0
+#Sacred Treasure Release: damage multiplier on every Chastiefol form while released.
+releasePower = 2.0
+#Sacred Treasure Release: attack damage bonus while released (1.0 = +100%).
+releaseAttackBoost = 1.0
+#Sacred Treasure Release: armour bonus while released (1.0 = +100%).
+releaseArmorBoost = 1.0
+#Sacred Treasure Release: flying speed bonus while released (1.0 = +100%).
+releaseFlightBoost = 1.0
+#Sacred Treasure Release: movement speed bonus while released (1.0 = +100%).
+releaseSpeedBoost = 0.3
+#Sacred Treasure Release burden: share of max health drained each second. It never kills; the Release ends instead.
+releaseDrainPercent = 0.02
+#Sacred Treasure Release burden: seconds of exhaustion (Slowness, Weakness, Hunger) once it ends.
+exhaustionSeconds = 30
+#Sacred Treasure Release burden: exhaustion level (1 = level I).
+exhaustionLevel = 2
+#Sacred Treasure Release burden: seconds before it can be used again.
+recoverySeconds = 300
+#Sacred Treasure Release: seconds before a burden-free race can use it again.
+burdenFreeCooldownSeconds = 20
+#Form One, Chastiefol: magicule cost.
+spearCost = 8000.0
+#Form One, Chastiefol: cooldown in seconds.
+spearCooldown = 8
+#Form One, Chastiefol: length of the great spear in blocks.
+spearLength = 9.0
+#Form One, Chastiefol: flight speed in blocks per tick.
+spearSpeed = 2.8
+#Form One, Chastiefol: how hard it turns toward its target each tick (0..1).
+spearHoming = 0.3
+#Form One, Chastiefol: ticks it may fly before it bursts on its own.
+spearFlight = 40
+#Form One, Chastiefol: damage to whatever it pierces.
+spearDamage = 400.0
+#Form One, Chastiefol: damage of the cross-shaped explosion.
+crossDamage = 600.0
+#Form One, Chastiefol: radius of the cross-shaped explosion.
+crossRadius = 7.0
+#Form One, Chastiefol: whether the explosion carves a cross into the ground (also needs the skill grief gamerule).
+crossBreaksBlocks = true
+#Bumblebee: magicule cost.
+beeCost = 6000.0
+#Bumblebee: cooldown in seconds.
+beeCooldown = 12
+#Bumblebee: strikes in the swarm.
+beeStrikes = 24
+#Bumblebee: ticks between strikes.
+beeInterval = 2
+#Bumblebee: damage per strike.
+beeDamage = 120.0
+#Bumblebee: range it can find a target in.
+beeRange = 32.0
+#Tyrant Tempest: magicule cost.
+tempestCost = 12000.0
+#Tyrant Tempest: cooldown in seconds.
+tempestCooldown = 20
+#Tyrant Tempest: ticks the spear spins.
+tempestTicks = 60
+#Tyrant Tempest: radius of the spin.
+tempestRadius = 8.0
+#Tyrant Tempest: damage per hit.
+tempestDamage = 250.0
+#Tyrant Tempest: ticks between hits on the same target.
+tempestHitInterval = 5
+#Tyrant Tempest: how hard it flings what it hits.
+tempestKnockback = 1.4
+#Sabaki no Yari: magicule cost.
+judgementCost = 25000.0
+#Sabaki no Yari: cooldown in seconds.
+judgementCooldown = 45
+#Sabaki no Yari: ticks spent loading magic into the spear before it falls.
+judgementCharge = 40
+#Sabaki no Yari: height in blocks it falls from.
+judgementHeight = 32.0
+#Sabaki no Yari: damage at the centre of the impact.
+judgementDamage = 2500.0
+#Sabaki no Yari: radius of the impact.
+judgementRadius = 9.0
+#Sabaki no Yari: farthest spot it can be aimed at.
+judgementRange = 64.0
+#Sabaki no Yari: radius of the crater (also needs the skill grief gamerule). 0 leaves no crater.
+judgementCrater = 4.5
+#Form Two, Guardian: magicule cost.
+guardianCost = 20000.0
+#Form Two, Guardian: cooldown in seconds.
+guardianCooldown = 60
+#Form Two, Guardian: ticks it fights at your side.
+guardianDuration = 900
+#Form Two, Guardian: health.
+guardianHealth = 3000.0
+#Form Two, Guardian: height in blocks.
+guardianHeight = 8.0
+#Form Two, Guardian: damage per punch.
+guardianDamage = 300.0
+#Form Two, Guardian: ticks between punches.
+guardianPunchInterval = 16
+#Form Two, Guardian: damage of its ground slam.
+guardianSlamDamage = 700.0
+#Form Two, Guardian: radius of its ground slam.
+guardianSlamRadius = 5.0
+#Form Two, Guardian: ticks between ground slams.
+guardianSlamInterval = 60
+#Form Two, Guardian: reach of its punches in blocks.
+guardianReach = 6.0
+#Form Two, Guardian: range it hunts enemies in around you.
+guardianRange = 20.0
+#Form Four, Sunflower: magicule cost.
+sunflowerCost = 30000.0
+#Form Four, Sunflower: cooldown in seconds.
+sunflowerCooldown = 90
+#Form Four, Sunflower: height in blocks.
+sunflowerHeight = 18.0
+#Form Four, Sunflower: ticks it gathers light before it fires.
+sunflowerCharge = 60
+#Form Four, Sunflower: ticks the barrage lasts.
+sunflowerBarrage = 100
+#Form Four, Sunflower: seeds in the barrage.
+sunflowerSeeds = 300
+#Form Four, Sunflower: damage of each seed.
+sunflowerSeedDamage = 80.0
+#Form Four, Sunflower: blast radius of each seed.
+sunflowerSeedRadius = 2.5
+#Form Four, Sunflower: radius the barrage rains across.
+sunflowerArea = 16.0
+#Form Four, Sunflower: range it is planted and aimed in.
+sunflowerRange = 48.0
+#Form Four, Sunflower: whether seeds break blocks (also needs the skill grief gamerule).
+sunflowerBreaksBlocks = false
+#Form Five, Increase: magicule cost.
+increaseCost = 15000.0
+#Form Five, Increase: cooldown in seconds.
+increaseCooldown = 40
+#Form Five, Increase: spears in the army.
+increaseArmy = 24
+#Form Five, Increase: volleys it fires.
+increaseVolleys = 6
+#Form Five, Increase: spears in each volley.
+increasePerVolley = 8
+#Form Five, Increase: ticks between volleys.
+increaseInterval = 16
+#Form Five, Increase: damage per spear.
+increaseDamage = 180.0
+#Form Five, Increase: spear speed in blocks per tick.
+increaseSpeed = 3.5
+#Form Five, Increase: range of each volley.
+increaseRange = 64.0
+#Form Five, Increase: length of each spear in blocks.
+increaseSize = 4.0
+#Form Six, Yggdra Cloth: magicule cost.
+yggdraCost = 15000.0
+#Form Six, Yggdra Cloth: cooldown in seconds.
+yggdraCooldown = 60
+#Form Six, Yggdra Cloth: ticks it is worn.
+yggdraDuration = 900
+#Form Six, Yggdra Cloth: armour granted.
+yggdraArmor = 30.0
+#Form Six, Yggdra Cloth: armour toughness granted.
+yggdraToughness = 12.0
+#Form Six, Yggdra Cloth: attack damage granted by the forearm blades.
+yggdraAttack = 25.0
+#Form Six, Yggdra Cloth: extra melee reach in blocks.
+yggdraReach = 1.5
+#Form Six, Yggdra Cloth: share of incoming damage it shrugs off (0..1).
+yggdraReduction = 0.35
+#Form Six, Yggdra Cloth: share of each melee hit the blades also deal to enemies around the target.
+yggdraCleave = 0.6
+#Form Six, Yggdra Cloth: radius of the blade cleave.
+yggdraCleaveRadius = 3.5

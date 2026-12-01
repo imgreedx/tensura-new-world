@@ -1,0 +1,22 @@
+{
+  "name": "Necro Staff",
+  "icon": "goety:necro_staff",
+  "category": "goety:crafts/staff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'Ectoplasm lasciato dai Wraith ti ha dato un'idea. Con qualche $(l:intro/magical_components)Cursed Metal Ingot$() sei riuscito a potenziare la tua $(l:intro/dark_wand)Bacchetta$() e a creare un Bastone degno di un Negromante."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Necro Staff potenzia gli incantesimi di Necrurgia: per esempio, ti permette di evocare più di un Servo non morto per lancio."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_staff": 1
+  }
+}

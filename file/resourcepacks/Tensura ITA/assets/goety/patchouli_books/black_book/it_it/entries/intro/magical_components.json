@@ -1,0 +1,42 @@
+{
+  "name": "Componenti magici",
+  "icon": "goety:magic_emerald",
+  "category": "goety:intro",
+  "sortnum": 3,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con il tuo rudimentale Totem in mano, hai scoperto di poterlo usare per creare oggetti del tutto nuovi, utili a costruire ogni sorta di congegno magico e focus! Eppure dev'esserci un modo $(l:intro/cursed_infuser)più economico$() per procurarseli..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_ingot_craft",
+      "recipe2": "goety:empty_focus_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:shade/shade_stone_craft",
+      "recipe2": "goety:haunted/haunted_sapling_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:savage_tooth_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il Totem dell'Evocatore sembra avere degli Smeraldi al posto degli occhi. Hai la sensazione che non siano Smeraldi comuni. Ci sarà un modo per 'attivarli'?"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:magic_emerald_craft",
+      "recipe2": "goety:soul_emerald"
+    },
+    {
+      "anchor": "totem",
+      "type": "patchouli:crafting",
+      "recipe": "goety:totem_of_souls",
+      "text": "Sei finalmente riuscito a creare un vero simulacro del Totem dell'Evocatore. Questo Totem può contenere molta più Energia delle anime del Totem of Roots."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Macchine abominevoli",
+  "icon": "minecraft:end_stone",
+  "category": "goety:rumors",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I rotoli di guerra parlano di una variante potentissima, più forte persino dei Redstone Golem, che fu creata e poi esiliata in una terra perduta. Si racconta anche che alcuni studiosi annotarono come era stata costruita la bestia, prima di essere annientati. Ma di certo qualcosa di quegli scritti dev'essere sopravvissuto..."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/get_shrouded_blueprint",
+      "text": "Il rotolo accenna al fatto che la bestia potrebbe essere stata ideata da un essere de $(l)L'End$(), e che i suoi segreti si celano in un $(l)terminale del potere$()."
+    }
+  ]
+}

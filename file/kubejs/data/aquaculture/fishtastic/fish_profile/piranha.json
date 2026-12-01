@@ -1,0 +1,17 @@
+{
+  "base_weight": 15,
+  "size": {
+    "mean": 25.0,
+    "std_dev": 5.0
+  },
+  "zones": [
+    "river"
+  ],
+  "biome_weights": [
+    {
+      "biome": "#c:is_jungle",
+      "multiplier": 3.0
+    }
+  ],
+  "temperament": "fishtastic:aggressive"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Rotting Focus",
+  "icon": "goety:rotting_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il vero primo passo verso la Necroturgia è evocare e comandare uno zombie. Gli zombie esistono in molte varianti, e questo focus ti permette di evocarne una diversa a seconda del luogo e dell'ambiente in cui lanci l'incantesimo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/rotting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/necro_staff)Necro Staff$() evocherai più zombie alla volta."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:rotting_focus": 1
+  }
+}

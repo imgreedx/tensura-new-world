@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 600
+#Magicule cost to cast.
+magiculeCost = 600000.0
+#Cooldown in seconds, started by a finished cast.
+cooldown = 60
+#Cooldown in seconds after the chant is broken.
+interruptCooldown = 15
+#Casts allowed per real day, counted in UTC. 0 removes the limit.
+castsPerDay = 2
+#How far away the pillar can be aimed, in blocks.
+aimRange = 64.0
+#Radius of the pillar in blocks.
+radius = 25.0
+#Light damage at the center of the pillar.
+centerDamage = 5000.0
+#Light damage at the edge of the pillar.
+edgeDamage = 1250.0
+#Health lost during the chant that breaks it, as a share of max health. 0.25 is 25%.
+interruptHealthShare = 0.25

@@ -1,0 +1,45 @@
+{
+  "name": "Servi orso",
+  "icon": "minecraft:salmon",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fedeli e aggressivi, questi orsi sono ottimi servi per artigliare e sbranare i tuoi nemici. Sono anche una buona cavalcatura, senza bisogno di sella, se chiudi un occhio sulla loro lentezza."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puoi richiamare un orso fedele con un $(l:focuses/wild/mauling_focus)Mauling Focus$(), oppure con un rituale che ne evoca uno senza limiti di durata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bear_servant_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bear_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clicca con il tasto destro su un Servo orso fedele tenendo del pesce per curarlo. Se evochi un servo orso in un bioma freddo o con un $(l:crafts/staff/frost_staff)Frost Staff$(), comparirà invece un Servo orso polare."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:polar_bear_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un altro modo per ottenere un Servo orso polare è sottomettere un normale Orso polare con un rituale di conversione."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_polar_bear_to_polar_bear_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I Servi orso evocati con i rituali possono riprodursi tra loro se li clicchi con il tasto destro tenendo dei Honeycomb."
+    }
+  ]
+}

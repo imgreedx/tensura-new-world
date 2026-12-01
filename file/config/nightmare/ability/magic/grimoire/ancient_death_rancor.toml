@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 40
+#Magicule cost to cast.
+magiculeCost = 35000.0
+#Cooldown in seconds.
+cooldown = 35
+#How far an aimed target can be, in blocks.
+range = 40.0
+#Number of spirits.
+spirits = 5
+#Ticks the spirits rise before they hunt.
+riseTicks = 20
+#Speed of each spirit, in blocks per tick.
+speed = 0.55
+#How sharply spirits turn, 0 to 1.
+turn = 0.1
+#Damage of each spirit.
+damage = 280.0
+#How long a spirit hunts, in ticks.
+lifeTicks = 200

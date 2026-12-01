@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 20
+#Magicule cost.
+magiculeCost = 12000.0
+#Cooldown in seconds.
+cooldown = 20
+#How far away the pool can be centred, in blocks.
+aimRange = 24.0
+#Radius of the pool in blocks.
+radius = 6.0
+#How long the pool lasts, in ticks.
+durationTicks = 200
+#Total damage per second to every enemy standing in the pool. Also used by the pool Great Eruption leaves behind.
+damagePerSecond = 29.0
+#Seconds an enemy in the pool burns, refreshed every second.
+burnSeconds = 3.0
+#Slowness amplifier inside the pool. 1 means Slowness II.
+slownessAmplifier = 1

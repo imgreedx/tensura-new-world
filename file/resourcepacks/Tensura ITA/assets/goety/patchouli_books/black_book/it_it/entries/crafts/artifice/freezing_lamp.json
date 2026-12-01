@@ -1,0 +1,15 @@
+{
+  "name": "Freezing Lamp",
+  "icon": "goety:freezing_lamp",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una Redstone Lamp intrisa di un gelo eterno, che congela lentamente l'area circostante. Quando riceve corrente, la lampada si spegne e smette di funzionare."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:freezing_lamp"
+    }
+  ]
+}

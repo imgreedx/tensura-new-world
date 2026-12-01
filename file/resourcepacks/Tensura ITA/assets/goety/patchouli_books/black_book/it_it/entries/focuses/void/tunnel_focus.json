@@ -1,0 +1,22 @@
+{
+  "name": "Tunnel Focus",
+  "icon": "goety:tunnel_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Usare questo focus su un muro o sul pavimento crea un tunnel etereo che conduce dall'altra parte. I tunnel restano aperti solo per poco tempo e non possono attraversare certi blocchi."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/tunnel_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/void_staff)Void Staff$() la dimensione del tunnel passa da 3x3 a 5x5."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:tunnel_focus": 1
+  }
+}

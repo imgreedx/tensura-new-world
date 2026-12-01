@@ -1,0 +1,15 @@
+{
+  "name": "Ignite Focus",
+  "icon": "goety:ignite_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con questo incantesimo, ti basta fare clic destro su un blocco o direttamente su un bersaglio per dargli fuoco. Tutto qui."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/ignite_focus"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Updraft Focus",
+  "icon": "goety:updraft_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Focus ti permette di evocare una potente corrente d'aria su un punto o ai piedi delle creature che, dopo un secondo, le scaglia in aria ferendole."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/updraft_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/wind_staff)Wind Staff$() l'area d'effetto aumenta."
+    }
+  ]
+}

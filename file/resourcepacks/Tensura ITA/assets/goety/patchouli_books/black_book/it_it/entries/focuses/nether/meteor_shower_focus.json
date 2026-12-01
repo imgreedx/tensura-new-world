@@ -1,0 +1,22 @@
+{
+  "name": "Meteor Shower Focus",
+  "icon": "goety:meteor_shower_focus",
+  "category": "goety:focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Infondendo l'Arrow Rain Focus con il potere del Nether, invece delle frecce farai piovere bombe di lava esplosive."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/meteor_shower_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lanciandolo con il $(l:crafts/staff/nether_staff)Nether Staff$() aumenterà il numero di bombe di lava che cadono dal cielo."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:meteor_shower_focus": 1
+  }
+}

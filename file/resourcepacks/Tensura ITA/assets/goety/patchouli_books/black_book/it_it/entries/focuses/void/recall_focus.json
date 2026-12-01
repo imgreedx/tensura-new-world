@@ -1,0 +1,22 @@
+{
+  "name": "Recall Focus",
+  "icon": "goety:recall_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il Recall Focus permette di teletrasportarsi in un punto memorizzato dal Focus stesso. Per usarlo devi prima salvare una posizione facendo clic destro, con il Focus, su un'$(l:crafts/artifice/arca)Arca$() di tua proprietà, su un Bed o su una Respawn Anchor. Shift + clic destro con il Focus cancella la posizione salvata."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/recall_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'incantesimo ti permette anche di teletrasportare i tuoi servi nella posizione memorizzata facendo clic destro su di loro; una volta lì, resteranno in attesa, se possono."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:recall_focus": 1
+  }
+}

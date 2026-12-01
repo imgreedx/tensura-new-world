@@ -1,0 +1,154 @@
+{
+ "ascension:angel_wings": {
+  "activation": "Press",
+  "summary": "{ncfg:ascension.ANGEL_WINGS_DURATION_SECONDS|int} s di planata in stile elytra, senza bisogno di ali.",
+  "text": "Spiega ali di luce e plana come con un'elytra, senza l'oggetto.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Duration",
+    "{ncfg:ascension.ANGEL_WINGS_DURATION_SECONDS|int} s di planata in stile elytra"
+   ],
+   [
+    "Cooldown",
+    "{ncfg:ascension.ANGEL_WINGS_COOLDOWN_SECONDS|int} s"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "mastered": "Con padronanza: diventa attivabile e tiene le ali spiegate quanto vuoi.",
+  "verified": "code+config",
+  "evidence": "AngelWingsSkill.java:26-51; ascension-skills.toml durationSeconds=60 cooldownSeconds=70"
+ },
+ "ascension:blood_frenzy": {
+  "activation": "Toggle",
+  "summary": "Attiva/disattiva i bonus configurati a danno e velocità d'attacco. Il mantenimento in Aura ora è il {ncfg:ascension.BLOOD_FRENZY_AURA_DRAIN_FRACTION|pct2} dell'Aura massima al secondo, o il {ncfg:ascension.BLOOD_FRENZY_AURA_DRAIN_FRACTION_M|pct2} con padronanza, addebitato in modo continuo a ogni tick. Se l'Aura non basta si disattiva comunque e toglie i bonus.",
+  "text": "Entra in una furia di sangue. Colpisci più forte e più veloce mentre brucia la tua Aura; ogni uccisione la ricarica.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Upkeep",
+    "[ap]{ncfg:ascension.BLOOD_FRENZY_AURA_DRAIN_FRACTION|pct2} dell'Aura massima al secondo[/], addebitato a ogni tick"
+   ],
+   [
+    "Practice",
+    "Un punto padronanza ogni cinque secondi di attività"
+   ],
+   [
+    "All'uccisione",
+    "Mantiene il recupero di Aura configurato e la padronanza dalle uccisioni"
+   ]
+  ],
+  "warn": [
+   "Se l'Aura si esaurisce l'abilità si disattiva e perdi i suoi bonus."
+  ],
+  "mastered": "La padronanza mantiene i bonus configurati; il mantenimento si paga al secondo.",
+  "verified": "code+config",
+  "evidence": "Rebalance del 2026-10-24: consumo nativo per tick diviso per 20; padronanza d'uso ogni 100 tick attivi del server."
+ },
+ "ascension:intimidating_roar": {
+  "activation": "Press",
+  "summary": "Paura e Debolezza su tutto ciò che si trova entro {ncfg:ascension.INTIMIDATING_ROAR_RADIUS|int} blocchi.",
+  "text": "Un ruggito che fa tremare il coraggio di tutto ciò che hai intorno.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Area",
+    "Ogni creatura vivente entro {ncfg:ascension.INTIMIDATING_ROAR_RADIUS|int} blocchi"
+   ],
+   [
+    "Effect",
+    "Paura I e Debolezza I per {ncfg:ascension.INTIMIDATING_ROAR_DURATION_SECONDS|int} s"
+   ],
+   [
+    "Cooldown",
+    "{ncfg:ascension.INTIMIDATING_ROAR_COOLDOWN_SECONDS|int} s"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ]
+  ],
+  "warn": [
+   "Non distingue amici e nemici: anche alleati e altri giocatori nel raggio vengono spaventati."
+  ],
+  "mastered": "Con padronanza: Paura II e Debolezza II per {ncfg:ascension.INTIMIDATING_ROAR_DURATION_SECONDS_M|int} s.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify intimidating_roar_learned/_mastered: husk a 4 e 7.5 blocchi e un giocatore in sopravvivenza a 3 blocchi hanno ricevuto Paura 0 + Debolezza 0 per 120 tick (con padronanza: amplificatore 1, 200 tick); husk a 11 blocchi non toccato; ricarica 20; nessun MP/AP. IntimidatingRoarSkill.java; ascension-skills.toml [Skills.intimidating_roar]"
+ },
+ "ascension:magic_scribe": {
+  "activation": "Press",
+  "summary": "Scrive una pergamena di un incantesimo casuale di Iron's Spellbooks.",
+  "text": "Trascrivi a memoria un incantesimo su una pergamena nuova.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Scroll",
+    "Un incantesimo attivo casuale al livello più basso; con la padronanza, a un livello casuale fino al massimo"
+   ],
+   [
+    "Cooldown",
+    "30 s (10 s mastered)"
+   ]
+  ],
+  "verified": "code+config",
+  "evidence": "lettura del codice 2026-09-27 (pacchetto d, non testato dal vivo): ascension-2.1.2 com/simplygray/tensuraaddon/compat/MagicScribeSkill.java:30-50 (SpellRegistry.getEnabledSpells, livello minimo o min..max con padronanza, ricarica 30 / 10 costanti nel codice, nessun costo)"
+ },
+ "ascension:toxic_skin": {
+  "activation": "Toggle",
+  "summary": "Chi ti attacca in mischia viene avvelenato per {ncfg:ascension.TOXIC_SKIN_POISON_DURATION_SECONDS|int} s.",
+  "text": "La tua pelle trasuda veleno. Punisce chiunque ti combatta da vicino.",
+  "facts": [
+   [
+    "Use",
+    "Toggle"
+   ],
+   [
+    "Cost",
+    "[good]free[/]"
+   ],
+   [
+    "Effect",
+    "Qualsiasi cosa ti colpisca in mischia riceve Veleno I per {ncfg:ascension.TOXIC_SKIN_POISON_DURATION_SECONDS|int} s"
+   ],
+   [
+    "Note",
+    "Contano solo i colpi diretti; gli attaccanti non morti sono immuni al Veleno"
+   ]
+  ],
+  "mastered": "Con padronanza: Veleno II per {ncfg:ascension.TOXIC_SKIN_POISON_DURATION_SECONDS_M|int} s.",
+  "verified": "code+config",
+  "evidence": "test dal vivo 2026-09-25 runtime-data (companion 1.5.0), sk_verify2 toxic_skin_*_v2: il colpo in mischia di un vindicatore gli ha dato Veleno 0 per 100 tick (con padronanza: amplificatore 1, 200 tick); disattivata: niente; un husk attaccante (non morto) non ha ricevuto nulla (sk_verify). ToxicSkinSkill.java onBeingDamaged; ascension-skills.toml [Skills.toxic_skin]"
+ },
+ "ascension:blood_blade": {
+  "activation": "Press",
+  "summary": "Premi per lanciare una lama di sangue al costo di salute configurato; Blood Spirit mantiene l'esenzione dal costo in salute. Un lancio riuscito del giocatore avvia quattro secondi di recupero. Premere di nuovo durante il recupero non lancia nulla e non costa salute. Nessun costo in MP o Aura.",
+  "text": "Premi per lanciare una lama di sangue al costo di salute configurato; Blood Spirit mantiene l'esenzione dal costo in salute. Un lancio riuscito del giocatore avvia quattro secondi di recupero. Premere di nuovo durante il recupero non lancia nulla e non costa salute. Nessun costo in MP o Aura.\n\nLa lama mantiene danni, velocità e scalatura nativa configurati, e dà un punto di padronanza per ogni lancio.",
+  "facts": [
+   [
+    "Recovery",
+    "4 secondi dopo un lancio riuscito del giocatore"
+   ]
+  ],
+  "verified": "code",
+  "evidence": "Bytecode degli addon installati e mixin del rebalance attuali, 2026-10-24"
+ }
+}

@@ -1,0 +1,74 @@
+#EP required for Factor Bonus effects.
+factorBonusEpThreshold = 1200000.0
+#Max EP counted for Earth HP scaling.
+earthFactorBonusMaxEp = 2000000.0
+#Elemental Boon flat damage for non-corrosion elements.
+boonFlatDamage = 50.0
+#Flat bonus applied to Blood Ray and Blood Drain damage for Vampiric Factor.
+bloodFactorFlatBonus = 75.0
+#Elemental Boon multiplier for Corrosion.
+boonCorrosionMultiplier = 3.0
+#Infinite Regeneration lock cooldown ticks applied by Corrosion Factor Bonus.
+corrosionRegenLockTicks = 200
+#Fire Factor Bonus durability damage multiplier.
+fireDurabilityDamageMultiplier = 4
+#Water Factor Bonus: MAGIC_COST_MULTIPLIER additive multiplier.
+waterMagicCostMultiplier = -0.5
+#Earth Factor Bonus HP per 100k EP over threshold.
+earthHpPer100k = 50.0
+#Wind Factor Bonus auto-melee dodge chance bonus.
+windMeleeDodgeBonus = 35.0
+#Wind Factor Bonus auto-projectile dodge chance bonus.
+windProjectileDodgeBonus = 35.0
+#Wind Factor Bonus dodge negate bonus.
+windDodgeNegateBonus = 35.0
+#Light Factor Bonus magicule regeneration bonus.
+lightMagiculeRegenBonus = 4.0
+#Darkness Factor Bonus spiritual resistance/nullification degradation value.
+darknessSpiritualResistDegradation = 1.0
+#Corrosion mastery Factor Bonus corrosion resistance/nullification degradation value.
+corrosionResistDegradation = 1.0
+#Random roll weight for Ender.
+enderWeight = 10
+#Random roll weight for Nether.
+netherWeight = 10
+#Random roll weight for Holy.
+holyWeight = 10
+#Random roll weight for Daemonic.
+daemonicWeight = 10
+#Elemental Guard damage multiplier for matching element.
+guardDamageMultiplier = 0.5
+#Dragon Haki Release pulse interval ticks.
+releasePulseIntervalTicks = 20
+#Dragon Haki Release target search radius.
+releaseRadius = 5.0
+#EP difference step fraction for Dragon Haki Release (0.2 = per 20%).
+releaseEpDifferenceStepFraction = 0.2
+#Element damage added by Dragon Haki Release per EP step.
+releaseDamagePerStep = 25.0
+#Confusion duration from Dragon Haki Release.
+releaseConfusionDurationTicks = 60
+#Max confusion amplifier from Dragon Haki Release.
+releaseConfusionMaxAmplifier = 3
+#Space Factor Bonus aura interval ticks.
+spaceAuraIntervalTicks = 20
+#Space Factor Bonus aura range.
+spaceAuraRadius = 6.0
+#Space Factor Bonus applies blockade when target EP is below this owner fraction.
+spaceAuraTargetEpFraction = 0.5
+#Space Factor Bonus spatial blockade duration ticks.
+spaceAuraDurationTicks = 60
+#Random roll weight for Fire.
+fireWeight = 30
+#Random roll weight for Water.
+waterWeight = 30
+#Random roll weight for Earth.
+earthWeight = 30
+#Random roll weight for Wind.
+windWeight = 30
+#Random roll weight for Space.
+spaceWeight = 15
+#Random roll weight for Light.
+lightWeight = 10
+#Random roll weight for Darkness.
+darknessWeight = 10

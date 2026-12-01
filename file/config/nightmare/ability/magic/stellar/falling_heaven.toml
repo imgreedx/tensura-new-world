@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 100
+#Magicule cost.
+magiculeCost = 80000.0
+#Cooldown in seconds.
+cooldown = 120
+#How far away the meteor can be aimed, in blocks.
+aimRange = 48.0
+#Ticks the meteor takes to fall.
+fallTicks = 40
+#How high above the target the meteor appears, in blocks.
+spawnHeight = 48.0
+#The size of the meteor, in blocks. Visual only.
+size = 3.5
+#Space damage dealt within the impact radius.
+damage = 800.0
+#Impact radius in blocks.
+radius = 10.0
+#Radius of the shockwave in blocks. Enemies beyond the impact radius but inside this take shockwave damage.
+shockwaveRadius = 18.0
+#Damage of the shockwave beyond the impact radius.
+shockwaveDamage = 120.0
+#Knockback of the impact and shockwave. Entities tagged no_forced_move are never moved.
+knockback = 1.6

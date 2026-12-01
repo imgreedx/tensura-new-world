@@ -1,0 +1,23 @@
+#Show the recipe book beside the cauldron.
+book_enabled = true
+#Sounds of the station: page turns, splashes, the bubbling loop, the chime.
+sounds = true
+#Bubbles, splashes, glints and the glow when a brew completes.
+particles = true
+#Animate the items you use: a dropped reagent falls in, a bottle dips its neck, a bucket tips and pours.
+motions = true
+#The liquid's swirl: the wake the rod cuts, the floating items going round with it and pushed aside where it passes.
+stir = true
+#The alchemist's stirring rod in the cauldron while the station is open: it rests on the rim and, while Iron's boils
+#something, stirs by itself, catches each item as Iron's consumes it and the item dissolves on it. Visual only: Iron's boil
+#(101 ticks) is not changed.
+stir_rod = true
+#Hold the rod and drag it round to stir yourself: the swirl gets faster and stronger. Purely cosmetic: it does not
+#speed up the brew, nothing is sent to the server, and other players do not see your stirring.
+player_stirring = true
+#The new colour blooms from where the rod touches an item Iron's will brew, and spreads over the liquid when Iron's
+#consumes it, ending in the colour Iron's really shows (never when the colour will not change).
+colour_preview = true
+#Short messages over the hotbar for each step: what to do next, how much liquid went in or out, an item no recipe
+#takes in this liquid.
+hints = true

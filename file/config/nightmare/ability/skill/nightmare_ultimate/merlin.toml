@@ -1,0 +1,42 @@
+#Magicule acquirement cost for Aldan (registered as trnightmare:merlin).
+mpAcquirement = 1500000.0
+#Whether Aldan evolution is allowed.
+enableUltimateEvolution = true
+#Required mastered spells to evolve Infinity into Aldan.
+masteredSpellsRequired = 20
+#Required unique spells copied by Infinity to evolve into Aldan.
+infinityCopiedSpellsRequired = 10
+#Magic damage multiplier while Aldan is in slot.
+magicDamageMultiplier = 3.0
+#Resistance bypass level applied to magic damage while Aldan is in slot.
+magicResistanceBypassLevel = 1.0
+#Barrier bypass level applied to magic damage while Aldan is in slot.
+magicBarrierBypassLevel = 2.0
+#Cost multiplier for spells cast through Spellbook (0.2 = 80% reduction).
+spellbookCostMultiplier = 0.2
+#Absolute Cancel target range.
+absoluteCancelRange = 30.0
+#Magicule cost for Absolute Cancel.
+absoluteCancelMagiculeCost = 4000.0
+#Absolute Cancel cooldown in ticks.
+absoluteCancelCooldownTicks = 160
+#Analyze hold requirement in ticks before copying.
+analyzeHoldTicks = 60
+#Analyze range in blocks.
+analyzeRange = 30.0
+#Magicule cost for Analyze.
+analyzeMagiculeCost = 2000.0
+#Analyze cooldown in ticks.
+analyzeCooldownTicks = 120
+#Copy cooldown in ticks while Aldan toggle is on.
+copyCooldownTicks = 20
+#Chrono Coffin duration in ticks.
+chronoDurationTicks = 140
+#Chrono Coffin duration in ticks when mastered.
+chronoDurationTicksMastered = 280
+#Chrono Coffin half-width in blocks (32 = 64x64 area).
+chronoHalfWidth = 32
+#Magicule cost for Chrono Coffin.
+chronoMagiculeCost = 12000.0
+#Chrono Coffin cooldown in ticks.
+chronoCooldownTicks = 600

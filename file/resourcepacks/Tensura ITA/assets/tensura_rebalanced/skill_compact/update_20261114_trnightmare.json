@@ -1,0 +1,6057 @@
+{
+ "trnightmare:absolute_zero": {
+  "overview": [
+   "Ogni movimento è un debito col calore, e il debito è scaduto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:abyss_dragon_mode": {
+  "overview": [
+   "Un'oscurità che pesa. Da qui non risale niente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:abyssal_bubble": {
+  "overview": [
+   "Ho portato il mare profondo a prendere aria. Non è venuto da solo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:accelerate": {
+  "overview": [
+   "Ogni secondo mi appartiene. Tu stai solo prendendo in prestito i tuoi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:accelerator": {
+  "overview": [
+   "Ogni freccia, ogni colpo, ogni soffio di vento ha una direzione. E le direzioni si possono cambiare.",
+   "Modalità: Acceleration; Tactile Telekinesis; Earthquake; Touch.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:accelerator_level_5": {
+  "overview": [
+   "Il più forte. Non è un vanto, è una misura.",
+   "Modalità: Vector Control; Aerokinesis; Vector Transformation; Plasma; Wings; Planetary Vector; Mind Hacking.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:acid_rain": {
+  "overview": [
+   "Ogni goccia porta rancore, e nessuna dimentica.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:alchemist": {
+  "overview": [
+   "Tieni premuto il tasto dell'abilità per scegliere una trasmutazione sbloccata dal menu radiale; una pressione breve lancia l'azione pronta. Il suo albero di progressione sblocca altri costrutti e tecniche sui materiali.",
+   "In questo pack la trasmutazione del terreno rispetta la regola di gioco mobGriefing. Blocchi sorgente di fluidi e blocchi-entità sono esclusi di default. I permessi di claim e modifica dei blocchi restano validi.",
+   "I materiali mancanti costano {cfg:nightmare_alchemist.missingMaterialMagicules} MP per unità, moltiplicati per {cfg:nightmare_alchemist.missingMaterialRate}. I costrutti creati dal nulla usano in più il moltiplicatore di costo {cfg:nightmare_alchemist.fromNothingCostMultiplier}. Moltiplicatore di costo con padronanza: {cfg:nightmare_alchemist.masteredCostMultiplier}.",
+   "Recitazione prima del Portale della Verità: {cfg:nightmare_alchemist.chantTicks} tick; dopo averlo sbloccato: {cfg:nightmare_alchemist.gateCastTicks} tick. Rebuild Terrain usa il registro delle modifiche recenti; non annulla modifiche al mondo qualsiasi fatte tempo fa."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ancient_death_rancor": {
+  "overview": [
+   "I morti antichi serbano rancore più a lungo, e conoscono il tuo nome.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:animal_soul": {
+  "overview": [
+   "Ogni creatura che cade davanti a te lascia indietro un po' di sé. Prendila e indossala.",
+   "Modalità: No Souls; Special.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:animate_earth": {
+  "overview": [
+   "Recita per un secondo guardando un terreno libero per far sorgere lì un piccolo golem di terra. Combatte per te per 60 secondi, poi si sgretola. Puoi averne 2 alla volta; evocarne un terzo fa sgretolare il più vecchio. I golem di terra non occupano slot golem.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:annihilation_bloom": {
+  "overview": [
+   "Respira piano. L'arte è effimera, e anche loro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_appetite": {
+  "overview": [
+   "Fuoco, fulmine, luce, tenebra. La magia è magia. Va giù tutta allo stesso modo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_claw": {
+  "overview": [
+   "Artigli di un drago che dà la caccia agli altri draghi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_dive": {
+  "overview": [
+   "Un'ombra sul sole, e poi più niente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_fist": {
+  "overview": [
+   "Colpisce con l'ultima cosa che ho mangiato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_force": {
+  "overview": [
+   "Scaglie nere, linee blu, e in esse brucia ogni elemento che ho assaggiato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_ravines": {
+  "overview": [
+   "Un tempo cadde negli spazi tra un istante e l'altro, e ne tornò affamata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_requiem": {
+  "overview": [
+   "È il canto che un drago sente una volta sola.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_rewind": {
+  "overview": [
+   "Un drago che ha divorato il tempo non è obbligato a tenere ciò che gli è stato dato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_roar": {
+  "overview": [
+   "Ogni incantesimo che abbia mai inghiottito, restituito tutto in una volta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_slayer": {
+  "overview": [
+   "Un tempo ero un Ammazzadraghi. Ora i draghi si ritengono fortunati quando passo oltre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:arcane_dragon_wing": {
+  "overview": [
+   "Il vento di queste ali ricorda ogni elemento che abbia mai portato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ark": {
+  "overview": [
+   "Salmodia per un secondo per marchiare un bersaglio con la luce di Ark. Lancia di nuovo per far esplodere l'Ark con 80 danni sacri (120 con padronanza) attorno a lui, doppi contro i Majin. Costa 1,500 Magicule e 10 Holy Power.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ark_holy_chest": {
+  "overview": [
+   "Canta per imprigionare un bersaglio in una trappola dell'Arca che lo tiene sospeso tra vita e morte, incapace di muoversi o lanciare, prosciugandone le magicule. Quando lo Scrigno si infrange infligge 400 danni sacri, il doppio ai Majin. Costa 60,000 magicule e 20 di Potere sacro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ark_radiance": {
+  "overview": [
+   "Salmodia per caricare un raggio di Ark nel palmo, poi sparalo per 600 danni sacri a tutto ciò che attraversa, doppi contro i Majin. Costa 20,000 Magicule e 40 Holy Power. Gli Arcangeli lo usano su scala molto più grande.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ark_saints_coat": {
+  "overview": [
+   "Tieni premuto per avvolgerti in un manto di Ark che blocca metà di tutti i danni, o tre quarti di quelli dei Majin, e ustiona i Majin che ti colpiscono da vicino. Prosciuga 5,000 Magicule e 5 Holy Power al secondo finché tieni premuto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:armor_art": {
+  "overview": [
+   "Ogni armatura ricorda come doveva essere usata in battaglia.",
+   "Modalità: First Art; Second Art.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ash_dragon_mode": {
+  "overview": [
+   "Il legno ricorda il fuoco che lo consumerà. Tu porti entrambi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:asriel_dreemurr": {
+  "overview": [
+   "L'evoluzione risvegliata di Plant incanala le anime raccolte in un arsenale a tempo. Prima risveglia l'abilità; i poteri successivi dipendono dalla fase attiva.",
+   "Awaken costa {cfg:nightmare_ult.AsrielDreemurr.awakenMagiculeCost} MP e moltiplica gli EP per {cfg:nightmare_ult.AsrielDreemurr.awakenEpMultiplier} finché la forma è attiva.",
+   "Fire Magic spende {cfg:nightmare_ult.AsrielDreemurr.fireMagicMagiculeCost} MP per lanciare {cfg:nightmare_ult.AsrielDreemurr.fireMagicFireballs} palle di fuoco in {cfg:nightmare_ult.AsrielDreemurr.fireMagicDurationTicks|sec} secondi. Ognuna ha {cfg:nightmare_ult.AsrielDreemurr.fireMagicDamage} danni da fiamma base, prima di mitigazioni e regole dei colpi. Ricarica: {cfg:nightmare_ult.AsrielDreemurr.fireMagicCooldownSeconds} secondi.",
+   "Il requisito di acquisizione, le altre modalità dell'arsenale e il consumo a tempo della forma seguono le regole originali. I totali dei proiettili non sono danni garantiti su un solo bersaglio.",
+   "Con padronanza: il moltiplicatore di EP configurato e il numero, il costo e la ricarica di Fire Magic restano uguali. Le fasi della forma regolano le modalità d'arsenale successive."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:azi_dahaka": {
+  "overview": [
+   "Tre bocche, e nessuna ha mai detto basta.",
+   "Modalità: Evil Eater; Horde; Devour; Power Absorption; Duplication Mass Production; Infinite Eater; Evil Dragon Beast Production.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bara_bara_fruit": {
+  "overview": [
+   "Il tuo corpo si scompone a piacere. Le spade fendono l'aria vuota, e i tuoi pezzi vanno dove vogliono.",
+   "Modalità: Bara Bara Ho; Bara Bara Festival; Emergency Escape; Bara Bara Senbei; Bara Bara Grab.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:basquias": {
+  "overview": [
+   "Con le qualità dell'Albero Sacro, Basquias è la lancia spirituale di Gloxinia, un'arma potentissima, forse persino più di Chastiefol.",
+   "Modalità: Form One: Basquias; Form Two: Guardian; Necrosis; Form Five: Yggdra Armor; Form Seven: Moon Rose; Inochi no Shizuku; Form Nine: Death Thorn; Form Ten: Emerald Octo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:beast_soul": {
+  "overview": [
+   "La forza della bestia diventa tua. Devi solo non perderti dentro di lei.",
+   "Modalità: No Souls; Special.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_flame_arms": {
+  "overview": [
+   "Pugni avvolti da un fuoco che nessuna acqua può spegnere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_hole": {
+  "overview": [
+   "Lancia quello che vuoi. Il buio ha sempre fame, e non si scorda mai di restituire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_lightning_calamity": {
+  "overview": [
+   "Il cielo si oscura, e la tempesta risponde solo a te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_lightning_cannon": {
+  "overview": [
+   "Fulmine nero compresso e sparato come un proiettile.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_star": {
+  "overview": [
+   "Nemmeno la luce sfugge a una stella che ha imparato ad avere fame.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:black_thunder_chain": {
+  "overview": [
+   "Un solo dardo, molte prede.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blade_rain": {
+  "overview": [
+   "Guarda in alto. Oggi il cielo è una forgia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blast_step": {
+  "overview": [
+   "Perché camminare, quando puoi farti soffiare attraverso il campo di battaglia?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blinding_flash": {
+  "overview": [
+   "Troppa luce? Avresti dovuto chiudere gli occhi un attimo fa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_armory": {
+  "overview": [
+   "Versa il tuo sangue e indurisci in un'arma: Falce, Lancia, Pugnali o Spadone. Gear Swap sceglie l'arma, Blood Crafts canta per tre secondi e consuma parte della tua salute per crearla. Ogni arma di Blood Armory infligge danni da sangue, ti restituisce come salute una parte dei danni e lascia le vittime sanguinanti. Forgiarne una nuova dissolve la vecchia.",
+   "Modalità: Gear Swap; Blood Crafts.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_appetite": {
+  "overview": [
+   "Un pasto è solo sangue che ancora non lo sa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_claw": {
+  "overview": [
+   "Ogni ferita che apro è una coppa da cui bevo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_hemorrhage": {
+  "overview": [
+   "Il corpo si rivolta contro se stesso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_lance": {
+  "overview": [
+   "Lanciata dal cuore, ricorda la strada del ritorno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_lunge": {
+  "overview": [
+   "La caccia dura un solo battito di cuore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_rage": {
+  "overview": [
+   "Apre ogni vena che lo sente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_reap": {
+  "overview": [
+   "Un raccolto, mietuto in cerchio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_red_moon": {
+  "overview": [
+   "Stanotte la marea sale da ogni ferita insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_slayer": {
+  "overview": [
+   "Anche i diavoli sanguinano. Devi solo sapere dove chiedere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_slayer_mode": {
+  "overview": [
+   "I segni scorrono nella stessa direzione del sangue.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_devil_vein_ray": {
+  "overview": [
+   "Il tuo sangue correva verso di me da sempre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_bow": {
+  "overview": [
+   "La freccia fa sgorgare sangue, e il sangue torna all'arco.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_cannon": {
+  "overview": [
+   "Ogni colpo è un battito, e il cuore non si stanca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_floor": {
+  "overview": [
+   "Una pozza cremisi. Restaci dentro abbastanza e comincia a bere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_geyser": {
+  "overview": [
+   "La terra sanguina verso l'alto, ed è affilata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_grappling_hook": {
+  "overview": [
+   "Una linea rossa tracciata dalla mia mano fin dove voglio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_hammer": {
+  "overview": [
+   "Sangue pressato duro come pietra e lasciato cadere dall'alto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_lance": {
+  "overview": [
+   "Lance del mio stesso sangue. Sanno come tornare da me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_prison": {
+  "overview": [
+   "Una gabbia di vene. Pulsa mentre aspetti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_rampart": {
+  "overview": [
+   "Un muro cremisi che sanguina ma non cede mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_saucer": {
+  "overview": [
+   "Una ruota rossa rotante che torna indietro assetata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_shield": {
+  "overview": [
+   "Una fioritura rossa che incassa il colpo al posto mio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_twin_blades": {
+  "overview": [
+   "Due lame che bevono a ogni taglio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_make_unlimited": {
+  "overview": [
+   "Tutto il sangue che ho versato, trasformato in armi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_mark": {
+  "overview": [
+   "Scappa pure. Il sangue trova sempre la strada di casa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_meteorite": {
+  "overview": [
+   "Guarda in alto. È per questo che ho sanguinato per te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_puppet": {
+  "overview": [
+   "Ogni goccia che hai versato è diventata un filo, e ogni filo finisce nella mia mano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blood_tithe": {
+  "overview": [
+   "Ogni goccia versata è un debito, e io riscuoto sempre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bloody_lava": {
+  "overview": [
+   "Magia ardente del Vero Drago. Quel bruciore e quel ribollire vengono dalla tua stessa aura?!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bloom_dragon_mode": {
+  "overview": [
+   "La luce cade sulla foresta, e la foresta risponde.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:blumenblatt": {
+  "overview": [
+   "Cadono petali d'acciaio, e il campo diventa un giardino di spade.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:brilliant_flame": {
+  "overview": [
+   "Fuoco raccolto in entrambe le mani e unito in un'unica fiamma splendente, pagata con la tua stessa vita.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bubble_prison": {
+  "overview": [
+   "Un oceano intero, ripiegato fino a poterti contenere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bubble_shield": {
+  "overview": [
+   "Morbido come schiuma, e niente lo attraversa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:bubble_shot": {
+  "overview": [
+   "Ogni tempesta comincia da una sola bolla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:burning_breath": {
+  "overview": [
+   "Magia ardente del Vero Drago. Ruggito del Drago di Fuo... Serie sbagliata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:burning_bullet": {
+  "overview": [
+   "Sferra 8 pugni (24 con padronanza), ognuno spara un proiettile ardente da 125 danni da fuoco. Costa 17,500 Magicule e Aura.",
+   "Modalità: Burning Bullet.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:burning_embrace": {
+  "overview": [
+   "Magia ardente del Vero Drago. L'amore bollente di una yandere? Ah no, aspetta... Non sei quella giusta... vero?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:camael": {
+  "overview": [
+   "Invoca il valore di Camael, che ti riempie di un coraggio senza pari. La forza cresce davanti al pericolo e la paura brucia in una furia giusta.",
+   "Modalità: Blade Warp; Blade Storm; World of Swords; Heavenly Cutting; World Cut.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:cardinal_cage": {
+  "overview": [
+   "Magia ardente del Vero Drago. Una gabbia di cremisi e fiamme! Disastro infuocato! La forza assoluta!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chain_dragon_lightning": {
+  "overview": [
+   "Un drago di fulmine che non si è mai accontentato di un solo pasto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chain_reaction": {
+  "overview": [
+   "Una scintilla è uno schiocco. Cento scintille sono una sinfonia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chaos_storm": {
+  "overview": [
+   "La fiamma che ricorda il mondo prima che venisse ordinato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chastiefol": {
+  "overview": [
+   "Dono dell'Albero Sacro, Chastiefol è impugnata dal Re della Foresta.",
+   "Modalità: Pillow; Form One: Chastiefol; Form Two: Guardian; Form Three: Fossilization; Form Four: Sunflower; Form Five: Increase; Form Seven: Luminosity; Form Eight: Pollen Garden.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chastiefol_true_form": {
+  "overview": [
+   "Sacred Treasure Release!\" Tutta la forza del Sacro Albero si riversa nel Re delle Fate, e la Lancia Spirituale mostra finalmente la sua vera forma.",
+   "Modalità: Sacred Treasure Release; Pillow; Form One: Chastiefol; Form Two: Guardian; Form Three: Fossilization; Form Four: Sunflower; Form Five: Increase; Form Seven: Luminosity; Form Eight: Pollen Garden.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chromas": {
+  "overview": [
+   "Buio, più buio, ancora più buio...",
+   "Modalità: Gaster Blaster; Chromatic Hands; Monotone; DUALITY; Polychromatism.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chrono_lock": {
+  "overview": [
+   "Stai fermo. Il tuo prossimo istante è stato rimandato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:chronoanastasis": {
+  "overview": [
+   "Quella ferita è stata scritta nell'ordine sbagliato. Permettimi di correggere la pagina.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:coagulate": {
+  "overview": [
+   "Il mio sangue è l'unica arma che non perderò mai. E fa anche un ottimo muro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:collapsing_darkness_slashing_realm": {
+  "overview": [
+   "Entra nel mio cerchio, e l'oscurità risponde prima ancora che tu ti muova.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:comet_azur": {
+  "overview": [
+   "Una cometa è solo uno stregone che si è rifiutato di fermarsi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:command_golem": {
+  "overview": [
+   "Dai un ordine ai tuoi golem entro 32 blocchi. Cambia modalità per scegliere Follow, Guard Here (il blocco che guardi), Attack Target (la creatura che guardi), Return (dove è stato creato) o Work (torna al suo lavoro di Leader). Accovacciati per dare l'ordine solo al golem che guardi; in Attack Target, da accovacciato mandi solo il golem più vicino. I golem con un lavoro di Leader passano a Work da soli.",
+   "Modalità: Follow; Guard Here; Attack Target; Return; Work.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:concerto": {
+  "overview": [
+   "Il potere del canto di portare l'anima alla quiete dell'armonia!",
+   "Modalità: Pinion's Aria; Overtone Hum; Vox Harmonique, Opus Cosmique (Encore 0/100); Sweet Dream Encore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:constellation_mark": {
+  "overview": [
+   "Ogni nemico è una stella. Uniscile, e il cielo risponderà.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:convergence": {
+  "overview": [
+   "Compresso, stretto, in attesa. Il sangue sa essere paziente quando glielo dico io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:core_overcharge": {
+  "overview": [
+   "Guarda uno dei tuoi golem o delle tue bambole per sovraccaricarne il nucleo: +50% velocità e +75% danni per 15 secondi. Quando si esaurisce, resta bloccato per 10 secondi senza potersi muovere né attaccare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:corpse_bloom": {
+  "overview": [
+   "Ogni corpo è un seme. Alla maggior parte non viene mai chiesto di fiorire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:creation": {
+  "overview": [
+   "La creazione è il diritto di nascita del clan dei Giganti: la terra risponde a chi la porta come un figlio risponde alla madre. Apparteneva prima a una serpe che invidiava ogni potere più grande del suo.",
+   "Modalità: Double Hammer; Sand Whirl; Rush Rock; Jet Hammer.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:creative_expanse": {
+  "overview": [
+   "Espande il potere della creazione, permettendoti di sintetizzare le abilità Ruler, Summoner e Stealer e di fonderle in Mammon.",
+   "Modalità: Synthesis.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crimson_lightning": {
+  "overview": [
+   "Magia del vento contrario del Vero Drago. Fulmini tinti del colore dell'ira del Drago del Vento Contrario.",
+   "Modalità: Beam; Smite.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crimson_lotus": {
+  "overview": [
+   "Formula per quattro secondi mentre i tuoi pugni diventano sfere di luce ardente, poi lanciati sul nemico e seppelliscilo sotto una raffica di pugni esplosivi. Devi avere la mano vuota.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crimson_lotus_exploding_flame_blade": {
+  "overview": [
+   "Arte segreta dell'Ammazzadraghi. Che il loto fiorisca cremisi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crimson_thorns": {
+  "overview": [
+   "Il tuo stesso sangue ricorda il mio richiamo. Lascia che risponda da dentro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crown_of_the_fallen_sun": {
+  "overview": [
+   "Strappa la corona al cielo e posala sulla terra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crushing_domain": {
+  "overview": [
+   "Tutto cade. Io decido solo dove.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_appetite": {
+  "overview": [
+   "Le gemme sono solo pietre che hanno imparato a essere deliziose.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_carapace": {
+  "overview": [
+   "Una pelle che taglia la mano che la tocca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_cathedral": {
+  "overview": [
+   "Eretta in un respiro, e consacrata dal modo in cui crolla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_fault": {
+  "overview": [
+   "La terra si spacca, e dalla ferita cresce una cattedrale di lame.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_gauntlets": {
+  "overview": [
+   "Duro come le ossa di una cattedrale, e due volte più freddo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_prism": {
+  "overview": [
+   "Un solo odio, diviso in cinque linee nette.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_rage": {
+  "overview": [
+   "Un ululato con gli spigoli. Dove passa lascia statue.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_shardstep": {
+  "overview": [
+   "Dove ho messo piede, il terreno mi ricorda in ametista.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_slayer": {
+  "overview": [
+   "È cresciuto per diecimila anni verso un'unica cosa: il cuore di un diavolo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_slayer_mode": {
+  "overview": [
+   "I segni sono profondi e catturano la luce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_devil_spine": {
+  "overview": [
+   "Ora la terra ha i denti, e conosce il tuo nome.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_bow": {
+  "overview": [
+   "Un arco d'ametista e una freccia di vetro puro che cattura la luce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_cannon": {
+  "overview": [
+   "Una canna di gemma. Ogni colpo risuona come una campana.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_floor": {
+  "overview": [
+   "Il terreno si cristallizza, e tutto ciò che vi sta sopra diventa fragile.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_geyser": {
+  "overview": [
+   "Sotto di te si spacca un geode, con le punte rivolte in alto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_grappling_hook": {
+  "overview": [
+   "Una catena di sfaccettature che cattura la luce mentre esce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_hammer": {
+  "overview": [
+   "Un ammasso grande come una casa, che cade da un cielo sereno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_lance": {
+  "overview": [
+   "Tre prismi tagliati a punta. Cantano mentre volano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_prison": {
+  "overview": [
+   "Uno scrigno di gioielli con qualcuno dentro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_rampart": {
+  "overview": [
+   "Un muro di gemme che beve la luce e la trattiene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_saucer": {
+  "overview": [
+   "Un geode rotante, affilato su ogni faccia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_shield": {
+  "overview": [
+   "Un fiore dalle sfaccettature d'ametista che devia qualunque cosa lo colpisca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_twin_blades": {
+  "overview": [
+   "Due lame di cristallo tagliato. Prima o poi frantumano tutto ciò che toccano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_make_unlimited": {
+  "overview": [
+   "Una cattedrale di cristallo, ogni guglia un'arma.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_pillar": {
+  "overview": [
+   "La terra ricorda come si fa a essere uno specchio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_prison": {
+  "overview": [
+   "Stai fermo. Il cristallo è paziente, e anch'io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:crystal_shard_storm": {
+  "overview": [
+   "Il terreno fiorisce di vetro, e il cielo risponde con mille spigoli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:curse_gatherer": {
+  "overview": [
+   "Drago, angelo e demone hanno lasciato tutti qualcosa nel suo sangue. La sta divorando lentamente, e non la lascerà morire.",
+   "Modalità: Seek Out Her Heart; Astral Flight; Red Dragon.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:danse_macabre": {
+  "overview": [
+   "I morti tengono il tempo meglio dei vivi. Presto imparerai i passi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_burn": {
+  "overview": [
+   "Arte di Hendrickson. Sputa in avanti fuoco infernale nero, incendiando i nemici con Black Burn.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_cloaked_blade": {
+  "overview": [
+   "L'oscurità inghiotte ciò che la luce non raggiunge. Che inghiotta anche il filo della lama.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_cloaked_dimension_slash": {
+  "overview": [
+   "Mura, armature, distanza. Niente conta più quando a essere tagliato è lo spazio stesso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_appetite": {
+  "overview": [
+   "Per chi uccide gli dèi, l'oscurità è solo la tavola che viene apparecchiata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_bellow": {
+  "overview": [
+   "Respira come respira una tomba.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_divine_aura": {
+  "overview": [
+   "Il buio si avvicina e ti chiama col nome di un dio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_eclipse": {
+  "overview": [
+   "Anche il sole diventa cieco quando il dio della notte chiude gli occhi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_grasp": {
+  "overview": [
+   "La tua ombra si è sempre aggrappata a te. Ora ricorda perché.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_maw": {
+  "overview": [
+   "Una piccola fame, lanciata con garbo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_nightfall_claws": {
+  "overview": [
+   "La notte ha le mani. Stanotte sono mie.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_slayer": {
+  "overview": [
+   "Più antico della prima luce, e non ha perdonato chi l'ha interrotto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_god_step": {
+  "overview": [
+   "Ogni creatura proietta una porta alle sue spalle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_lightning": {
+  "overview": [
+   "Magia della tempesta del Vero Drago. Più nero del nero! Ma niente esplosione?!",
+   "Modalità: Beam; Smite.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_moon": {
+  "overview": [
+   "Prendile la mano, e la notte scende con lei.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_nebula": {
+  "overview": [
+   "Arte del Demone Grigio. Scatena una nebulosa di tenebra che si espande, schiacciando e paralizzando tutto ciò che ci finisce dentro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dark_snow": {
+  "overview": [
+   "Arte del Demone Grigio. Evoca attorno a te una tempesta di neve nera che fa avvizzire tutto ciò che tocca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:darrenheart": {
+  "overview": [
+   "Forgiata dall'Albero Sacro, Darrenheart è la lancia spirituale di Dahlia. A differenza degli altri Re delle Fate, chi la impugna stringe la sua prima forma con le proprie mani e la scaglia con la sola forza.",
+   "Modalità: Form One: Spirit Spear; Form Two: Guardian; Form Four: Sunflower; Form Five: Increase; Form Seven: Yggdra Plate; Killer Fairy.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:daybreak": {
+  "overview": [
+   "Per un po', qui non ci sarà nessuna notte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dead_end": {
+  "overview": [
+   "Arte di Hendrickson. Scaglia una sfera di morte che insegue il bersaglio, esplode e avvolge chiunque colpisca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:deep_forest_emergence": {
+  "overview": [
+   "Dove sei tu, mille anni di foresta stanno con me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:deliverer": {
+  "overview": [
+   "Chi porta il mondo deve bruciare, perché il mondo possa vedere il mattino.",
+   "Modalità: Let There Be Light; Beginning of the End; He Who Bears the World Must Burn.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:demon_logs_steel_shards": {
+  "overview": [
+   "Il terreno ricorda ogni spada che vi è stata sepolta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:destruction_storm": {
+  "overview": [
+   "Magia della Tempesta del Vero Drago. La tempesta di tenebra e tuono! Rado al suolo le nazioni!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:devastating_storm": {
+  "overview": [
+   "Magia del vento contrario del Vero Drago. Una burrasca cremisi che spoglia la terra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:devil_slayer_mode": {
+  "overview": [
+   "Segni neri ti strisciano sulla pelle. Ogni diavolo conoscerà il tuo nome.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:disaster": {
+  "overview": [
+   "Disaster è un'abilità unica di tipo Mutamento legata al potere dei Re delle Fate, capace di manipolare l'equilibrio tra vita e morte. Permette a chi la usa di stravolgere il corso naturale delle cose: le ferite lievi diventano gravi, le sostanze innocue mortali, e la vita si può far crescere o spegnere a piacere. Con il dominio sulla natura, chi la usa può far fiorire immense foreste o comandare decadimento e rovina.",
+   "Modalità: Dormant.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:divine_lightning": {
+  "overview": [
+   "Prestami la tua ira, Baal, Djinn dell'Ira e degli Eroi!",
+   "Modalità: Bararaq Harba; Bararaq Saiga; Bararaq Barasikh; Partial Djinn Equip.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:doll_creation": {
+  "overview": [
+   "Tieni un Nucleo di golem nella mano secondaria e canta per sei secondi guardando un Telaio da bambola. Il telaio diventa una bambola Arch, Battle, Caster o Servant, a seconda del telaio. Costa 3000 Magicule per livello del nucleo. Le bambole condividono i tuoi slot golem.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:draco": {
+  "overview": [
+   "Sette teste, sette corone: la Bestia entra in scena.",
+   "Modalità: Draco; Aurea Poculum; Babalon Domus Aurea.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:draconic_burst": {
+  "overview": [
+   "Raccogli un'enorme quantità di Aura nel pugno e scatenala tutta in un colpo che rade al suolo l'area davanti a te, infliggendo 5 volte i tuoi danni d'attacco (8 volte con padronanza). Non si può usare con un'arma in mano. Costa 20,000 Aura.",
+   "Modalità: Draconic Burst.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:drago_buster": {
+  "overview": [
+   "Magia Stellare del Vero Drago. Ora ora ora! Ma con raffica di polvere di stelle?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:drago_nova": {
+  "overview": [
+   "Magia stellare del Vero Drago. Il raggio letale dello Stardust Beaaaaam!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:dragonification": {
+  "overview": [
+   "Risveglia il drago spirituale nel tuo sangue: diventa un torreggiante drago axolotl o salamandra, con la potenza, l'armatura e la portata di un titano, la capacità di volare o nuotare nell'aria e l'implacabile rigenerazione di un axolotl, mentre la magia dei nemici più deboli ti scivola addosso. Personalizza la forma nel menu Cosmetics.",
+   "Modalità: Transform.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:electromaster": {
+  "overview": [
+   "AC/DC, chiamatemi thunderstruck!",
+   "Modalità: Railgun; Iron Sand Sword; Lightning Spear; Electromagnetic Burst.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:entropy": {
+  "overview": [
+   "Mille anni, spesi in un respiro. Vediamo cosa resta di te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:excavation": {
+  "overview": [
+   "La via spirituale per una vita senza stress! Il mio incantesimo che scava da solo!",
+   "Modalità: Mark; Harvest.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:exterminate_ray": {
+  "overview": [
+   "Luce dell'annientamento. Un ago di magia pura che brucia sempre di più finché chi lo lancia si rifiuta di lasciarlo andare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fairy_glitter": {
+  "overview": [
+   "Il sole, la luna e le stelle sono d'accordo su ben poco. Su di te, sì.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fairy_law": {
+  "overview": [
+   "La luce fa una sola domanda a tutto ciò che tocca: di chi sei nemico?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fairy_sphere": {
+  "overview": [
+   "Dentro, il mondo aspetta. Fuori, faccia pure come vuole.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:faith": {
+  "overview": [
+   "Faith è un'abilità unica ibrida di tipo Incantamento e Distruzione, unita al potere del Re dei Demoni per dare vita al Commandment Of Faith. Chiunque mostri mancanza di fede verrà dato alle fiamme.",
+   "Modalità: Unwavering Faith.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fake_ball": {
+  "overview": [
+   "Attacco e illusione intrecciati in uno. Il fuoco che vedi non è quello che il corpo sentirà.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fallen_down": {
+  "overview": [
+   "La luce non arriva: è l'oscurità che viene tolta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:falling_heaven": {
+  "overview": [
+   "Persino il cielo si inchina a chi dà il nome alle stelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:farming_field": {
+  "overview": [
+   "Canta per quattro secondi per raccogliere ogni coltura matura, anguria, zucca, cespuglio di bacche, baccello di cacao, verruca del Nether e pianta di Hipokute entro 24 blocchi, ripiantando man mano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:field_of_flowers": {
+  "overview": [
+   "Conosceva mille modi per porre fine a una guerra, e questo era il suo preferito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fighting_styles": {
+  "overview": [
+   "Il corpo ricorda ciò che la mente dimentica.",
+   "Modalità: Fortress; Gale; Drunken Fist.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_appetite": {
+  "overview": [
+   "Grazie per il pasto. Ora ho il fuoco nella pancia!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_brilliant_flame": {
+  "overview": [
+   "Fuoco nella mano destra, fuoco nella sinistra. Uniscili e bruciano più forte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_force": {
+  "overview": [
+   "Il drago che dormiva nel mio sangue si è appena svegliato, ed è affamato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_iron_fist": {
+  "overview": [
+   "Sono carico a mille!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_roar": {
+  "overview": [
+   "Raccogli le fiamme nel ventre, poi lasciale ruggire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_slayer": {
+  "overview": [
+   "La fiamma del drago mi scorre nel sangue.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_sword_horn": {
+  "overview": [
+   "Di testa, fino in fondo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_dragon_wing_attack": {
+  "overview": [
+   "Spiega le tue ali di fiamma e spazzali via tutti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_appetite": {
+  "overview": [
+   "Per un ammazza-dei, il fuoco è solo un altro pasto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_bellow": {
+  "overview": [
+   "Soffia la fiamma che brucia persino gli dei.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_brand": {
+  "overview": [
+   "Un sigillo ammazzadei marchiato a fuoco nella carne. Aspetta la prossima fiamma.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_divine_aura": {
+  "overview": [
+   "Il nero del fuoco divino trasuda dalla pelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_kagutsuchi": {
+  "overview": [
+   "Porta il nome del dio del fuoco, che nascendo bruciò la propria madre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_pyre_ward": {
+  "overview": [
+   "Qualsiasi cosa scagliata contro un dio brucia prima di arrivare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_rush": {
+  "overview": [
+   "Dove cammina un dio, il terreno brucia già.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_scythe": {
+  "overview": [
+   "Un arco di fuoco nero che miete.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fire_god_slayer": {
+  "overview": [
+   "Fiamma nera che divora persino il fuoco degli dei.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:flame_alchemist": {
+  "overview": [
+   "Inutile? Solo quando piove.",
+   "Modalità: Snap.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:flames_of_exploding_brilliance": {
+  "overview": [
+   "Fuoco nero che oscura il sole mentre sorge.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:flowing_red_scale": {
+  "overview": [
+   "Ora è il mio cuore a dettare il ritmo. Prova a starmi dietro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:forest_guardian": {
+  "overview": [
+   "Radice e ramo, foglia e luce: la foresta è con me.",
+   "Modalità: Shockwave Slam; Photosynthesis Cannon; Sequoia Stampede.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fortuna": {
+  "overview": [
+   "Ogni possibilità è già stata contata. Quella in cui mi colpisci non c'è mai stata.",
+   "Modalità: Calculation Domain; Multidimensional Barrier; Virtual World.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:frost_nova": {
+  "overview": [
+   "Due semplici acque, pronunciate insieme, e il campo intero dimentica come muoversi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:frozen_armory": {
+  "overview": [
+   "Forgia un'arma di ghiaccio: una falce, dei guanti d'arme o una spada lunga. Gear Swap sceglie l'arma, Frozen Crafts recita per tre secondi per crearla. Forgiarne una nuova frantuma la vecchia.",
+   "Modalità: Gear Swap; Frozen Crafts.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:fusion": {
+  "overview": [
+   "Diventa una cosa sola con un Signore degli Spiriti sotto contratto tramite Spirit Union: il suo elemento colpisce 1.5 volte più forte e infligge la sua natura a chi colpisci, ti danneggia il 75% in meno, e un colpo mortale pone fine all'Unione invece che alla tua vita.",
+   "Modalità: Spirit Union - Spirit Lord of Fire; Spirit Union - Spirit Lord of Water; Spirit Union - Spirit Lord of Earth; Spirit Union - Spirit Lord of Wind; Spirit Union - Spirit Lord of Light; Spirit Union - Spirit Lord of Darkness; Spirit Union - Spirit Lord of Space.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:future_glimpse": {
+  "overview": [
+   "Questa parte l'ho già vista. Per te finisce piuttosto male.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gideon": {
+  "overview": [
+   "Le montagne sono la mia culla e la roccia madre il mio trono. Inginocchiati alla terra, e la terra ricorderà il tuo nome.",
+   "Modalità: Double Hammer; Sand Whirl; Rush Rock; Jet Hammer; Mother Catastrophe; Ground Gladius.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:glacial_coffin": {
+  "overview": [
+   "Qui niente può raggiungerti. E niente può uscire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gokuencho": {
+  "overview": [
+   "Arte di Monspeet. Alza una mano per evocare un grande uccello di fuoco infernale, poi liberalo: aggancia il bersaglio, brucia tutto ciò che incontra, lascia una scia di fuoco ed esplode al contatto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_aegis": {
+  "overview": [
+   "La ricchezza è sempre stata una specie di armatura.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_appetite": {
+  "overview": [
+   "L'unico pasto che non perde valore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_coins": {
+  "overview": [
+   "Pagato per intero, e in fretta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_hoard": {
+  "overview": [
+   "Annega nel tesoro per cui avresti ucciso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_knuckles": {
+  "overview": [
+   "Ogni colpo è un pagamento, e il debito è sempre tuo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_midas": {
+  "overview": [
+   "Un modo bellissimo per smettere di muoversi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_rage": {
+  "overview": [
+   "Fuso, e molto caro per chi ci sta sopra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_rush": {
+  "overview": [
+   "L'avidità corre più veloce della paura.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_slayer": {
+  "overview": [
+   "Tutto ciò che un diavolo possiede è un debito. Ecco come si riscuote.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_slayer_mode": {
+  "overview": [
+   "Segni neri dai bordi dorati.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_devil_verdict": {
+  "overview": [
+   "La bilancia ha pesato. Resta solo la consegna.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_bow": {
+  "overview": [
+   "Un arco dorato e una freccia d'oro massiccio. Sono morti re per molto meno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_cannon": {
+  "overview": [
+   "Una canna d'oro battuto che spara il proprio tesoro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_floor": {
+  "overview": [
+   "Il terreno diventa oro sotto di loro, e l'oro è molto, molto pesante.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_geyser": {
+  "overview": [
+   "La terra sputa un filone madre, tutto puntato contro di te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_grappling_hook": {
+  "overview": [
+   "Una catena d'oro. Ciò che afferra, lo tiene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_hammer": {
+  "overview": [
+   "Un lingotto grande come una corona, caduto dal cielo. La ricchezza non ha mai colpito così forte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_lance": {
+  "overview": [
+   "Tre lance di lingotti. Valgono una fortuna, e nessuna manca il colpo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_prison": {
+  "overview": [
+   "Una gabbia d'oro. Bella, inestimabile, e impossibile da lasciare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_rampart": {
+  "overview": [
+   "Il muro di una cripta senza porta, eretto in un solo respiro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_saucer": {
+  "overview": [
+   "Una moneta rotante grande come uno scudo. Testa, perdi tu.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_shield": {
+  "overview": [
+   "Un fiore dorato che sboccia lungo il tuo cammino. Ogni colpo scivola via sulla sua lucentezza.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_twin_blades": {
+  "overview": [
+   "Due lame dorate. Pesanti, lucenti e avide di altro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_make_unlimited": {
+  "overview": [
+   "Un impero d'oro, ogni colonna un'arma e ogni moneta una lama.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gold_molding_lion": {
+  "overview": [
+   "Un re delle bestie fuso in un tesoro da re. Quando ruggisce, trema l'intero tesoro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:golem_creation": {
+  "overview": [
+   "Tieni un Golem Core nella mano secondaria e recita per cinque secondi guardando il corpo di un golem: un blocco testa su una T di tre blocchi sopra un blocco gamba. Blocchi di pietra creano uno Stone Golem, blocchi di magiacciaio un Magisteel Golem, blocchi di cristallo magico un Crystal Golem, blocchi di quarzo, prismarino o purpur un Sentinel Golem, e ossidiana sotto una testa di blocco di ferro un Siege Golem. Costa 2000 Magicule per livello del nucleo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:golem_swarm": {
+  "overview": [
+   "Guarda una creatura per dividere uno dei tuoi golem in 3-5 frammenti (di più con un nucleo migliore) che la assalgono per 10 secondi, poi si ricompongono alle sue spalle. Se tutti i frammenti vengono distrutti, il golem torna gravemente danneggiato. Usa il golem che hai scelto, o il tuo golem più vicino al bersaglio. Accovacciati e guarda uno dei tuoi golem per sceglierlo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:golemancer": {
+  "overview": [
+   "Pietra, acciaio e cristallo obbediscono a chi ne comprende la forma.\" Due slot golem in più (quattro con padronanza). Golem Creation e Doll Creation costano il 25% di Magicule in meno e Core Charge si scarica il 30% più lentamente. In una nazione i tuoi golem non hanno bisogno di un responsabile e lavorano il 15% più in fretta. Command Wheel dà ordini ai golem (accovacciati per darli solo a quello che guardi), Resonance Pulse ricarica il loro Core Charge con le tue Magicule e Golem Sight li mostra attraverso i muri. Con padronanza, Core Overcharge li blocca per metà del tempo.",
+   "Modalità: Command Wheel; Resonance Pulse; Golem Sight.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gomu_gomu_fruit": {
+  "overview": [
+   "Un corpo di gomma, o almeno così si raccontava. Si allunga, rimbalza, e il fulmine non ci trova nulla da colpire.",
+   "Modalità: Gomu Gomu no Pistol; Gomu Gomu no Gatling; Gear Second; Gear Third; Gear Fourth; Gear Fifth; Gomu Gomu no Bajrang Gun; Gomu Gomu no Toon Grab; Gomu Gomu no Bazooka; Gomu Gomu no Red Hawk; Gomu Gomu no Elephant Gun.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grace_flash": {
+  "overview": [
+   "Flash è una Grazia, un'abilità magica di tipo Furtività e Incantamento. Ti permette di muoverti a velocità incredibili, al punto da sembrare teletrasporto.",
+   "Modalità: Flash; Golden Shining; Ruby Shine; Crystal Sanctuary.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grace_ocean": {
+  "overview": [
+   "Ocean è una Grazia, un'abilità magica di tipo Incantamento e Mutazione. Permette di generare potenti correnti d'acqua, trasformare il proprio corpo in acqua così che gli attacchi lo attraversino senza danni, o persino creare un intero oceano su un altro piano d'esistenza.",
+   "Modalità: Ugatsu Mizubashira; Ocean Prison; Liquid Body; Boundless Ocean.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grace_sunshine": {
+  "overview": [
+   "Sunshine è una Grazia, un'abilità magica di tipo Incantamento e Distruzione. Dono della Luce al mondo, permette a chi la usa di infondersi della potenza del Sole e di creare un Sole in miniatura.",
+   "Modalità: Greatest Sun; Helios Fair; Halo of Warmth; Grace Ascension.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grace_tornado": {
+  "overview": [
+   "Tornado è una Grazia, un'abilità magica di tipo Incantamento e Mutazione. Permette di creare venti potenti che tagliano qualsiasi cosa toccano e di proteggersi dentro una sfera di vento.",
+   "Modalità: Tsunzaku Kamakaze; Twin Wind Blade; Wind Sphere; Storm Dominion.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grasp_heart": {
+  "overview": [
+   "Chiude la mano. Dall'altra parte del campo, qualcosa si ferma.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:graviton_bullet": {
+  "overview": [
+   "Un seme di peso, lento e paziente. Qualunque cosa incontri, la porta con sé.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:graviton_crush": {
+  "overview": [
+   "Dopo una salmodia di due secondi, moltiplica la gravità nell'area che stai guardando, schiacciando a terra tutto ciò che vi si trova e lasciandolo sotto Heavy Gravity: niente volo, salti a stento e movimenti rallentati.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_break": {
+  "overview": [
+   "Magia Terra-Stella del Vero Drago. Il peso del mondo intero che preme tutto in una volta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_anchor": {
+  "overview": [
+   "Un corpo che il mondo non riesce davvero a spostare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_appetite": {
+  "overview": [
+   "Più la pietra è pesante, meglio conserva.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_claw": {
+  "overview": [
+   "Un artiglio che si trascina dietro il cielo intero.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_collapse": {
+  "overview": [
+   "Tutto quello che c'è qui era destinato a finire nello stesso posto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_dive": {
+  "overview": [
+   "Il drago non salta. Lascia che la terra lo tiri verso la preda.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_fist": {
+  "overview": [
+   "Colpito dal terreno, da ogni lato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_force": {
+  "overview": [
+   "Scaglie scure, e un peso che non ti appartiene più.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_grip": {
+  "overview": [
+   "Nella stretta del drago, perfino le stelle si fermano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_meteor": {
+  "overview": [
+   "Il cielo lascia cadere una sola cosa, con precisione assoluta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_roar": {
+  "overview": [
+   "Tutto si piega verso il suono.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_slayer": {
+  "overview": [
+   "La terra non ti sorregge. Semplicemente non ha ancora deciso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_dragon_wing": {
+  "overview": [
+   "Il solco corre davanti all'ala, e il mondo ci precipita dentro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_accretion": {
+  "overview": [
+   "Prima o poi tutto cade verso di me. Oggi cade più in fretta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_appetite": {
+  "overview": [
+   "Cadere è solo mangiare a velocità altissima.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_bellow": {
+  "overview": [
+   "Inspira, e lascia che il mondo si pieghi verso di te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_divine_aura": {
+  "overview": [
+   "L'aria attorno a te sta un po' più in basso del dovuto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_event_horizon": {
+  "overview": [
+   "Oltre questo punto, nemmeno le preghiere escono.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_fault_line": {
+  "overview": [
+   "La terra dimentica dov'è l'alto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_freefall": {
+  "overview": [
+   "Io non corro. È il mondo che cade verso dove voglio essere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_heavy_hand": {
+  "overview": [
+   "La mano di un dio pesa quanto il cielo che sorregge.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_invert": {
+  "overview": [
+   "Per un istante il cielo è il pavimento. Poi non lo è più.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_moonfall": {
+  "overview": [
+   "Strappo il suolo e lo porto in cielo per farne una luna. Poi lascio che ricordi da dove viene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_orbit": {
+  "overview": [
+   "Anche la terra vuole stare vicino a un dio. Io la lascio fare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_pin": {
+  "overview": [
+   "Un punto del mondo è diventato molto più pesante di tutto il resto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_press": {
+  "overview": [
+   "La terra ricorda di essere in credito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_singularity": {
+  "overview": [
+   "Una cosa piccolissima verso cui nulla può smettere di cadere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_slayer": {
+  "overview": [
+   "Gli dei volano perché nessuno ha mai chiesto loro di non farlo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_god_well": {
+  "overview": [
+   "Il terreno ricorda come si cade, e ti trascina con sé.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_press": {
+  "overview": [
+   "In ginocchio. Il mondo è sempre stato così pesante; io te lo faccio solo sentire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gravity_well": {
+  "overview": [
+   "Dopo una recitazione di tre secondi, apri una minuscola singolarità dove guardi. Trascina verso di sé tutto ciò che è vicino per quattro secondi, poi implode. La padronanza allarga l'attrazione e raddoppia l'implosione.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:great_eruption": {
+  "overview": [
+   "La giustizia assoluta brucia più di qualsiasi fiamma.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grey_ray": {
+  "overview": [
+   "Arte del Demone Grigio. Spara un raggio di oscurità compressa che respinge i bersagli ed esplode dove atterra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:grigora": {
+  "overview": [
+   "Un attacco splendido. Lascialo riposare un attimo, d'accordo?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:gura_gura_fruit": {
+  "overview": [
+   "Il potere di distruggere il mondo sta nei tuoi pugni. Quando colpisci, l'aria stessa si crepa come vetro.",
+   "Modalità: Kaishin; Shima Yurashi; Gekishin; Quake Bubble.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:haemal_crown": {
+  "overview": [
+   "Una corona è solo un debito che si porta in testa, e io lo pago in rosso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:hateful_shiver": {
+  "overview": [
+   "Recita per quattro secondi, poi lancia contro il bersaglio un vortice di schegge di ghiaccio che gli crolla addosso e lo imprigiona nel ghiaccio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:healing_waters": {
+  "overview": [
+   "Finché tieni premuto, cura ogni alleato vicino di 5 HP per MP speso, fino a 100 HP al secondo. Elimina anche tutto ciò che riduce la loro salute massima o la salute spirituale massima. Viene potenziata da tutto ciò che potenzia i tuoi danni d'acqua.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:hearing_magic": {
+  "overview": [
+   "Sento il tuo cuore decidere prima della tua mano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:heaven_drop": {
+  "overview": [
+   "Su, in alto. Guarda un po' il cielo. Ora torna giù.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:heavenly_feather_spiral": {
+  "overview": [
+   "Piume di vento nero che cadono verso l'alto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:heavens_wheel": {
+  "overview": [
+   "Dieci lame ruotano alle mie spalle, e ognuna conosce il tuo nome.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_appetite": {
+  "overview": [
+   "La grazia scende facile per chi non ha più nulla da confessare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_chains": {
+  "overview": [
+   "Ogni anello è stato benedetto da qualcuno che un diavolo si è preso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_charge": {
+  "overview": [
+   "Ogni pellegrinaggio finisce all'altare. Il tuo finisce ai miei piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_fists": {
+  "overview": [
+   "Benedette le mani che abbattono i malvagi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_gaze": {
+  "overview": [
+   "Essere guardati dal cielo significa essere giudicati.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_lance": {
+  "overview": [
+   "Non chiede al diavolo di andarsene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_last_rite": {
+  "overview": [
+   "Non segue alcuna assoluzione. L'assoluzione è questa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_rage": {
+  "overview": [
+   "L'inno che si canta per ciò che non dovrebbe più rialzarsi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_sanctuary": {
+  "overview": [
+   "Qui i malvagi bruciano e gli stanchi riposano. Non è mai stato delicato nel distinguerli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_slayer": {
+  "overview": [
+   "Una preghiera di una sola parola, e la parola è no.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_devil_slayer_mode": {
+  "overview": [
+   "Segni della preda che cacci, riscritti con le scritture sacre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_ray": {
+  "overview": [
+   "Una magia sacra che incorona chi la lancia con un'aureola di luce e scaglia cinque raggi sui nemici vicini.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:holy_shadow_dragon_flash_fang": {
+  "overview": [
+   "Luce e ombra, unite in un'unica zanna.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:homing_soulmass": {
+  "overview": [
+   "Paziente quanto può esserlo un'anima, e altrettanto affamato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:huntress": {
+  "overview": [
+   "Una Cacciatrice in addestramento, con un'arma costruita da sé e un Semblance di pura velocità.",
+   "Modalità: Petal Burst; Dust Management.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_appetite": {
+  "overview": [
+   "Il ghiaccio è l'unico banchetto di cui un cacciatore di demoni ha bisogno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_frozen_floor": {
+  "overview": [
+   "Il terreno dimentica il calore. Chi si attarda dimentica come muoversi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_rage": {
+  "overview": [
+   "Un ululato gelido che congela i diavoli sul posto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_rush": {
+  "overview": [
+   "Il ghiaccio si traccia la strada da solo, e se la richiude alle spalle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_slayer": {
+  "overview": [
+   "Ghiaccio forgiato per un solo scopo: uccidere i diavoli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_zeroth_destruction": {
+  "overview": [
+   "Lo zero assoluto, scatenato tutto in una volta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_devil_zeroth_prison": {
+  "overview": [
+   "Una cella allo zero assoluto, sigillata dall'interno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_bow": {
+  "overview": [
+   "Tendi piano. L'inverno è paziente, e lo è anche questa freccia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_cannon": {
+  "overview": [
+   "Il ghiaccio obbedisce a ogni forma che immagino. Oggi immagino un cannone.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_floor": {
+  "overview": [
+   "Il terreno dimentica di essere mai stato caldo, e tu dimentichi come stare in piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_geyser": {
+  "overview": [
+   "Anche il terreno è ghiacciato. Solo che non te l'ha ancora detto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_grappling_hook": {
+  "overview": [
+   "Una catena di gelo per trascinarmi dove mi serve.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_hammer": {
+  "overview": [
+   "Immaginalo pesante. Al resto ci pensa il ghiaccio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_lance": {
+  "overview": [
+   "Tre lance d'inverno. Me ne basta una a segno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_prison": {
+  "overview": [
+   "Sbarre di gelo. Dibattiti pure: fa solo più freddo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_rampart": {
+  "overview": [
+   "Un muro d'inverno. Niente attraversa il gelo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_saucer": {
+  "overview": [
+   "Parte tagliando e torna tagliando. Il ghiaccio non ha motivo di essere timido.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_shield": {
+  "overview": [
+   "Sboccia un fiore di ghiaccio, e niente supera i suoi petali.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_twin_blades": {
+  "overview": [
+   "Due lame di ghiaccio, e tutte e due ricordano l'ultimo scontro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_make_unlimited": {
+  "overview": [
+   "Ogni forma che abbia mai creato, tutte insieme. Il ghiaccio non ha limiti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_molding_ape": {
+  "overview": [
+   "Un bruto dell'inverno. Non gli serve finezza quando ha ghiacciai per pugni.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_molding_dragon": {
+  "overview": [
+   "Ho scolpito un corpo all'inverno e gli ho dato le ali. Ora l'inverno risponde a me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_molding_eagles": {
+  "overview": [
+   "Il ghiaccio immobile è solo una statua. Il mio ha le ali, ed è affamato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ice_molding_tiger": {
+  "overview": [
+   "Ghiaccio che respira, caccia e ricorda chi l'ha creato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:infernal_breath": {
+  "overview": [
+   "Arte del Demone Rosso. Sputa per due secondi un cono ruggente di fuoco demoniaco che brucia e incendia tutto ciò che hai davanti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:invisible_barrier": {
+  "overview": [
+   "Magia stellare del Vero Drago. Stardust Guard!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_appetite": {
+  "overview": [
+   "Anche il ferro che morde si manda giù facilmente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_charge": {
+  "overview": [
+   "Niente ferma l'acciaio in movimento.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_club": {
+  "overview": [
+   "Perché portarsi una clava, se il braccio lo è già?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_force": {
+  "overview": [
+   "Ogni scaglia una lama, ogni lama un muro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_roar": {
+  "overview": [
+   "Acciaio nel ventre, ferro nel ruggito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_scales": {
+  "overview": [
+   "Avanti, colpiscimi. Così l'acciaio si scalda di più.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_slayer": {
+  "overview": [
+   "Scaglie d'acciaio, cuore di ferro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_dragon_sword": {
+  "overview": [
+   "Una lama che non perde mai il filo, perché morde a sua volta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_god_sword": {
+  "overview": [
+   "Persino il cielo si spacca quando il dio di ferro sguaina.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:iron_shadow_dragon_mode": {
+  "overview": [
+   "Ferro che cammina nell'ombra. Gihi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ironwood_dragon_mode": {
+  "overview": [
+   "Corteccia che risuona come acciaio quando viene colpita.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:jewel_rain": {
+  "overview": [
+   "Belle, vero? Come gioielli che piovono dal cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:judradjim": {
+  "overview": [
+   "Il cielo ha sempre avuto una sola risposta. Qui la dice più forte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:kage_kage_fruit": {
+  "overview": [
+   "Le ombre si piegano a te. Le recidi, le indossi e prendi per te le ombre degli altri.",
+   "Modalità: Brick Bat; Kage Kiri; Doppelman; Tsuno Tokage; Shadow's Asgard.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:kaijinryu": {
+  "overview": [
+   "Tecnica di Monspeet. Riversa tutta la magia che ti resta in un'enorme testa di drago di fuoco infernale che si forma nel cielo e piomba sul bersaglio. Più magia consuma, più forte colpisce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:karma": {
+  "overview": [
+   "Ti aspetta un brutto quarto d'ora\" - Sans.... credo?",
+   "Modalità: Mode; Blaster; SOUL Attack; Slam.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:killing_arts_style": {
+  "overview": [
+   "L'unico modo logico di combattere!",
+   "Modalità: Killing Arts.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:king_in_yellow": {
+  "overview": [
+   "Hastur escluso.",
+   "Modalità: Carcosa; Yellow Sign, Mind-Control; Yellow Sign, Possession; Phantom of Truth.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lava_flow": {
+  "overview": [
+   "Scappa pure, se vuoi. La montagna ha tutto il tempo del mondo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lava_pool": {
+  "overview": [
+   "E allora tieni la posizione. Vediamo quanto la terra tiene te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:life_exorcising_wind": {
+  "overview": [
+   "Magia Controvento del Vero Drago. Una dozzina di lame di vento cremisi che strappano la vita ai deboli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_appetite": {
+  "overview": [
+   "La colazione è l'unico pasto che non finisce mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_bellow": {
+  "overview": [
+   "Un grido di luce solare, dritto come una sentenza.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_divine_aura": {
+  "overview": [
+   "Un sole dal cuore nero, custodito sotto la pelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_flash": {
+  "overview": [
+   "Non c'è movimento tra qui e là. C'è solo l'essere visti altrove.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_judgement": {
+  "overview": [
+   "Il cielo ha già scelto. Te lo sta dicendo solo ora.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_midday_halo": {
+  "overview": [
+   "Mettiti nella mia luce a mezzogiorno e non avrai ombra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_radiant_fist": {
+  "overview": [
+   "L'alba non chiede il permesso di entrare. Nemmeno io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_slayer": {
+  "overview": [
+   "Una luce che non scalda. È stata creata per accecare gli dei che l'hanno accesa per primi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_god_spear": {
+  "overview": [
+   "Ciò che la prima alba scagliò contro la prima notte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:light_sword": {
+  "overview": [
+   "Una lama è solo luce che ha imparato a stare ferma.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_body": {
+  "overview": [
+   "Perché fuggire quando puoi colpire?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_appetite": {
+  "overview": [
+   "Ogni tempesta è un banchetto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_force": {
+  "overview": [
+   "Tuono nelle vene, tempesta sulla pelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_heavenly_halberd": {
+  "overview": [
+   "Una lancia scagliata giù dai cieli stessi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_jaw": {
+  "overview": [
+   "Due pugni, una mascella, e morde sempre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_roar": {
+  "overview": [
+   "Quando il drago ruggisce, il tuono risponde.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_dragon_slayer": {
+  "overview": [
+   "Ogni tempesta è un pasto che aspetta di essere mangiato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_flame_dragon_mode": {
+  "overview": [
+   "Fulmine e fiamma: posso divorarli entrambi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_appetite": {
+  "overview": [
+   "Il tuono sa di ferro e di tempesta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_bellow": {
+  "overview": [
+   "Un ruggito di tuono nero.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_conductor": {
+  "overview": [
+   "Una volta marchiato, ogni tempesta torna da te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_divine_aura": {
+  "overview": [
+   "Un tuono nero ronza sotto la pelle, in attesa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_fists": {
+  "overview": [
+   "Ogni colpo porta con sé la tempesta che lo segue.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_rods": {
+  "overview": [
+   "Aste nere nella terra, e il cielo teso fra l'una e l'altra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_rush": {
+  "overview": [
+   "Sparito prima che arrivi il tuono.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_slayer": {
+  "overview": [
+   "Tuono nero che non risponde a nessun cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightning_god_wrath": {
+  "overview": [
+   "Segnali. Al resto pensa il cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:lightspeed_step": {
+  "overview": [
+   "Hai mai preso un calcio alla velocità della luce?",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:love": {
+  "overview": [
+   "Love è un'abilità unica di tipo Incantamento, unita al potere del Re dei Demoni per dare vita al Commandment Of Love. Chi ha l'odio nel cuore non riesce più a fare del male.",
+   "Modalità: Embrace of Love.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:luzbel": {
+  "overview": [
+   "Luzbel è la luce caduta perché non volle inginocchiarsi. Ogni arte che abbia mai osservato è una bozza, e ogni originale aspetta solo di essere superato dalla sua copia.",
+   "Modalità: Analytical Appraisal; Vanitas; Data Mining; Mirror Throne; Light-Bringer's World; Ego Incarnate.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:maat": {
+  "overview": [
+   "Schiacciatooooo!!!",
+   "Modalità: Blaster Storm; Bone Zone; Blue Soul; Shortcut; Judgement Hall.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:magma_armor": {
+  "overview": [
+   "Colpiscimi pure. La giustizia brucia la mano che si allunga verso di lei.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:magma_fist": {
+  "overview": [
+   "Il fuoco è una grazia. Il magma non conosce questa parola.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:mass_teleportation": {
+  "overview": [
+   "La distanza è un suggerimento. Un luogo marcato è una promessa, e ogni amico vicino aiuta a mantenerla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:melancholy": {
+  "overview": [
+   "Melancholy non è tanto un'evoluzione di Woe quanto ciò che è sempre stata, rivelata solo sull'orlo della morte. Non vuole più il nulla. Vuole che tutto si fermi.",
+   "Modalità: Disruptive Rest; Titanomachia; Heavy Heart.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meltdowner": {
+  "overview": [
+   "Né particella né onda. Ciò che tocca smette semplicemente di esistere.",
+   "Modalità: Meltdowner Beam; Volley; Particle Shield; Diffusion.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meltdowner_level_5": {
+  "overview": [
+   "Rango quattro. Allora porta anche gli altri tre.",
+   "Modalità: Meltdowner Beam; Volley; Particle Shield; Diffusion; Grand Meltdown.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:mera_mera_fruit": {
+  "overview": [
+   "Non bruci più. Sei tu l'incendio, una fiamma che le lame attraversano e che non risponde a nessuno.",
+   "Modalità: Hiken; Hotarubi; Enjomo; Entei.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:merlin_fire_storm": {
+  "overview": [
+   "Una colonna di fiamma rotante, alimentata dalla magia sconfinata di chi la lancia fino a rimpicciolire l'incantesimo comune con lo stesso nome.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:merlin_projection": {
+  "overview": [
+   "Un'immagine di chi la lancia, proiettata come un riflesso nell'aria vuota. Attira ogni sguardo ostile e ripete gli incantesimi del suo creatore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meteor_drop": {
+  "overview": [
+   "Magia Terra-Stella del Vero Drago. Un desiderio rivolto a una stella, esaudito con la stella stessa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meteor_iron_dragon_mode": {
+  "overview": [
+   "Il ferro non cade. È il cielo a scagliarlo giù.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meteor_swarm": {
+  "overview": [
+   "Posso lanciare magie di nono livel... Gioco sbagliato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:meteor_volcano": {
+  "overview": [
+   "Ciò che la terra scaglia in alto, il cielo deve restituirlo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:miasma_cloud": {
+  "overview": [
+   "La palude non ha fretta. Aspetta solo che tu respiri.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:miasma_dragon_mode": {
+  "overview": [
+   "Il cielo respira, e il suo respiro è veleno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:milky_way": {
+  "overview": [
+   "Radunatevi, luci dei draghi morti sparse tra le stelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:moonless_draw": {
+  "overview": [
+   "La lama si sfodera una volta sola.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:napalm_burst": {
+  "overview": [
+   "Una magia di fuoco con formula che riversa dal palmo un drago ardente di napalm appiccicoso, soffocando la preda tra fiamme e fumo denso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nature_ruin_dragon_mode": {
+  "overview": [
+   "Ogni foresta alla fine marcisce. La tua marcisce a comando.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nemesis": {
+  "overview": [
+   "Legato dal nome, legato dal sangue: il mio Covenant risponde solo a me.",
+   "Modalità: Demon Covenant; Summon; Possession; Haki; Coating.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:night_without_stars": {
+  "overview": [
+   "Persino gli dei distolgono lo sguardo da questo cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nika_fruit": {
+  "overview": [
+   "Non è mai stata gomma. Il mondo ci aveva nascosto dentro un dio, il Dio del Sole del popolo che ride, e ora il suo cuore batte i Tamburi della Liberazione.",
+   "Modalità: Gomu Gomu no Pistol; Gomu Gomu no Gatling; Gear Second; Gear Third; Gear Fourth; Gear Fifth; Gomu Gomu no Bajrang Gun; Gomu Gomu no Toon Grab; Gomu Gomu no Bazooka; Gomu Gomu no Red Hawk; Gomu Gomu no Elephant Gun.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_cannon": {
+  "overview": [
+   "Una magia elementale del fuoco che raccoglie le fiamme nel palmo e le spara come un colpo di cannone ruggente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_appetite": {
+  "overview": [
+   "Metallo pesante e un calore che non si esaurisce mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_atom_splitter": {
+  "overview": [
+   "Uno diventa due, due diventano quattro, e nessuno manca il colpo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_bellow": {
+  "overview": [
+   "Una linea retta, e tutto ciò che attraversa si ammala.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_chain_reaction": {
+  "overview": [
+   "Basta che cominci. Dopo non ha bisogno del tuo aiuto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_critical_charge": {
+  "overview": [
+   "Oltre il punto di non ritorno c'è solo accelerazione.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_critical_mass": {
+  "overview": [
+   "Oltre questo punto la reazione si nutre di me, e io la lascio fare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_divine_aura": {
+  "overview": [
+   "Per chilometri l'aria sa di metallo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_fallout": {
+  "overview": [
+   "L'esplosione è pietà. Quello che resta dopo, no.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_fission": {
+  "overview": [
+   "Una cosa diventa due, con violenza.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_fusion_star": {
+  "overview": [
+   "Un dio non prende in prestito il sole. Accende il suo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_half_life": {
+  "overview": [
+   "Ciò che colpisco continua a bruciare molto dopo che me ne sono andato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_lance": {
+  "overview": [
+   "Lanciata una volta, continua a dare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_mushroom_cloud": {
+  "overview": [
+   "Un secondo sole sorge sul mondo, e sotto di lui non cresce più nulla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_reactor_collapse": {
+  "overview": [
+   "Per un istante, un secondo sole. Poi nessuno a ricordarlo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:nuclear_god_slayer": {
+  "overview": [
+   "Gli dei hanno acceso il sole. Nessuno ha chiesto cosa succede se lo smonti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:officer": {
+  "overview": [
+   "La carica dei funzionari fidati di una nazione. Si ottiene quando il Presidente ti promuove e si perde con la retrocessione. Apri gli archivi della nazione, rivendica o rilascia la terra su cui ti trovi, mostra i confini, piazza progetti e segna i magazzini.",
+   "Modalità: Nation; Claim Land; Reveal Borders; Blueprint; Mark Storehouse.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ope_ope_fruit": {
+  "overview": [
+   "Il Frutto del Diavolo definitivo. Nello spazio che reclami, ogni corpo è un paziente e ogni paziente puoi riorganizzarlo come vuoi.",
+   "Modalità: Room; Shambles; Takt; Mes; Gamma Knife; Counter Shock.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:orbital_debris": {
+  "overview": [
+   "La pietra ricorda la montagna. La mia ricorda me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:over_time": {
+  "overview": [
+   "Ogni secondo che ho messo da parte, speso in un solo respiro. Prova a starmi dietro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:overwhelming_presence": {
+  "overview": [
+   "Inginocchiati, o ti ci costringeranno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:pacifism": {
+  "overview": [
+   "Pacifism è un'abilità unica unita al potere del Re dei Demoni per dare vita al Commandment of Pacifism, che ruba il tempo a chiunque tolga una vita. Domain of Pacifism (attiva/disattiva): chiunque uccida qualcosa entro 32 blocchi da te, te compreso, ottiene un cumulo di Stolen Time per 60 secondi; ogni cumulo toglie il 10% degli HP massimi e il 6% di velocità di movimento, d'attacco e di lancio. A 10 cumuli, si consuma fino alla morte. Pursuit of Peace (nello slot): ogni volta che muore uno dei tuoi sottoposti, ti curi dei suoi HP massimi e recuperi MP e AP pari ai suoi MP e AP massimi.",
+   "Modalità: Pursuit of Peace.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:paper_butterflies": {
+  "overview": [
+   "Ali fragili, piegate con uno scopo. Non dimenticano mai a chi sono state mandate.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:paper_sea": {
+  "overview": [
+   "Seicento miliardi di pagine, e ognuna è una miccia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:paper_shuriken": {
+  "overview": [
+   "La carta taglia più a fondo se piegata con determinazione.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:paper_wings": {
+  "overview": [
+   "A un angelo di carta non servono piume, solo la volontà di aprirsi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:patience": {
+  "overview": [
+   "Patience è un'abilità unica unita al potere del Re dei Demoni per dare vita al Commandment of Patience, che punisce chi non sa sopportare il dolore. Domain of Patience (attiva/disattiva): ogni cura superiore al 2% degli HP massimi di chi cura, entro 32 blocchi da te, te compreso, viene annullata, e chi cura subisce come danni la quantità che avrebbe curato. Show of Fortitude (tieni premuto): finché tieni premuto subisci il 40% di danni in meno e rigeneri l'1% della tua Aura massima al secondo, ma non puoi muoverti né usare altre abilità.",
+   "Modalità: Show of Fortitude.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:pelios": {
+  "overview": [
+   "L'oscurità continua a crescere, e le ombre tagliano sempre più a fondo.",
+   "Modalità: Void Blaster; Chromatic Hands; Monotone; Awakening; Void Rift; Followers; Dark, Darker, Yet Darker.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:perfect_cube": {
+  "overview": [
+   "Una scatola di pareti perfette piegata dal nulla. Chi sta dentro è fuori dalla portata del mondo, e il mondo fuori dalla sua.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:persephone": {
+  "overview": [
+   "Su dal lungo buio e dentro il giorno più lungo! Cantate con me, uccellini, e lasciate che la marea porti avanti tutti.",
+   "Modalità: Pinion's Aria; Overtone Hum; Vox Harmonique, Opus Cosmique (Encore 0/100); Sweet Dream Encore; Midsummer Is the Musician of the Soul (Vibes 0/50); Leap into the Blue Ocean Rhapsody; Soundwaves, Tuning the Ocean Breeze.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:phaethon": {
+  "overview": [
+   "Dammi le redini del sole. Ogni strada che brucio è una strada in più che il mondo può percorrere all'alba.",
+   "Modalità: Let There Be Light; Beginning of the End; He Who Bears the World Must Burn; Sun Chariot.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:photon_barrage": {
+  "overview": [
+   "Ognuna è già lì prima che tu pensi di sussultare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:piercing_blood": {
+  "overview": [
+   "Il tuo stesso sangue, compresso in una lancia che trafigge tutto. Ogni goccia che consuma è tua.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:piety": {
+  "overview": [
+   "Piety è un'abilità unica ibrida di tipo Incantamento e Distruzione, unita al potere del Re dei Demoni per dare vita al Commandment Of Piety. Sotto di esso, chiunque volti le spalle vale meno della polvere.",
+   "Modalità: Proclaim.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:plant": {
+  "overview": [
+   "Ehilà! In questo mondo o uccidi o vieni ucciso.",
+   "Modalità: Vine Trap; Friendliness Pellets.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_appetite": {
+  "overview": [
+   "Ciò che uccide te, per me è solo cena.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_fang_storm": {
+  "overview": [
+   "Respira. È l'ultima cosa che sentirai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_force": {
+  "overview": [
+   "Il mio sangue scorre nero, e non ha mai avuto un sapore migliore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_roar": {
+  "overview": [
+   "Ogni tuo respiro è già mio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_scale": {
+  "overview": [
+   "Perdi una scaglia, e l'aria stessa ti tradisce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_slayer": {
+  "overview": [
+   "A ucciderti è il veleno nelle mie vene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_twin_fang": {
+  "overview": [
+   "Basta un graffio. Al resto pensa il veleno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_venom_dash": {
+  "overview": [
+   "Una scia verde, e una ferita che non si chiude.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:poison_dragon_wing": {
+  "overview": [
+   "Stai troppo vicino a un drago e capirai perché tengono le distanze.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:pop_barrage": {
+  "overview": [
+   "Si aggrappano come bambini. Scoppiano come tuoni.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:president": {
+  "overview": [
+   "La carica di capo di una nazione. La ottieni quando fondi o erediti una nazione e la perdi quando la cedi. Apri i registri della nazione, rivendica o rilascia la terra su cui ti trovi, mostra i confini, piazza progetti e segna i magazzini.",
+   "Modalità: Nation; Claim Land; Reveal Borders; Blueprint; Mark Storehouse.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:prism_beam": {
+  "overview": [
+   "La luce si piega, e il cristallo decide dove.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:prometheus": {
+  "overview": [
+   "Dodici fuochi rubati, e li ho regalati tutti. Incatenami alla montagna, se devi. Hanno già visto la luce.",
+   "Modalità: Let There Be Light; Beginning of the End; He Who Bears the World Must Burn; Sun Chariot; Gift of Fire; Kindle Flames.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:purity": {
+  "overview": [
+   "Purity è un'abilità unica di tipo Incantamento, unita al potere del Re dei Demoni per creare il Commandment Of Purity: chiunque compia atti impuri in sua presenza viene colpito dalla malattia.",
+   "Modalità: Absolute Purification.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:qeteb": {
+  "overview": [
+   "Qeteb è la distruzione amara che devasta a mezzogiorno, il demone nominato dai padri del deserto quando il sole si fermava e l'anima non riusciva più a muoversi. La luce del cielo è al culmine, e sotto di essa nulla si muove.",
+   "Modalità: Disruptive Rest; Titanomachia; Bitter Heart; The Sun Stands Still.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:radiant_spear": {
+  "overview": [
+   "Una scheggia di mezzogiorno, scagliata da lontanissimo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:raging_bolt": {
+  "overview": [
+   "Alza lo sguardo. Il cielo ti ha già scelto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:railgun_level_5": {
+  "overview": [
+   "Una moneta, un colpo di pollice, e il cielo si spacca in due.",
+   "Modalità: Railgun; Iron Sand; Billion Volt Spear; Electromagnetic Burst; Level 6 Shift.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:raise_the_fallen": {
+  "overview": [
+   "La morte è solo un lungo riposo, e il riposo è finito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:random_ball": {
+  "overview": [
+   "Una manciata giocosa di sfere color caramella. Nemmeno chi le lancia sa bene cosa diventerà ciascuna.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:reality_slash": {
+  "overview": [
+   "Non è una lama. È un ordine al mondo: questo luogo ora è due luoghi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:rebuild": {
+  "overview": [
+   "Recita per due secondi guardando uno dei tuoi golem o bambole per ripararlo con i materiali giusti: blocchi di pietra per gli Stone Golem, magiacciaio per i Magisteel Golem, cristalli magici per i Crystal Golem, ossidiana e ferro per i Siege Golem, quarzo, prismarino o purpur per i Sentinel Golem, e materiali del telaio per le bambole. Usa prima il tuo inventario, poi i magazzini della tua nazione se ti trovi nei tuoi territori.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:refraction_veil": {
+  "overview": [
+   "Ora la luce mi attraversa. E così farà il tuo sguardo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:repose": {
+  "overview": [
+   "Perché tanta fretta? Fermati e riposa un po'.",
+   "Modalità: Perfect Repose.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:reprisal": {
+  "overview": [
+   "Incarna lo spirito della vendetta: trasforma ogni sconfitta in una lezione, diventa più forte a ogni caduta, adattati ai movimenti degli avversari e rispondi con le stesse abilità usate per abbatterti.",
+   "Modalità: Against All Odds; Analyze Loss; Magnum Opus.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:repulse": {
+  "overview": [
+   "Per un respiro, tutto ciò che mi sta vicino dimentica dov'è il basso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:requip": {
+  "overview": [
+   "L'armeria di un cavaliere, portata tra un battito e l'altro.",
+   "Modalità: Loadout 1; Loadout 2; Loadout 3; Armory; Loadout 4; Loadout 5.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:resonance": {
+  "overview": [
+   "Un colpo solo svanisce. Un ritmo fa crollare la casa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:reticence": {
+  "overview": [
+   "Reticence è un'abilità unica ibrida di Incantamento e Distruzione, unita al potere del Re dei Demoni per creare il Comandamento della Reticenza. A chi esprimeva sentimenti o emozioni nascoste veniva tolta la voce.",
+   "Modalità: Absolute Silence.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:rewind": {
+  "overview": [
+   "Quella ferita? Non è ancora successa. Non più.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:rising_dragon": {
+  "overview": [
+   "Ciò che cade a terra era solo un prestito del cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:roaring_thunder": {
+  "overview": [
+   "Arte segreta dell'Ammazzadraghi. Che i cieli crollino.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:root_lance": {
+  "overview": [
+   "Il terreno non è mai stato vuoto. Aspettava solo che glielo chiedessero.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ruin_tempest": {
+  "overview": [
+   "Magia della tempesta del Vero Drago. La forza caotica della rovina! La tempesta spaventosa!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_appetite": {
+  "overview": [
+   "Una spiaggia è solo un banchetto che nessuno ha reclamato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_cannon": {
+  "overview": [
+   "Una duna compattata finché non si arrabbia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_coffin": {
+  "overview": [
+   "Le dune trattengono tutto ciò che inghiottono.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_fang": {
+  "overview": [
+   "Un pugno di sabbia, macinata abbastanza fine da scorticare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_glide": {
+  "overview": [
+   "Il deserto si muove, e io con lui.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_great_storm": {
+  "overview": [
+   "Sono state sepolte città per molto meno. E anche dèi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_quicksand": {
+  "overview": [
+   "La terra spalanca la bocca e sa aspettare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_rage": {
+  "overview": [
+   "Un ululato con tutto il deserto alle spalle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_slayer": {
+  "overview": [
+   "Ogni regno di diavoli è già sabbia. Solo che nessuno gliel'ha detto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_slayer_mode": {
+  "overview": [
+   "I segni vagano, e non si posano mai due volte nello stesso punto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_devil_spears": {
+  "overview": [
+   "Il terreno si alza, per un attimo, ed è molto appuntito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_bow": {
+  "overview": [
+   "Una freccia di duna compatta. Si lascia dietro una tempesta di sabbia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_cannon": {
+  "overview": [
+   "Compatta come il deserto profondo, sparata sciolta come una tempesta di sabbia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_floor": {
+  "overview": [
+   "Il mare di sabbia si agita, e l'orizzonte sparisce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_geyser": {
+  "overview": [
+   "La terra espira, e la sabbia sale tagliente.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_grappling_hook": {
+  "overview": [
+   "Una fune di granelli che si indurisce come pietra appena morde.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_hammer": {
+  "overview": [
+   "Una duna con un'impugnatura e un rancore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_lance": {
+  "overview": [
+   "Granelli pressati in un punto, che ti finiscono negli occhi quando si spezzano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_prison": {
+  "overview": [
+   "Colonne di sabbia che non lasciano sfuggire un solo granello.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_rampart": {
+  "overview": [
+   "Il deserto innalza le sue mura, e il vento le tiene in piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_saucer": {
+  "overview": [
+   "Un anello rotante di sabbia che macina tutto ciò che sfiora.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_shield": {
+  "overview": [
+   "Una rosa del deserto, e la tempesta si infrange sui suoi petali d'arenaria.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_twin_blades": {
+  "overview": [
+   "Lame di sabbia dura che ti si sbriciolano negli occhi mentre tagliano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_make_unlimited": {
+  "overview": [
+   "Un intero deserto, ripiegato in armi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_molding_scorpion": {
+  "overview": [
+   "Dalle dune, sotto i tuoi piedi, fin dentro le tue vene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sand_molding_wyrm": {
+  "overview": [
+   "Il deserto ha una gola. Ci sei sopra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sanguine_pact": {
+  "overview": [
+   "Un cuore, due corpi. Delle tue ferite, metà le porto io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:satan_soul": {
+  "overview": [
+   "Porto con me ogni demone che ho sconfitto. Vuoi che te ne mostri uno?",
+   "Modalità: No Souls; Special.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sea_of_foam": {
+  "overview": [
+   "La marea è salita dove non c'era il mare. Attento a dove metti i piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:selflessness": {
+  "overview": [
+   "Selflessness è un'abilità unica di tipo Incantamento e Maledizione, unita al potere del Re dei Demoni per dare vita al Comandamento dell'Altruismo. r che sarebbe successo.... Ma tu non vali niente.",
+   "Modalità: Burden of Selflessness.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sermon_of_swords": {
+  "overview": [
+   "Sono cresciuto da guerriero. Le mie armi sono il mio Dio e mi proteggono da chi vuole farmi del male. Questo sermone raggiungerà i miei nemici e mi difenderà da chi si leva contro di me.",
+   "Modalità: Sword Summoning; Strengthening; Sermon: Attack; Sermon: Defend.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:seven_star_judgement": {
+  "overview": [
+   "Sette stelle per guidare chi si è perso. Sette stelle per emettere la sentenza.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_bind": {
+  "overview": [
+   "Scappa pure. La tua ombra resta con me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_clone": {
+  "overview": [
+   "La mia ombra mi ha sempre seguito. Oggi è lei a guidare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_appetite": {
+  "overview": [
+   "L'oscurità è l'unico pasto che non finisce mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_crash": {
+  "overview": [
+   "Cala la notte. E con lei, io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_force": {
+  "overview": [
+   "Il drago nella mia ombra apre finalmente gli occhi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_roar": {
+  "overview": [
+   "Ingoia il buio che respiro. Non è mai stato tuo per vederci.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_sacred_grief": {
+  "overview": [
+   "Soffri sotto ogni ombra che abbia mai proiettato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_slash": {
+  "overview": [
+   "Non mi hai mai visto passare. L'hai solo sentito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_slayer": {
+  "overview": [
+   "Dove finisce la luce, iniziano le mie zanne.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_dragon_wing_attack": {
+  "overview": [
+   "Anche le ombre hanno le ali. Non hai mai guardato bene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_drive": {
+  "overview": [
+   "Alle ombre non serve la luce per seguirti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_bow": {
+  "overview": [
+   "Un arco tratto dalla mia ombra, e una freccia che non ne proietta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_cannon": {
+  "overview": [
+   "Una canna di pura oscurità. Non spara: inghiotte, poi sputa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_floor": {
+  "overview": [
+   "Il terreno diventa nero e senza fondo, e tutto ciò che ci sta sopra sprofonda.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_geyser": {
+  "overview": [
+   "Le ombre sotto di te si alzano tutte insieme, e sono affilate.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_grappling_hook": {
+  "overview": [
+   "Una catena d'ombra. Afferra tutto ciò che la mia ombra tocca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_hammer": {
+  "overview": [
+   "L'ombra di qualcosa di enorme cala su di te. Poi quel qualcosa arriva.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_lance": {
+  "overview": [
+   "Tre lance ricavate dal buio tra le stelle. Le vedi solo quando ti hanno già trafitto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_prison": {
+  "overview": [
+   "Una cella di notte senza pareti da trovare né porte da provare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_rampart": {
+  "overview": [
+   "Un muro di crepuscolo che nemmeno la luce osa scalare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_saucer": {
+  "overview": [
+   "Un'eclissi messa di taglio e scagliata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_shield": {
+  "overview": [
+   "Un fiore notturno si apre davanti a me, e i colpi ci cadono dentro senza mai uscirne.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_twin_blades": {
+  "overview": [
+   "Due lame d'ombra. Dove tagliano, la ferita resta scura.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_make_unlimited": {
+  "overview": [
+   "La mezzanotte fatta forma, e ogni stella è una lama puntata in basso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_meld": {
+  "overview": [
+   "Il buio sotto i tuoi piedi non è mai stato vuoto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_spikes": {
+  "overview": [
+   "Hai portato la tua ombra alla mia portata. È stato il tuo primo errore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shadow_step": {
+  "overview": [
+   "Ogni luce mi proietta. Mi basta attraversarla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shatter_note": {
+  "overview": [
+   "Ogni muro ha una nota che non riesce a sopportare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:shock_stinger": {
+  "overview": [
+   "Un fulmine irrequieto che non colpisce mai una volta sola. Salta da un nemico all'altro finché non resta senza prede.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:silence": {
+  "overview": [
+   "La prima parola di ogni incantesimo è il respiro. Qui non ce n'è.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_appetite": {
+  "overview": [
+   "L'aria quassù sa di casa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_claw": {
+  "overview": [
+   "Piedi piccoli, ma il vento scalcia con loro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_crushing_fang": {
+  "overview": [
+   "Nessun muro ferma il vento.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_cyclone": {
+  "overview": [
+   "Nasce come una brezza e continua a camminare finché non diventa tempesta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_enchant": {
+  "overview": [
+   "Ali ai piedi, una burrasca nei pugni, una brezza per lo scudo.",
+   "Modalità: Vernier; Arms; Armor.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_force": {
+  "overview": [
+   "Il cielo stesso prende fiato, e io con lui.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_gust_step": {
+  "overview": [
+   "Portato dal respiro del cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_roar": {
+  "overview": [
+   "Drago del cielo, prestami il tuo vento.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_slayer": {
+  "overview": [
+   "Il vento che guarisce è lo stesso che squarcia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_dragon_wing_attack": {
+  "overview": [
+   "Allarga le braccia e lascia che il cielo si richiuda attorno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_drill": {
+  "overview": [
+   "Arte segreta dell'Ammazzadraghi. Il cielo gira, e la terra lascia la presa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_appetite": {
+  "overview": [
+   "Più l'aria è rarefatta, più il pasto è ricco.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_bellow": {
+  "overview": [
+   "Una burrasca nera strappata ai cieli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_boreas": {
+  "overview": [
+   "Il vento del nord, filato in una lancia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_cyclone": {
+  "overview": [
+   "Cammina lenta sulla terra, e solleva con sé tutto ciò che tocca.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_dance": {
+  "overview": [
+   "Gira su te stesso, e il vento gira con te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_divine_aura": {
+  "overview": [
+   "Un vento nero ti gira attorno come un'aureola.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_fists": {
+  "overview": [
+   "Il vento colpisce un battito dopo la mano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_gale_wall": {
+  "overview": [
+   "Le frecce non sono mai state fatte per raggiungere il cielo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_restoration": {
+  "overview": [
+   "Anche ciò che è perduto può essere restituito dal vento dei cieli.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_rush": {
+  "overview": [
+   "I cieli ti spingono alle spalle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_slayer": {
+  "overview": [
+   "Il vento nero dei cieli, gentile con gli amici e spietato con gli dèi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_god_tempest_cage": {
+  "overview": [
+   "Il vento chiude la mano, e la terra cede.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sky_walk": {
+  "overview": [
+   "Il suolo è solo un suggerimento.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sleigh_beggy": {
+  "overview": [
+   "Una bambina a cui tende la mano la notte stessa. Gli spiriti le si stringono attorno, e il suo corpo assorbe più potere di quanto possa mai reggere senza rischi.",
+   "Modalità: Spirit Manipulation; Phoenix.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:slicing_exorcism": {
+  "overview": [
+   "Escono. Tornano. Tu puoi guardare solo in una direzione.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:solar_flare_dragon_mode": {
+  "overview": [
+   "Fuoco bianco, troppo luminoso per essere spento.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:solomon": {
+  "overview": [
+   "Le parole uccidono, le parole danno la vita; sono veleno o frutto. Scegli tu.\" L'abilità suprema di Lemegeton. Il re che possiede la chiave comanda ogni demone che abbia mai risposto a un sigillo.",
+   "Modalità: Goetic Seal; Key of Demons.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_bravery": {
+  "overview": [
+   "La fortuna aiuta l'anima che non si ferma.",
+   "Modalità: Barrage.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_determination": {
+  "overview": [
+   "La determinazione che rifiuta perfino la morte.",
+   "Modalità: Save; Load; Slash.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_integrity": {
+  "overview": [
+   "Volontà incrollabile che regge il peso stesso del mondo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_justice": {
+  "overview": [
+   "Un colpo. Una sentenza.",
+   "Modalità: Justice Revolver; Warp Shot.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_kindness": {
+  "overview": [
+   "Un'anima che protegge chiunque le stia a cuore.",
+   "Modalità: Kindness Shield.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_patience": {
+  "overview": [
+   "Resta fermo e resisti; colpisci tutto ciò che si muove.",
+   "Modalità: Endure; Blue Attack.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_perseverance": {
+  "overview": [
+   "Chi tocchi non può più fuggire.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:soul_toll": {
+  "overview": [
+   "La campana conta ogni vita che le passa sotto, e si tiene il resto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_annihilation": {
+  "overview": [
+   "Tutto ciò che è nel cerchio viene piegato in un solo punto, e poi il punto sparisce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_appetite": {
+  "overview": [
+   "Il frutto di un mondo morto. Non sa di niente, ed è proprio questo il punto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_blink": {
+  "overview": [
+   "La distanza è un'abitudine. L'ho spezzata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_cut": {
+  "overview": [
+   "Nessuna armatura è abbastanza spessa quando viene tagliato lo spazio che occupa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_lattice": {
+  "overview": [
+   "Ogni colpo arriva altrove. Molto, molto lontano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_pocket": {
+  "overview": [
+   "Una stanzetta di nulla, richiusa attorno a te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_rage": {
+  "overview": [
+   "Un ruggito senz'aria alle spalle. Lo spazio stesso si incrina davanti a me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_rift": {
+  "overview": [
+   "Traccio una linea, e il mondo ai due lati dimentica di essere mai stato unito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_slayer": {
+  "overview": [
+   "Un diavolo può nascondersi ovunque. Così ho eliminato l'ovunque.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_slayer_mode": {
+  "overview": [
+   "Segni neri, e dietro di loro le stelle.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:space_devil_void_edge": {
+  "overview": [
+   "I miei pugni finiscono dove finisce il mondo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spatial_anchor": {
+  "overview": [
+   "Lo spazio ha un'ultima regola per te. Resta fermo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_1": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_10": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_2": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_3": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_4": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_5": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_6": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_7": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_8": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_arcane_9": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_1": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_10": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_2": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_3": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_4": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_5": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_6": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_7": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_8": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_aspectual_9": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_1": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_10": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_2": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_3": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_4": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_5": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_6": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_7": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_8": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spell_spiritual_9": {
+  "overview": [
+   "Una pagina bianca del tuo Grimorio. Incidici un incantesimo con Spellcraft.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spellcraft": {
+  "overview": [
+   "Il tuo Grimorio. Usa Spellcraft per aprirlo e scrivere i tuoi incantesimi nelle sue pagine: scegli classe, elemento, natura, potenza e modificatori, poi decidi il suo aspetto. Ogni incantesimo che trascrivi diventa una magia a sé nel tuo elenco di magie, divisa tra elementale, spirituale e arcana. Padroneggiare i tuoi incantesimi, e la padronanza che ottieni con qualsiasi incantesimo, concede Punti incantesimo per sbloccare nuove scuole, forme e modificatori.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:spin": {
+  "overview": [
+   "Il rettangolo aureo si nasconde in ogni cosa. Trovalo, e lascia che la rotazione faccia il resto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_appetite": {
+  "overview": [
+   "Aria notturna, pietra luminosa, il nucleo di una stella caduta. Tutto sa di un fuoco antichissimo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_constellation": {
+  "overview": [
+   "Do un nome alle stelle una per una, poi le spengo tutte insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_fists": {
+  "overview": [
+   "Ogni nocca porta un po' del sole che l'ha forgiata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_lance": {
+  "overview": [
+   "Esprimi pure un desiderio. Non mancherà il bersaglio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_mantle": {
+  "overview": [
+   "Avvolto nella luce di mille notti, ogni colpo arriva leggero.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_rage": {
+  "overview": [
+   "Un soffio del freddo tra le stelle, e della luce che vi gettano attraverso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_rush": {
+  "overview": [
+   "Svanisce prima che tu possa esprimere il desiderio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_slayer": {
+  "overview": [
+   "I diavoli temono il buio molto meno di ciò che vi risplende.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_slayer_mode": {
+  "overview": [
+   "Segni d'oro, e dietro di loro un intero cielo notturno.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_starfall": {
+  "overview": [
+   "Il cielo ricorda ogni diavolo che abbia mai visto, e li ricorda tutti insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:star_devil_supernova": {
+  "overview": [
+   "Una stella, fatta per bruciare una vita intera in un battito, e poi lasciata andare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:stardust_production": {
+  "overview": [
+   "Magia stellare del Vero Drago. Uno scambio alla pari, MP per Polvere di stelle?! AFFARE FATTO!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:starfall_rush": {
+  "overview": [
+   "Una stella cadente non chiede mai il permesso alla notte.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:starless_ray": {
+  "overview": [
+   "Dopo una salmodia di tre secondi, spara un raggio del vuoto senza stelle che trapassa tutto ciò che incontra. Con la padronanza colpisce il doppio più forte e apre uno squarcio dove arriva.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:starlight_blessing": {
+  "overview": [
+   "Cammina con le stelle, e colpiranno al tuo fianco.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:stars_of_ruin": {
+  "overview": [
+   "Dodici stelle, e ognuna ti ha già scelto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_bow": {
+  "overview": [
+   "Un arco d'assedio teso con un braccio solo. Parla il dardo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_cannon": {
+  "overview": [
+   "Anima, culatta e fascia, forgiate in un respiro e caricate con il successivo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_floor": {
+  "overview": [
+   "Piastre e rivetti si allargano come brina, e ogni passo fa sanguinare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_geyser": {
+  "overview": [
+   "Lance forgiate nel terreno, che si levano tutte insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_grappling_hook": {
+  "overview": [
+   "Una catena e un rampino. Attrezzi vecchi, risultati onesti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_hammer": {
+  "overview": [
+   "Il punto è sempre stato l'incudine. Tu ci sei solo sotto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_lance": {
+  "overview": [
+   "Ferro freddo, affilato e lanciato con la pazienza di un fabbro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_prison": {
+  "overview": [
+   "Sbarre di ferro, chiuse coi rivetti. Non c'è chiave.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_rampart": {
+  "overview": [
+   "Un baluardo di piastre. Le frecce ci rimbalzano come campane.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_saucer": {
+  "overview": [
+   "Una sega circolare d'acciaio forgiato, lanciata come un disco.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_shield": {
+  "overview": [
+   "Petali forgiati, chiusi coi rivetti. Che martellino quanto vogliono.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_twin_blades": {
+  "overview": [
+   "Un paio di spade appena uscite da un'incudine che non esiste.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_make_unlimited": {
+  "overview": [
+   "Alle mie spalle si apre un arsenale.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_molding_iron_knight": {
+  "overview": [
+   "Uno scudo giurato che non dorme, non si stanca e non si sposta mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_molding_wolf_pack": {
+  "overview": [
+   "Tre segugi usciti dalla forgia, e cacciano sempre insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_spike_volley": {
+  "overview": [
+   "Cinque chiodi, e il martello sono io.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:steel_thorn_field": {
+  "overview": [
+   "Il terreno mette i denti ovunque punto il dito.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:sticky_charge": {
+  "overview": [
+   "L'arte è un'esplosione! Impastala, modellala e falla sbocciare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:stopped_world": {
+  "overview": [
+   "Il mondo trattiene il respiro. Solo io posso ancora muovermi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:summon_greater_light_dark": {
+  "overview": [
+   "L'alba su corna d'oro, o la notte su ali silenziose. Arrivano solo per chi hanno già giudicato.",
+   "Modalità: Light; Darkness.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:summon_medium_light_dark": {
+  "overview": [
+   "Un cervo d'oro pallido, o un gufo dell'ora in cui si spengono le lampade, risponde a chi ha pregato il suo elemento.",
+   "Modalità: Light; Darkness.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:supernova": {
+  "overview": [
+   "Ogni goccia attorno a me è una promessa. Ogni promessa ti trova.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:swallow_return": {
+  "overview": [
+   "Come la rondine, torna sempre a casa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:swarm_of_flies": {
+  "overview": [
+   "Sono nati nel sangue, e sono tornati a casa a nutrirsi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:synthetic_mammon": {
+  "overview": [
+   "Un'imitazione sintetica del vero Mammon, nata da Creative Expanse come ramificazione di Greed. Comanda, evoca, ruba, e non è mai sazio.",
+   "Modalità: Overwrite Loyalty; Soul Plunder; Stealer (Steal Skill); Summoner; Banishment.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:tectonic_quake": {
+  "overview": [
+   "Magia terra-stella del Vero Drago. Il terreno stesso si solleva a ondate per seppellire gli indegni.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:temperature_drop": {
+  "overview": [
+   "Recita per dieci secondi mentre un enorme iceberg si forma nel cielo, poi fallo schiantare sul bersaglio.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:tempo_field": {
+  "overview": [
+   "Dentro questo cerchio, l'orologio segue il mio ritmo. Non il tuo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:temporal_echo": {
+  "overview": [
+   "Colpisci una volta, e il mondo se lo ricorda. Poi se lo ricorda di nuovo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:the_goal_of_all_life_is_death": {
+  "overview": [
+   "Dietro di lui compare un orologio senza numeri, e la lancetta si sta già muovendo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:the_knight": {
+  "overview": [
+   "Tra un battito e l'altro, sono vestito per qualunque cosa arrivi.",
+   "Modalità: Heaven's Wheel Armor; Flight Armor; Adamantine Armor; Flame Empress Armor; Lightning Empress Armor; Black Wing Armor; Purgatory Armor; Clear Heart Clothing; Nakagami Armor; Fairy Farewell Armor; Ataraxia Armor; Giant Armor; Dismiss Armor; Reflex Requip.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:thousand_cuts": {
+  "overview": [
+   "Contale, se ci riesci. Nessuno ce l'ha mai fatta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:time_reserve": {
+  "overview": [
+   "Il saggio risparmia per il futuro. Io risparmio i secondi stessi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:time_steal": {
+  "overview": [
+   "Il tempo è l'unica moneta che ogni uomo spende, e io ne sono il tesoriere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:titanias_resolve": {
+  "overview": [
+   "Rompi pure tutte le mie armature. Alla fine sarò ancora in piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:trace": {
+  "overview": [
+   "Trace appartiene a chi ha un corpo fatto di spade. Ogni lama che ha davvero visto resta custodita dietro gli occhi, su una collina d'acciaio arrugginito sotto un cielo in fiamme.",
+   "Modalità: Trace; Trace Storage; Projection; Reinforce: Body; Reinforce: Weapon.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:trebes": {
+  "overview": [
+   "Uccidimi quante volte vuoi. Il castello non cade mai, e la volpe si tiene tutto ciò che prende.",
+   "Modalità: Physical Hunt!; Fox Hunt [Organ]; Skill Hunt; Soul Hunt; Ban's Gift.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:triskelion": {
+  "overview": [
+   "Il marchio della dea riposa nel suo occhio: tre spirali legate in una, che girano senza fine. Ha visto cominciare e finire cento vite, e in ognuna si è riaperto sulla stessa promessa.",
+   "Modalità: Benediction; Purification; Sanctuary; Mercy's Hand.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:troia": {
+  "overview": [
+   "Inspira. Il cielo porterà via il dolore.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:true_dragon_blizzard": {
+  "overview": [
+   "Magia del gelo del Vero Drago. Il fronte di tempesta gelido del Drago del Gelo!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:true_dragon_freezing_breath": {
+  "overview": [
+   "Magia del Gelo del Vero Drago. Ruggito dell'Ammazzadraghi di Ghiaccio!",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:truth": {
+  "overview": [
+   "Truth è un'abilità unica di tipo Incantamento, unita al potere del Re dei Demoni per dare vita al Commandment Of Truth. Sotto di esso, i bugiardi diventano pietra. Domain of Truth (attiva/disattiva): chiunque cambi il proprio preset entro 32 blocchi, tu compreso, viene pietrificato per 3 secondi. Question of Truth (pressione): chiedi a un bersaglio se accetta un duello. Chi risponde sì e si allontana di oltre 32 blocchi, o risponde no e poi ti colpisce, viene pietrificato per 10 secondi.",
+   "Modalità: Question of Truth.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:tusk": {
+  "overview": [
+   "Gira. La risposta era sempre girare.",
+   "Modalità: Nail Spin; Nail Shot; Stand.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:umbral_tide": {
+  "overview": [
+   "La notte non cala. Sale, ed è affamata.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:uo_uo_seiryu_fruit": {
+  "overview": [
+   "Il Drago Azzurro delle leggende d'oriente vive nel tuo sangue. Le nubi ti sorreggono, e il cielo ricorda la forma che eri destinato ad avere.",
+   "Modalità: Dragon Form; Bolo Breath; Kaifu; Ragnaraku.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:vacuity": {
+  "overview": [
+   "Ciò che il serpente conserva del nulla tra le stelle. Non ferisce. Dimentica soltanto ciò che ti teneva in piedi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:velihility_lord_of_voids": {
+  "overview": [
+   "Vero Drago del Vuoto. Dove è passato, non esiste più un luogo in cui qualcosa possa essere stato.",
+   "Modalità: Dragon Summon; Void Break.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:venom_dart": {
+  "overview": [
+   "Una goccia di veleno, una vita di rimpianti.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:ventriloquist": {
+  "overview": [
+   "Ogni corpo è un recipiente; ogni recipiente, una marionetta appesa ai miei fili.",
+   "Modalità: Take the Strings; Marionette Strings; Doll Theater.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:vidar": {
+  "overview": [
+   "Ogni perdita è un debito. Ogni debito viene riscosso. La prima volta hai commesso un grave errore; ora raccogli ciò che hai seminato.",
+   "Modalità: Overcome Odds; Analyze Rival; Precognitive Battle; Grand Finale; Sword Grab; View Rival.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:violent_rain": {
+  "overview": [
+   "Il cielo non piange per te. Si fa solo più pesante.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:void_gate": {
+  "overview": [
+   "Apri all'istante un portale del vuoto e attraversalo fino al punto che guardi, fino a 24 blocchi di distanza (40 con padronanza).",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:void_ray": {
+  "overview": [
+   "Arte di Baruja. Riversa un raggio continuo di energia spaziale lungo il tuo sguardo, squarciando qualsiasi cosa attraversi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:void_rift": {
+  "overview": [
+   "Dopo una recitazione di due secondi, apri una spaccatura nel terreno dove guardi. Chi ci mette piede viene ferito e scagliato via attraverso lo spazio. Con padronanza apre tre spaccature insieme.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:vollzanbel": {
+  "overview": [
+   "All'inferno non serve andarci. Basta chiederlo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:weightless_zone": {
+  "overview": [
+   "Qui il terreno ti lascia andare. Prova a scappare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_appetite": {
+  "overview": [
+   "La luce del sole è più buona di qualsiasi banchetto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_claw": {
+  "overview": [
+   "Una volta che ti ho marchiato, non hai più dove scappare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_flash": {
+  "overview": [
+   "La luce non corre. Semplicemente arriva.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_force": {
+  "overview": [
+   "Il sole è stato solo il primo drago a splendere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_holy_breath": {
+  "overview": [
+   "Respira a fondo. Anche la luce sacra può pesare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_holy_nova": {
+  "overview": [
+   "Un pugno d'alba.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_holy_ray": {
+  "overview": [
+   "Ogni segno che ho lasciato era una promessa. Ora la mantengo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_roar": {
+  "overview": [
+   "Non c'è angolo che la luce non possa raggiungere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_dragon_slayer": {
+  "overview": [
+   "La luce sacra di un drago, inghiottita in un sol boccone.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:white_drive": {
+  "overview": [
+   "Ora la luce trabocca da me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wind_reaping_edge": {
+  "overview": [
+   "Canta per quattro secondi mentre una sfera di vento si raccoglie nel tuo palmo alzato e ne escono quattro grandi lame rotanti, poi scagliala sul bersaglio. Dove cade esplode in una cupola di innumerevoli lame di vento che trascina tutto verso il centro e lo taglia senza sosta per due secondi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:woe": {
+  "overview": [
+   "Woe è una massa informe e senza scopo di dati di abilità corrotti, rimasta dopo il Riavvio del Mondo. Secondo Carmilla Symphonica sarebbe l'insieme dei dati originali di Sloth, Wrath e Suppressor. Chiede soltanto immobilità.",
+   "Modalità: Disruptive Rest; Titanomachia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_bind": {
+  "overview": [
+   "Resta un po'. La foresta non ha fretta, e nemmeno tu.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_clone": {
+  "overview": [
+   "Corteccia per pelle, linfa per sangue e la mia volontà nelle sue venature.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon": {
+  "overview": [
+   "Anche l'albero più antico ricorda di essere stato un serpente di radici.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_appetite": {
+  "overview": [
+   "Anelli su anelli, e ognuno sa di un anno diverso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_bark": {
+  "overview": [
+   "Una pelle sopravvissuta a una dozzina di asce.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_bind": {
+  "overview": [
+   "Le radici aspettavano qualcuno che restasse fermo.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_fist": {
+  "overview": [
+   "Quercia antica, ira ancora più antica.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_force": {
+  "overview": [
+   "Corteccia viva, con la linfa che ribolle sotto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_grove": {
+  "overview": [
+   "Riposa tra i miei alberi, amico. I nemici possono riposare per sempre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_roar": {
+  "overview": [
+   "Una raffica di schegge, e dietro di loro la foresta.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_root_spear": {
+  "overview": [
+   "Cent'anni di crescita, in un solo respiro.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_slayer": {
+  "overview": [
+   "Le foreste sono lente. Il che non vuol dire gentili.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_thorn_volley": {
+  "overview": [
+   "Il rovo ha un'opinione, e te la lancia addosso.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_verdant_serpent": {
+  "overview": [
+   "Nelle radici della foresta dorme un drago. Io l'ho solo svegliato.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_vine_lash": {
+  "overview": [
+   "La foresta si protende, e mi porta tra le sue braccia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_dragon_world_tree": {
+  "overview": [
+   "Una foresta intera, di colpo, ovunque ti trovi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_bow": {
+  "overview": [
+   "L'arco lungo un tempo era un albero. Sa ancora come stare dritto.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_cannon": {
+  "overview": [
+   "La venatura corre dritta lungo la canna. L'intera foresta prende la mira con me.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_floor": {
+  "overview": [
+   "Le radici si svegliano sotto i tuoi piedi e decidono che resti qui.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_geyser": {
+  "overview": [
+   "Pali spuntano dal terreno, affilati da cento primavere.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_grappling_hook": {
+  "overview": [
+   "Una liana che si arrampica per me e poi mi tira su.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_hammer": {
+  "overview": [
+   "Una quercia abbattuta dal cielo, e abbattuta su di te.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_lance": {
+  "overview": [
+   "Il durame affilato dalla volontà ricorda ancora la foresta da cui viene.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_prison": {
+  "overview": [
+   "Le radici si chiudono come dita. La foresta tiene ciò che cattura.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_rampart": {
+  "overview": [
+   "Una palizzata cresciuta in un battito di cuore. Il bosco non ti lascia passare.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_saucer": {
+  "overview": [
+   "Una ruota di corteccia e spine che trova sempre la strada di casa.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_shield": {
+  "overview": [
+   "Petali di corteccia si chiudono su di me come un seme che rifiuta di spezzarsi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_twin_blades": {
+  "overview": [
+   "Spade di legno di ferro, leggere come ramoscelli e dure come una vecchia quercia.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_make_unlimited": {
+  "overview": [
+   "L'intero bosco prende le armi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_molding_stag": {
+  "overview": [
+   "Il re della foresta china la corona, e gli alberi dietro di lui si inchinano.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wood_molding_thorn_serpent": {
+  "overview": [
+   "Un rovo che ha imparato a cacciare. Si avvolge, e non molla.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wooden_titan": {
+  "overview": [
+   "Alzati, vecchio gigante dal cuore di legno. Oggi andiamo in guerra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:world_map": {
+  "overview": [
+   "Fai evolvere Traveler in un kit spaziale: amplificazione dei danni spaziali, Instant Motion, portali, Warp Shot, Stardust Arrow, Stardust Rain e la mappa del mondo.",
+   "Instant Motion arriva a {cfg:nightmare_ult.WorldMap.motionRange} blocchi e costa {cfg:nightmare_ult.WorldMap.magiculePerBlockMotion} MP per blocco. Ricarica: {cfg:nightmare_ult.WorldMap.motionCooldown} secondi. Le restrizioni su dimensione, esplorazione e luoghi protetti restano valide.",
+   "Stardust Rain lancia da {cfg:nightmare_ult.WorldMap.rainMinArrows} a {cfg:nightmare_ult.WorldMap.rainMaxArrows} frecce, ognuna da {cfg:nightmare_ult.WorldMap.rainDamage} danni base prima delle difese. Costa {cfg:nightmare_ult.WorldMap.rainMagiculeCost} MP e {cfg:nightmare_ult.WorldMap.rainAuraCost} AP; la ricarica è di {cfg:nightmare_ult.WorldMap.rainCooldown} secondi, o {cfg:nightmare_ult.WorldMap.rainCooldownMastered} secondi con padronanza.",
+   "La mappa scansiona fino a {cfg:nightmare_ult.WorldMap.mapChunkRadius} chunk dal centro. Non rivela destinazioni inesplorate né aggira le protezioni dal teletrasporto."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:world_tree": {
+  "overview": [
+   "La foresta risponde a chi la percorre.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:wrath_of_the_gods": {
+  "overview": [
+   "Gli dei non alzano la voce. Fanno semplicemente sgombrare la stanza.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zero_gravity": {
+  "overview": [
+   "Dopo un canto di due secondi, annulla la gravità intorno a te: i nemici fluttuano in aria senza difese per tre secondi. Con padronanza, alla fine la gravità torna di colpo e li schianta a terra.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zeroth_destruction_bow": {
+  "overview": [
+   "Tendi. Mira. Trafiggi.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zeroth_ice_wall": {
+  "overview": [
+   "Niente supera il ghiaccio dello sterminatore di demoni.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zeroth_long_sword": {
+  "overview": [
+   "Una lama di ghiaccio che non si scioglie mai.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zinthos": {
+  "overview": [
+   "Azarath. Metrion. Zinthos.",
+   "Modalità: Black Grasp; Dark Wall; Raven Bolt; Shadow Sink; Meditate.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ },
+ "trnightmare:zoltraak": {
+  "overview": [
+   "Un tempo era la magia che uccideva i maghi. Ora è la prima cosa che gli insegniamo.",
+   "Modalità: Great Blast; Barrage.",
+   "Padronanza massima: {calc:compact.max_mastery}."
+  ],
+  "mastery": [],
+  "modes": {}
+ }
+}

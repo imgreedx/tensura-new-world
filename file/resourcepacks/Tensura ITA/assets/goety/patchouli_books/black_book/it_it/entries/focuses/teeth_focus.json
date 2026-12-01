@@ -1,0 +1,15 @@
+{
+  "name": "Teeth Focus",
+  "icon": "goety:teeth_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Evoca un dente gigantesco sopra un punto, un bersaglio o, se tieni premuto shift, sopra te stesso: si schianta al suolo facendo spuntare degli aculei tutto intorno, che scagliano in aria le creature e le rallentano pesantemente per 5 secondi."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/teeth_focus"
+    }
+  ]
+}

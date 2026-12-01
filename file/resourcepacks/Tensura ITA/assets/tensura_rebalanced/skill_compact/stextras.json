@@ -1,0 +1,29 @@
+{
+ "stextras:blacksmith": {
+  "overview": [
+   "Apri un banco da fabbro portatile."
+  ],
+  "mastery": [
+   "Sblocca l'attivazione/disattivazione e porta la ricarica dell'azione del menu da fabbro da {cfg:stextras_intrinsic.Blacksmith.cooldown} s a {cfg:stextras_intrinsic.Blacksmith.cooldownMastered} s."
+  ],
+  "modes": {}
+ },
+ "stextras:imitator": {
+  "overview": [
+   "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "stextras:keen_nose": {
+  "overview": [
+   "Rileva oggetti di valore o materiali rari nelle vicinanze."
+  ],
+  "mastery": [
+   "La durata della pressione passa da {cfg:stextras_extra.KeenNose.hold_duration} a {cfg:stextras_extra.KeenNose.hold_duration_mastered}."
+  ],
+  "modes": {}
+ }
+}

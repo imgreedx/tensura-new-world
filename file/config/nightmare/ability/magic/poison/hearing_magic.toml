@@ -1,0 +1,10 @@
+#Magicule drained per second while listening.
+magiculePerSecond = 20.0
+#The radius in blocks hostile intent is heard from.
+radius = 24.0
+#Distance in blocks within which an aggressive mob counts as winding up an attack.
+windupRange = 4.0
+#Chance from 0 to 1 to fully dodge a melee hit from a heard enemy.
+dodgeChance = 0.1
+#Seconds of listening between two mastery points.
+masteryIntervalSeconds = 30

@@ -1,0 +1,34 @@
+{
+  "_readme": "Final encounter HP composes with native phases and existing profile multipliers. Restart to load edits; increment revision for EP/skill migration. Existing resource and HP fractions are preserved. Zero EP/attack leaves the native/profile value unchanged. Requires Tensura Rebalance Core 1.1+.",
+  "mobs": {
+    "minecraft:wither": {
+      "revision": 1,
+      "health": 700,
+      "ep": 90000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "minecraft:ender_dragon": {
+      "revision": 1,
+      "health": 600,
+      "ep": 125000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "minecraft:elder_guardian": {
+      "revision": 1,
+      "health": 140,
+      "ep": 25000,
+      "attackFloor": 0,
+      "skills": []
+    },
+    "minecraft:warden": {
+      "attack": 30,
+      "revision": 1,
+      "health": 500,
+      "ep": 250000,
+      "attackFloor": 0,
+      "skills": []
+    }
+  }
+}

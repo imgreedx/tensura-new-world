@@ -1,0 +1,14 @@
+#Cast time in ticks. 0 casts instantly.
+castTicks = 0
+#Magicule cost.
+magiculeCost = 600.0
+#Cooldown in seconds.
+cooldown = 10
+#Radius of the flash in blocks.
+radius = 8.0
+#Blindness duration on enemies, in ticks.
+blindTicks = 80
+#How long flashed mobs cannot target the caster, in ticks.
+targetLockTicks = 60
+#How long the white screen flash lasts for flashed players, in ticks.
+screenFlashTicks = 14

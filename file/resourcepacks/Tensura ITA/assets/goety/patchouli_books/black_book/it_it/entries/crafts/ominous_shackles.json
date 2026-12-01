@@ -1,0 +1,16 @@
+{
+  "name": "Ominous Shackles",
+  "icon": "goety:ominous_shackles",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I Villager possono essere difficili da gestire, e la tecnica classica di metterli in una barca ti fa sembrare ridicolo quando la trascini sulla terraferma. Con queste catene non avrai più tanti problemi a spostarli."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous_shackles",
+      "text": "Usandole su Villager o Wandering Trader li trasformerai in $(l:mutations/prisoners)Prigionieri$()."
+    }
+  ]
+}

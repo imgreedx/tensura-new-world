@@ -1,0 +1,28 @@
+#Magicule Acquirement Cost.
+mpAcquirement = 35000.0
+#Magicule Cost to activate Demon Seal.
+magiculeCostSeal = 50000.0
+#Magicule Cost to activate Key's Defense.
+magiculeStartCostKey = 5000.0
+#Magicule Cost to activate Magic Cancel.
+magiculeCostCancel = 5000.0
+#Magicule Cost multiplier for Key's Defense (eg, 50 magicule for 1 damage).
+magiculeCostKey = 50.0
+#Cooldown for activating Demon Seal.
+sealCooldown = 300
+#Cooldown for activating Key's Defense.
+keyCooldown = 0
+#Cooldown for activating Magic Cancel.
+cancelCooldown = 60
+#Duration of cooldown inflicted by Magic Cancel.
+cancelDuration = 300
+#What percentage of the user's EP must be greater than the targeted mob for Demon Seal.
+sealMobPercentage = 80.0
+#What percentage of the user's EP must be greater than the targeted player for Demon Seal.
+sealPlayerPercentage = 40.0
+#How much are Magic and Holy damage multiplied by the toggle.
+damageMultiplier = 2
+#Learning point boost for spells
+learningPoint = 1000.0
+#Mastery point gain for Spells
+masteryPoint = 1000.0

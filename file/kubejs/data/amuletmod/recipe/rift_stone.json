@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "EGE",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "E": {
+      "item": "tensura:high_quality_magic_crystal"
+    },
+    "G": {
+      "item": "tensura:element_core_space"
+    }
+  },
+  "result": {
+    "id": "amuletmod:rift_stone"
+  }
+}

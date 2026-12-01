@@ -1,0 +1,106 @@
+#Damage multiplier on every Sacred Treasure ability when its wielder holds the matching character skill.
+ownerPower = 1.5
+#Rhitta: damage of Cruel Sun Cleave before the sun and owner multipliers.
+rhittaCleaveDamage = 260.0
+#Rhitta: length of Cruel Sun Cleave in blocks.
+rhittaCleaveLength = 9.0
+#Rhitta: half-width of Cruel Sun Cleave in degrees.
+rhittaCleaveDegrees = 35.0
+#Rhitta: cooldown of Cruel Sun Cleave in ticks.
+rhittaCleaveCooldown = 160
+#Rhitta: damage of each pass of Rhitta Throw before the sun and owner multipliers.
+rhittaThrowDamage = 200.0
+#Rhitta: how far Rhitta Throw flies before it turns back, in blocks.
+rhittaThrowRange = 16.0
+#Rhitta: cooldown of Rhitta Throw in ticks.
+rhittaThrowCooldown = 200
+#Rhitta: sun multiplier at noon. The multiplier falls to the night value at dusk and stays there until dawn.
+rhittaNoonPower = 1.5
+#Rhitta: sun multiplier at night or where there is no sky.
+rhittaNightPower = 0.6
+#Rhitta: Burden level applied while someone without a Sun skill holds it (0 = Burden I). Set to -1 to turn the weight off.
+rhittaWeightBurden = 1
+#Lostvayne: most clones for a wielder without the Meliodas skill.
+lostvayneMaxClones = 2
+#Lostvayne: most clones for a wielder with the Meliodas skill.
+lostvayneOwnerMaxClones = 4
+#Lostvayne: seconds clones last without the Meliodas skill.
+lostvayneSeconds = 20
+#Lostvayne: seconds clones last with the Meliodas skill.
+lostvayneOwnerSeconds = 30
+#Lostvayne: share of your EP split across your clones (each clone gets this divided by the clone count + 1).
+lostvayneEpShare = 1.0
+#Lostvayne: cooldown after splitting, in ticks.
+lostvayneCooldown = 600
+#Lostvayne: seconds of Hellblaze each clone hit applies when the wielder holds the Meliodas skill.
+lostvayneHellblazeSeconds = 5
+#Aldan: extra damage on your skill and magic damage while you hold Aldan (0.2 = +20%).
+aldanAmplify = 0.2
+#Aldan: extra damage on your skill and magic damage with the Merlin skill (0.4 = +40%).
+aldanOwnerAmplify = 0.4
+#Aldan: damage of the Morning Star burst.
+aldanStarDamage = 260.0
+#Aldan: radius of the Morning Star burst in blocks.
+aldanStarRadius = 4.0
+#Aldan: how far Morning Star can be thrown, in blocks.
+aldanStarRange = 24.0
+#Aldan: cooldown of Morning Star in ticks.
+aldanStarCooldown = 120
+#Aldan: damage of each Sentry light bolt.
+aldanSentryDamage = 70.0
+#Aldan: ticks between Sentry bolts.
+aldanSentryInterval = 20
+#Aldan: how far the Sentry looks for targets, in blocks.
+aldanSentryRange = 14.0
+#Aldan: ticks the Sentry lasts.
+aldanSentryTicks = 400
+#Aldan: cooldown after the Sentry is sent out, in ticks.
+aldanSentryCooldown = 600
+#Herritt: damage of each light arrow at full draw.
+herrittDamage = 180.0
+#Herritt: most enemies each light arrow passes through.
+herrittPierce = 3
+#Herritt: range of the light arrows in blocks.
+herrittRange = 40.0
+#Herritt: seconds of Confusion from each light arrow.
+herrittConfusionSeconds = 3
+#Herritt: seconds an Invasion Arrow turns a mob against its allies.
+herrittInvasionSeconds = 10
+#Herritt: seconds an Invasion Arrow lasts with Invasion or Herritt, Lord of the Mind.
+herrittOwnerInvasionSeconds = 20
+#Herritt: cooldown of the Invasion Arrow in ticks.
+herrittInvasionCooldown = 400
+#Courechouse: damage of Snake Strike.
+courechouseStrikeDamage = 140.0
+#Courechouse: reach of Snake Strike in blocks.
+courechouseStrikeRange = 12.0
+#Courechouse: how hard Snake Strike drags its target in.
+courechousePull = 1.2
+#Courechouse: cooldown of Snake Strike in ticks.
+courechouseStrikeCooldown = 80
+#Courechouse: reach of Fox Hunt in blocks.
+courechouseFoxRange = 6.0
+#Courechouse: whether Fox Hunt can knock the held item out of a player's hand.
+courechouseFoxPlayers = false
+#Courechouse: seconds of the slow on the target and the haste on you from Fox Hunt.
+courechouseFoxSeconds = 5
+#Courechouse: cooldown of Fox Hunt in ticks.
+courechouseFoxCooldown = 300
+#Courechouse: share of melee damage healed back with Snatch or Trebes (0.1 = 10%).
+courechouseOwnerLifesteal = 0.1
+#Gideon: share of your attack damage dealt to enemies around the target by a fully charged swing (0.4 = 40%).
+gideonShockShare = 0.4
+#Gideon: radius of the shockwave from a fully charged swing, in blocks.
+gideonShockRadius = 3.5
+#Gideon: damage of each stone spike in Gideon Quake.
+gideonQuakeDamage = 160.0
+#Gideon: number of stone spikes in Gideon Quake.
+gideonQuakeSpikes = 5
+#Gideon: cooldown of Gideon Quake in ticks.
+gideonQuakeCooldown = 200
+#Gideon: damage of each pass of Hammer Throw.
+gideonThrowDamage = 220.0
+#Gideon: how far Hammer Throw flies before it turns back, in blocks.
+gideonThrowRange = 14.0
+#Gideon: cooldown of Hammer Throw in ticks.
+gideonThrowCooldown = 200

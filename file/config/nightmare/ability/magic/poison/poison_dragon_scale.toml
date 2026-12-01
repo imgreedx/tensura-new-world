@@ -1,0 +1,18 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 25
+#The range to the aimed point in blocks.
+aimRange = 32.0
+#The radius of the mist in blocks.
+radius = 7.0
+#Seconds the mist lasts.
+durationSeconds = 10
+#Damage per second to enemies inside the mist.
+damagePerSecond = 10.88
+#Weakness level applied to enemies inside the mist, starting at 0. Below 0 disables it.
+weaknessAmplifier = 1
+#Slowness level applied to enemies inside the mist, starting at 0. Below 0 disables it.
+slownessAmplifier = 0

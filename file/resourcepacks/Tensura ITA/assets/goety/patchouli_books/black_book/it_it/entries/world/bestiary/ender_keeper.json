@@ -1,0 +1,39 @@
+{
+  "name": "Custode dell'End",
+  "icon": "goety:void_shrine",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una potente entità de L'End, chiamata a custodire i segreti della dimensione e del vuoto."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ender_keeper",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Questo essere padroneggia sia la spada sia la magia del vuoto: trafigge i nemici con la sua lama enorme ed evoca sfere di magia del vuoto che sfrecciano verso i bersagli. La sua lama e i suoi attacchi infliggono Toccato dal Vuoto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Meglio tenersi alla larga dal Custode dell'End, usando incantesimi di movimento come $(l:goety:focuses/wind/launch_focus)Lancio$() o $(l:goety:focuses/wild/grapple_focus)Rampino$() per allontanarti. Fai attenzione se evochi dei Servi contro di lui, perché uno dei suoi attacchi trascina a sé le creature vicine, ne assorbe la salute e poi scatena un'esplosione di vuoto."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:shrouded_blueprint",
+      "text": "Quando viene ucciso, il santuario da cui è stato richiamato rivela il suo tesoro: un misterioso progetto... che solo con l'aiuto della magia oscura svelerà il suo contenuto."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_echo",
+      "text": "Il Custode lascia cadere anche alcuni echi del vuoto stesso, utili per creare incantesimi e oggetti potenti."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shrouded_blueprint": 4,
+    "goety:void_echo": 5
+  }
+}

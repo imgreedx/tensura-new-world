@@ -1,0 +1,32 @@
+{
+  "name": "Wind Robe",
+  "icon": "goety:wind_robe",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Wind Robe ti fanno cadere lentamente (o non così lentamente se tieni premuto Shift) e ti rendono immune ai danni da caduta. Però, per ogni secondo in cui rallentano la tua caduta, consumano Energia delle anime. Indossarle dimezza inoltre il costo in anime degli incantesimi del Vento."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wind_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se l'evocatore indossa questa veste, le creature dei venti potranno usare la sua Energia delle anime per curarsi lentamente."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wind_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se indossata, la corona di giada dimezza il tempo di lancio degli incantesimi del Vento e impedisce ai tuoi servi del vento di dissolversi come i Vex."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wind_robe": 1,
+    "goety:wind_crown": 3
+  }
+}

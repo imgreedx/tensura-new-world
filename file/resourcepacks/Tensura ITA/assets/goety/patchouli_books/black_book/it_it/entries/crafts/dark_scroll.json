@@ -1,0 +1,21 @@
+{
+  "name": "Dark Scroll",
+  "icon": "goety:dark_scroll",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/get_totem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hai sentito sussurrare di un Illager di alto rango che di tanto in tanto convoca altri Illager, o risponde alle loro chiamate, per impartire ordini e consigli. Credi che custodisca qualcosa di molto potente, capace di accrescere i tuoi poteri magici."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_scroll",
+      "text": "Con il Totem dell'Evoker puoi ingannare uno di questi Illager e spingerlo a rispondere al tuo richiamo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "(Equipaggiamento consigliato: armatura incantata)"
+    }
+  ]
+}

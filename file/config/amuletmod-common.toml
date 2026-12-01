@@ -1,0 +1,254 @@
+#Settings for every amulet
+[general]
+	#Multiplies every ability's cooldown: 0 removes cooldowns, 0.5 halves them, 2 doubles them
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	cooldownMultiplier = 1.0
+
+#Lightning Amulet
+[lightning]
+	#How far Lightning Dash carries you, in blocks
+	# Default: 16
+	# Range: 4 ~ 64
+	dashDistance = 16
+	#How far Storm Call reaches for foes, in blocks
+	# Default: 25
+	# Range: 5 ~ 64
+	stormCallRadius = 25
+	#The most foes Storm Call strikes
+	# Default: 25
+	# Range: 1 ~ 100
+	stormCallTargets = 25
+	#Bolts that strike each foe
+	# Default: 3
+	# Range: 1 ~ 10
+	stormCallBolts = 3
+
+#Shadow Amulet
+[shadow]
+	#How long Stealth keeps you hidden, in seconds
+	# Default: 20
+	# Range: 1 ~ 300
+	stealthSeconds = 20
+	#How far away Shadow Swap can mark a creature, in blocks
+	# Default: 48
+	# Range: 8 ~ 128
+	shadowSwapRange = 48
+
+#Recall Amulet
+[recall]
+	#How far from your return point you can still recall, in blocks
+	# Default: 200
+	# Range: 16 ~ 100000
+	recallRange = 200
+
+#Meteor Amulet
+[meteor]
+	#How far away Meteor Volley can lock on, in blocks
+	# Default: 64
+	# Range: 8 ~ 128
+	volleyRange = 64
+	#How long Meteor Shower lasts, in seconds
+	# Default: 15
+	# Range: 1 ~ 60
+	showerSeconds = 15
+	#How far from you Meteor Shower's meteors fall, in blocks
+	# Default: 20
+	# Range: 6 ~ 48
+	showerRadius = 20
+
+#Glacial Amulet
+[glacial]
+	#How far Glacial Rupture's spikes run, in blocks
+	# Default: 18
+	# Range: 4 ~ 48
+	ruptureLength = 18
+	#How far Frost Nova reaches, in blocks
+	# Default: 6
+	# Range: 2 ~ 24
+	frostNovaRadius = 6
+	#How long melee attackers stay frozen, in seconds
+	# Default: 3
+	# Range: 1 ~ 30
+	frostboundSeconds = 3
+
+#Geomancy Amulet
+[geomancy]
+	#How long Rock Shield lasts at most, in seconds
+	# Default: 60
+	# Range: 5 ~ 600
+	rockShieldSeconds = 60
+	#Damage Rock Shield soaks up, in multiples of your max health
+	# Default: 2.0
+	# Range: 0.5 ~ 20.0
+	rockShieldStrength = 2.0
+	#How far out Block Hole devours blocks of the chosen type, in blocks
+	# Default: 15
+	# Range: 3 ~ 32
+	blockHoleRadius = 15
+	#How far Seismic Slam's shockwave rolls, in blocks
+	# Default: 14
+	# Range: 4 ~ 32
+	seismicSlamRadius = 14
+
+#Aegis Amulet
+[aegis]
+	#How long Mirror Ward lasts, in seconds
+	# Default: 6
+	# Range: 1 ~ 60
+	mirrorWardSeconds = 6
+	#How long Aegis Dome stands, in seconds
+	# Default: 15
+	# Range: 1 ~ 120
+	domeSeconds = 15
+	#How big Aegis Dome is, in blocks from its middle
+	# Default: 7
+	# Range: 3 ~ 16
+	domeRadius = 7
+	#Chance a projectile glances off you, from 0 (never) to 1 (always)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	deflectChance = 0.25
+
+#Chrono Amulet
+[chrono]
+	#How far back Rewind takes you, in seconds
+	# Default: 5
+	# Range: 1 ~ 10
+	rewindSeconds = 5
+	#How long Time Stop freezes time, in seconds
+	# Default: 6
+	# Range: 1 ~ 60
+	timeStopSeconds = 6
+	#How far Time Stop reaches, in blocks
+	# Default: 10
+	# Range: 3 ~ 32
+	timeStopRadius = 10
+	#How long Borrowed Time takes to recharge after saving you, in minutes
+	# Default: 5
+	# Range: 1 ~ 120
+	borrowedTimeMinutes = 5
+
+#Sylvan Amulet
+[sylvan]
+	#How long Bee Monarch's bees fight for you, in seconds
+	# Default: 60
+	# Range: 5 ~ 600
+	beeMonarchSeconds = 60
+	#How long Root Ensnare holds its target, in seconds
+	# Default: 20
+	# Range: 1 ~ 120
+	rootEnsnareSeconds = 20
+
+#Infernal Amulet
+[infernal]
+	#How many hellhounds answer the call
+	# Default: 4
+	# Range: 1 ~ 12
+	hellhounds = 4
+	#How long the hellhounds stay, in seconds
+	# Default: 30
+	# Range: 5 ~ 600
+	hellhoundSeconds = 30
+	#How far Underworld Express reaches for monsters, in blocks
+	# Default: 20
+	# Range: 5 ~ 48
+	underworldExpressRadius = 20
+	#The most monsters Underworld Express drags under
+	# Default: 10
+	# Range: 1 ~ 50
+	underworldExpressVictims = 10
+
+#Librarian Amulet
+[librarian]
+	#The most pages Tome Tempest gathers (5 a book)
+	# Default: 100
+	# Range: 10 ~ 300
+	tomeTempestPages = 100
+	#How far Tome Tempest's pages fly for foes, in blocks
+	# Default: 50
+	# Range: 10 ~ 100
+	tomeTempestRange = 50
+
+#Rift Amulet
+[rift]
+	#How long a rift stays open, in seconds
+	# Default: 10
+	# Range: 3 ~ 60
+	riftSeconds = 10
+
+#Sovereign Amulet
+[sovereign]
+	#How far Aura Sight shows auras, in blocks
+	# Default: 64
+	# Range: 16 ~ 128
+	auraSightRange = 64
+	#How long Arise's shadow soldiers fight for you, in seconds
+	# Default: 60
+	# Range: 10 ~ 600
+	ariseSeconds = 60
+	#How much strength Arise can raise (a zombie is 1, a player 5, a wither 10)
+	# Default: 20
+	# Range: 1 ~ 100
+	ariseStrength = 20
+	#How long Chain Binding holds its target, in seconds
+	# Default: 60
+	# Range: 5 ~ 300
+	chainBindingSeconds = 60
+
+#Seal Amulet
+[seal]
+	#How long Contain's walls stand, in seconds
+	# Default: 60
+	# Range: 10 ~ 300
+	containSeconds = 60
+	#How far Contain's walls spread at A rank and above, in blocks (lower ranks reach less)
+	# Default: 50
+	# Range: 10 ~ 64
+	containReach = 50
+	#How far away Capture Seal can reach, in blocks
+	# Default: 16
+	# Range: 4 ~ 48
+	captureSealRange = 16
+
+#Chimera Amulet
+[chimera]
+	#How far away Absorb can reach a creature, in blocks
+	# Default: 16
+	# Range: 4 ~ 48
+	absorbRange = 16
+	#How big a Creeper soul's blast is (a creeper's is 3, TNT's is 4); a charged creeper's soul doubles it
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	explosionPower = 3.0
+	#Whether a Creeper soul's blast breaks blocks (it also follows the mobGriefing game rule)
+	explosionBreaksBlocks = true
+	#How long a Phantom soul lets you fly, in seconds
+	# Default: 5
+	# Range: 1 ~ 60
+	flightSeconds = 5
+	#How long a Pillager soul's rallied illagers follow you, in seconds
+	# Default: 60
+	# Range: 10 ~ 600
+	rallySeconds = 60
+	#How long a Silverfish soul can keep you hidden in a block, in seconds
+	# Default: 20
+	# Range: 5 ~ 120
+	burrowSeconds = 20
+
+#Cataclysm Amulet
+[cataclysm]
+	#God Strikes a new amulet holds before it crumbles
+	# Default: 3
+	# Range: 1 ~ 100
+	charges = 3
+	#How far away you can mark a target, in blocks
+	# Default: 200
+	# Range: 16 ~ 512
+	markRange = 200
+	#How far the God Strike's blast reaches, in blocks (its crater is twice as wide)
+	# Default: 50
+	# Range: 10 ~ 80
+	godStrikeRadius = 50
+	#Whether God Strikes dig craters and tunnels; false leaves the ground untouched
+	godStrikeDigs = true

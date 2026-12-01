@@ -1,0 +1,38 @@
+#Magicules spent to obtain the Commandment of Faith.
+epAcquirement = 1000000.0
+#Only a Ten Commandment can obtain the Commandment of Faith naturally.
+tenCommandmentOnly = true
+#Domain of Faith: length and width of the square area around the user, in blocks.
+domainSize = 32.0
+#Domain of Faith: height of the area around the user, in blocks.
+domainHeight = 32.0
+#Domain of Faith: whether the user's own cleanses inside their Domain are punished too.
+affectsUser = true
+#Domain of Faith: whether creative-mode players are spared.
+sparesCreative = true
+#Domain of Faith: share added to a blocked effect's remaining duration (0.5 = +50%).
+extendShare = 0.5
+#Domain of Faith: ticks before the same effect on the same person can be extended and punished again.
+punishIntervalTicks = 10
+#Faithless: seconds the stacks last; gaining a stack refreshes them.
+faithlessSeconds = 60
+#Faithless: share of holy damage removed per stack (0.1 = 10%).
+faithlessHolyPerStack = 0.1
+#Faithless: stacks that trigger the spiritual punishment. The stacks are spent when it triggers.
+faithlessMaxStacks = 10
+#Faithless punishment: share of max Spiritual HP taken per pulse (0.15 = 15%).
+judgmentShare = 0.15
+#Faithless punishment: seconds between pulses.
+judgmentIntervalSeconds = 10
+#Faithless punishment: number of pulses, the first landing at once.
+judgmentPulses = 3
+#Unwavering Faith: magicule cost.
+unwaveringCost = 50000.0
+#Unwavering Faith: cooldown in seconds.
+unwaveringCooldown = 60
+#Unwavering Faith: seconds the immunity lasts.
+unwaveringSeconds = 15
+#Unwavering Faith: share of max MP restored per effect resisted (0.05 = 5%).
+unwaveringRestore = 0.05
+#Unwavering Faith: ticks before the same effect can restore MP again, so effects reapplied every tick don't refill MP instantly.
+unwaveringRestoreIntervalTicks = 20

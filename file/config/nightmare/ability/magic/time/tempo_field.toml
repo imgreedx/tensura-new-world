@@ -1,0 +1,24 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost.
+magiculeCost = 16000.0
+#Cooldown in seconds.
+cooldown = 30
+#How far away the field can be centred, in blocks.
+aimRange = 24.0
+#Radius of the field in blocks.
+radius = 10.0
+#How long the field lasts, in ticks.
+durationTicks = 200
+#Slowness amplifier on enemies inside. 2 means Slowness III.
+enemySlownessAmplifier = 2
+#Mining Fatigue amplifier on enemies inside. 1 means Mining Fatigue II.
+enemyMiningFatigueAmplifier = 1
+#Attack speed penalty on enemies inside, as a fraction. 0.4 means -40%.
+enemyAttackSpeedPenalty = 0.4
+#Speed multiplier for enemy projectiles while inside the field. 0.3 means they fly at 30% speed.
+projectileSpeedMultiplier = 0.3
+#Speed amplifier on allies inside. 1 means Speed II.
+allySpeedAmplifier = 1
+#Haste amplifier on allies inside. 1 means Haste II.
+allyHasteAmplifier = 1

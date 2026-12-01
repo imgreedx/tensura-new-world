@@ -1,0 +1,101 @@
+{
+ "traddon:devastator": {
+  "overview": [
+   "End of Days costa {cfg:traddon_skill.devastator.endOfDaysCost|int} Magicule e arriva a {cfg:traddon_skill.devastator.endOfDaysRadius} blocchi."
+  ],
+  "mastery": [
+   "Il moltiplicatore dei danni spirituali passa da {cfg:traddon_skill.devastator.spiritualDamageMultiplier} a {cfg:traddon_skill.devastator.masterDamageMultiplier}."
+  ],
+  "modes": {
+   "tyrant s haki": {
+    "text": [
+     "Esercita una forte pressione che prosciuga la resistenza dei bersagli vicini."
+    ],
+    "mastery": []
+   },
+   "end of days": {
+    "text": [
+     "Sottopone a una prova dell'anima i bersagli con meno EP."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "traddon:crystal_dust": {
+  "overview": [
+   "Evoca una nube di polvere di cristallo che oscura la vista e danneggia i nemici nell'area.",
+   "Danni della polvere: {cfg:traddon_skill.CrystalDust.dustDamage}."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "traddon:photon_blade": {
+  "overview": [
+   "Evoca una lama di pura luce capace di tagliare quasi tutto.",
+   "Photon Blade aggiunge {cfg:traddon_skill.PhotonBlade.photonBladeBaseDamage} danni base, più altri {cfg:traddon_skill.PhotonBlade.photonBladeMasteredExtraDamage} dopo la padronanza. I danni extra arrivano dal rivestimento, non da un proiettile separato.",
+   "Con il rivestimento, un attacco idoneo del giocatore attiva un colpo separato da {cfg:traddon_skill.PhotonBlade.photonBladeBaseDamage} danni di luce, che dopo la padronanza diventa {cfg:traddon_skill.PhotonBlade.photonBladeMasteredExtraDamage}. Il valore con padronanza sostituisce quello normale; non si somma."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "traddon:refractive_shell": {
+  "overview": [
+   "Moltiplicatore della velocità di movimento con Dispersion attiva: {cfg:traddon_skill.RefractiveShell.refractiveShellSpeed}."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {}
+ },
+ "traddon:resonant_core": {
+  "overview": [
+   "Rifrange gli attacchi in arrivo e sovraccarica i sensi di un nemico."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "spectral refraction": {
+    "text": [
+     "Divide un singolo incantesimo in arrivo in più versioni elementali più deboli, così subisci solo parte dei danni e ne rifletti una parte all'attaccante.",
+     "Un colpo di magia di Tensura intercettato si riduce a un settimo del suo valore originale; anche l'attaccante subisce quello stesso settimo."
+    ],
+    "mastery": []
+   },
+   "resonant overload": {
+    "text": [
+     "Finché l'abilità è in uno slot e pronta, colpire un nemico ne rallenta movimento e scavo e gli provoca nausea."
+    ],
+    "mastery": []
+   }
+  }
+ },
+ "traddon:total_reflection": {
+  "overview": [
+   "Riflette gli attacchi in arrivo e ne accumula la forza per una raffica di rappresaglia."
+  ],
+  "mastery": [
+   "Non aggiunge danni, costi, ricarica o modalità diversi."
+  ],
+  "modes": {
+   "full vector reversal": {
+    "text": [
+     "Tieni premuto per mantenere attiva Full Vector Reversal, pagandone il mantenimento.",
+     "Una riflessione fisica idonea rimanda all'attaccante il 100% del colpo che l'ha attivata, se il costo in MP e i controlli di riflessione lo permettono."
+    ],
+    "mastery": []
+   },
+   "prismatic fracture": {
+    "text": [
+     "Accumula i danni degli attacchi.",
+     "Accumula al massimo {cfg:traddon_skill.TotalReflection.maxStoredDamage} danni in arrivo. Al rilascio spara cinque proiettili, ognuno con il 75% della quantità accumulata, poi svuota la riserva. L'immunità ai colpi del bersaglio può impedire che ogni proiettile applichi tutti i suoi danni."
+    ],
+    "mastery": []
+   }
+  }
+ }
+}

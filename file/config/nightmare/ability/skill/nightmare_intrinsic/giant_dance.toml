@@ -1,0 +1,14 @@
+#Magicule cost to transform.
+magiculeCost = 5000.0
+#Giant Dance effect duration (ticks) when not mastered.
+effectDurationTicks = 3600
+#Giant Dance effect duration (ticks) when mastered.
+effectDurationMasteredTicks = 7200
+#Cooldown (ticks) after removing the transformation early.
+removeEarlyCooldownTicks = 600
+#Cooldown (ticks) after applying transformation.
+applyCooldownTicks = 780
+#Cooldown (ticks) after applying transformation when mastered.
+applyCooldownMasteredTicks = 960
+#Mob effect amplifier for Giant Dance (usually 0).
+effectLevel = 0

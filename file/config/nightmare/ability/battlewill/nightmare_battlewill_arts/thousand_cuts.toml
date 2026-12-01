@@ -1,0 +1,32 @@
+#Aura cost while learning.
+learningAuraCost = 10000.0
+#Aura cost per slash.
+auraCostPerSlash = 600.0
+#Aura cost of the finishing wave.
+finisherAuraCost = 4000.0
+#Ticks between slashes.
+slashInterval = 3
+#Maximum slashes per use.
+maxSlashes = 20
+#Radius of the frontal slash arc in blocks.
+arcRange = 3.0
+#Half-angle of the frontal slash arc in degrees.
+arcHalfAngle = 60.0
+#Base damage per slash.
+slashDamage = 12.0
+#Attack Damage multiplier added per slash.
+slashAttackMultiplier = 0.3
+#Base damage of the finishing wave.
+finisherDamage = 70.0
+#Attack Damage multiplier added to the finishing wave.
+finisherAttackMultiplier = 1.0
+#Range of the finishing wave in blocks.
+finisherRange = 12.0
+#Width of the finishing wave in blocks.
+finisherWidth = 4.0
+#Speed of the finishing wave in blocks per tick.
+finisherSpeed = 1.5
+#Slashes needed before release fires the finishing wave.
+minSlashesForFinisher = 3
+#Cooldown in seconds.
+cooldownSeconds = 12

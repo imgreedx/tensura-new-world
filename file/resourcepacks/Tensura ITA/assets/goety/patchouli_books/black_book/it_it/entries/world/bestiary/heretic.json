@@ -1,0 +1,21 @@
+{
+  "name": "Eretici",
+  "icon": "goety:infernal_tome",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_heretic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cugini delle Streghe, questi fanatici urlano canti empi contro i loro bersagli, evocando esplosioni di fiamme sotto i loro piedi, e richiamano una creatura del Nether dall'ultimo respiro di una creatura vicina."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heretic",
+      "text": "Come le loro cugine Streghe, resistono alla magia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se un Villico dorme vicino a un Portale del Nether attivo, c'è la possibilità che si trasformi in un Eretico."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+#Chant time in ticks.
+castTicks = 30
+#Magicule cost to cast.
+magiculeCost = 40000.0
+#Cooldown in seconds once the cannon is gone.
+cooldown = 45
+#Ticks the caster may hold the cannon.
+holdTicks = 200
+#Shots the cannon holds.
+shots = 5
+#Least ticks between two shots.
+shotIntervalTicks = 8
+#The damage of each shot.
+damage = 160.0
+#The blast radius of each shot in blocks.
+blastRadius = 1.5
+#The range of a shot in blocks.
+range = 48.0
+#The flight speed of a shot in blocks per tick.
+speed = 2.5

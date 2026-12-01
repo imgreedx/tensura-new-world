@@ -1,0 +1,31 @@
+{
+ "traddon:crystal_dust": {
+  "activation": "Press",
+  "summary": "Nube di cristalli accecante fino a {cfg:traddon_skill.CrystalDust.dustRange|int} blocchi di distanza.",
+  "text": "Frantuma nell'aria una nube di cristalli affilati.",
+  "facts": [
+   [
+    "Use",
+    "Press"
+   ],
+   [
+    "Cost",
+    "[mp]{cfg:traddon_skill.CrystalDust.magiculeCost|int} Magicule[/]"
+   ],
+   [
+    "Cooldown",
+    "{cfg:traddon_skill.CrystalDust.dustCooldown|int} s"
+   ],
+   [
+    "Cloud",
+    "Larga {cfg:traddon_skill.CrystalDust.dustRadius|int} blocchi, fino a {cfg:traddon_skill.CrystalDust.dustRange|int} blocchi di distanza"
+   ],
+   [
+    "Effect",
+    "Acceca e infligge {cfg:traddon_skill.CrystalDust.dustDamage|int} danni a ogni impulso"
+   ]
+  ],
+  "verified": "config",
+  "evidence": "config/traddon/ability/skill/unique_config.toml [CrystalDust]"
+ }
+}

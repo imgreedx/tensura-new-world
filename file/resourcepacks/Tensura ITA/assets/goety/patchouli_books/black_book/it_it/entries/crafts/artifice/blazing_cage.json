@@ -1,0 +1,24 @@
+{
+  "name": "Blazing Cage",
+  "icon": "goety:blazing_cage",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Non sei in grado di ricreare gli spawner di Blaze delle fortezze, ma hai trovato il modo di costruirne un simulacro che genera un Blaze fedele, anche se a un prezzo."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:blazing_cage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Per richiamare un Servo Blaze, la gabbia ha bisogno di un Magma Block. Come per lo Spider Nest, cliccandola col tasto destro con una Bacchetta o un Bastone farai in modo che generi un servo solo quando c'è un bersaglio valido nei paraggi. Da accovacciato, invece, sceglierai se il servo comparirà a guardia del blocco o al seguito del proprietario."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blazing_cage": 1
+  }
+}

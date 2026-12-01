@@ -1,0 +1,22 @@
+#Chant time in ticks.
+castTicks = 15
+#Magicule cost to cast.
+magiculeCost = 10000.0
+#Cooldown in seconds.
+cooldown = 12
+#The length of the breath cone in blocks.
+length = 8.0
+#The half-angle of the breath cone in degrees.
+coneAngle = 25.0
+#Ticks the breath lasts.
+durationTicks = 80
+#Ticks between two damage pulses.
+pulseTicks = 10
+#Damage per second to enemies in the cloud.
+damagePerSecond = 40.0
+#Damage per second to enemies in the cloud when mastered.
+masteredDamagePerSecond = 60.0
+#Weakness level applied, starting at 0. Bosses get one level less.
+weaknessAmplifier = 1
+#Ticks of Weakness each pulse applies.
+weaknessTicks = 60

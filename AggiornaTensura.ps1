@@ -25,18 +25,46 @@ function Salva-Json($oggetto, [string]$percorso) {
     [IO.File]::WriteAllText($percorso, $testo, (New-Object Text.UTF8Encoding($false)))
 }
 
+function Radici-CurseForge {
+    # la cartella dei modpack che CurseForge usa davvero (si può spostare dalle impostazioni) + quella normale
+    $radici = @([IO.Path]::Combine($env:USERPROFILE, 'curseforge\minecraft'))
+    try {
+        $impostazioniCf = [IO.Path]::Combine($env:APPDATA, 'CurseForge\storage.json')
+        if ([IO.File]::Exists($impostazioniCf)) {
+            $mc = (Leggi-Json $impostazioniCf).'minecraft-settings'
+            if ($mc -is [string]) { $mc = $mc | ConvertFrom-Json }
+            if ($mc.minecraftRoot) { $radici = @([string]$mc.minecraftRoot) + $radici }
+        }
+    } catch { }
+    return $radici | Select-Object -Unique
+}
+
+function Ultima-Partita([string]$cartella) {
+    # data dell'ultima partita scritta da CurseForge; se manca, la data di modifica della cartella mods
+    try {
+        $info = Leggi-Json ([IO.Path]::Combine($cartella, 'minecraftinstance.json'))
+        if ($info.lastPlayed) { return [DateTime]$info.lastPlayed }
+    } catch { }
+    return [IO.Directory]::GetLastWriteTime([IO.Path]::Combine($cartella, 'mods'))
+}
+
 function Trova-Istanza {
-    if ([IO.File]::Exists($FileImpost)) {
-        $salvata = (Leggi-Json $FileImpost).istanza
-        if ($salvata -and [IO.Directory]::Exists([IO.Path]::Combine($salvata, 'mods'))) { return $salvata }
-    }
-    $radice = [IO.Path]::Combine($env:USERPROFILE, 'curseforge\minecraft\Instances')
+    $salvata = $null
+    if ([IO.File]::Exists($FileImpost)) { $salvata = (Leggi-Json $FileImpost).istanza }
     $trovate = @()
-    if ([IO.Directory]::Exists($radice)) {
-        $trovate = @([IO.Directory]::GetDirectories($radice) | Where-Object { [IO.Path]::GetFileName($_).StartsWith('Tensura New World') })
+    foreach ($radice in Radici-CurseForge) {
+        $istanze = [IO.Path]::Combine($radice, 'Instances')
+        if (-not [IO.Directory]::Exists($istanze)) { continue }
+        $trovate += @([IO.Directory]::GetDirectories($istanze) | Where-Object {
+            [IO.Path]::GetFileName($_) -like 'Tensura New World*' -and [IO.Directory]::Exists([IO.Path]::Combine($_, 'mods'))
+        })
     }
-    if ($trovate.Count -eq 1) {
-        $scelta = $trovate[0]
+    if ($salvata -and [IO.Directory]::Exists([IO.Path]::Combine($salvata, 'mods'))) { $trovate += $salvata }
+    $trovate = @($trovate | Select-Object -Unique)
+    if ($trovate.Count -ge 1) {
+        $scelta = @($trovate | Sort-Object { Ultima-Partita $_ } -Descending)[0]
+        if ($trovate.Count -gt 1) { Scrivi "Ho trovato $($trovate.Count) modpack Tensura: aggiorno quello giocato per ultimo." Yellow }
+        if ($salvata -and $salvata -ne $scelta) { Scrivi 'La cartella del modpack è cambiata rispetto all''ultima volta.' Yellow }
     } else {
         Scrivi 'Non trovo da solo la cartella del modpack: sceglila nella finestra che si apre.' Yellow
         Add-Type -AssemblyName System.Windows.Forms
@@ -67,7 +95,25 @@ function Metti-Da-Parte([string]$percorso, [string]$relativo, [string]$cartellaB
 try {
     Scrivi '=== Aggiorna Tensura New World ===' Cyan
     $istanza = Trova-Istanza
-    Scrivi "Cartella del modpack: $istanza" DarkGray
+    Scrivi "Cartella del modpack: $istanza" White
+    Scrivi 'È quella giusta? Se no, premi C entro 4 secondi per sceglierla tu.' DarkGray
+    $scadenza = [DateTime]::Now.AddSeconds(4); $cambia = $false
+    while ([DateTime]::Now -lt $scadenza) {
+        if ([Console]::KeyAvailable) { $tasto = [Console]::ReadKey($true); if ($tasto.Key -eq 'C') { $cambia = $true; break } }
+        Start-Sleep -Milliseconds 100
+    }
+    if ($cambia) {
+        Add-Type -AssemblyName System.Windows.Forms
+        $finestra = New-Object System.Windows.Forms.FolderBrowserDialog
+        $finestra.Description = 'Scegli la cartella del modpack: in CurseForge tasto destro sul modpack, poi "Apri cartella". È quella che contiene mods e config.'
+        $finestra.SelectedPath = $istanza
+        if ($finestra.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) {
+            if (-not [IO.Directory]::Exists([IO.Path]::Combine($finestra.SelectedPath, 'mods'))) { throw "Nella cartella scelta non c'è la cartella mods: non è quella del modpack." }
+            $istanza = $finestra.SelectedPath
+            Salva-Json @{ istanza = $istanza } $FileImpost
+            Scrivi "Nuova cartella del modpack: $istanza" Green
+        }
+    }
 
     while (Get-Process -Name javaw -ErrorAction SilentlyContinue) {
         Scrivi 'Minecraft è ancora aperto. Chiudilo, poi premi Invio.' Yellow

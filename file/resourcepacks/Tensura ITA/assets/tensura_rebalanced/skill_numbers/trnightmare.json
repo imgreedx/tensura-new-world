@@ -414,13 +414,13 @@
  "trnightmare:air_palm": {
   "wiki": "replace",
   "scales": "none",
-  "summary": "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP.",
+  "summary": "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP. Mentre la stai ancora imparando, ogni pressione costa 2.500 AP. Se non c'è un nemico davanti a te entro 16 blocchi non succede niente.",
   "text": [
-   "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP.",
+   "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP. Mentre la stai ancora imparando, ogni pressione costa 2.500 AP. Se non c'è un nemico davanti a te entro 16 blocchi non succede niente.",
    "Con padronanza: nessuna modifica separata a danni, area o costo."
   ],
   "block": [
-   "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP.",
+   "Premi per sprigionare un'onda d'urto pari ai tuoi danni d'attacco per {cfg:nightmare_battlewill.AirPalm.damageMultiplier}, divisa a metà tra danni di vento e da gravità su ogni bersaglio scelto. Costa {cfg:nightmare_battlewill.AirPalm.auraCost} AP. Mentre la stai ancora imparando, ogni pressione costa 2.500 AP. Se non c'è un nemico davanti a te entro 16 blocchi non succede niente.",
    "Con padronanza: nessuna modifica separata a danni, area o costo."
   ],
   "custom_cost": true
@@ -5127,12 +5127,12 @@
   "summary": "Accumula spiritroni e usa attacchi sacri. Attivala per rafforzare i danni sacri a spese della tua salute.",
   "text": [
    "Accumula spiritroni e usa attacchi sacri. Attivala per rafforzare i danni sacri a spese della tua salute.",
-   "Disintegration: Disintegration: tieni premuto per oltre 10 secondi mirando un bersaglio entro 10 blocchi, poi rilascia per far cadere un pilastro sacro dannoso.",
+   "Disintegration: Disintegration: tieni premuto per oltre 10 secondi mirando un bersaglio entro 10 blocchi, poi rilascia per far cadere un pilastro sacro dannoso. Quando rilasci, il mirino deve essere ancora sulla creatura, e servono abbastanza Magicule e spiritroni: altrimenti la carica va persa.",
    "Melt Cut: Melt Cut: dopo la padronanza, equipaggia questa modalità per aggiungere un colpo sacro ai colpi fisici idonei quando la ricarica è pronta."
   ],
   "block": [
    "Accumula spiritroni e usa attacchi sacri. Attivala per rafforzare i danni sacri a spese della tua salute.",
-   "Disintegration: Disintegration: tieni premuto per oltre 10 secondi mirando un bersaglio entro 10 blocchi, poi rilascia per far cadere un pilastro sacro dannoso.",
+   "Disintegration: Disintegration: tieni premuto per oltre 10 secondi mirando un bersaglio entro 10 blocchi, poi rilascia per far cadere un pilastro sacro dannoso. Quando rilasci, il mirino deve essere ancora sulla creatura, e servono abbastanza Magicule e spiritroni: altrimenti la carica va persa.",
    "Melt Cut: Melt Cut: dopo la padronanza, equipaggia questa modalità per aggiungere un colpo sacro ai colpi fisici idonei quando la ricarica è pronta."
   ],
   "custom_cost": true

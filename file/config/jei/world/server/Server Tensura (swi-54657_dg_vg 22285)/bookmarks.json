@@ -1,5 +1,12 @@
 [
   {"version":2},
   {"ingredient":{"id":"patchouli:guide_book","components":"{\"patchouli:book\":\"trnightmare:nightmare_guide\",\"tensura:max_existence_point\":0.0d}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"alexsmobs:animal_dictionary","components":"{\"tensura:max_existence_point\":0.0d}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"alexsmobs:animal_dictionary","components":"{\"tensura:max_existence_point\":0.0d}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"relics:hunter_belt","components":"{\"relics:data\":{abilities:{abilities:{slots:{extender:{cooldown:0,cooldownCap:0,ticking:0b},lock:{breaks:5},points:0,research:{links:{},researched:0b},stats:{charm:{initialValue:1.62474d}}},training:{extender:{cooldown:0,cooldownCap:0,ticking:0b},lock:{breaks:5},points:0,research:{links:{},researched:0b},stats:{damage:{initialValue:1.5818d}}}}},leveling:{experience:0,level:0,luck:0,points:0}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"relics:hunter_belt","components":"{\"relics:data\":{abilities:{abilities:{slots:{extender:{cooldown:0,cooldownCap:0,ticking:0b},lock:{breaks:5},points:0,research:{links:{},researched:0b},stats:{charm:{initialValue:1.64693d}}},training:{extender:{cooldown:0,cooldownCap:0,ticking:0b},lock:{breaks:5},points:0,research:{links:{},researched:0b},stats:{damage:{initialValue:1.58041d}}}}},leveling:{experience:52,level:0,luck:0,points:0}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mysticalagriculture:inferium_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"irons_spellbooks:iron_spell_book","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:piston","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:sticky_piston","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:upgrade_base","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
 ]

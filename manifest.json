@@ -1,6 +1,6 @@
 {
-"versione": 2,
-"data": "01/12/2026 20:31",
+"versione": 3,
+"data": "01/12/2026 21:26",
 "file": [
 {
 "p": "mods/AI-Improvements-1.21-0.5.3.jar",
@@ -2269,7 +2269,7 @@
 },
 {
 "p": "config/ftbchunks-client.snbt",
-"s": "0ea23381a40b0720090fa31d13108b6965c04cb0",
+"s": "76d751e7defeedb15b37f535a67b75acf2d3ea4b",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ftbchunks-client.snbt"
 },
 {
@@ -2384,7 +2384,7 @@
 },
 {
 "p": "config/iris.properties",
-"s": "6121cdfcb996da90112615304db728b5fa885ed2",
+"s": "10f2d68fce684379e4e2b0797c481386fc1d4117",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/iris.properties"
 },
 {
@@ -4248,31 +4248,6 @@
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/wololo.toml"
 },
 {
-"p": "config/ars_nouveau/search_index/_2n.cfe",
-"s": "d86c6faf5c58b5552f8cab0e023735d367bc5991",
-"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/search_index/_2n.cfe"
-},
-{
-"p": "config/ars_nouveau/search_index/_2n.cfs",
-"s": "2615b9f66bb8719ba045368760e6307c0e4b7524",
-"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/search_index/_2n.cfs"
-},
-{
-"p": "config/ars_nouveau/search_index/_2n.si",
-"s": "a6e7f09576195dd8341353c353537dc3df37fa92",
-"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/search_index/_2n.si"
-},
-{
-"p": "config/ars_nouveau/search_index/segments_2o",
-"s": "f64726dbf4bcb47d192421ec2ccea26ed856c8c3",
-"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/search_index/segments_2o"
-},
-{
-"p": "config/ars_nouveau/search_index/write.lock",
-"s": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_nouveau/search_index/write.lock"
-},
-{
 "p": "config/ars_ocultas/base-server.toml",
 "s": "3dc8c67793eedc507aa6a5d5a5e590c181f4df23",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ars_ocultas/base-server.toml"
@@ -4899,7 +4874,7 @@
 },
 {
 "p": "config/fabric/indigo-renderer.properties",
-"s": "9b194e46a17f24b25fe18e23872c4c1362aa2c0e",
+"s": "6624ebe760e9c12f7f463ec73fe9063b49dfb370",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/fabric/indigo-renderer.properties"
 },
 {
@@ -11664,7 +11639,7 @@
 },
 {
 "p": "config/tensura_voci/censimento.json",
-"s": "916795009fb7add15d4ae0b3d05c3f94fa4fb54c",
+"s": "2ed909482c896dbac6073bc51ee4c4ed59148ffe",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/tensura_voci/censimento.json"
 },
 {
@@ -25374,6 +25349,7 @@
 }
 ],
 "rimuovi": [
+"mods/BetterThirdPerson-neoforge-1.9.0.jar",
 "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
 "mods/FallingTree-1.21.1-1.21.1.11.jar"
 ]

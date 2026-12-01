@@ -91,13 +91,22 @@ try {
         }
     }
 
+    if ($stato.Count -eq 0) {
+        Scrivi 'Primo controllo su questo PC: ci vogliono alcuni minuti. Non chiudere la finestra finché non compare "Premi Invio".' Yellow
+    }
+    # prima i file ospitati da noi (le nostre mod), poi quelli di CurseForge: se qualcosa si interrompe, i nostri ci sono già
+    $ordinati = @($elenco.file | Where-Object { ([string]$_.u).StartsWith($Base) }) + @($elenco.file | Where-Object { -not ([string]$_.u).StartsWith($Base) })
+
     $cartellaBackup = [IO.Path]::Combine($istanza, 'aggiornamenti-backup', (Get-Date -Format 'yyyy-MM-dd_HH-mm'))
     $scaricati = 0; $tenuti = 0; $tolti = 0; $errori = @()
     $totale = $elenco.file.Count; $contati = 0
 
-    foreach ($f in $elenco.file) {
+    foreach ($f in $ordinati) {
         $contati++
-        if ($contati % 100 -eq 0) { Write-Progress -Activity 'Controllo i file' -Status "$contati di $totale" -PercentComplete ([int]($contati * 100 / $totale)) }
+        if ($contati % 100 -eq 0) {
+            Write-Progress -Activity 'Controllo i file' -Status "$contati di $totale" -PercentComplete ([int]($contati * 100 / $totale))
+            if ($contati % 1000 -eq 0) { Scrivi ("  controllati " + $contati + " file su " + $totale + "...") DarkGray }
+        }
         $relativo = [string]$f.p
         $destinazione = [IO.Path]::Combine($istanza, $relativo.Replace('/', '\'))
         $prima = $stato[$relativo]

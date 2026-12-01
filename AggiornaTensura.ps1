@@ -152,9 +152,12 @@ try {
         else { Scrivi 'Aggiornamento completato: il modpack è aggiornato.' Green }
         Scrivi ("Ultimo aggiornamento: " + $elenco.data) White
         $curseforge = [IO.Path]::Combine($env:LOCALAPPDATA, 'Programs\CurseForge Windows\CurseForge.exe')
-        if ([IO.File]::Exists($curseforge)) {
+        if (Get-Process -Name CurseForge -ErrorAction SilentlyContinue) {
+            Scrivi 'CurseForge è già aperto: premi Gioca su Tensura New World.' Cyan
+        } elseif ([IO.File]::Exists($curseforge)) {
             Scrivi 'Apro CurseForge: premi Gioca su Tensura New World.' Cyan
-            Start-Process -FilePath $curseforge
+            # avviato tramite Esplora risorse, così i messaggi di CurseForge non finiscono in questa finestra
+            Start-Process -FilePath 'explorer.exe' -ArgumentList ('"' + $curseforge + '"')
         } else {
             Scrivi 'Ora apri il tuo launcher e premi Gioca su Tensura New World.' Cyan
         }

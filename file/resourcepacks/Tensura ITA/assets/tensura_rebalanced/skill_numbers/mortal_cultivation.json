@@ -4,13 +4,11 @@
   "scales": "none",
   "summary": "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
   "text": [
-   "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
-   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
-   "Defy: entra in uno stato difensivo temporaneo che ti protegge dagli attacchi.",
-   "Cloud Walker: diventi invisibile e ti muovi rapidamente, ma i tuoi attacchi sono molto indeboliti.",
-   "Primal Fury: entra nella tua forma di combattimento potenziata e impugna il Ruyi Jingu Bang.",
-   "White Lie: travestiti o nasconditi alla vista; usala di nuovo per togliere il travestimento.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Celestial Twin (premi): evochi il tuo gemello. Usala di nuovo per teletrasportarti da lui.",
+   "Defy (premi): per poco sei protetto dagli attacchi.",
+   "Cloud Walker (premi): diventi invisibile e veloce, ma colpisci molto più piano.",
+   "Primal Fury (premi): entri nella forma da battaglia con il Ruyi Jingu Bang.",
+   "White Lie (premi): ti travesti o ti nascondi. Usala di nuovo per tornare normale."
   ],
   "block": [
    "Usa un Celestial Twin e gli stati di trasformazione per sopraffare i nemici.",
@@ -28,9 +26,9 @@
   "scales": "ep",
   "summary": "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
   "text": [
-   "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
-   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Tieni premuto: soffi un cono di fiamma alchemica. Si ferma quando rilasci o finiscono le magicule.",
+   "Dura al massimo 3 s, poi 10 s di recupero.",
+   "Costa il 2% delle magicule massime all'inizio e l'8% al secondo mentre soffi."
   ],
   "block": [
    "Tieni premuto per mantenere il cono originale di Alchemist Fire, con i suoi danni da radice spirituale ed effetti di fusione. Rilasciare, finire gli MP o il limite di canalizzazione fermano il soffio.",
@@ -44,8 +42,8 @@
   "scales": "none",
   "summary": "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
   "text": [
-   "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
-   "Con padronanza: raddoppia il raggio di ricerca da 5 a 10 blocchi."
+   "Passiva: prepari le pillole più in fretta e con meno errori.",
+   "Con la padronanza il raggio di ricerca passa da 5 a 10 blocchi."
   ],
   "block": [
    "Micro-operazioni precise, meno tempo impiegato, formazione stabile delle pillole.",
@@ -58,8 +56,8 @@
   "scales": "none",
   "summary": "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
   "text": [
-   "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
-   "Con padronanza: sblocca l'attivazione della coltivazione e il suo allenamento continuo; l'allenamento procede mentre è padroneggiata e attiva."
+   "Tieni premuto: fluttui a mezz'aria su un cerchio taoista e recuperi ogni secondo l'1% di magicule, Aura e salute.",
+   "Con la padronanza puoi tenerla attiva e allenarti di continuo."
   ],
   "block": [
    "Tieni premuto il tasto dell'abilità per librarti a mezz'aria su un cerchio taoista, ripristinando ogni secondo l'1% di Magicule, spirito combattivo e salute.",
@@ -72,8 +70,7 @@
   "scales": "none",
   "summary": "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
   "text": [
-   "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: spari una piccola palla di fuoco che fa una lieve esplosione."
   ],
   "block": [
    "Spara una piccola palla di fuoco che provoca una lieve esplosione.",
@@ -86,10 +83,8 @@
   "scales": "none",
   "summary": "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
   "text": [
-   "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
-   "Summon Mode: evoca lo stendardo delle anime.",
-   "Soul Collection Mode: raccogli anime dal tuo stendardo e aggiungile al tuo potere animico custodito.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Summon Mode (premi): evochi lo stendardo delle anime.",
+   "Soul Collection Mode (premi): raccogli le anime dello stendardo e le aggiungi al tuo potere."
   ],
   "block": [
    "Usa lo Stendardo delle Diecimila Anime per comandare e raccogliere anime.",
@@ -104,10 +99,8 @@
   "scales": "none",
   "summary": "Evoca un doppio combattente e nasconditi.",
   "text": [
-   "Evoca un doppio combattente e nasconditi.",
-   "Celestial Twin: evoca il tuo Celestial Twin; usala di nuovo per teletrasportarti da un gemello già presente.",
-   "White Lie: nascondi corpo e presenza con invisibilità e occultamento.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Celestial Twin (premi): evochi il tuo gemello. Usala di nuovo per teletrasportarti da lui.",
+   "White Lie (premi): nascondi corpo e presenza, diventi invisibile."
   ],
   "block": [
    "Evoca un doppio combattente e nasconditi.",
@@ -122,9 +115,10 @@
   "scales": "ep",
   "summary": "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
   "text": [
-   "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
-   "I canali dei giocatori condividono con i normali canali elementali un limite predefinito di tre secondi e un recupero di dieci. L'attivazione costa direttamente il 2% degli MP massimi (minimo 100); il mantenimento l'8% al secondo (minimo 400), addebitato a ogni tick del server. I riduttori di costo non possono annullare questo budget. Le impostazioni principali del server possono cambiare questi valori.",
-   "Con padronanza: dimezza il pagamento base in MP dell'azione da 2,000 a 1,000."
+   "Tieni premuto: una tempesta di spade si aggancia al bersaglio che miri. Si ferma quando rilasci o finiscono le magicule.",
+   "Dura al massimo 3 s, poi 10 s di recupero.",
+   "Costa il 2% delle magicule massime all'inizio e l'8% al secondo.",
+   "Con la padronanza il costo base scende da 2.000 a 1.000 magicule."
   ],
   "block": [
    "Tieni premuto per agganciare la tempesta di spade nativa al bersaglio mirato. Danni, portata e ritardo di aggancio mantengono i valori nativi. Il rilascio, la mancanza di MP o il limite di canalizzazione eliminano l'aiutante di spade. Più richiami nello stesso tick del server non moltiplicano i colpi.",
@@ -138,8 +132,7 @@
   "scales": "none",
   "summary": "Controlla l'energia spirituale interiore per volare liberamente.",
   "text": [
-   "Controlla l'energia spirituale interiore per volare liberamente.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Ti permette di volare liberamente usando l'energia spirituale."
   ],
   "block": [
    "Controlla l'energia spirituale interiore per volare liberamente.",
@@ -152,8 +145,7 @@
   "scales": "none",
   "summary": "Cambia la taglia del tuo corpo in base alla situazione.",
   "text": [
-   "Cambia la taglia del tuo corpo in base alla situazione.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Cambia la taglia del tuo corpo, più grande o più piccola, a seconda di cosa ti serve."
   ],
   "block": [
    "Cambia la taglia del tuo corpo in base alla situazione.",
@@ -166,8 +158,7 @@
   "scales": "none",
   "summary": "Ti permette di viaggiare comandando una spada volante.",
   "text": [
-   "Ti permette di viaggiare comandando una spada volante.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Ti permette di viaggiare in volo su una spada che comandi."
   ],
   "block": [
    "Ti permette di viaggiare comandando una spada volante.",
@@ -180,8 +171,7 @@
   "scales": "none",
   "summary": "Apri il laboratorio dei talismani per crearne di nuovi.",
   "text": [
-   "Apri il laboratorio dei talismani per crearne di nuovi.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: apri il laboratorio per creare talismani."
   ],
   "block": [
    "Apri il laboratorio dei talismani per crearne di nuovi.",

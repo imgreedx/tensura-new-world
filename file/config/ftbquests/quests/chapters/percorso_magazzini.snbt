@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_magazzini"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "toms_storage:storage_terminal"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000001"
 			rewards: [{
 				id: "5A6F190000000003"
@@ -20,6 +29,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F190000000002"
 				type: "checkmark"
 			}]
@@ -28,6 +48,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000004"
 			rewards: [
 				{
@@ -48,6 +77,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_toms_storage_inventory_connector"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "toms_storage:inventory_connector"
 				}
@@ -59,6 +99,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000007"
 			rewards: [{
 				id: "5A6F190000000009"
@@ -68,6 +117,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_toms_storage_trim"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "toms_storage:trim"
 				}
@@ -79,6 +139,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F19000000000A"
 			rewards: [
 				{
@@ -99,6 +168,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_toms_storage_storage_terminal"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "toms_storage:storage_terminal"
 				}
@@ -110,6 +190,15 @@
 		}
 		{
 			dependencies: ["5A6F19000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F19000000000D"
 			rewards: [
 				{
@@ -130,6 +219,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_toms_storage_crafting_terminal"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "toms_storage:crafting_terminal"
 				}
@@ -141,6 +241,15 @@
 		}
 		{
 			dependencies: ["5A6F19000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000010"
 			rewards: [
 				{
@@ -161,6 +270,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_toms_storage_basic_inventory_hopper"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "toms_storage:basic_inventory_hopper"
 				}
@@ -172,6 +292,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000013"
 			rewards: [
 				{
@@ -192,6 +321,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_item_vault"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:item_vault"
 				}
@@ -203,6 +343,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000016"
 			rewards: [
 				{
@@ -224,6 +373,17 @@
 				{
 					advancement: "tensura_voci:campagna/atto_3"
 					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					icon: {
 						id: "minecraft:writable_book"
 					}
@@ -231,6 +391,17 @@
 					type: "advancement"
 				}
 				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					id: "5A6F190000000017"
 					item: { count: 1, id: "toms_storage:wireless_terminal" }
 					type: "item"
@@ -241,6 +412,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000019"
 			rewards: [
 				{
@@ -262,6 +442,17 @@
 				{
 					advancement: "tensura_voci:campagna/atto_3"
 					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					icon: {
 						id: "minecraft:writable_book"
 					}
@@ -271,6 +462,17 @@
 				{
 					advancement: "tensura_guida:missioni/place_storagenetwork_master"
 					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					icon: {
 						id: "storagenetwork:master"
 					}
@@ -283,6 +485,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F19000000001C"
 			rewards: [
 				{
@@ -303,6 +514,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_storagenetwork_storage_kabel"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "storagenetwork:storage_kabel"
 				}
@@ -314,6 +536,15 @@
 		}
 		{
 			dependencies: ["5A6F19000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F19000000001F"
 			rewards: [
 				{
@@ -334,6 +565,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_storagenetwork_request"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "storagenetwork:request"
 				}
@@ -345,6 +587,15 @@
 		}
 		{
 			dependencies: ["5A6F19000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000022"
 			rewards: [
 				{
@@ -364,6 +615,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_storagenetwork_export_kabel"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "storagenetwork:export_kabel"
 				}
@@ -375,6 +637,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000022"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000025"
 			rewards: [{
 				id: "5A6F190000000027"
@@ -384,6 +655,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_storagenetwork_filter_kabel"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "storagenetwork:filter_kabel"
 				}
@@ -395,6 +677,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000025"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F190000000028"
 			rewards: [
 				{
@@ -416,6 +707,17 @@
 				{
 					advancement: "tensura_voci:campagna/atto_4"
 					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					icon: {
 						id: "minecraft:writable_book"
 					}
@@ -423,6 +725,17 @@
 					type: "advancement"
 				}
 				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					id: "5A6F190000000029"
 					item: { count: 1, id: "storagenetwork:inventory_remote" }
 					type: "item"
@@ -433,6 +746,15 @@
 		}
 		{
 			dependencies: ["5A6F190000000028"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F19000000002B"
 			rewards: [
 				{
@@ -453,6 +775,17 @@
 				{
 					advancement: "tensura_voci:campagna/atto_4"
 					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					icon: {
 						id: "minecraft:writable_book"
 					}
@@ -460,6 +793,17 @@
 					type: "advancement"
 				}
 				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
 					id: "5A6F19000000002C"
 					item: { count: 1, id: "storagenetwork:crafting_remote" }
 					type: "item"

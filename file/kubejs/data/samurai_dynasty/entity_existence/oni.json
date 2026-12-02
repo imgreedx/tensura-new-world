@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ],
+  "type": "samurai_dynasty:oni",
+  "abilities": [
+    "tensura:strength",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 2500,
+  "max_magicule": 3500,
+  "min_aura": 4000,
+  "max_aura": 5500,
+  "spiritualHealth": 300
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ],
+  "type": "hazennstuff:the_inferno",
+  "abilities": [
+    "tensura:flame_manipulation",
+    "tensura:fire_breath",
+    "tensura:fire_ball",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 18000,
+  "max_magicule": 24000,
+  "min_aura": 7000,
+  "max_aura": 11000,
+  "spiritualHealth": 1000
+}

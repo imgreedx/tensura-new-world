@@ -4,9 +4,8 @@
   "scales": "none",
   "summary": "Danneggia ogni entità non alleata in un ampio raggio, ma in questo pack NON distrugge il terreno: i danni al terreno sono disattivati nella configurazione.",
   "text": [
-   "Danneggia ogni entità non alleata in un ampio raggio, ma in questo pack NON distrugge il terreno: i danni al terreno sono disattivati nella configurazione.",
-   "L'esplosione di gioco tenta 1,300 danni base su ogni bersaglio idoneo. Il proiettile dell'esplosione visiva separata ha zero danni; non è il colpo che ferisce.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: un'esplosione in un ampio raggio fa 1.300 danni a ogni creatura non alleata.",
+   "Non distrugge il terreno."
   ],
   "block": [
    "Danneggia ogni entità non alleata in un ampio raggio, ma in questo pack NON distrugge il terreno: i danni al terreno sono disattivati nella configurazione.",
@@ -20,11 +19,8 @@
   "scales": "none",
   "summary": "Copia l'abilità suprema del bersaglio per poco tempo.",
   "text": [
-   "Copia l'abilità suprema del bersaglio per poco tempo.",
-   "Lösen: Copy: prende di mira un giocatore davanti a chi la usa.",
-   "Pseudo-Code: Dragon Roar: richiede un Machina Cannon nella mano principale.",
-   "Pseudo-Code: Dragon Roar: l'attacco a cannone colpisce il bersaglio con 1.300 danni base. La sequenza di onde aggiuntive parte da 500 danni secondari e cala a ogni onda; i raggi solo visivi non fanno danni.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Lösen: Copy (premi): copi per poco tempo l'abilità suprema del giocatore che miri.",
+   "Pseudo-Code: Dragon Roar: con un Machina Cannon in mano spari un colpo da 1.300 danni, seguito da onde più deboli."
   ],
   "block": [
    "Copia l'abilità suprema del bersaglio per poco tempo.",
@@ -40,8 +36,8 @@
   "scales": "none",
   "summary": "Il bersaglio non può muoversi per un po'.",
   "text": [
-   "Il bersaglio non può muoversi per un po'.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: la creatura che miri entro 15 blocchi riceve Lentezza e Mining Fatigue fortissime per 10 s.",
+   "Costa 100 magicule."
   ],
   "block": [
    "Il bersaglio non può muoversi per un po'.",
@@ -54,8 +50,9 @@
   "scales": "none",
   "summary": "Condensa gli spiriti in una freccia distruttiva e scagliala contro il bersaglio.",
   "text": [
-   "Condensa gli spiriti in una freccia distruttiva e scagliala contro il bersaglio.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: scagli una Black Arrow da 25 danni. 4 s dopo l'impatto esplode con 50 danni entro 4 blocchi.",
+   "I danni sono metà fisici e metà di oscurità e ignorano schivata e barriere.",
+   "Costa 2.000 magicule. Puoi tirarne fino a 5 in 5 s, poi scatta la ricarica."
   ],
   "block": [
    "Condensa gli spiriti in una freccia distruttiva e scagliala contro il bersaglio.",
@@ -68,8 +65,10 @@
   "scales": "none",
   "summary": "Mantieni la barriera difensiva Eternal Fourth Protection.",
   "text": [
-   "Mantieni la barriera difensiva Eternal Fourth Protection.",
-   "Con padronanza: lanciata senza un bersaglio mirato, il raggio della barriera sale da 5 a 8 blocchi. Le barriere attorno a un bersaglio selezionato continuano a seguire la sua dimensione."
+   "Premi: crei una barriera a sfera di 5 blocchi che dura 120 s. Niente passa attraverso il bordo, né creature né attacchi.",
+   "Se miri una creatura entro 16 blocchi, la barriera si chiude attorno a lei.",
+   "Costa il 25% delle magicule massime. Puoi tenerne una sola. Accovacciati e premi per toglierla.",
+   "Con la padronanza la barriera senza bersaglio arriva a 8 blocchi."
   ],
   "block": [
    "Mantieni la barriera difensiva Eternal Fourth Protection.",
@@ -82,8 +81,10 @@
   "scales": "none",
   "summary": "Genera un proiettile esplosivo solo visivo: 0.0 danni base.",
   "text": [
-   "Genera un proiettile esplosivo solo visivo: 0.0 danni base.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Tieni premuto 60 s per caricarla, quasi fermo. Se rilasci prima, l'attacco si annulla.",
+   "A carica piena la stella cade sotto di te e uccide ogni creatura entro 96 blocchi, alleati compresi.",
+   "Servono almeno 2.000.000 di magicule massime e il 90% di quelle attuali. Ne consuma il 90%.",
+   "Dopo l'esplosione resti indebolito per 10 minuti."
   ],
   "block": [
    "Genera un proiettile esplosivo solo visivo: 0.0 danni base.",
@@ -96,10 +97,8 @@
   "scales": "none",
   "summary": "Teletrasportati all'istante o torna a una coordinata salvata.",
   "text": [
-   "Teletrasportati all'istante o torna a una coordinata salvata.",
-   "Instant Shift: spostati all'istante nel punto che stai mirando.",
-   "Coordinate Shift: segna una coordinata o carica il ritorno al segno salvato. Accovacciati e premi per scegliere tra segnare e tornare.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Instant Shift (premi): ti sposti all'istante nel punto che miri.",
+   "Coordinate Shift (premi): segni una posizione o ci torni. Accovacciati e premi per scegliere tra segnare e tornare."
   ],
   "block": [
    "Teletrasportati all'istante o torna a una coordinata salvata.",
@@ -114,8 +113,8 @@
   "scales": "none",
   "summary": "Comprimi i tuoi Magicule in una perla da conservare.",
   "text": [
-   "Comprimi i tuoi Magicule in una perla da conservare.",
-   "Con padronanza: non cambia la perla generata, il costo di 20.000 MP né la ricarica di 600 secondi."
+   "Premi: crei una Chaos Magic Orb nel tuo inventario con le tue magicule.",
+   "Costa 20.000 magicule, ricarica 600 s."
   ],
   "block": [
    "Comprimi i tuoi Magicule in una perla da conservare.",
@@ -128,8 +127,7 @@
   "scales": "none",
   "summary": "Quando il circuito supera i limiti che il suo involucro può reggere, ali, aureola e persino l'anima diventano combustibile: si rivela ancora una volta la vera forma di quel guscio chiamato vita, un'arma fatta per annientare ogni cosa.",
   "text": [
-   "Quando il circuito supera i limiti che il suo involucro può reggere, ali, aureola e persino l'anima diventano combustibile: si rivela ancora una volta la vera forma di quel guscio chiamato vita, un'arma fatta per annientare ogni cosa.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Il circuito spirituale supera i suoi limiti e brucia ali, aureola e anima per darti la forza di un'arma fatta per distruggere."
   ],
   "block": [
    "Quando il circuito supera i limiti che il suo involucro può reggere, ali, aureola e persino l'anima diventano combustibile: si rivela ancora una volta la vera forma di quel guscio chiamato vita, un'arma fatta per annientare ogni cosa.",
@@ -142,8 +140,9 @@
   "scales": "none",
   "summary": "Tieni premuto per caricare e rilascia Tengeki sulla posizione mirata entro 100 blocchi. Ogni bersaglio vivente colpito subisce 3,000 danni magici base; la carica allarga l'esplosione invece di moltiplicare i danni. L'esplosione visiva infligge 0 danni; i 3,000 arrivano dal colpo ad area separato. La protezione di Eternal Fourth Protection può escludere un bersaglio.",
   "text": [
-   "Tieni premuto per caricare e rilascia Tengeki sulla posizione mirata entro 100 blocchi. Ogni bersaglio vivente colpito subisce 3,000 danni magici base; la carica allarga l'esplosione invece di moltiplicare i danni. L'esplosione visiva infligge 0 danni; i 3,000 arrivano dal colpo ad area separato. La protezione di Eternal Fourth Protection può escludere un bersaglio.",
-   "Con padronanza: non aumentano i 3.000 danni, la velocità di carica, i limiti di raggio né la ricarica."
+   "Tieni premuto per caricare, poi rilascia: Tengeki esplode nel punto che miri entro 100 blocchi.",
+   "Ogni creatura colpita subisce 3.000 danni magici. Più carichi, più l'esplosione è grande.",
+   "Chi è dentro Eternal Fourth Protection può essere al sicuro."
   ],
   "block": [
    "Tieni premuto per caricare e rilascia Tengeki sulla posizione mirata entro 100 blocchi. Ogni bersaglio vivente colpito subisce 3,000 danni magici base; la carica allarga l'esplosione invece di moltiplicare i danni. L'esplosione visiva infligge 0 danni; i 3,000 arrivano dal colpo ad area separato. La protezione di Eternal Fourth Protection può escludere un bersaglio.",

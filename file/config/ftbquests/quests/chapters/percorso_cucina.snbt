@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_cucina"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A7001010000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000001"
 			rewards: [{
 				id: "5A6F060000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F060000000002"
 				item: { count: 1, id: "farmersdelight:tomato" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000004"
 			rewards: [{
 				id: "5A6F060000000006"
@@ -39,6 +68,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_farmersdelight_cutting_board"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "farmersdelight:cutting_board"
 				}
@@ -50,6 +90,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000007"
 			rewards: [{
 				id: "5A6F060000000009"
@@ -59,6 +108,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_farmersdelight_stove"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "farmersdelight:stove"
 				}
@@ -70,6 +130,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F06000000000A"
 			rewards: [{
 				id: "5A6F06000000000C"
@@ -79,6 +148,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_farmersdelight_cooking_pot"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "farmersdelight:cooking_pot"
 				}
@@ -90,6 +170,15 @@
 		}
 		{
 			dependencies: ["5A6F06000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F06000000000D"
 			rewards: [{
 				id: "5A6F06000000000F"
@@ -97,6 +186,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F06000000000E"
 				item: { count: 1, id: "farmersdelight:skillet" }
 				type: "item"
@@ -106,6 +206,15 @@
 		}
 		{
 			dependencies: ["5A6F06000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000010"
 			rewards: [{
 				id: "5A6F060000000012"
@@ -115,6 +224,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_farmersdelight_rich_soil"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "farmersdelight:rich_soil"
 				}
@@ -126,6 +246,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000013"
 			rewards: [{
 				id: "5A6F060000000015"
@@ -135,6 +264,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_flavored_oven"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "flavored:oven"
 				}
@@ -146,6 +286,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000016"
 			rewards: [{
 				id: "5A6F060000000018"
@@ -155,6 +304,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/eat_flavored_pizza_slice"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "flavored:pizza_slice"
 				}
@@ -166,6 +326,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000019"
 			rewards: [{
 				id: "5A6F06000000001B"
@@ -175,6 +344,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/eat_flavored_carbonara_pasta"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "flavored:carbonara_pasta"
 				}
@@ -186,6 +366,15 @@
 		}
 		{
 			dependencies: ["5A6F060000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F06000000001C"
 			rewards: [{
 				id: "5A6F06000000001E"
@@ -195,6 +384,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_flavored_keg"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "flavored:keg"
 				}
@@ -206,6 +406,15 @@
 		}
 		{
 			dependencies: ["5A6F06000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F06000000001F"
 			rewards: [{
 				id: "5A6F060000000021"
@@ -213,6 +422,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F060000000020"
 				item: { count: 1, id: "flavored:aged_cheese" }
 				type: "item"
@@ -222,6 +442,15 @@
 		}
 		{
 			dependencies: ["5A6F06000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F060000000022"
 			rewards: [{
 				id: "5A6F060000000024"
@@ -231,6 +460,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/eat_endersdelight_endermite_stew"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "endersdelight:endermite_stew"
 				}

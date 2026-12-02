@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_mari"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "myths_of_the_sea:kraken_tentacle"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70040100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000001"
 			rewards: [{
 				id: "5A6F170000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				entity: "myths_of_the_sea:bunyip"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000002"
 				type: "kill"
 				value: 1L
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000004"
 			rewards: [{
 				id: "5A6F170000000006"
@@ -38,6 +67,17 @@
 			}]
 			tasks: [{
 				count: 2L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000005"
 				item: { count: 1, id: "myths_of_the_sea:bunyip_claw" }
 				type: "item"
@@ -47,6 +87,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000007"
 			rewards: [{
 				id: "5A6F170000000009"
@@ -55,6 +104,17 @@
 			}]
 			tasks: [{
 				count: 2L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000008"
 				item: { count: 1, id: "myths_of_the_sea:abaia_fin" }
 				type: "item"
@@ -64,6 +124,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F17000000000A"
 			rewards: [{
 				id: "5A6F17000000000C"
@@ -71,6 +140,17 @@
 				xp: 5
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F17000000000B"
 				item: { count: 1, id: "myths_of_the_sea:abaia_tail_boots" }
 				type: "item"
@@ -80,6 +160,15 @@
 		}
 		{
 			dependencies: ["5A6F17000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F17000000000D"
 			rewards: [{
 				id: "5A6F17000000000F"
@@ -87,6 +176,17 @@
 				xp: 6
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F17000000000E"
 				type: "checkmark"
 			}]
@@ -95,6 +195,15 @@
 		}
 		{
 			dependencies: ["5A6F17000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000010"
 			rewards: [{
 				id: "5A6F170000000012"
@@ -102,6 +211,17 @@
 				xp: 5
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000011"
 				item: { count: 1, id: "myths_of_the_sea:hippocampus_eye" }
 				type: "item"
@@ -111,6 +231,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000013"
 			rewards: [{
 				id: "5A6F170000000015"
@@ -119,6 +248,17 @@
 			}]
 			tasks: [{
 				entity: "myths_of_the_sea:bake_kujira"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000014"
 				type: "kill"
 				value: 1L
@@ -128,6 +268,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000016"
 			rewards: [{
 				id: "5A6F170000000018"
@@ -135,6 +284,17 @@
 				xp: 8
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000017"
 				item: { count: 1, id: "myths_of_the_sea:bake_kujira_chestplate" }
 				type: "item"
@@ -144,6 +304,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000019"
 			rewards: [{
 				id: "5A6F17000000001B"
@@ -152,6 +321,17 @@
 			}]
 			tasks: [{
 				entity: "myths_of_the_sea:leviathan"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F17000000001A"
 				type: "kill"
 				value: 1L
@@ -161,6 +341,15 @@
 		}
 		{
 			dependencies: ["5A6F170000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F17000000001C"
 			rewards: [{
 				id: "5A6F17000000001E"
@@ -170,6 +359,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/eat_myths_of_the_sea_leviathan_heart"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "myths_of_the_sea:leviathan_heart"
 				}
@@ -181,6 +381,15 @@
 		}
 		{
 			dependencies: ["5A6F17000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F17000000001F"
 			rewards: [{
 				id: "5A6F170000000021"
@@ -189,6 +398,17 @@
 			}]
 			tasks: [{
 				entity: "myths_of_the_sea:kraken"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000020"
 				type: "kill"
 				value: 1L
@@ -198,6 +418,15 @@
 		}
 		{
 			dependencies: ["5A6F17000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F170000000022"
 			rewards: [{
 				id: "5A6F170000000024"
@@ -205,6 +434,17 @@
 				xp: 10
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F170000000023"
 				item: { count: 1, id: "myths_of_the_sea:kraken_tentacle" }
 				type: "item"

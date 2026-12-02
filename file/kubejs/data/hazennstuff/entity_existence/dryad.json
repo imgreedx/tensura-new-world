@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ],
+  "type": "hazennstuff:dryad",
+  "abilities": [
+    "tensura:poison",
+    "tensura:earth_attack_resistance",
+    "tensura:self_regeneration"
+  ],
+  "min_magicule": 1600,
+  "max_magicule": 2400,
+  "min_aura": 400,
+  "max_aura": 700,
+  "spiritualHealth": 150
+}

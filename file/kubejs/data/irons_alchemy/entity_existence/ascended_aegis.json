@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_alchemy"
+    }
+  ],
+  "type": "irons_alchemy:ascended_aegis",
+  "abilities": [
+    "tensura:magic_barrier",
+    "tensura:ranged_barrier",
+    "tensura:body_armor",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "min_magicule": 15000,
+  "max_magicule": 20000,
+  "min_aura": 10000,
+  "max_aura": 15000,
+  "spiritualHealth": 1200
+}

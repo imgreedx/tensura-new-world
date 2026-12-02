@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_6_trials_of_the_demon_lords_and_cataclysms"
-	group: "1000000000000003"
+	group: "5A7F000000000004"
 	icon: {
 		id: "tensura_boss_structure:hinata_spawner"
 	}
@@ -54,6 +54,15 @@
 	quests: [
 		{
 			dependencies: ["5A70050100000006"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:shield"
@@ -77,6 +86,17 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:shield"
 				}
@@ -89,6 +109,15 @@
 		}
 		{
 			dependencies: ["6A01000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:slime_king_summon"
 			}
@@ -110,6 +139,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:slime_king_summon"
 				}
@@ -122,6 +162,15 @@
 		}
 		{
 			dependencies: ["6A01000000000002"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:slime_ball"
 			}
@@ -144,6 +193,17 @@
 			]
 			tasks: [{
 				entity: "tensura:supermassive_slime"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:slime_ball"
 				}
@@ -156,6 +216,15 @@
 		}
 		{
 			dependencies: ["6A01000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:orc_disaster_temple_map"
 			}
@@ -178,6 +247,17 @@
 			]
 			shape: "diamond"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:orc_disaster_temple_map"
 				}
@@ -190,6 +270,15 @@
 		}
 		{
 			dependencies: ["6A01000000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:orc_disaster_spawner"
 			}
@@ -214,6 +303,17 @@
 			size: 1.25d
 			tasks: [{
 				entity: "tensura:orc_disaster"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:orc_disaster_spawner"
 				}
@@ -226,6 +326,15 @@
 		}
 		{
 			dependencies: ["6A01000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:hinata_church_map"
 			}
@@ -247,6 +356,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:hinata_church_map"
 				}
@@ -259,6 +379,15 @@
 		}
 		{
 			dependencies: ["6A01000000000006"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:hinata_spawner"
 			}
@@ -283,6 +412,17 @@
 			size: 1.25d
 			tasks: [{
 				entity: "tensura:hinata_sakaguchi"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:hinata_spawner"
 				}
@@ -298,6 +438,15 @@
 				"6A01000000000003"
 				"6A01000000000005"
 			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:charybdis_core"
 			}
@@ -321,6 +470,17 @@
 			shape: "diamond"
 			tasks: [{
 				entity: "tensura:charybdis"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:charybdis_core"
 				}
@@ -333,6 +493,15 @@
 		}
 		{
 			dependencies: ["6A01000000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:night_rose_map"
 			}
@@ -354,6 +523,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:night_rose_map"
 				}
@@ -366,6 +546,15 @@
 		}
 		{
 			dependencies: ["6A01000000000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura_boss_structure:luminous_spawner"
 			}
@@ -390,6 +579,17 @@
 			size: 1.3d
 			tasks: [{
 				entity: "tensura_neb:luminous_valentine"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura_boss_structure:luminous_spawner"
 				}
@@ -402,6 +602,15 @@
 		}
 		{
 			dependencies: ["6A01000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:fire_charge"
 			}
@@ -425,6 +634,17 @@
 			shape: "diamond"
 			tasks: [{
 				entity: "tensura:ifrit"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:fire_charge"
 				}
@@ -440,6 +660,15 @@
 				"6A0100000000000A"
 				"6A0100000000000B"
 			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:dragon_essence"
 			}
@@ -473,6 +702,17 @@
 			size: 1.5d
 			tasks: [{
 				entity: "tensura_neb:veldora"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:dragon_essence"
 				}
@@ -485,6 +725,15 @@
 		}
 		{
 			dependencies: ["6A0100000000000C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:totem_of_undying"
 			}
@@ -508,6 +757,17 @@
 			shape: "diamond"
 			size: 1.8d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:totem_of_undying"
 				}

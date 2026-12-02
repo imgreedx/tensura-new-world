@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_nani"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "dwarfs_tyranny:mythril_ingot"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000001"
 			rewards: [{
 				id: "5A6F0C0000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C0000000002"
 				item: { count: 1, id: "dwarfs_tyranny:raw_mythril" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000004"
 			rewards: [{
 				id: "5A6F0C0000000006"
@@ -38,6 +67,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C0000000005"
 				item: { count: 1, id: "dwarfs_tyranny:mythril_ingot" }
 				type: "item"
@@ -47,6 +87,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000007"
 			rewards: [{
 				id: "5A6F0C0000000009"
@@ -54,6 +103,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C0000000008"
 				type: "checkmark"
 			}]
@@ -62,6 +122,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C000000000A"
 			rewards: [{
 				id: "5A6F0C000000000C"
@@ -71,6 +140,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_dwarfs_tyranny_engraving_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "dwarfs_tyranny:engraving_table"
 				}
@@ -82,6 +162,15 @@
 		}
 		{
 			dependencies: ["5A6F0C000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C000000000D"
 			rewards: [{
 				id: "5A6F0C000000000F"
@@ -89,6 +178,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C000000000E"
 				item: { count: 1, id: "dwarfs_tyranny:blank_rune" }
 				type: "item"
@@ -98,6 +198,15 @@
 		}
 		{
 			dependencies: ["5A6F0C000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000010"
 			rewards: [{
 				id: "5A6F0C0000000012"
@@ -105,6 +214,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C0000000011"
 				item: { count: 1, id: "dwarfs_tyranny:colony_drum" }
 				type: "item"
@@ -114,6 +234,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000013"
 			rewards: [{
 				id: "5A6F0C0000000015"
@@ -123,6 +252,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_dwarfs_tyranny_mythril_furnace"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "dwarfs_tyranny:mythril_furnace"
 				}
@@ -134,6 +274,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000016"
 			rewards: [{
 				id: "5A6F0C0000000018"
@@ -141,6 +290,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C0000000017"
 				item: { count: 1, id: "dwarfs_tyranny:mythril_pickaxe" }
 				type: "item"
@@ -150,6 +310,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C0000000019"
 			rewards: [{
 				id: "5A6F0C000000001B"
@@ -157,6 +326,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C000000001A"
 				item: { count: 1, id: "tensura:mithril_ingot" }
 				type: "item"
@@ -166,6 +346,15 @@
 		}
 		{
 			dependencies: ["5A6F0C0000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0C000000001C"
 			rewards: [{
 				id: "5A6F0C000000001E"
@@ -174,6 +363,17 @@
 			}]
 			tasks: [{
 				entity: "dwarfs_tyranny:skeleton_dwarf_king"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0C000000001D"
 				type: "kill"
 				value: 1L

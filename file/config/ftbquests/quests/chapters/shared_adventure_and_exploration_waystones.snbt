@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "shared_adventure_and_exploration_waystones"
-	group: "33322506917678CD"
+	group: "5A7F000000000004"
 	icon: {
 		id: "waystones:warp_stone"
 	}
@@ -38,6 +38,15 @@
 	quests: [
 		{
 			dependencies: ["49CC0C65326271B1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6B9C1ECDB282C025"
 			rewards: [
 				{
@@ -56,6 +65,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "40804A7A3053DCC5"
 				item: { count: 1, id: "waystones:warp_stone" }
 				type: "item"
@@ -65,6 +85,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "65449AF5E6EFA95D"
 			rewards: [
 				{
@@ -83,6 +112,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5B8238C0A9F91221"
 				item: { count: 1, id: "waystones:warp_dust" }
 				type: "item"
@@ -92,6 +132,15 @@
 		}
 		{
 			dependencies: ["65449AF5E6EFA95D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "7D438804EB63F8EE"
 			rewards: [
 				{
@@ -110,6 +159,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5B6284234A41ED61"
 				item: { count: 1, id: "waystones:dormant_shard" }
 				type: "item"
@@ -119,6 +179,15 @@
 		}
 		{
 			dependencies: ["6B9C1ECDB282C025"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "21E5EA847F58CD68"
 			rewards: [{
 				id: "0145A00567CE8D01"
@@ -126,6 +195,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3281AB95B4200EDC"
 				item: { count: 1, id: "waystones:sandy_waystone" }
 				type: "item"
@@ -135,6 +215,15 @@
 		}
 		{
 			dependencies: ["7D438804EB63F8EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "7F39B553CF054813"
 			rewards: [{
 				id: "164FADE71D973887"
@@ -142,6 +231,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "48D9771E994831B8"
 				item: { count: 1, id: "waystones:warp_plate" }
 				type: "item"
@@ -151,6 +251,15 @@
 		}
 		{
 			dependencies: ["6B9C1ECDB282C025"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "356E36EE07AF27D2"
 			rewards: [{
 				id: "3492A1C853E07E1A"
@@ -158,6 +267,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5214724ADC963096"
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
@@ -167,6 +287,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "5912CDA5AE5C337A"
 			rewards: [{
@@ -175,6 +304,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "16071706C22FB13C"
 				item: { count: 1, id: "waystones:blank_scroll" }
 				type: "item"
@@ -184,6 +324,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0D1F24F3EE085ECB"
 			rewards: [{
 				id: "224E617BBBEA0888"
@@ -191,6 +340,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4E4C482D0EC3BE8D"
 				item: { count: 1, id: "waystones:portal_scroll" }
 				type: "item"
@@ -200,6 +360,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "176BF5727D4F48A8"
 			rewards: [{
@@ -208,6 +377,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4A8CBD62C7E9A3B1"
 				item: { count: 1, id: "waystones:return_scroll" }
 				type: "item"
@@ -217,6 +397,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "0C3272873BD902DE"
 			rewards: [{
@@ -225,6 +414,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5E4F94F5DD2BAB3F"
 				item: { count: 1, id: "waystones:warp_scroll" }
 				type: "item"
@@ -234,6 +434,15 @@
 		}
 		{
 			dependencies: ["4A29AC54A4E2CA29"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "59F580AB7D64415C"
 			rewards: [{
 				id: "41E092F00E1636A2"
@@ -241,6 +450,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "7B294B86BCE2F09E"
 				item: { count: 1, id: "waystones:deepslate_shard" }
 				type: "item"
@@ -250,6 +470,15 @@
 		}
 		{
 			dependencies: ["49CC0C65326271B1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "32761B316D0D84E5"
 			rewards: [{
 				id: "172ACF22ACAE1B40"
@@ -257,6 +486,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1D5B73FF01888545"
 				item: { count: 1, id: "waystones:attuned_shard" }
 				type: "item"
@@ -266,6 +506,15 @@
 		}
 		{
 			dependencies: ["5A70000100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "waystones:warp_stone"
 			}
@@ -278,6 +527,17 @@
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5C7A6D7C2C9BEDFB"
 				type: "checkmark"
 			}]
@@ -286,6 +546,15 @@
 		}
 		{
 			dependencies: ["49CC0C65326271B1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "waystones:warp_dust"
 			}
@@ -298,6 +567,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6AC957F8B31BD47B"
 				type: "checkmark"
 			}]
@@ -306,6 +586,15 @@
 		}
 		{
 			dependencies: ["5A70000100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -317,6 +606,17 @@
 			}]
 			shape: "diamond"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:filled_map"
 				}
@@ -329,6 +629,15 @@
 		}
 		{
 			dependencies: ["5A70000100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "3DEC3F8F1EFD9EA1"
 			rewards: [{
 				id: "73EE24E159BF5AE9"
@@ -336,6 +645,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0CD65F8012A8D03F"
 				item: { count: 1, id: "tensura_boss_structure:slime_king_summon" }
 				type: "item"
@@ -345,6 +665,15 @@
 		}
 		{
 			dependencies: ["5A70000100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:chiseled_sandstone"
 			}
@@ -358,6 +687,17 @@
 			tasks: [{
 				advancement: "betterdeserttemples:root"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:chiseled_sandstone"
 				}
@@ -369,6 +709,15 @@
 		}
 		{
 			dependencies: ["30D974752A3A7866"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:golden_sword"
 			}
@@ -381,6 +730,17 @@
 			tasks: [{
 				advancement: "betterdeserttemples:temple_entry"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:golden_sword"
 				}
@@ -392,6 +752,15 @@
 		}
 		{
 			dependencies: ["47631E9CD0310E73"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:totem_of_undying"
 			}
@@ -413,6 +782,17 @@
 			tasks: [{
 				advancement: "betterdeserttemples:temple_clear"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:totem_of_undying"
 				}
@@ -424,6 +804,15 @@
 		}
 		{
 			dependencies: ["5A70000100000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:mossy_stone_bricks"
 			}
@@ -437,6 +826,17 @@
 			tasks: [{
 				advancement: "betterdungeons:root"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:mossy_stone_bricks"
 				}
@@ -448,6 +848,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:diamond_sword"
 			}
@@ -460,6 +869,17 @@
 			tasks: [{
 				advancement: "betterdungeons:all_dungeons"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:diamond_sword"
 				}
@@ -471,6 +891,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -483,6 +912,17 @@
 			tasks: [{
 				advancement: "betterdungeons:skeleton_dungeon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:skeleton_skull"
 				}
@@ -494,6 +934,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:spawner"
 			}
@@ -506,6 +955,17 @@
 			tasks: [{
 				advancement: "betterdungeons:small_dungeon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:spawner"
 				}
@@ -517,6 +977,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:red_nether_bricks"
 			}
@@ -530,6 +999,17 @@
 			tasks: [{
 				advancement: "betterdungeons:small_nether_dungeon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:red_nether_bricks"
 				}
@@ -541,6 +1021,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:string"
 			}
@@ -553,6 +1042,17 @@
 			tasks: [{
 				advancement: "betterdungeons:spider_dungeon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:string"
 				}
@@ -564,6 +1064,15 @@
 		}
 		{
 			dependencies: ["777868EFC8D7ED94"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:rotten_flesh"
 			}
@@ -576,6 +1085,17 @@
 			tasks: [{
 				advancement: "betterdungeons:zombie_dungeon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:rotten_flesh"
 				}

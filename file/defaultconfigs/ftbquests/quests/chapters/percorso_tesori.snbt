@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_tesori"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "apotheosis:gem"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A7001010000000B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A0000000001"
 			rewards: [{
 				id: "5A6F0A0000000003"
@@ -20,6 +29,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0A0000000002"
 				item: { count: 1, id: "apotheosis:gem" }
 				type: "item"
@@ -29,6 +49,15 @@
 		}
 		{
 			dependencies: ["5A6F0A0000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A0000000004"
 			rewards: [{
 				id: "5A6F0A0000000006"
@@ -38,6 +67,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_apotheosis_salvaging_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "apotheosis:salvaging_table"
 				}
@@ -49,6 +89,15 @@
 		}
 		{
 			dependencies: ["5A6F0A0000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A0000000007"
 			rewards: [{
 				id: "5A6F0A0000000009"
@@ -58,6 +107,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_apotheosis_reforging_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "apotheosis:reforging_table"
 				}
@@ -69,6 +129,15 @@
 		}
 		{
 			dependencies: ["5A6F0A0000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A000000000A"
 			rewards: [{
 				id: "5A6F0A000000000C"
@@ -78,6 +147,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_apotheosis_gem_cutting_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "apotheosis:gem_cutting_table"
 				}
@@ -89,6 +169,15 @@
 		}
 		{
 			dependencies: ["5A6F0A000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A000000000D"
 			rewards: [{
 				id: "5A6F0A000000000F"
@@ -96,6 +185,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0A000000000E"
 				item: { count: 1, id: "artifacts:everlasting_beef" }
 				type: "item"
@@ -105,6 +205,15 @@
 		}
 		{
 			dependencies: ["5A6F0A000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0A0000000010"
 			rewards: [{
 				id: "5A6F0A0000000012"
@@ -114,6 +223,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_relics_researching_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "relics:researching_table"
 				}

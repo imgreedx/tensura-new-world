@@ -52,6 +52,11 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "treechop": {
+    "plugin": true,
+    "show_tree_block_counts": true,
+    "show_num_chops_remaining": true
+  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -132,6 +137,10 @@
     "entity_info": true,
     "block_info": true,
     "showcustomname": true
+  },
+  "wizard_samurai": {
+    "crafting_table": true,
+    "wizard_samurai_smithing": true
   },
   "jade_access": {
     "held_item": true,

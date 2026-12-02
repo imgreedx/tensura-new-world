@@ -4,9 +4,8 @@
   "scales": "none",
   "summary": "Qui non c'è ancora una descrizione.",
   "text": [
-   "Qui non c'è ancora una descrizione.",
-   "Modalità: Territory: Victim; Territory: Aggressor; Ol Shamak; Realm Walk: Still Sea; Spatial Fling: Up.",
-   "Padronanza massima: {calc:compact.max_mastery}."
+   "Abilità ancora senza descrizione.",
+   "Modalità: Territory: Victim, Territory: Aggressor, Ol Shamak, Realm Walk: Still Sea, Spatial Fling: Up."
   ],
   "block": [
    "Qui non c'è ancora una descrizione.",
@@ -19,9 +18,8 @@
   "scales": "none",
   "summary": "wip",
   "text": [
-   "wip",
-   "Modalità: Territory: Victim; Territory: Aggressor; Ol Shamak; Realm Walk: Still Sea; Spatial Fling: Up; Al Shario.",
-   "Padronanza massima: {calc:compact.max_mastery}."
+   "Abilità ancora in lavorazione, senza descrizione.",
+   "Modalità: Territory: Victim, Territory: Aggressor, Ol Shamak, Realm Walk: Still Sea, Spatial Fling: Up, Al Shario."
   ],
   "block": [
    "wip",
@@ -34,9 +32,12 @@
   "scales": "none",
   "summary": "Master of All: +1% ai danni fisici e di Spirito combattivo per ogni Spirito combattivo padroneggiato. Weapon Master: +3 all'apprendimento dello Spirito combattivo e danni di Spirito combattivo x1.5. Spada: Forza II/III e Rapidità I/II; scudo: Resistenza I in mano secondaria, II in mano principale; piccone: Rapidità II/III. Attiva King's Endurance per +30% di schivata in mischia, schivata dei proiettili e Rigenerazione I. Sword Master concede Aura Sword I (II con Excalibur). La padronanza cresce con gli attacchi, i lanci riusciti e King's Endurance.",
   "text": [
-   "Master of All: +1% ai danni fisici e di Spirito combattivo per ogni Spirito combattivo padroneggiato. Weapon Master: +3 all'apprendimento dello Spirito combattivo e danni di Spirito combattivo x1.5. Spada: Forza II/III e Rapidità I/II; scudo: Resistenza I in mano secondaria, II in mano principale; piccone: Rapidità II/III. Attiva King's Endurance per +30% di schivata in mischia, schivata dei proiettili e Rigenerazione I. Sword Master concede Aura Sword I (II con Excalibur). La padronanza cresce con gli attacchi, i lanci riusciti e King's Endurance.",
-   "Modalità: Sword Master; Sword Slash; Aura Slash.",
-   "Padronanza massima: {calc:compact.max_mastery}."
+   "Master of All: +1% ai danni fisici e di Battlewill per ogni Battlewill padroneggiato.",
+   "Weapon Master: impari i Battlewill più in fretta e i loro danni sono x1.5.",
+   "Con la spada: Strength II/III e Haste I/II. Con lo scudo: Resistance I in mano secondaria, II in mano principale. Con il piccone: Haste II/III.",
+   "King's Endurance (attiva/disattiva): +30% di schivata in mischia, schivi i proiettili e ottieni Regeneration I.",
+   "Sword Master: ottieni Aura Sword I (II con Excalibur). Altre modalità: Sword Slash e Aura Slash.",
+   "La padronanza cresce con gli attacchi, i lanci riusciti e King's Endurance."
   ],
   "block": [
    "Master of All: +1% ai danni fisici e di Spirito combattivo per ogni Spirito combattivo padroneggiato. Weapon Master: +3 all'apprendimento dello Spirito combattivo e danni di Spirito combattivo x1.5. Spada: Forza II/III e Rapidità I/II; scudo: Resistenza I in mano secondaria, II in mano principale; piccone: Rapidità II/III. Attiva King's Endurance per +30% di schivata in mischia, schivata dei proiettili e Rigenerazione I. Sword Master concede Aura Sword I (II con Excalibur). La padronanza cresce con gli attacchi, i lanci riusciti e King's Endurance.",
@@ -49,9 +50,8 @@
   "scales": "none",
   "summary": "Magik.",
   "text": [
-   "Magik.",
-   "Modalità: Archivist - Switch to Mirror; Zoltraak  -  Charged Beam; Spell Analysis; Echo of the Party; Mana Release; Flower Field Magic; Field of a Thousand Flowers; Living Grimoire; Triple Convergence.",
-   "Padronanza massima: {calc:compact.max_mastery}."
+   "Abilità magica con molte modalità, ancora senza descrizione.",
+   "Modalità: Archivist (Switch to Mirror), Zoltraak (Charged Beam), Spell Analysis, Echo of the Party, Mana Release, Flower Field Magic, Field of a Thousand Flowers, Living Grimoire, Triple Convergence."
   ],
   "block": [
    "Magik.",
@@ -64,9 +64,11 @@
   "scales": "none",
   "summary": "God's Favourite: danni sacri e di luce x1.5 (x2 con padronanza), Benedetto e Heavenly Eye. Chosen One: Inspiration I mentre impugni Excalibur. Evoca Excalibur per 500.000 MP, tieni premuto Holy Order o Light Ray, oppure fai ciclare Holy Aura tra sacro, luce e spento. La padronanza cresce con i danni sacri/di luce, i lanci riusciti e le abilità mantenute.",
   "text": [
-   "God's Favourite: danni sacri e di luce x1.5 (x2 con padronanza), Benedetto e Heavenly Eye. Chosen One: Inspiration I mentre impugni Excalibur. Evoca Excalibur per 500.000 MP, tieni premuto Holy Order o Light Ray, oppure fai ciclare Holy Aura tra sacro, luce e spento. La padronanza cresce con i danni sacri/di luce, i lanci riusciti e le abilità mantenute.",
-   "Modalità: Excalibur; Holy Order; Light Ray; Holy Aura.",
-   "Padronanza massima: {calc:compact.max_mastery}."
+   "God's Favourite: danni Holy e Light x1,5 (x2 con la padronanza), più Blessed e Heavenly Eye.",
+   "Chosen One: Inspiration I mentre impugni Excalibur.",
+   "Excalibur (premi): evochi Excalibur per 500.000 magicule.",
+   "Holy Order e Light Ray: tieni premuto per usarli. Holy Aura (premi): passa tra aura sacra, di luce e spenta.",
+   "La padronanza cresce con i danni sacri e di luce, i lanci riusciti e le abilità mantenute attive."
   ],
   "block": [
    "God's Favourite: danni sacri e di luce x1.5 (x2 con padronanza), Benedetto e Heavenly Eye. Chosen One: Inspiration I mentre impugni Excalibur. Evoca Excalibur per 500.000 MP, tieni premuto Holy Order o Light Ray, oppure fai ciclare Holy Aura tra sacro, luce e spento. La padronanza cresce con i danni sacri/di luce, i lanci riusciti e le abilità mantenute.",

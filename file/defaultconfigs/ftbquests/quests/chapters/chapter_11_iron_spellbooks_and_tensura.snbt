@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "circle"
 	filename: "chapter_11_iron_spellbooks_and_tensura"
-	group: "1000000000000005"
+	group: "5A7F000000000004"
 	icon: {
 		components: {
 			"irons_spellbooks:spell_container": {
@@ -52,6 +52,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependent_lines: true
 			icon: {
 				components: {
@@ -73,6 +82,17 @@
 			shape: "circle"
 			size: 1.0d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:book"
 				}
@@ -85,6 +105,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "irons_spellbooks:inscription_table"
 			}
@@ -99,6 +128,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/make_inscription_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "irons_spellbooks:inscription_table"
 				}
@@ -110,6 +150,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000002"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "irons_spellbooks:scroll_forge"
 			}
@@ -135,6 +184,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/make_scroll_forge"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "irons_spellbooks:scroll_forge"
 				}
@@ -146,6 +206,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "irons_spellbooks:arcane_anvil"
 			}
@@ -160,6 +229,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/make_arcane_anvil"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "irons_spellbooks:arcane_anvil"
 				}
@@ -171,6 +251,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -193,6 +282,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -212,6 +312,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -245,6 +354,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_iron"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -264,6 +384,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000006"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -286,6 +415,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_gold"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -305,6 +445,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -327,6 +476,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_diamond"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -346,6 +506,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -379,6 +548,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_netherite"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -398,6 +578,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -420,6 +609,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_blaze"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -439,6 +639,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:affinity_data": {
@@ -467,6 +676,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_blood"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:affinity_data": {
@@ -492,6 +712,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -525,6 +754,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_dragon"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -544,6 +784,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -566,6 +815,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_druidic"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -585,6 +845,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -626,6 +895,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_evoker"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -664,6 +944,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -697,6 +986,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_frostbranded"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -716,6 +1016,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -738,6 +1047,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_rotten"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -757,6 +1077,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -779,6 +1108,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_villager"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:spell_container": {
@@ -798,6 +1138,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"irons_spellbooks:affinity_data": {
@@ -861,6 +1210,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/spell_book_dead_king"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"irons_spellbooks:affinity_data": {
@@ -910,6 +1270,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "irons_spellbooks:legendary_ink"
 			}
@@ -924,6 +1293,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/ink_legendary"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "irons_spellbooks:legendary_ink"
 				}
@@ -935,6 +1315,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "irons_spellbooks:wayward_compass"
 			}
@@ -949,6 +1338,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/make_wayward_compass"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "irons_spellbooks:wayward_compass"
 				}
@@ -960,6 +1360,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000014"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -985,6 +1394,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:skeleton_skull"
 				}
@@ -996,6 +1416,15 @@
 		}
 		{
 			dependencies: ["0BB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -1010,6 +1439,17 @@
 			tasks: [{
 				advancement: "irons_spellbooks:irons_spellbooks/steal_from_wizard"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:chest"
 				}

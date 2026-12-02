@@ -5,11 +5,9 @@
   "summary": "Progetta barriere con i punti guadagnati dalle tue abilità.",
   "text": [
    "Progetta barriere con i punti guadagnati dalle tue abilità.",
-   "Barrier Preset 1: lancia il preset di barriera 1 salvato. Accovacciati e premi per vederne le statistiche.",
-   "Barrier Preset 2: lancia il preset di barriera 2 salvato. Accovacciati e premi per esaminarne le statistiche.",
-   "Barrier Preset 3: lancia il preset di barriera salvato 3. Accovacciati e premi per vederne le statistiche.",
-   "Barrier Creation: apri il progettista di barriere. Accovacciati e premi o tieni premuto per riparare la barriera.",
-   "Con padronanza: usa la preparazione con padronanza configurata per lanciare i preset (di default 3 secondi invece di 8). Anche la forza della barriera e gli sconti sul costo usano i bonus di padronanza delle abilità che compongono la tua barriera personalizzata."
+   "Barrier Preset 1, 2 e 3 (premi): lancia il preset salvato. Accovacciati e premi per vederne le statistiche.",
+   "Barrier Creation (premi): apre il progettista di barriere. Accovacciati e premi o tieni premuto per riparare la barriera.",
+   "Con la padronanza lanci i preset in 3 secondi invece di 8, e la barriera diventa più forte ed economica."
   ],
   "block": [
    "Progetta barriere con i punti guadagnati dalle tue abilità.",
@@ -26,11 +24,12 @@
   "scales": "none",
   "summary": "Un'abilità unica difensiva con tre tecniche indipendenti. Costi e ricariche delle barriere li pagano i rispettivi servizi; il rilascio o la distruzione possono avviare la ricarica.",
   "text": [
-   "Un'abilità unica difensiva con tre tecniche indipendenti. Costi e ricariche delle barriere li pagano i rispettivi servizi; il rilascio o la distruzione possono avviare la ricarica.",
-   "Rho Aias: tieni Rho Aias davanti a te per bloccare gli attacchi. Paga {cfg:barriers_skill.BarrierMaster.rhoAiasMagiculeCastCost} MP all'inizio e {cfg:barriers_skill.BarrierMaster.rhoAiasMagiculeUpkeepPerSecond} MP al secondo; dura fino a {cfg:barriers_skill.BarrierMaster.rhoAiasMaxHoldSeconds} s. Rilascia per abbassarla.",
-   "Barrier Float: premi per attivare/disattivare una barriera fluttuante. Si muove con chi la lancia e segue le regole native di mantenimento e integrità; premi di nuovo per dissolverla.",
-   "Containment: premi mentre prendi di mira un nemico idoneo per legarlo con anelli di contenimento. EP del bersaglio, resistenza alla fuga e MP disponibili decidono se la cattura riesce. Premi di nuovo per liberarlo.",
-   "Con padronanza: sblocca Rho Aias quando la regola requireMastery del server è attiva. Barrier Float e Containment non ricevono un bonus ai danni separato per la padronanza."
+   "Unique Skill difensiva con tre tecniche.",
+   "Rho Aias (tieni premuto): uno scudo davanti a te blocca gli attacchi. Dura fino a {cfg:barriers_skill.BarrierMaster.rhoAiasMaxHoldSeconds} s.",
+   "Rho Aias costa {cfg:barriers_skill.BarrierMaster.rhoAiasMagiculeCastCost} magicule più {cfg:barriers_skill.BarrierMaster.rhoAiasMagiculeUpkeepPerSecond} al secondo.",
+   "Barrier Float (premi): attiva o spegne una barriera fluttuante che si muove con te.",
+   "Containment (premi): guarda un nemico per legarlo con anelli di contenimento. Riesce in base ai suoi EP e alle tue magicule. Premi di nuovo per liberarlo.",
+   "Sul server Rho Aias può richiedere la padronanza."
   ],
   "block": [
    "Un'abilità unica difensiva con tre tecniche indipendenti. Costi e ricariche delle barriere li pagano i rispettivi servizi; il rilascio o la distruzione possono avviare la ricarica.",
@@ -46,8 +45,9 @@
   "scales": "none",
   "summary": "Canta guardando un nemico idoneo per legarlo, accecarlo e impedirgli di lanciare incantesimi. La cattura dipende dal rapporto di EP tra bersaglio e chi la lancia e dalle prove di resistenza. Sciogliere il legame avvia la ricarica.",
   "text": [
-   "Canta guardando un nemico idoneo per legarlo, accecarlo e impedirgli di lanciare incantesimi. La cattura dipende dal rapporto di EP tra bersaglio e chi la lancia e dalle prove di resistenza. Sciogliere il legame avvia la ricarica.",
-   "Costo: {cfg:barriers_magic.SpatialBind.magiculeCost} MP prima dei modificatori di costo delle barriere. Lancio: {cfg:barriers_magic.SpatialBind.castTime|sec}; con padronanza: {cfg:barriers_magic.SpatialBind.castTimeMastered|sec}."
+   "Canta guardando un nemico per legarlo, accecarlo e impedirgli di lanciare incantesimi.",
+   "Riesce in base agli EP del bersaglio rispetto ai tuoi. Quando il legame si scioglie parte la ricarica.",
+   "Costa {cfg:barriers_magic.SpatialBind.magiculeCost} magicule. Lancio in {cfg:barriers_magic.SpatialBind.castTime|sec}, con la padronanza in {cfg:barriers_magic.SpatialBind.castTimeMastered|sec}."
   ],
   "block": [
    "Canta guardando un nemico idoneo per legarlo, accecarlo e impedirgli di lanciare incantesimi. La cattura dipende dal rapporto di EP tra bersaglio e chi la lancia e dalle prove di resistenza. Sciogliere il legame avvia la ricarica.",
@@ -60,8 +60,10 @@
   "scales": "none",
   "summary": "Canta per avvolgerti in uno scudo temporaneo. Lanciandola da accovacciato puoi coprire invece un bersaglio amico. Premi di nuovo per sciogliere il guscio; accovacciati e premi per vederne l'integrità residua. Padroneggiare questo incantesimo insegna Barrier Formation.",
   "text": [
-   "Canta per avvolgerti in uno scudo temporaneo. Lanciandola da accovacciato puoi coprire invece un bersaglio amico. Premi di nuovo per sciogliere il guscio; accovacciati e premi per vederne l'integrità residua. Padroneggiare questo incantesimo insegna Barrier Formation.",
-   "Costo: {cfg:barriers_magic.SimpleBarrier.magiculeCost} MP prima dei modificatori del costo delle barriere. Lancio: {cfg:barriers_magic.SimpleBarrier.castTime|sec}; con padronanza: {cfg:barriers_magic.SimpleBarrier.castTimeMastered|sec}."
+   "Canta per avvolgerti in uno scudo temporaneo. Da accovacciato puoi coprire invece un amico.",
+   "Premi di nuovo per scioglierlo. Accovacciati e premi per vedere quanto regge ancora.",
+   "Padroneggiarla insegna Barrier Formation.",
+   "Costa {cfg:barriers_magic.SimpleBarrier.magiculeCost} magicule. Lancio in {cfg:barriers_magic.SimpleBarrier.castTime|sec}, con la padronanza in {cfg:barriers_magic.SimpleBarrier.castTimeMastered|sec}."
   ],
   "block": [
    "Canta per avvolgerti in uno scudo temporaneo. Lanciandola da accovacciato puoi coprire invece un bersaglio amico. Premi di nuovo per sciogliere il guscio; accovacciati e premi per vederne l'integrità residua. Padroneggiare questo incantesimo insegna Barrier Formation.",
@@ -74,8 +76,9 @@
   "scales": "none",
   "summary": "Recita per alzare un muro solido davanti a te. Blocca mischia e proiettili finché regge. Premi di nuovo per dissolverlo. Per apprenderla serve Magic Wall padroneggiata, se quel requisito è abilitato.",
   "text": [
-   "Recita per alzare un muro solido davanti a te. Blocca mischia e proiettili finché regge. Premi di nuovo per dissolverlo. Per apprenderla serve Magic Wall padroneggiata, se quel requisito è abilitato.",
-   "Costo: {cfg:barriers_magic.DefensiveWall.magiculeCost} MP prima dei modificatori al costo delle barriere. Lancio: {cfg:barriers_magic.DefensiveWall.castTime|sec}; con padronanza: {cfg:barriers_magic.DefensiveWall.castTimeMastered|sec}."
+   "Recita per alzare un muro davanti a te. Blocca mischia e proiettili finché regge. Premi di nuovo per dissolverlo.",
+   "Per impararla può servire Magic Wall padroneggiata.",
+   "Costa {cfg:barriers_magic.DefensiveWall.magiculeCost} magicule. Lancio in {cfg:barriers_magic.DefensiveWall.castTime|sec}, con la padronanza in {cfg:barriers_magic.DefensiveWall.castTimeMastered|sec}."
   ],
   "block": [
    "Recita per alzare un muro solido davanti a te. Blocca mischia e proiettili finché regge. Premi di nuovo per dissolverlo. Per apprenderla serve Magic Wall padroneggiata, se quel requisito è abilitato.",
@@ -88,8 +91,9 @@
   "scales": "none",
   "summary": "Recita per coprire te e gli alleati scelti con scudi collegati che condividono la riserva di integrità configurata. Lanciarla da accovacciato copre il gruppo. Paga MP per ogni alleato coperto; premi di nuovo per sciogliere la formazione.",
   "text": [
-   "Recita per coprire te e gli alleati scelti con scudi collegati che condividono la riserva di integrità configurata. Lanciarla da accovacciato copre il gruppo. Paga MP per ogni alleato coperto; premi di nuovo per sciogliere la formazione.",
-   "Con padronanza: cambia la riserva totale di integrità condivisa tra gli alleati coperti da {cfg:barriers_magic.BarrierFormation.maxIntegrity} a {cfg:barriers_magic.BarrierFormation.maxIntegrityMastered}, prima del tuo attributo di forza della barriera. Tempo di lancio e costo per alleato restano invariati."
+   "Recita per coprire te e gli alleati scelti con scudi collegati che si dividono la stessa resistenza.",
+   "Lanciala da accovacciato per coprire il gruppo. Paghi magicule per ogni alleato coperto. Premi di nuovo per scioglierla.",
+   "Con la padronanza la resistenza totale passa da {cfg:barriers_magic.BarrierFormation.maxIntegrity} a {cfg:barriers_magic.BarrierFormation.maxIntegrityMastered}."
   ],
   "block": [
    "Recita per coprire te e gli alleati scelti con scudi collegati che condividono la riserva di integrità configurata. Lanciarla da accovacciato copre il gruppo. Paga MP per ogni alleato coperto; premi di nuovo per sciogliere la formazione.",
@@ -102,7 +106,9 @@
   "scales": "none",
   "summary": "Guarda una barriera, un contenimento o una prigione altrui e completa la formula per rimuoverla. Il costo dipende da chi l'ha creata o vincolata e dagli EP del bersaglio. Non puoi rimuovere la tua barriera né dissolverne una dall'interno. Infinite Imprisonment richiede padronanza.",
   "text": [
-   "Guarda una barriera, un contenimento o una prigione altrui e completa la formula per rimuoverla. Il costo dipende da chi l'ha creata o vincolata e dagli EP del bersaglio. Non puoi rimuovere la tua barriera né dissolverne una dall'interno. Infinite Imprisonment richiede padronanza."
+   "Guarda una barriera, un contenimento o una prigione altrui e completa la formula per rimuoverla.",
+   "Il costo dipende da chi l'ha creata e dagli EP del bersaglio. Non funziona sulle tue barriere né dall'interno.",
+   "Per rimuovere Infinite Imprisonment serve la padronanza."
   ],
   "block": [
    "Guarda una barriera, un contenimento o una prigione altrui e completa la formula per rimuoverla. Il costo dipende da chi l'ha creata o vincolata e dagli EP del bersaglio. Non puoi rimuovere la tua barriera né dissolverne una dall'interno. Infinite Imprisonment richiede padronanza."
@@ -114,8 +120,9 @@
   "scales": "none",
   "summary": "Guarda una barriera altrui e completa il canto per aprire un varco temporaneo. Paga un costo in MP basato sugli EP per ogni strato rimasto. Non funziona su barriere ancorate, barriere modificate da abilità uniche, i tuoi muri o se lanci da dentro il muro.",
   "text": [
-   "Guarda una barriera altrui e completa il canto per aprire un varco temporaneo. Paga un costo in MP basato sugli EP per ogni strato rimasto. Non funziona su barriere ancorate, barriere modificate da abilità uniche, i tuoi muri o se lanci da dentro il muro.",
-   "Con padronanza: il costo in MP per ogni strato di barriera rimanente passa dal {cfg:barriers_magic.Invasion.epCostFractionPerLayer|pct} degli EP massimi del proprietario della barriera al {cfg:barriers_magic.Invasion.epCostFractionPerLayerMastered|pct}. Larghezza del varco, durata e salmodia restano invariate."
+   "Guarda una barriera altrui e completa il canto per aprire un varco temporaneo.",
+   "Costa magicule in base agli EP del proprietario, per ogni strato rimasto: il {cfg:barriers_magic.Invasion.epCostFractionPerLayer|pct}, con la padronanza il {cfg:barriers_magic.Invasion.epCostFractionPerLayerMastered|pct}.",
+   "Non funziona su barriere ancorate, su quelle modificate da Unique Skill, sui tuoi muri o da dentro il muro."
   ],
   "block": [
    "Guarda una barriera altrui e completa il canto per aprire un varco temporaneo. Paga un costo in MP basato sugli EP per ogni strato rimasto. Non funziona su barriere ancorate, barriere modificate da abilità uniche, i tuoi muri o se lanci da dentro il muro.",
@@ -128,8 +135,9 @@
   "scales": "none",
   "summary": "Tieni premuto durante la recitazione per innalzare Black Casing, poi continua a tenere premuto per mantenerlo. L'involucro consuma MP secondo le sue regole di mantenimento. Rilasciare lo termina e alla fine avvia la ricarica.",
   "text": [
-   "Tieni premuto durante la recitazione per innalzare Black Casing, poi continua a tenere premuto per mantenerlo. L'involucro consuma MP secondo le sue regole di mantenimento. Rilasciare lo termina e alla fine avvia la ricarica.",
-   "Costo: {cfg:barriers_magic.BlackCasing.magiculeCost} MP prima dei modificatori di costo delle barriere. Lancio: {cfg:barriers_magic.BlackCasing.castTime|sec}; con padronanza: {cfg:barriers_magic.BlackCasing.castTimeMastered|sec}."
+   "Tieni premuto per alzare Black Casing, un involucro che non si rompe. Resti fermo e consuma magicule finché lo tieni.",
+   "Rilascia per toglierlo e far partire la ricarica.",
+   "Costa {cfg:barriers_magic.BlackCasing.magiculeCost} magicule. Lancio in {cfg:barriers_magic.BlackCasing.castTime|sec}, con la padronanza in {cfg:barriers_magic.BlackCasing.castTimeMastered|sec}."
   ],
   "block": [
    "Tieni premuto durante la recitazione per innalzare Black Casing, poi continua a tenere premuto per mantenerlo. L'involucro consuma MP secondo le sue regole di mantenimento. Rilasciare lo termina e alla fine avvia la ricarica.",
@@ -142,12 +150,9 @@
   "scales": "none",
   "summary": "Strumento di barriera per operatori; i giocatori normali non possono equipaggiarlo. Non è una ricompensa di combattimento in sopravvivenza.",
   "text": [
-   "Strumento di barriera per operatori; i giocatori normali non possono equipaggiarlo. Non è una ricompensa di combattimento in sopravvivenza.",
-   "Barrier Preset 1: lancia il preset amministratore 1 salvato. Premi da accovacciato per vederne le statistiche.",
-   "Barrier Preset 2: lancia il preset amministratore 2 salvato. Accovacciati e premi per vederne le statistiche.",
-   "Barrier Preset 3: lancia il preset amministratore salvato 3. Premi da accovacciato per vederne le statistiche.",
-   "Barrier Creation: apri l'editor amministratore delle barriere per creare o modificare un preset.",
-   "Con padronanza: non cambia separatamente l'editor né l'azione di lancio di Admin Barrier. Salute e bonus di costo delle barriere personalizzate dipendono comunque dalle abilità che contribuiscono e dalle impostazioni del server."
+   "Strumento per operatori: i giocatori normali non possono equipaggiarlo.",
+   "Barrier Preset 1, 2 e 3 (premi): lancia il preset salvato. Accovacciati e premi per vederne le statistiche.",
+   "Barrier Creation (premi): apre l'editor per creare o modificare un preset."
   ],
   "block": [
    "Strumento di barriera per operatori; i giocatori normali non possono equipaggiarlo. Non è una ricompensa di combattimento in sopravvivenza.",

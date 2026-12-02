@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ],
+  "type": "samurai_dynasty:tanuki",
+  "abilities": [
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 500,
+  "max_magicule": 800,
+  "min_aura": 200,
+  "max_aura": 400,
+  "spiritualHealth": 40
+}

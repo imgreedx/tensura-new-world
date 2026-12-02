@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mysticism"
-	group: "33322506917678CD"
+	group: "5A7F000000000004"
 	icon: {
 		id: "minecraft:potion"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6CC8D8B6DBF6C91C"
 			rewards: [
 				{
@@ -30,6 +39,17 @@
 			size: 1.5d
 			tasks: [{
 				dimension: "mysticism:elemental_realm"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "29DEF32E0A06AFAE"
 				type: "dimension"
 			}]
@@ -38,6 +58,15 @@
 		}
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6E813189D3256486"
 			rewards: [
 				{
@@ -55,6 +84,17 @@
 			size: 1.5d
 			tasks: [{
 				dimension: "mysticism:kamui_dimension"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4332A9CE00157188"
 				type: "dimension"
 			}]
@@ -63,6 +103,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:grass_block"
 			}
@@ -75,6 +124,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:darkness_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:grass_block"
 				}
@@ -86,6 +146,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:grass_block"
 			}
@@ -98,6 +167,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:earth_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:grass_block"
 				}
@@ -109,6 +189,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:grass_block"
 			}
@@ -121,6 +210,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:light_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:grass_block"
 				}
@@ -132,6 +232,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:chorus_flower"
 			}
@@ -144,6 +253,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:space_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:chorus_flower"
 				}
@@ -155,6 +275,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:coarse_dirt"
 			}
@@ -167,6 +296,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:water_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:coarse_dirt"
 				}
@@ -178,6 +318,15 @@
 		}
 		{
 			dependencies: ["6CC8D8B6DBF6C91C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:grass_block"
 			}
@@ -190,6 +339,17 @@
 			shape: "diamond"
 			tasks: [{
 				biome: "mysticism:wind_biome"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:grass_block"
 				}
@@ -201,6 +361,15 @@
 		}
 		{
 			dependencies: ["0214FB753604D839"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -212,6 +381,17 @@
 			}]
 			shape: "diamond"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:filled_map"
 				}
@@ -224,6 +404,15 @@
 		}
 		{
 			dependencies: ["5A94FFD871EECED7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -235,6 +424,17 @@
 			}]
 			shape: "diamond"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:filled_map"
 				}
@@ -247,6 +447,15 @@
 		}
 		{
 			dependencies: ["2A16799C8F7C46A2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -258,6 +467,17 @@
 			}]
 			shape: "diamond"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:filled_map"
 				}
@@ -270,6 +490,15 @@
 		}
 		{
 			dependencies: ["0214FB753604D839"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "mysticism:memoires_spawn_egg"
 			}
@@ -282,6 +511,17 @@
 			shape: "hexagon"
 			tasks: [{
 				entity: "mysticism:memoires"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mysticism:memoires_spawn_egg"
 				}
@@ -294,6 +534,15 @@
 		}
 		{
 			dependencies: ["0214FB753604D839"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "mysticism:shadow_imp_spawn_egg"
 			}
@@ -306,6 +555,17 @@
 			shape: "hexagon"
 			tasks: [{
 				entity: "mysticism:shadow_imp"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mysticism:shadow_imp_spawn_egg"
 				}
@@ -318,6 +578,15 @@
 		}
 		{
 			dependencies: ["605ACBE66537BBF4"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB644BF1C45722B"
 			rewards: [{
 				id: "073C3007E4A86B98"
@@ -325,6 +594,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5BF46440C12786A1"
 				item: { count: 1, id: "mysticism:ice_essence" }
 				type: "item"
@@ -334,6 +614,15 @@
 		}
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "605ACBE66537BBF4"
 			rewards: [{
 				id: "7B59DCB2E62CA446"
@@ -341,6 +630,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "39672E6D6AC0E0D4"
 				item: { count: 1, id: "mysticism:ice_ore" }
 				type: "item"
@@ -350,6 +650,15 @@
 		}
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:enchanted_book"
 			}
@@ -361,6 +670,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "35CA780B21D9E4BB"
 				type: "checkmark"
 			}]
@@ -369,6 +689,15 @@
 		}
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:potion"
 			}
@@ -380,6 +709,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6C01A27490AA020B"
 				type: "checkmark"
 			}]
@@ -388,6 +728,15 @@
 		}
 		{
 			dependencies: ["499D03F61C5B8FAD"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -399,6 +748,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "424695D72F581101"
 				type: "checkmark"
 			}]
@@ -407,6 +767,15 @@
 		}
 		{
 			dependencies: ["38643FD4AE6836C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -418,6 +787,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5731F71CC08160CF"
 				type: "checkmark"
 			}]
@@ -426,6 +806,15 @@
 		}
 		{
 			dependencies: ["38643FD4AE6836C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -437,6 +826,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3BCF8326DDBFB6AF"
 				type: "checkmark"
 			}]
@@ -445,6 +845,15 @@
 		}
 		{
 			dependencies: ["38643FD4AE6836C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -456,6 +865,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "692A1C0EBC23B994"
 				type: "checkmark"
 			}]
@@ -464,6 +884,15 @@
 		}
 		{
 			dependencies: ["38643FD4AE6836C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -475,6 +904,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5BA21539C23E2092"
 				type: "checkmark"
 			}]
@@ -483,6 +923,15 @@
 		}
 		{
 			dependencies: ["38643FD4AE6836C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:book"
 			}
@@ -494,6 +943,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "038472067962A4E6"
 				type: "checkmark"
 			}]
@@ -502,6 +962,15 @@
 		}
 		{
 			dependencies: ["5A7003010000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:potion"
 			}
@@ -514,6 +983,17 @@
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3CA1700A382134B3"
 				type: "checkmark"
 			}]

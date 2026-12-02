@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ],
+  "type": "samurai_dynasty:onibi",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 500,
+  "max_magicule": 800,
+  "min_aura": 50,
+  "max_aura": 100,
+  "spiritualHealth": 30
+}

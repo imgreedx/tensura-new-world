@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sophisticatedbackpacks_getting_started"
-	group: "0675B57B80BF2533"
+	group: "5A7F000000000004"
 	icon: {
 		id: "sophisticatedbackpacks:upgrade_base"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["26F89090F3DBD20E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "4E66EA4AD28CE92B"
 			rewards: [{
 				id: "24FF4C6977F2E306"
@@ -20,6 +29,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "30D19F2E97D6A1BF"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion" }
 				type: "item"
@@ -29,6 +49,15 @@
 		}
 		{
 			dependencies: ["2F7EE4963FCA3CC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "68BABCAE8560FFD7"
 			rewards: [{
 				id: "0899841DAE06D756"
@@ -36,6 +65,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3EEC5C0821A0E700"
 				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 				type: "item"
@@ -45,6 +85,15 @@
 		}
 		{
 			dependencies: ["18F7E4CE523E15C0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "26F89090F3DBD20E"
 			rewards: [{
 				id: "2B4793582443D285"
@@ -52,6 +101,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "7E565FB2B50D856E"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion" }
 				type: "item"
@@ -61,6 +121,15 @@
 		}
 		{
 			dependencies: ["6C7FA57D07107848"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "3691AB9D26A3DE1E"
 			rewards: [{
 				id: "085891BEA2C50C32"
@@ -68,6 +137,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5370C6138AFA7AC7"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion" }
 				type: "item"
@@ -77,6 +157,15 @@
 		}
 		{
 			dependencies: ["2F7EE4963FCA3CC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "18F7E4CE523E15C0"
 			rewards: [{
 				id: "48301B732052EB17"
@@ -84,6 +173,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "23012EF3546C9DB9"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion" }
 				type: "item"
@@ -93,6 +193,15 @@
 		}
 		{
 			dependencies: ["2F7EE4963FCA3CC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6C7FA57D07107848"
 			rewards: [{
 				id: "5BC01F30C3CCEA94"
@@ -100,6 +209,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "41C50D760934F3F9"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion" }
 				type: "item"
@@ -109,6 +229,15 @@
 		}
 		{
 			dependencies: ["4E66EA4AD28CE92B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0A6624C873998665"
 			rewards: [{
 				id: "0E7923A68EC5F188"
@@ -116,6 +245,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "26F8FA40A06DFFE8"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion" }
 				type: "item"
@@ -125,6 +265,15 @@
 		}
 		{
 			dependencies: ["2F7EE4963FCA3CC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5042CBD60CD8D114"
 			rewards: [{
 				id: "2105151F3A861155"
@@ -132,6 +281,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "32D6AA7E723A6664"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion" }
 				type: "item"
@@ -141,6 +301,15 @@
 		}
 		{
 			dependencies: ["3691AB9D26A3DE1E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "7B6E8F0BB4FCCAC6"
 			rewards: [{
 				id: "58F7B9533555FD54"
@@ -148,6 +317,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A23D66F66E75288"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion" }
 				type: "item"
@@ -157,6 +337,15 @@
 		}
 		{
 			dependencies: ["5042CBD60CD8D114"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "02D98BF383FCEE0F"
 			rewards: [{
 				id: "2274608CCE38C85F"
@@ -164,6 +353,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4F381DD238935891"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion" }
 				type: "item"
@@ -173,6 +373,15 @@
 		}
 		{
 			dependencies: ["2F7EE4963FCA3CC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "36A90403AA1CDBC7"
 			rewards: [{
 				id: "37DEDF5D8D245340"
@@ -180,6 +389,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5EF964B984F60D67"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion" }
 				type: "item"
@@ -189,6 +409,15 @@
 		}
 		{
 			dependencies: ["7E050CA0AA3BBE21"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "640DB6FB37332F1B"
 			rewards: [{
 				id: "6B9DBD9EC408B1AE"
@@ -196,6 +425,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4BE803D8C4CF85AC"
 				item: { count: 1, id: "sophisticatedbackpacks:survival_infinity_upgrade" }
 				type: "item"
@@ -205,6 +445,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "sophisticatedbackpacks:upgrade_base"
 			}
@@ -217,6 +466,17 @@
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "377C5E6357D996E7"
 				type: "checkmark"
 			}]
@@ -225,6 +485,15 @@
 		}
 		{
 			dependencies: ["7E050CA0AA3BBE21"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "sophisticatedbackpacks:upgrade_base"
 			}
@@ -237,6 +506,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "40243A58D8B4A4B2"
 				type: "checkmark"
 			}]
@@ -245,6 +525,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "3A2DE236F9827719"
 			rewards: [
@@ -264,6 +553,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4CB5EE86F2EF3CB6"
 				item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" }
 				type: "item"
@@ -273,6 +573,15 @@
 		}
 		{
 			dependencies: ["6FFBECE894C2C2FA"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "64BB4EF8F857D40D"
 			rewards: [{
 				id: "78A25FB28213620A"
@@ -280,6 +589,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "29BCCC96DAD60F2B"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
 				type: "item"
@@ -289,6 +609,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2B4065FC4EC8D6C3"
 			rewards: [
 				{
@@ -305,6 +634,17 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4299878CCB2DFDD1"
 				item: { count: 1, id: "sophisticatedbackpacks:xp_pump_upgrade" }
 				type: "item"
@@ -314,6 +654,15 @@
 		}
 		{
 			dependencies: ["44E30209926B0CB3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6FFBECE894C2C2FA"
 			rewards: [{
 				id: "4888CB4EE4A5686F"
@@ -321,6 +670,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1E95F7821C2FF696"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
 				type: "item"
@@ -330,6 +690,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "51517D448FD19608"
 			rewards: [
@@ -349,6 +718,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "68EAF65BA8C0DBDD"
 				item: { count: 1, id: "sophisticatedbackpacks:blasting_upgrade" }
 				type: "item"
@@ -358,6 +738,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "6374309B4D3B5FB0"
 			rewards: [{
@@ -366,6 +755,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "133C6F7EA30ADC6A"
 				item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }
 				type: "item"
@@ -375,6 +775,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "67E48D00896A65CB"
 			rewards: [{
@@ -383,6 +792,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "23810DB6AE0595AA"
 				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
 				type: "item"
@@ -392,6 +812,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "0D90B36E87B91D77"
 			rewards: [{
@@ -400,6 +829,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4067A7DEB535F7E7"
 				item: { count: 1, id: "sophisticatedbackpacks:filter_upgrade" }
 				type: "item"
@@ -409,6 +849,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "3AA590B17EAB5DB2"
 			rewards: [{
@@ -417,6 +866,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5E7C903DECF1FB0D"
 				item: { count: 1, id: "sophisticatedbackpacks:jukebox_upgrade" }
 				type: "item"
@@ -426,6 +886,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "5FE2EF252EB854F3"
 			rewards: [
@@ -445,6 +914,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "00E766F6089D3D91"
 				item: { count: 1, id: "sophisticatedbackpacks:smoking_upgrade" }
 				type: "item"
@@ -454,6 +934,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "78A5D0A47774F6A6"
 			rewards: [{
@@ -462,6 +951,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3B2BF4FDF83C15E5"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
 				type: "item"
@@ -471,6 +971,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "44E30209926B0CB3"
 			rewards: [{
 				id: "7FD505DA05C84C1C"
@@ -478,6 +987,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6698DDCD0E7B7534"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
 				type: "item"
@@ -487,6 +1007,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "145514C52C78A4AD"
 			rewards: [{
@@ -495,6 +1024,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "116F98A3848FF9D8"
 				item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }
 				type: "item"
@@ -504,6 +1044,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "27CB1DC27F78625B"
 			rewards: [{
@@ -512,6 +1061,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0B871CF76118C640"
 				item: { count: 1, id: "sophisticatedbackpacks:battery_upgrade" }
 				type: "item"
@@ -521,6 +1081,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "473514BDFE6ABD0A"
 			rewards: [{
@@ -529,6 +1098,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "30D6BE5ACD57767B"
 				item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }
 				type: "item"
@@ -538,6 +1118,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "3E9F9D462F53AF6A"
 			rewards: [{
@@ -546,6 +1135,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "07BAC4C6A2CF16CE"
 				item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
 				type: "item"
@@ -555,6 +1155,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "1D1E18D5E9D6E3B4"
 			rewards: [{
@@ -563,6 +1172,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "2B0004EF11332601"
 				item: { count: 1, id: "sophisticatedbackpacks:restock_upgrade" }
 				type: "item"
@@ -572,6 +1192,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "0AB0E4C94850D85E"
 			rewards: [{
@@ -580,6 +1209,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "381E97DB1A1BED62"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_1" }
 				type: "item"
@@ -589,6 +1229,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "7D7F6DA93BEF6637"
 			rewards: [{
@@ -597,6 +1246,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "20E771170932A2B1"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_2" }
 				type: "item"
@@ -606,6 +1266,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "5A8114189E5D7DB4"
 			rewards: [{
@@ -614,6 +1283,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "462C7223C433FF00"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_3" }
 				type: "item"
@@ -623,6 +1303,15 @@
 		}
 		{
 			dependencies: ["5A70000100000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			id: "613DC5D102C18999"
 			rewards: [{
@@ -631,6 +1320,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "50F1D34C4D4D133B"
 				item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
 				type: "item"

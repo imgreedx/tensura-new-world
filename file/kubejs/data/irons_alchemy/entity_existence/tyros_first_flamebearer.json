@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_alchemy"
+    }
+  ],
+  "type": "irons_alchemy:tyros_first_flamebearer",
+  "abilities": [
+    "tensura:hellfire",
+    "tensura:flame_manipulation",
+    "tensura:flame_transform",
+    "tensura:fire_storm",
+    "tensura:fire_lance",
+    "tensura:flare_circle",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:magic_sense",
+    "tensura:self_regeneration"
+  ],
+  "min_magicule": 340000,
+  "max_magicule": 370000,
+  "min_aura": 80000,
+  "max_aura": 100000,
+  "spiritualHealth": 6000
+}

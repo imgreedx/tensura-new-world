@@ -4,8 +4,8 @@
   "scales": "none",
   "summary": "Parecchio più letale di Poison.",
   "text": [
-   "Parecchio più letale di Poison.",
-   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Veleno mortale invece di Veleno fatale."
+   "Un veleno molto più letale di Poison.",
+   "Con la padronanza puoi attivarla: i tuoi attacchi danno Deadly Poison."
   ],
   "block": [
    "Parecchio più letale di Poison.",
@@ -18,8 +18,8 @@
   "scales": "none",
   "summary": "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
   "text": [
-   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
-   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Deadly Spider Poison al posto di Deadly Poison."
+   "Un veleno di ragno estremamente letale. Dura {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
+   "Con la padronanza puoi attivarla: i tuoi attacchi danno Deadly Spider Poison al posto di Deadly Poison."
   ],
   "block": [
    "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.DeadlySpiderPoison.poisonDuration|sec}.",
@@ -33,12 +33,7 @@
   "summary": "Moltiplicatore HP: {cfg:kumodesu_unique.Determination.hpMultiplier}",
   "text": [
    "Non lasciare che finisca qui.",
-   "Costo: questa classe di abilità non richiede energia per l'attivazione né mantenimento.",
-   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
-   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Determination: {cfg:kumodesu_unique.Determination.hpMultiplier}.",
-   "Costo di acquisizione in Magicule: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
-   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "Si attiva da sola quando la tua salute scende sotto una soglia. Non costa magicule."
   ],
   "block": [
    "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Determination.mpAcquirement}.",
@@ -51,10 +46,7 @@
   "scales": "none",
   "summary": "È questo l'apice del controllo magico...?",
   "text": [
-   "È questo l'apice del controllo magico...?",
-   "Rigenerazione di magicule: {cfg:kumodesu_intrinsic.DivineMagicRelease.magiculeregen}.",
-   "Velocità di recitazione: {cfg:kumodesu_intrinsic.DivineMagicRelease.chantSpeed}.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Passiva: rigeneri più magicule ({cfg:kumodesu_intrinsic.DivineMagicRelease.magiculeregen}) e reciti le magie più in fretta ({cfg:kumodesu_intrinsic.DivineMagicRelease.chantSpeed})."
   ],
   "block": [
    "È questo l'apice del controllo magico...?",
@@ -69,8 +61,7 @@
   "scales": "none",
   "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
   "text": [
-   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Per ora l'abilità non ha effetti."
   ],
   "block": [
    "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
@@ -83,8 +74,8 @@
   "scales": "none",
   "summary": "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
   "text": [
-   "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
-   "Con padronanza: sblocca l'attivazione. Gli attacchi infliggono Fatal Spider Poison invece di Deadly Spider Poison."
+   "Un veleno di ragno che corrode corpo e spirito. Dura {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
+   "Con la padronanza puoi attivarla: i tuoi attacchi danno Fatal Spider Poison al posto di Deadly Spider Poison."
   ],
   "block": [
    "Durata in tick dell'effetto Veleno: {cfg:kumodesu_intrinsic.FatalSpiderPoison.poisonDuration|sec}.",
@@ -97,8 +88,7 @@
   "scales": "none",
   "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
   "text": [
-   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Per ora l'abilità non ha effetti."
   ],
   "block": [
    "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
@@ -111,8 +101,7 @@
   "scales": "none",
   "summary": "Diventa più simile a un umano.",
   "text": [
-   "Diventa più simile a un umano.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Diventi più simile a un umano."
   ],
   "block": [
    "Diventa più simile a un umano.",
@@ -125,8 +114,8 @@
   "scales": "none",
   "summary": "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
   "text": [
-   "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
-   "Con padronanza: sblocca l'attivazione e porta l'effetto continuo dal livello I al livello II."
+   "Splendi come una cometa, finché non ti consumi.",
+   "Con la padronanza puoi attivarla e il suo effetto sale dal livello I al II."
   ],
   "block": [
    "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
@@ -139,13 +128,8 @@
   "scales": "none",
   "summary": "Moltiplicatore HP: {cfg:kumodesu_unique.Resolve.hpMultiplier}",
   "text": [
-   "Continua.",
-   "Costo: questa classe di abilità non richiede energia per l'attivazione né mantenimento.",
-   "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
-   "Moltiplicatore degli HP sotto cui deve scendere chi la usa per attivare Resolve: {cfg:kumodesu_unique.Resolve.hpMultiplier}.",
-   "Costo di acquisizione Magicule: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
-   "Le modifiche della padronanza sono indicate negli effetti qui sopra. Il riquadro dei valori dell'abilità posseduta legge anche i metodi di costo reali della modalità scelta.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "Continua ad andare avanti.",
+   "Si attiva da sola quando la tua salute scende sotto una soglia. Non costa magicule."
   ],
   "block": [
    "Prezzo di apprendimento sugli MP massimi: {cfg:kumodesu_unique.Resolve.mpAcquirement}.",
@@ -158,8 +142,7 @@
   "scales": "none",
   "summary": "Muoviti come un ragno nel buio.",
   "text": [
-   "Muoviti come un ragno nel buio.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Ti muovi come un ragno nel buio: visione notturna, immunità alle ragnatele e arrampicata speciale."
   ],
   "block": [
    "Muoviti come un ragno nel buio.",
@@ -172,8 +155,7 @@
   "scales": "none",
   "summary": "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
   "text": [
-   "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Per ora l'abilità non ha effetti."
   ],
   "block": [
    "In questa versione l'abilità non ha alcun effetto attivo o passivo implementato.",
@@ -186,8 +168,7 @@
   "scales": "none",
   "summary": "Permette di creare armi uniche da impugnare.",
   "text": [
-   "Permette di creare armi uniche da impugnare.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Ti permette di creare armi uniche da impugnare."
   ],
   "block": [
    "Permette di creare armi uniche da impugnare.",
@@ -200,8 +181,7 @@
   "scales": "none",
   "summary": "Ti permette di creare armi meravigliose da impugnare.",
   "text": [
-   "Ti permette di creare armi meravigliose da impugnare.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Ti permette di creare armi prodigiose da impugnare."
   ],
   "block": [
    "Ti permette di creare armi meravigliose da impugnare.",

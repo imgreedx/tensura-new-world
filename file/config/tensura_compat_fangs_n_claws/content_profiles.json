@@ -1,0 +1,459 @@
+{
+  "_readme": "Profiles owned by fangs_n_claws only. Increment revision to migrate existing mobs without refilling health/resources.",
+  "mobs": {
+    "fangs_n_claws:purple_worm": {
+      "revision": 1,
+      "ep": 450000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:earth_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Acid-breathing multipart boss; appendages do not add EP rewards.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "fangs_n_claws:purple_worm_arm": {
+      "revision": 1,
+      "ep": 20000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Temporary worm appendage; no independent reward."
+    },
+    "fangs_n_claws:golem": {
+      "revision": 1,
+      "ep": 80000,
+      "auraFraction": 0.85,
+      "healthMultiplier": 1.15,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_nullification",
+        "tensura:earth_attack_resistance"
+      ],
+      "rationale": "Stone construct; preserve exposed-totem/shovel counter, no physical resistance added."
+    },
+    "fangs_n_claws:ice_golem": {
+      "revision": 1,
+      "ep": 100000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1.15,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_nullification",
+        "tensura:cold_nullification"
+      ],
+      "rationale": "Ice construct; preserve exposed-totem counter and fire weakness."
+    },
+    "fangs_n_claws:ogre": {
+      "revision": 1,
+      "ep": 20000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Heavy melee creature."
+    },
+    "fangs_n_claws:cave_ogre": {
+      "revision": 1,
+      "ep": 25000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Cave-adapted melee ogre."
+    },
+    "fangs_n_claws:hell_ogre": {
+      "revision": 1,
+      "ep": 40000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:heat_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Nether ogre with fire breath and physical melee."
+    },
+    "fangs_n_claws:werewolf": {
+      "revision": 1,
+      "ep": 18000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Silver remains a counter; no blanket physical defence."
+    },
+    "fangs_n_claws:owlbear": {
+      "revision": 1,
+      "ep": 55000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Large diving predator."
+    },
+    "fangs_n_claws:shrike": {
+      "revision": 1,
+      "ep": 70000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:cold_nullification",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Winter predator; blizzard is cold, feathers and claws physical."
+    },
+    "fangs_n_claws:baby_owlbear": {
+      "revision": 1,
+      "ep": 1200,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Juvenile tameable predator."
+    },
+    "fangs_n_claws:baby_shrike": {
+      "revision": 1,
+      "ep": 1500,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:cold_resistance"
+      ],
+      "rationale": "Juvenile winter predator."
+    },
+    "fangs_n_claws:silver_skeleton": {
+      "revision": 1,
+      "ep": 10000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_nullification"
+      ],
+      "rationale": "Undead archer; holy remains a counter."
+    },
+    "fangs_n_claws:evil_bat": {
+      "revision": 1,
+      "ep": 1500,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Small cave predator."
+    },
+    "fangs_n_claws:ghost": {
+      "revision": 1,
+      "ep": 6000,
+      "auraFraction": 0.25,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:pain_nullification",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Spectral mob resists physical blows, but no physical nullification."
+    },
+    "fangs_n_claws:fire_ghost": {
+      "revision": 1,
+      "ep": 9000,
+      "auraFraction": 0.25,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:poison_nullification",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Fiery spirit; cold remains useful."
+    },
+    "fangs_n_claws:mimic": {
+      "revision": 1,
+      "ep": 12000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Ambush chest monster; physical bite/grapple retained."
+    },
+    "fangs_n_claws:imp": {
+      "revision": 1,
+      "ep": 7000,
+      "auraFraction": 0.5,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:heat_resistance"
+      ],
+      "rationale": "Nether skirmisher with Flamebrand burst."
+    },
+    "fangs_n_claws:goblin": {
+      "revision": 1,
+      "ep": 3000,
+      "auraFraction": 0.75,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Small melee raider."
+    },
+    "fangs_n_claws:dart_goblin": {
+      "revision": 1,
+      "ep": 4000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Poison dart specialist."
+    },
+    "fangs_n_claws:werevillager": {
+      "revision": 1,
+      "ep": 2000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Civilian form; combat form has its own werewolf profile."
+    },
+    "fangs_n_claws:scorpion": {
+      "revision": 1,
+      "ep": 5000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Venomous arthropod."
+    },
+    "fangs_n_claws:desert_scorpion": {
+      "revision": 1,
+      "ep": 6000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance",
+        "tensura:heat_resistance"
+      ],
+      "rationale": "Desert venomous arthropod."
+    },
+    "fangs_n_claws:frost_scorpion": {
+      "revision": 1,
+      "ep": 7500,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance",
+        "tensura:cold_resistance"
+      ],
+      "rationale": "Frost-adapted venomous arthropod."
+    },
+    "fangs_n_claws:nether_scorpion": {
+      "revision": 1,
+      "ep": 9000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance",
+        "tensura:flame_attack_resistance"
+      ],
+      "rationale": "Nether venomous arthropod."
+    },
+    "fangs_n_claws:baby_scorpion": {
+      "revision": 1,
+      "ep": 500,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Small juvenile; limited EP budget."
+    },
+    "fangs_n_claws:horse_bat": {
+      "revision": 1,
+      "ep": 10000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Flying mount; daytime weakness retained."
+    },
+    "fangs_n_claws:nightmare_horse": {
+      "revision": 1,
+      "ep": 16000,
+      "auraFraction": 0.55,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_resistance"
+      ],
+      "rationale": "Nether mount; physical charge retained."
+    },
+    "fangs_n_claws:skeleton_horse": {
+      "revision": 1,
+      "ep": 4000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Undead mount."
+    },
+    "fangs_n_claws:zombie_horse": {
+      "revision": 1,
+      "ep": 4000,
+      "auraFraction": 0.65,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Undead mount."
+    },
+    "fangs_n_claws:wild_wolf": {
+      "revision": 1,
+      "ep": 8000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Pack predator."
+    },
+    "fangs_n_claws:hyena": {
+      "revision": 1,
+      "ep": 7000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Pack scavenger."
+    },
+    "fangs_n_claws:baby_wild_wolf": {
+      "revision": 1,
+      "ep": 700,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Tameable juvenile."
+    },
+    "fangs_n_claws:baby_hyena": {
+      "revision": 1,
+      "ep": 600,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Tameable juvenile."
+    },
+    "fangs_n_claws:carnivorous_plant": {
+      "revision": 1,
+      "ep": 5000,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Carnivorous plant; physical bite retained."
+    },
+    "fangs_n_claws:carnivorous_plant_sprout": {
+      "revision": 1,
+      "ep": 700,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [],
+      "rationale": "Player-grown plant helper; no EP farming."
+    },
+    "fangs_n_claws:fire_skull": {
+      "revision": 1,
+      "ep": 2000,
+      "auraFraction": 0.25,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:flame_attack_resistance",
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Conjured skull helper; no EP farming."
+    },
+    "fangs_n_claws:acid_skull": {
+      "revision": 1,
+      "ep": 2000,
+      "auraFraction": 0.25,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Conjured acid skull helper; no EP farming."
+    }
+  }
+}

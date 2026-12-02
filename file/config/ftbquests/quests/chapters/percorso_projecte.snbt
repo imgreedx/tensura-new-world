@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_projecte"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "projecte:philosophers_stone"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A7007010000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B0000000001"
 			rewards: [{
 				id: "5A6F0B0000000003"
@@ -20,6 +29,17 @@
 				xp: 120
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0B0000000002"
 				item: { count: 1, id: "projecte:philosophers_stone" }
 				type: "item"
@@ -29,6 +49,15 @@
 		}
 		{
 			dependencies: ["5A6F0B0000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B0000000004"
 			rewards: [{
 				id: "5A6F0B0000000006"
@@ -38,6 +67,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_projecte_transmutation_table"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "projecte:transmutation_table"
 				}
@@ -49,6 +89,15 @@
 		}
 		{
 			dependencies: ["5A6F0B0000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B0000000007"
 			rewards: [{
 				id: "5A6F0B0000000009"
@@ -56,6 +105,17 @@
 				xp: 75
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0B0000000008"
 				item: { count: 1, id: "projecte:klein_star_ein" }
 				type: "item"
@@ -65,6 +125,15 @@
 		}
 		{
 			dependencies: ["5A6F0B0000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B000000000A"
 			rewards: [{
 				id: "5A6F0B000000000C"
@@ -74,6 +143,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_projecte_collector_mk1"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "projecte:collector_mk1"
 				}
@@ -85,6 +165,15 @@
 		}
 		{
 			dependencies: ["5A6F0B000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B000000000D"
 			rewards: [{
 				id: "5A6F0B000000000F"
@@ -92,6 +181,17 @@
 				xp: 95
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0B000000000E"
 				item: { count: 1, id: "projecte:dark_matter" }
 				type: "item"
@@ -101,6 +201,15 @@
 		}
 		{
 			dependencies: ["5A6F0B000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B0000000010"
 			rewards: [{
 				id: "5A6F0B0000000012"
@@ -108,6 +217,17 @@
 				xp: 110
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0B0000000011"
 				item: { count: 1, id: "projecte:dm_pick" }
 				type: "item"
@@ -117,6 +237,15 @@
 		}
 		{
 			dependencies: ["5A6F0B0000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0B0000000013"
 			rewards: [{
 				id: "5A6F0B0000000015"
@@ -124,6 +253,17 @@
 				xp: 135
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0B0000000014"
 				item: { count: 1, id: "projecte:red_matter" }
 				type: "item"

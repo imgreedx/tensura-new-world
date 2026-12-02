@@ -2,18 +2,16 @@
  "trnightmare:void_resistance": {
   "scales": "none",
   "text": [
-   "Cosa copre: danni da Vuoto trnightmare.",
-   "Segue le stesse regole di ogni resistenza di Tensura, perché lo è: riduce il colpo corrispondente invece di eliminarlo, e annulla solo i colpi molto inferiori alla tua salute attuale.",
-   "Mentre è attiva alza anche di 25 l'attributo Void Resistance di trnightmare, o di 50 con padronanza (entrambi i valori sono fissi nel codice di trnightmare)."
+   "Riduce i danni da vuoto, come ogni resistenza di Tensura. Annulla solo i colpi molto piccoli rispetto alla tua salute.",
+   "Attiva: alza di 25 la tua Void Resistance, 50 con la padronanza."
   ],
   "wiki": "replace"
  },
  "trnightmare:nuclear_resistance": {
   "scales": "none",
   "text": [
-   "Cosa copre: danni Nuclear di trnightmare.",
-   "Segue le stesse regole di ogni resistenza di Tensura, perché lo è: riduce il colpo corrispondente invece di eliminarlo, e annulla solo i colpi molto inferiori alla tua salute attuale.",
-   "Mentre è attiva aumenta anche l'attributo Nuclear Resistance di trnightmare di 25, o di 50 con padronanza (entrambi i valori sono fissi nel codice di trnightmare)."
+   "Riduce i danni Nuclear. Annulla solo i colpi molto più bassi della tua salute attuale.",
+   "Attivata: Nuclear Resistance +25, o +50 con la padronanza."
   ],
   "wiki": "replace"
  }

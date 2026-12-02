@@ -1,5 +1,5 @@
 {
-  "_nota": "Catene evolutive delle creature nominate con Tensura. 'da' = creature di partenza; 'forme' = in cosa si trasforma: la prima al nome, le altre quando la creatura triplica l'EP che aveva entrando nella forma attuale. 'finale' = ultimo stadio (più grande, abilità di Tensura). Ranghi: ogni passaggio sale al massimo di 2 ranghi (3 dal rango F al nome) e per i ranghi alti serve che il padrone abbia abbastanza EP. Se una forma è una creatura di Tensura, gli ordini li gestisce Tensura.",
+  "_nota": "Catene evolutive delle creature nominate con Tensura. 'da' = creature di partenza; 'forme' = in cosa si trasforma: la prima al nome, le altre quando la creatura moltiplica l'EP che aveva entrando nella forma attuale (di serie per 5, e ogni stadio dopo chiede il 40% in più). 'rami' = strade diverse: dallo 'stadio' indicato, se valgono le condizioni 'se' (abilita, dimensione, bioma o #tag, notte, razza_padrone), la creatura passa alla catena 'verso'. 'finale' = ultimo stadio (titolo e abilità di Tensura). Ranghi stile CR da spawn.json. Ogni passaggio sale al massimo di 2 ranghi (3 dal rango F al nome) e il padrone deve avere abbastanza EP.",
   "catene": {
     "geld": {
       "da": [
@@ -29,10 +29,29 @@
     },
     "lupi": {
       "da": [
-        "minecraft:wolf"
+        "minecraft:wolf",
+        "fangs_n_claws:wild_wolf",
+        "fangs_n_claws:hyena"
       ],
       "forme": [
         "tensura:direwolf"
+      ],
+      "finale": {
+        "titolo": "Lupo Tempesta",
+        "abilita": [
+          "tensura:coercion",
+          "tensura:thought_communication",
+          "tensura:magic_sense"
+        ]
+      },
+      "rami": [
+        {
+          "stadio": 1,
+          "verso": "segugi",
+          "se": {
+            "dimensione": "minecraft:the_nether"
+          }
+        }
       ]
     },
     "lupi_nebbia": {
@@ -51,8 +70,8 @@
         "goety:crypt_slime"
       ],
       "forme": [
-        "tensura:slime",
-        "tensura:metal_slime"
+        "tensura:metal_slime",
+        "tensura:supermassive_slime"
       ],
       "finale": {
         "titolo": "Slime Re",
@@ -83,7 +102,23 @@
           "tensura:sticky_steel_thread",
           "tensura:magic_sense"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 2,
+          "verso": "taratect",
+          "se": {
+            "razza_padrone": "taratect"
+          }
+        },
+        {
+          "stadio": 2,
+          "verso": "jorogumo",
+          "se": {
+            "notte": true
+          }
+        }
+      ]
     },
     "zombi": {
       "da": [
@@ -108,7 +143,8 @@
     "scheletri": {
       "da": [
         "minecraft:skeleton",
-        "minecraft:stray"
+        "minecraft:stray",
+        "fangs_n_claws:silver_skeleton"
       ],
       "forme": [
         "mobclasses:skeleton_ranger",
@@ -126,7 +162,9 @@
     },
     "coboldi": {
       "da": [
-        "twilightforest:kobold"
+        "twilightforest:kobold",
+        "fangs_n_claws:goblin",
+        "fangs_n_claws:dart_goblin"
       ],
       "forme": [
         "twilightforest:redcap",
@@ -192,7 +230,9 @@
     },
     "orsi": {
       "da": [
-        "minecraft:polar_bear"
+        "minecraft:polar_bear",
+        "alexsmobs:grizzly_bear",
+        "fangs_n_claws:baby_owlbear"
       ],
       "forme": [
         "tensura:giant_bear",
@@ -204,11 +244,21 @@
           "tensura:strength",
           "tensura:haki"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 1,
+          "verso": "orsogufi",
+          "se": {
+            "bioma": "#minecraft:is_forest"
+          }
+        }
+      ]
     },
     "pipistrelli": {
       "da": [
-        "minecraft:bat"
+        "minecraft:bat",
+        "fangs_n_claws:evil_bat"
       ],
       "forme": [
         "tensura:giant_bat"
@@ -251,7 +301,8 @@
         "minecraft:cat"
       ],
       "forme": [
-        "tensura:winged_cat",
+        "alexsmobs:snow_leopard",
+        "alexsmobs:tiger",
         "tensura:blade_tiger"
       ],
       "finale": {
@@ -260,15 +311,25 @@
           "tensura:strength",
           "tensura:haki"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 2,
+          "verso": "felini_alati",
+          "se": {
+            "notte": true
+          }
+        }
+      ]
     },
     "volpi": {
       "da": [
         "minecraft:fox"
       ],
       "forme": [
-        "trnightmare:lesser_mystic_fox",
-        "mysticism:okami"
+        "samurai_dynasty:twotailed",
+        "samurai_dynasty:kitsune",
+        "trnightmare:divine_fox"
       ],
       "finale": {
         "titolo": "Volpe dalle Nove Code",
@@ -276,7 +337,16 @@
           "tensura:magic_sense",
           "tensura:self_regeneration"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 1,
+          "verso": "volpi_mistiche",
+          "se": {
+            "notte": true
+          }
+        }
+      ]
     },
     "bovini": {
       "da": [
@@ -445,20 +515,32 @@
         "goety:cryologer"
       ],
       "forme": [
-        "goety:storm_caster"
+        "goety:storm_caster",
+        "samurai_dynasty:fujin"
       ],
       "finale": {
-        "titolo": "Signore delle Tempeste",
+        "titolo": "Signore dei Venti",
         "abilita": [
           "tensura:lightning_manipulation",
           "tensura:cold_resistance"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 1,
+          "verso": "tuoni",
+          "se": {
+            "notte": true
+          }
+        }
+      ]
     },
     "spettri": {
       "da": [
         "goety:haunt",
-        "twilightforest:wraith"
+        "twilightforest:wraith",
+        "fangs_n_claws:ghost",
+        "fangs_n_claws:fire_ghost"
       ],
       "forme": [
         "goety:wraith",
@@ -699,6 +781,7 @@
         "threateningly_mobs:hydra_cub"
       ],
       "forme": [
+        "trnightmare:evil_dragon_beast",
         "threateningly_mobs:flower_of_dragon",
         "threateningly_mobs:hydra"
       ],
@@ -809,19 +892,31 @@
     },
     "ogre": {
       "da": [
-        "trnightmare:ogre"
+        "trnightmare:ogre",
+        "fangs_n_claws:ogre",
+        "fangs_n_claws:cave_ogre",
+        "fangs_n_claws:hell_ogre"
       ],
       "forme": [
-        "trnightmare:giant",
+        "samurai_dynasty:oni",
         "trnightmare:enlightened_ogre"
       ],
       "finale": {
-        "titolo": "Re dei Giganti",
+        "titolo": "Re dei Kijin",
         "abilita": [
           "tensura:strength",
           "tensura:haki"
         ]
-      }
+      },
+      "rami": [
+        {
+          "stadio": 1,
+          "verso": "giganti_ogre",
+          "se": {
+            "bioma": "#minecraft:is_mountain"
+          }
+        }
+      ]
     },
     "sabotatori": {
       "da": [
@@ -843,8 +938,8 @@
       ],
       "forme": [
         "twilightforest:troll",
-        "twilightforest:giant_miner",
         "twilightforest:armored_giant",
+        "trnightmare:giant",
         "mythika:cyclops"
       ],
       "finale": {
@@ -959,6 +1054,7 @@
         "mobclasses:void_arcanist"
       ],
       "forme": [
+        "hazennstuff:servant_of_ender",
         "mobclasses:void_warden"
       ],
       "finale": {
@@ -1441,6 +1537,7 @@
       ],
       "forme": [
         "myths_of_the_sea:hippocampus",
+        "tensura:tempest_serpent",
         "myths_of_the_sea:leviathan"
       ],
       "finale": {
@@ -1506,6 +1603,7 @@
         "twilightforest:bighorn_sheep"
       ],
       "forme": [
+        "tensura:spear_toro",
         "threateningly_mobs:flame_horn_re"
       ],
       "finale": {
@@ -1514,6 +1612,132 @@
           "tensura:strength",
           "tensura:heat_resistance",
           "tensura:flame_attack_resistance"
+        ]
+      }
+    },
+    "licantropi": {
+      "da": [
+        "fangs_n_claws:werevillager"
+      ],
+      "forme": [
+        "fangs_n_claws:werewolf"
+      ],
+      "finale": {
+        "titolo": "Re Licantropo",
+        "abilita": [
+          "tensura:self_regeneration",
+          "tensura:haki"
+        ]
+      }
+    },
+    "scorpioni": {
+      "da": [
+        "fangs_n_claws:scorpion",
+        "fangs_n_claws:desert_scorpion",
+        "fangs_n_claws:frost_scorpion",
+        "fangs_n_claws:baby_scorpion"
+      ],
+      "forme": [
+        "fangs_n_claws:nether_scorpion",
+        "threateningly_mobs:dracoscorpius"
+      ],
+      "finale": {
+        "titolo": "Scorpione Imperatore",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:strength"
+        ]
+      }
+    },
+    "orsogufi": {
+      "da": [],
+      "forme": [
+        "fangs_n_claws:owlbear",
+        "fangs_n_claws:shrike"
+      ],
+      "finale": {
+        "titolo": "Orsogufo del Gelo",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor"
+        ]
+      }
+    },
+    "felini_alati": {
+      "da": [],
+      "forme": [
+        "tensura:winged_cat"
+      ],
+      "finale": {
+        "titolo": "Gatto Alato Re",
+        "abilita": [
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "volpi_mistiche": {
+      "da": [],
+      "forme": [
+        "trnightmare:lesser_mystic_fox",
+        "trnightmare:greater_mystic_fox",
+        "trnightmare:divine_fox"
+      ],
+      "finale": {
+        "titolo": "Volpe Divina",
+        "abilita": [
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "taratect": {
+      "da": [],
+      "forme": [
+        "tensura_kumodesu:taratect",
+        "tensura_kumodesu:great_taratect",
+        "tensura_kumodesu:arch_taratect"
+      ],
+      "finale": {
+        "titolo": "Regina Taratect",
+        "abilita": [
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "jorogumo": {
+      "da": [],
+      "forme": [
+        "samurai_dynasty:jorogumo"
+      ],
+      "finale": {
+        "titolo": "Jorogumo Antica",
+        "abilita": [
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "giganti_ogre": {
+      "da": [],
+      "forme": [
+        "trnightmare:giant",
+        "mythika:cyclops"
+      ],
+      "finale": {
+        "titolo": "Re dei Giganti",
+        "abilita": [
+          "tensura:strength",
+          "tensura:haki"
+        ]
+      }
+    },
+    "tuoni": {
+      "da": [],
+      "forme": [
+        "samurai_dynasty:raijin"
+      ],
+      "finale": {
+        "titolo": "Signore dei Tuoni",
+        "abilita": [
+          "tensura:magic_sense"
         ]
       }
     }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_goety"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		components: {
 			"ftbquests:missing_item": "goety:black_book"
@@ -16,6 +16,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000001"
 			rewards: [{
 				id: "5A6F0D0000000003"
@@ -23,6 +32,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000002"
 				item: { components: { "ftbquests:missing_item": "goety:black_book" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
@@ -32,6 +52,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000004"
 			rewards: [{
 				id: "5A6F0D0000000006"
@@ -39,6 +68,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000005"
 				item: { components: { "ftbquests:missing_item": "goety:empty_totem" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
@@ -48,6 +88,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000007"
 			rewards: [{
 				id: "5A6F0D0000000009"
@@ -55,6 +104,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000008"
 				item: { count: 1, id: "goety:dark_wand" }
 				type: "item"
@@ -64,6 +124,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D000000000A"
 			rewards: [{
 				id: "5A6F0D000000000C"
@@ -71,6 +140,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D000000000B"
 				item: { count: 1, id: "goety:empty_focus" }
 				type: "item"
@@ -80,6 +160,15 @@
 		}
 		{
 			dependencies: ["5A6F0D000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D000000000D"
 			rewards: [{
 				id: "5A6F0D000000000F"
@@ -89,6 +178,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_goety_dark_altar"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "goety:dark_altar"
 				}
@@ -100,6 +200,15 @@
 		}
 		{
 			dependencies: ["5A6F0D000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000010"
 			rewards: [{
 				id: "5A6F0D0000000012"
@@ -108,6 +217,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000011"
 				item: { count: 1, id: "goety:cursed_ingot" }
 				type: "item"
@@ -117,6 +237,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000013"
 			rewards: [{
 				id: "5A6F0D0000000015"
@@ -124,6 +253,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000014"
 				item: { count: 1, id: "goety:dark_robe" }
 				type: "item"
@@ -133,6 +273,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000016"
 			rewards: [{
 				id: "5A6F0D0000000018"
@@ -141,6 +290,17 @@
 			}]
 			tasks: [{
 				entity: "goety:necromancer"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D0000000017"
 				type: "kill"
 				value: 1L
@@ -150,6 +310,15 @@
 		}
 		{
 			dependencies: ["5A6F0D0000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F0D0000000019"
 			rewards: [{
 				id: "5A6F0D000000001B"
@@ -158,6 +327,17 @@
 			}]
 			tasks: [{
 				entity: "goety:apostle"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F0D000000001A"
 				type: "kill"
 				value: 1L

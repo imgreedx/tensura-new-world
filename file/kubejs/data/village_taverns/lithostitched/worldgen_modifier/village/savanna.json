@@ -1,0 +1,27 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "village_taverns"
+    }
+  ],
+  "template_pools": [
+    "minecraft:village/savanna/houses"
+  ],
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "lithostitched:limited",
+        "delegate": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "minecraft:empty",
+          "location": "village_taverns:tensura/savanna/tavern"
+        },
+        "limit": 1
+      }
+    }
+  ]
+}

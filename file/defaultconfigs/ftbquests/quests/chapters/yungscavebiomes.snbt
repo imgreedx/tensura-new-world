@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "yungscavebiomes"
-	group: "33322506917678CD"
+	group: "5A7F000000000004"
 	icon: {
 		id: "minecraft:potion"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70000100000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:layered_ancient_sandstone"
 			}
@@ -37,6 +46,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:root"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:layered_ancient_sandstone"
 				}
@@ -48,6 +68,15 @@
 		}
 		{
 			dependencies: ["17D4ECC29D2DBE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:icicle"
 			}
@@ -60,6 +89,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:frosted_caves"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:icicle"
 				}
@@ -71,6 +111,15 @@
 		}
 		{
 			dependencies: ["153BA0BA13A8F7A6"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:frost_lily"
 			}
@@ -83,6 +132,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:frost_potion"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:frost_lily"
 				}
@@ -94,6 +154,15 @@
 		}
 		{
 			dependencies: ["153BA0BA13A8F7A6"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:rare_ice"
 			}
@@ -106,6 +175,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:mine_enchanted_ice"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:rare_ice"
 				}
@@ -117,6 +197,15 @@
 		}
 		{
 			dependencies: ["17D4ECC29D2DBE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:chiseled_ancient_sandstone"
 			}
@@ -129,6 +218,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:lost_caves"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:chiseled_ancient_sandstone"
 				}
@@ -140,6 +240,15 @@
 		}
 		{
 			dependencies: ["47F92B55266D36EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:prickly_peach_cactus"
 			}
@@ -153,6 +262,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:poke_the_cactus"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:prickly_peach_cactus"
 				}
@@ -164,6 +284,15 @@
 		}
 		{
 			dependencies: ["47F92B55266D36EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:ancient_sand"
 			}
@@ -176,6 +305,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:sandstorm_end"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:ancient_sand"
 				}
@@ -187,6 +327,15 @@
 		}
 		{
 			dependencies: ["47F92B55266D36EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:prickly_peach"
 			}
@@ -199,6 +348,17 @@
 			tasks: [{
 				advancement: "yungscavebiomes:the_snack_that_bites_back"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:prickly_peach"
 				}
@@ -210,6 +370,15 @@
 		}
 		{
 			dependencies: ["153BA0BA13A8F7A6"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:ice_cube_spawn_egg"
 			}
@@ -222,6 +391,17 @@
 			shape: "hexagon"
 			tasks: [{
 				entity: "yungscavebiomes:ice_cube"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:ice_cube_spawn_egg"
 				}
@@ -234,6 +414,15 @@
 		}
 		{
 			dependencies: ["47F92B55266D36EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "yungscavebiomes:sand_snapper_spawn_egg"
 			}
@@ -245,6 +434,17 @@
 			}]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "yungscavebiomes:sand_snapper_spawn_egg"
 				}
@@ -260,6 +460,15 @@
 		}
 		{
 			dependencies: ["17D4ECC29D2DBE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "6F1D49566AF3DEF7"
 			rewards: [{
 				id: "3E04BD792E597032"
@@ -267,6 +476,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0A7F537BC5813CC6"
 				item: { count: 1, id: "yungscavebiomes:ancient_sand" }
 				type: "item"
@@ -276,6 +496,15 @@
 		}
 		{
 			dependencies: ["6F1D49566AF3DEF7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2EDD4A85B5BDB845"
 			rewards: [{
 				id: "380BC377C25C9A3D"
@@ -283,6 +512,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "73A45F5C0BDE8CF1"
 				item: { count: 1, id: "yungscavebiomes:ancient_armor_trim_smithing_template" }
 				type: "item"
@@ -292,6 +532,15 @@
 		}
 		{
 			dependencies: ["153BA0BA13A8F7A6"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "4D617F099E080ECF"
 			rewards: [{
 				id: "1CF2BE9580980C68"
@@ -299,6 +548,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "43FC44DB0FA22029"
 				item: { count: 1, id: "yungscavebiomes:frost_lily" }
 				type: "item"
@@ -308,6 +568,15 @@
 		}
 		{
 			dependencies: ["47F92B55266D36EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "74F2F0ED6BDC4DCB"
 			rewards: [{
 				id: "0DCEAB3E07E334A6"
@@ -315,6 +584,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1A33FBD3CA052240"
 				item: { count: 1, id: "yungscavebiomes:prickly_vines" }
 				type: "item"
@@ -324,6 +604,15 @@
 		}
 		{
 			dependencies: ["17D4ECC29D2DBE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:potion"
 			}
@@ -335,6 +624,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "7DD10021AB4A8FA1"
 				type: "checkmark"
 			}]
@@ -343,6 +643,15 @@
 		}
 		{
 			dependencies: ["17D4ECC29D2DBE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:potion"
 			}
@@ -354,6 +663,17 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "2C795E1416CCF6D2"
 				type: "checkmark"
 			}]

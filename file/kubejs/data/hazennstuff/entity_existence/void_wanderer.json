@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ],
+  "type": "hazennstuff:void_wanderer",
+  "abilities": [
+    "tensura:teleport",
+    "tensura:spatial_manipulation",
+    "tensura:spatial_attack_resistance",
+    "tensura:magic_sense",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 10000,
+  "max_magicule": 16000,
+  "min_aura": 5000,
+  "max_aura": 9000,
+  "spiritualHealth": 700
+}

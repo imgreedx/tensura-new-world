@@ -639,7 +639,7 @@
 			#Enable Kitsune.
 			#Base races: when false, removed from the reincarnation pool.
 			#Evolved races: reserved for future use, currently cosmetic.
-			enabled = true
+			enabled = false
 			#Flat bonus to max HP applied while this race is active. 0 = no modifier.
 			# Default: 150.0
 			# Range: 0.0 ~ 1000000.0
@@ -1528,7 +1528,7 @@
 			#Enable Cursed Mariner.
 			#Base races: when false, removed from the reincarnation pool.
 			#Evolved races: reserved for future use, currently cosmetic.
-			enabled = true
+			enabled = false
 			#Flat bonus to max HP applied while this race is active. 0 = no modifier.
 			# Default: 320.0
 			# Range: 0.0 ~ 1000000.0
@@ -2648,7 +2648,7 @@
 			#Enable Zombie.
 			#Base races: when false, removed from the reincarnation pool.
 			#Evolved races: reserved for future use, currently cosmetic.
-			enabled = true
+			enabled = false
 			#Flat bonus to max HP applied while this race is active. 0 = no modifier.
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0

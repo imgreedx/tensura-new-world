@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_occultism"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "occultism:chalk_white"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000001"
 			rewards: [{
 				id: "5A6F050000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 2L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F050000000002"
 				item: { count: 1, id: "occultism:datura_seeds" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000004"
 			rewards: [{
 				id: "5A6F050000000006"
@@ -39,6 +68,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/use_occultism_chalk_white"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "occultism:chalk_white"
 				}
@@ -50,6 +90,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000007"
 			rewards: [{
 				id: "5A6F050000000009"
@@ -58,6 +107,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F050000000008"
 				item: { count: 1, id: "occultism:sacrificial_bowl" }
 				type: "item"
@@ -67,6 +127,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F05000000000A"
 			rewards: [{
 				id: "5A6F05000000000C"
@@ -76,6 +145,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_occultism_golden_sacrificial_bowl"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "occultism:golden_sacrificial_bowl"
 				}
@@ -87,6 +167,15 @@
 		}
 		{
 			dependencies: ["5A6F05000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F05000000000D"
 			rewards: [{
 				id: "5A6F05000000000F"
@@ -94,6 +183,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F05000000000E"
 				item: { count: 1, id: "occultism:spirit_fire" }
 				type: "item"
@@ -103,6 +203,15 @@
 		}
 		{
 			dependencies: ["5A6F05000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000010"
 			rewards: [{
 				id: "5A6F050000000012"
@@ -110,6 +219,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F050000000011"
 				item: { count: 1, id: "occultism:spirit_attuned_gem" }
 				type: "item"
@@ -119,6 +239,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000013"
 			rewards: [{
 				id: "5A6F050000000015"
@@ -126,6 +255,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F050000000014"
 				item: { count: 1, id: "occultism:otherworld_goggles" }
 				type: "item"
@@ -135,6 +275,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000016"
 			rewards: [{
 				id: "5A6F050000000018"
@@ -142,6 +291,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F050000000017"
 				item: { count: 1, id: "occultism:iesnium_ingot" }
 				type: "item"
@@ -151,6 +311,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F050000000019"
 			rewards: [{
 				id: "5A6F05000000001B"
@@ -158,6 +327,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F05000000001A"
 				item: { count: 1, id: "occultism:dimensional_matrix" }
 				type: "item"
@@ -167,6 +347,15 @@
 		}
 		{
 			dependencies: ["5A6F050000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F05000000001C"
 			rewards: [{
 				id: "5A6F05000000001E"
@@ -176,6 +365,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_occultism_storage_controller"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "occultism:storage_controller"
 				}

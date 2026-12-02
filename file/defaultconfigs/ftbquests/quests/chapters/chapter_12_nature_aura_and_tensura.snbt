@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "circle"
 	filename: "chapter_12_nature_aura_and_tensura"
-	group: "1000000000000005"
+	group: "5A7F000000000004"
 	icon: {
 		id: "naturesaura:gold_leaf"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:gold_leaf"
 			}
@@ -25,6 +34,17 @@
 			shape: "circle"
 			size: 1.0d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:book"
 				}
@@ -37,6 +57,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"patchouli:book": "naturesaura:book"
@@ -54,6 +83,17 @@
 			tasks: [{
 				advancement: "naturesaura:get_book"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"patchouli:book": "naturesaura:book"
@@ -68,6 +108,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000002"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:gold_leaf"
 			}
@@ -93,6 +142,17 @@
 			tasks: [{
 				advancement: "naturesaura:gold_leaf"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:gold_leaf"
 				}
@@ -104,6 +164,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000003"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:wood_stand"
 			}
@@ -118,6 +187,17 @@
 			tasks: [{
 				advancement: "naturesaura:wood_stand"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:wood_stand"
 				}
@@ -129,6 +209,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"naturesaura:aura_bottle_data": {
@@ -148,6 +237,17 @@
 			tasks: [{
 				advancement: "naturesaura:aura_bottle_overworld"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"naturesaura:aura_bottle_data": {
@@ -164,6 +264,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"naturesaura:aura_bottle_data": {
@@ -194,6 +303,17 @@
 			tasks: [{
 				advancement: "naturesaura:aura_bottle_nether"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"naturesaura:aura_bottle_data": {
@@ -210,6 +330,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000017"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				components: {
 					"naturesaura:aura_bottle_data": {
@@ -229,6 +358,17 @@
 			tasks: [{
 				advancement: "naturesaura:aura_bottle_end"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					components: {
 						"naturesaura:aura_bottle_data": {
@@ -245,6 +385,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:nature_altar"
 			}
@@ -259,6 +408,17 @@
 			tasks: [{
 				advancement: "naturesaura:altar"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:nature_altar"
 				}
@@ -270,6 +430,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:infused_iron"
 			}
@@ -295,6 +464,17 @@
 			tasks: [{
 				advancement: "naturesaura:infused_materials"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:infused_iron"
 				}
@@ -306,6 +486,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:infused_iron_pickaxe"
 			}
@@ -320,6 +509,17 @@
 			tasks: [{
 				advancement: "naturesaura:infused_tools"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:infused_iron_pickaxe"
 				}
@@ -331,6 +531,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:aura_cache"
 			}
@@ -345,6 +554,17 @@
 			tasks: [{
 				advancement: "naturesaura:aura_cache"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:aura_cache"
 				}
@@ -356,6 +576,15 @@
 		}
 		{
 			dependencies: ["0CB100000000000F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:conversion_catalyst"
 			}
@@ -381,6 +610,17 @@
 			tasks: [{
 				advancement: "naturesaura:conversion_catalyst"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:conversion_catalyst"
 				}
@@ -392,6 +632,15 @@
 		}
 		{
 			dependencies: ["0CB100000000000F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:depth_ingot"
 			}
@@ -406,6 +655,17 @@
 			tasks: [{
 				advancement: "naturesaura:depth_ingot"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:depth_ingot"
 				}
@@ -417,6 +677,15 @@
 		}
 		{
 			dependencies: ["0CB100000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:depth_pickaxe"
 			}
@@ -431,6 +700,17 @@
 			tasks: [{
 				advancement: "naturesaura:depth_tools"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:depth_pickaxe"
 				}
@@ -442,6 +722,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:sky_ingot"
 			}
@@ -467,6 +756,17 @@
 			tasks: [{
 				advancement: "naturesaura:sky_ingot"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:sky_ingot"
 				}
@@ -478,6 +778,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:vacuum_bottle"
 			}
@@ -492,6 +801,17 @@
 			tasks: [{
 				advancement: "naturesaura:vacuum_bottle"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:vacuum_bottle"
 				}
@@ -503,6 +823,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:eye"
 			}
@@ -517,6 +846,17 @@
 			tasks: [{
 				advancement: "naturesaura:eye"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:eye"
 				}
@@ -528,6 +868,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000011"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:eye_improved"
 			}
@@ -553,6 +902,17 @@
 			tasks: [{
 				advancement: "naturesaura:eye_improved"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:eye_improved"
 				}
@@ -564,6 +924,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000006"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:offering_table"
 			}
@@ -578,6 +947,17 @@
 			tasks: [{
 				advancement: "naturesaura:offering"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:offering_table"
 				}
@@ -589,6 +969,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:placer"
 			}
@@ -603,6 +992,17 @@
 			tasks: [{
 				advancement: "naturesaura:placer"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:placer"
 				}
@@ -614,6 +1014,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000014"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:range_visualizer"
 			}
@@ -639,6 +1048,17 @@
 			tasks: [{
 				advancement: "naturesaura:range_visualizer"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:range_visualizer"
 				}
@@ -650,6 +1070,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:furnace_heater"
 			}
@@ -664,6 +1093,17 @@
 			tasks: [{
 				advancement: "naturesaura:furnace_heater"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:furnace_heater"
 				}
@@ -675,6 +1115,15 @@
 		}
 		{
 			dependencies: ["0CB1000000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "naturesaura:end_flower"
 			}
@@ -689,6 +1138,17 @@
 			tasks: [{
 				advancement: "naturesaura:end_flower"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "naturesaura:end_flower"
 				}

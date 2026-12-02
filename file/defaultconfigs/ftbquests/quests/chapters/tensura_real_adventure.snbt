@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "tensura_real_adventure"
-	group: "33322506917678CD"
+	group: "5A7F000000000004"
 	icon: {
 		id: "tensura:kiln"
 	}
@@ -38,6 +38,15 @@
 	quests: [
 		{
 			dependencies: ["5A70010100000006"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:dubious_food"
 			}
@@ -60,6 +69,17 @@
 			tasks: [{
 				advancement: "tensura:monstrous_diet"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:dubious_food"
 				}
@@ -71,6 +91,15 @@
 		}
 		{
 			dependencies: ["32742A3675DF3F8D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:spatial_bag"
 			}
@@ -85,6 +114,17 @@
 			tasks: [{
 				advancement: "tensura:real_adventure"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:spatial_bag"
 				}
@@ -96,6 +136,15 @@
 		}
 		{
 			dependencies: ["696EB174CC7A61BE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:low_quality_magic_crystal"
 			}
@@ -108,6 +157,17 @@
 			tasks: [{
 				advancement: "tensura:fast_learner"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:low_quality_magic_crystal"
 				}
@@ -119,6 +179,15 @@
 		}
 		{
 			dependencies: ["409A7E9E3F693EC1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:battlewill_manual"
 			}
@@ -133,6 +202,17 @@
 			tasks: [{
 				advancement: "tensura:forbidden_manual"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:battlewill_manual"
 				}
@@ -144,6 +224,15 @@
 		}
 		{
 			dependencies: ["409A7E9E3F693EC1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:medium_quality_magic_crystal"
 			}
@@ -158,6 +247,17 @@
 			tasks: [{
 				advancement: "tensura:master_skill"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:medium_quality_magic_crystal"
 				}
@@ -169,6 +269,15 @@
 		}
 		{
 			dependencies: ["6AA8AAD638D09E02"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:high_quality_magic_crystal"
 			}
@@ -190,6 +299,17 @@
 			tasks: [{
 				advancement: "tensura:master_unique_skill"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:high_quality_magic_crystal"
 				}
@@ -201,6 +321,15 @@
 		}
 		{
 			dependencies: ["409A7E9E3F693EC1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:magic_tome"
 			}
@@ -213,6 +342,17 @@
 			tasks: [{
 				advancement: "tensura:youre_a_wizard"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:magic_tome"
 				}
@@ -224,6 +364,15 @@
 		}
 		{
 			dependencies: ["4C51ECEDC2C430EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:magic_tome"
 			}
@@ -246,6 +395,17 @@
 			tasks: [{
 				advancement: "tensura:explosion"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:magic_tome"
 				}
@@ -257,6 +417,15 @@
 		}
 		{
 			dependencies: ["4C51ECEDC2C430EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:high_magic_staff"
 			}
@@ -271,6 +440,17 @@
 			tasks: [{
 				advancement: "tensura:wanderful"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:high_magic_staff"
 				}
@@ -282,6 +462,15 @@
 		}
 		{
 			dependencies: ["68DB3D74242C3169"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:grimoire_special_a"
 			}
@@ -304,6 +493,17 @@
 			tasks: [{
 				advancement: "tensura:booked_on_magic"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:grimoire_special_a"
 				}
@@ -315,6 +515,15 @@
 		}
 		{
 			dependencies: ["696EB174CC7A61BE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:monster_leather_d"
 			}
@@ -327,6 +536,17 @@
 			tasks: [{
 				advancement: "tensura:getcha_better_leathers"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:monster_leather_d"
 				}
@@ -338,6 +558,15 @@
 		}
 		{
 			dependencies: ["5DED371D54CA01B6"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:dragon_peacock_feather"
 			}
@@ -350,6 +579,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "066F8349AAFD5656"
 				item: { count: 1, id: "tensura:winged_shoes" }
 				type: "item"
@@ -359,6 +599,15 @@
 		}
 		{
 			dependencies: ["696EB174CC7A61BE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:hihiirokane_boots"
 			}
@@ -381,6 +630,17 @@
 			tasks: [{
 				advancement: "tensura:otherworldly_biomes"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:hihiirokane_boots"
 				}
@@ -392,6 +652,15 @@
 		}
 		{
 			dependencies: ["696EB174CC7A61BE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:spider_bows_schematic"
 			}
@@ -404,6 +673,17 @@
 			tasks: [{
 				advancement: "tensura:start_smithing"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:spider_bows_schematic"
 				}
@@ -415,6 +695,15 @@
 		}
 		{
 			dependencies: ["5D1D6267053DAA98"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:spatial_blade"
 			}
@@ -427,6 +716,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4AD5F11D1925D48A"
 				item: { count: 1, id: "tensura:spatial_blade" }
 				type: "item"
@@ -436,6 +736,15 @@
 		}
 		{
 			dependencies: ["1283C32A4F8CC22E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:dark_set_schematic"
 			}
@@ -458,6 +767,17 @@
 			tasks: [{
 				advancement: "tensura:master_smith"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:dark_set_schematic"
 				}
@@ -469,6 +789,15 @@
 		}
 		{
 			dependencies: ["5D1D6267053DAA98"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:kiln"
 			}
@@ -479,6 +808,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "75294F3CE03D32F4"
 				item: { count: 1, id: "tensura:kiln" }
 				type: "item"
@@ -488,6 +828,15 @@
 		}
 		{
 			dependencies: ["5DB8DC375E1CA6D2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:kiln_mithril"
 			}
@@ -501,6 +850,17 @@
 			shape: "rsquare"
 			size: 1.25d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5F2959EBF9FE0981"
 				item: { count: 1, id: "tensura:kiln_mithril" }
 				type: "item"
@@ -510,6 +870,15 @@
 		}
 		{
 			dependencies: ["5DB8DC375E1CA6D2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:crazy_pierrot_mask"
 			}
@@ -524,6 +893,17 @@
 			tasks: [{
 				advancement: "tensura:pierrot_mask"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:crazy_pierrot_mask"
 				}
@@ -535,6 +915,15 @@
 		}
 		{
 			dependencies: ["5D1D6267053DAA98"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:stone_bricks_magic_engine"
 			}
@@ -549,6 +938,17 @@
 			tasks: [{
 				advancement: "tensura:no_no_square"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:stone_bricks_magic_engine"
 				}
@@ -560,6 +960,15 @@
 		}
 		{
 			dependencies: ["4D8D027D691596B3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:stone_warp_pad"
 			}
@@ -574,6 +983,17 @@
 			tasks: [{
 				advancement: "tensura:way_stone"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:stone_warp_pad"
 				}
@@ -585,6 +1005,15 @@
 		}
 		{
 			dependencies: ["696EB174CC7A61BE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:giant_ant_carapace"
 			}
@@ -596,6 +1025,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "755898DB97B9F94E"
 				item: { count: 1, id: "tensura:giant_ant_carapace" }
 				type: "item"
@@ -605,6 +1045,15 @@
 		}
 		{
 			dependencies: ["12DEF50FA477B815"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:knight_spider_carapace"
 			}
@@ -616,6 +1065,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "741905FC3FFC4786"
 				item: { count: 1, id: "tensura:knight_spider_carapace" }
 				type: "item"
@@ -625,6 +1085,15 @@
 		}
 		{
 			dependencies: ["055AE6DDA3BC09ED"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:spider_fang"
 			}
@@ -638,6 +1107,17 @@
 			tasks: [{
 				advancement: "tensura:arachnophobic"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:spider_fang"
 				}
@@ -649,6 +1129,15 @@
 		}
 		{
 			dependencies: ["1BF219A65C59B2FF"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:armorsaurus_shell"
 			}
@@ -662,6 +1151,17 @@
 			tasks: [{
 				advancement: "tensura:shell_lizard"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:armorsaurus_shell"
 				}
@@ -673,6 +1173,15 @@
 		}
 		{
 			dependencies: ["10F79382E9A0B0ED"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:serpent_scale"
 			}
@@ -684,6 +1193,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3497B60D2865FE7E"
 				item: { count: 1, id: "tensura:serpent_scale" }
 				type: "item"
@@ -693,6 +1213,15 @@
 		}
 		{
 			dependencies: ["3A87D652C3DFE1A7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:anti_magic_mask"
 			}
@@ -715,6 +1244,17 @@
 			tasks: [{
 				advancement: "tensura:conqueror_of_flames"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:anti_magic_mask"
 				}
@@ -726,6 +1266,15 @@
 		}
 		{
 			dependencies: ["3A87D652C3DFE1A7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:orc_disaster_head"
 			}
@@ -748,6 +1297,17 @@
 			tasks: [{
 				advancement: "tensura:eat_or_be_eaten"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:orc_disaster_head"
 				}
@@ -759,6 +1319,15 @@
 		}
 		{
 			dependencies: ["3A87D652C3DFE1A7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			icon: {
 				id: "tensura:moonlight"
@@ -782,6 +1351,17 @@
 			tasks: [{
 				advancement: "tensura:great_saint_of_the_west"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:moonlight"
 				}
@@ -793,6 +1373,15 @@
 		}
 		{
 			dependencies: ["3A87D652C3DFE1A7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			icon: {
 				id: "tensura:ruhk"
@@ -816,6 +1405,17 @@
 			tasks: [{
 				advancement: "tensura:hero_king"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:ruhk"
 				}
@@ -830,6 +1430,15 @@
 				"3A87D652C3DFE1A7"
 				"4C0ED71BA859FB75"
 			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:charybdis_core"
 			}
@@ -852,6 +1461,17 @@
 			tasks: [{
 				advancement: "tensura:ruler_of_the_skies"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "tensura:charybdis_core"
 				}
@@ -863,6 +1483,15 @@
 		}
 		{
 			dependencies: ["1BF219A65C59B2FF"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "1A54C38AF662BFFA"
 			rewards: [
 				{
@@ -881,6 +1510,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "2C0DF61F6F3483E2"
 				item: { count: 1, id: "tensura:steel_thread" }
 				type: "item"
@@ -890,6 +1530,15 @@
 		}
 		{
 			dependencies: ["30ADB0E42A2BDED8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "1C2D57941164C471"
 			rewards: [{
 				id: "74AF68A58A70AC90"
@@ -897,6 +1546,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6C17F25F46F47C95"
 				item: { count: 1, id: "tensura:charybdis_scale" }
 				type: "item"
@@ -906,6 +1566,15 @@
 		}
 		{
 			dependencies: ["5DB8DC375E1CA6D2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "tensura:kiln"
 			}
@@ -918,6 +1587,17 @@
 			shape: "rsquare"
 			size: 0.85d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "65AE530538DEADF2"
 				type: "checkmark"
 			}]

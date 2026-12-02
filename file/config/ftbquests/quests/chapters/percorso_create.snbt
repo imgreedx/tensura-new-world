@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_create"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "create:cogwheel"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000001"
 			rewards: [{
 				id: "5A6F010000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F010000000002"
 				item: { count: 1, id: "create:andesite_alloy" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000004"
 			rewards: [{
 				id: "5A6F010000000006"
@@ -38,6 +67,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F010000000005"
 				item: { count: 1, id: "create:cogwheel" }
 				type: "item"
@@ -47,6 +87,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000007"
 			rewards: [{
 				id: "5A6F010000000009"
@@ -56,6 +105,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_water_wheel"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:water_wheel"
 				}
@@ -67,6 +127,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F01000000000A"
 			rewards: [{
 				id: "5A6F01000000000C"
@@ -76,6 +145,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_millstone"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:millstone"
 				}
@@ -87,6 +167,15 @@
 		}
 		{
 			dependencies: ["5A6F01000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F01000000000D"
 			rewards: [{
 				id: "5A6F01000000000F"
@@ -96,6 +185,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_encased_fan"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:encased_fan"
 				}
@@ -107,6 +207,15 @@
 		}
 		{
 			dependencies: ["5A6F01000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000010"
 			rewards: [{
 				id: "5A6F010000000012"
@@ -116,6 +225,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_mechanical_press"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:mechanical_press"
 				}
@@ -127,6 +247,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000013"
 			rewards: [{
 				id: "5A6F010000000015"
@@ -136,6 +265,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_mechanical_mixer"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:mechanical_mixer"
 				}
@@ -147,6 +287,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000016"
 			rewards: [{
 				id: "5A6F010000000018"
@@ -156,6 +305,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_blaze_burner"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:blaze_burner"
 				}
@@ -167,6 +327,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000019"
 			rewards: [{
 				id: "5A6F01000000001B"
@@ -175,6 +344,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F01000000001A"
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
@@ -184,6 +364,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F01000000001C"
 			rewards: [{
 				id: "5A6F01000000001E"
@@ -192,6 +381,17 @@
 			}]
 			tasks: [{
 				count: 2L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F01000000001D"
 				item: { count: 1, id: "create:electron_tube" }
 				type: "item"
@@ -201,6 +401,15 @@
 		}
 		{
 			dependencies: ["5A6F01000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F01000000001F"
 			rewards: [{
 				id: "5A6F010000000021"
@@ -208,6 +417,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F010000000020"
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
@@ -217,6 +437,15 @@
 		}
 		{
 			dependencies: ["5A6F01000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000022"
 			rewards: [{
 				id: "5A6F010000000024"
@@ -226,6 +455,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_mechanical_arm"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:mechanical_arm"
 				}
@@ -237,6 +477,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000022"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000025"
 			rewards: [{
 				id: "5A6F010000000027"
@@ -246,6 +495,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_create_steam_engine"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "create:steam_engine"
 				}
@@ -257,6 +517,15 @@
 		}
 		{
 			dependencies: ["5A6F010000000025"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F010000000028"
 			rewards: [{
 				id: "5A6F01000000002A"
@@ -264,6 +533,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F010000000029"
 				item: { count: 1, id: "create:controls" }
 				type: "item"

@@ -4,8 +4,8 @@
   "scales": "none",
   "summary": "Apri un banco da fabbro portatile.",
   "text": [
-   "Apri un banco da fabbro portatile.",
-   "Con padronanza: sblocca l'attivazione/disattivazione e porta la ricarica dell'azione del menu da fabbro da {cfg:stextras_intrinsic.Blacksmith.cooldown} s a {cfg:stextras_intrinsic.Blacksmith.cooldownMastered} s."
+   "Premi: apri un banco da fabbro portatile. Ricarica {cfg:stextras_intrinsic.Blacksmith.cooldown} s.",
+   "Con la padronanza puoi anche attivarla per lavorare più in fretta finché hai magicule, e la ricarica scende a {cfg:stextras_intrinsic.Blacksmith.cooldownMastered} s."
   ],
   "block": [
    "Apri un banco da fabbro portatile.",
@@ -18,8 +18,9 @@
   "scales": "none",
   "summary": "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
   "text": [
-   "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Premi: apri il menu di Imitator con i boss e gli otherworlder che hai sconfitto.",
+   "Scegline uno per usare per un po' la sua Unique Skill. Dopo parte una ricarica di 30 minuti.",
+   "Nel menu compare solo chi hai ucciso almeno una volta, come Hinata Sakaguchi, Shogo Taguchi o Shizu."
   ],
   "block": [
    "Apri una selezione di abilità idonee prese dai boss e dagli ultraterreni che hai ucciso.",
@@ -32,8 +33,9 @@
   "scales": "none",
   "summary": "Rileva oggetti di valore o materiali rari nelle vicinanze.",
   "text": [
-   "Rileva oggetti di valore o materiali rari nelle vicinanze.",
-   "Con padronanza: la durata della pressione passa da {cfg:stextras_extra.KeenNose.hold_duration} a {cfg:stextras_extra.KeenNose.hold_duration_mastered}."
+   "Tieni premuto: ottieni Earthen Sense e senti gli oggetti di valore e i materiali rari vicini. Dura 10 s.",
+   "Costa 15 magicule al secondo. Rilascia per fermarla prima.",
+   "Con la padronanza dura 15 s."
   ],
   "block": [
    "Rileva oggetti di valore o materiali rari nelle vicinanze.",

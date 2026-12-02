@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "strumenti_viaggiatore"
 	group: "5A7F000000000003"
-	icon: {
-		id: "minecraft:compass"
-	}
+	icon: { id: "minecraft:compass" }
 	id: "5A72000000000000"
 	images: [ ]
 	order_index: 0
@@ -13,157 +11,77 @@
 	quests: [
 		{
 			dependencies: ["5A70000100000001"]
-			icon: {
-				id: "ftbquests:book"
-			}
+			icon: { id: "ftbquests:book" }
 			id: "5A72000100000001"
-			rewards: [{
-				id: "5A72000300000100"
-				type: "xp"
-				xp: 2
-			}]
+			rewards: [{ id: "5A72000300000100", type: "xp", xp: 2 }]
 			shape: "gsquare"
 			size: 1.5d
-			tasks: [{
-				id: "5A72000200000100"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
+			tasks: [{ id: "5A72000200000100", type: "checkmark" }]
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A72000100000001"]
-			icon: {
-				id: "minecraft:white_banner"
-			}
+			icon: { id: "minecraft:white_banner" }
 			id: "5A72000100000002"
-			rewards: [{
-				id: "5A72000300000200"
-				type: "xp"
-				xp: 2
-			}]
-			tasks: [{
-				id: "5A72000200000200"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: -1.5d
+			rewards: [{ id: "5A72000300000200", type: "xp", xp: 2 }]
+			tasks: [{ id: "5A72000200000200", type: "checkmark" }]
+			x: 1.50d
+			y: -1.50d
 		}
 		{
 			dependencies: ["5A72000100000001"]
-			icon: {
-				id: "minecraft:shield"
-			}
+			icon: { id: "minecraft:shield" }
 			id: "5A72000100000003"
-			rewards: [{
-				id: "5A72000300000300"
-				type: "xp"
-				xp: 2
-			}]
-			tasks: [{
-				id: "5A72000200000300"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: -0.5d
+			rewards: [{ id: "5A72000300000300", type: "xp", xp: 2 }]
+			tasks: [{ id: "5A72000200000300", type: "checkmark" }]
+			x: 1.50d
+			y: -0.50d
 		}
 		{
 			dependencies: ["5A72000100000001"]
-			icon: {
-				id: "minecraft:filled_map"
-			}
+			icon: { id: "minecraft:filled_map" }
 			id: "5A72000100000004"
-			rewards: [{
-				id: "5A72000300000400"
-				type: "xp"
-				xp: 2
-			}]
-			tasks: [{
-				id: "5A72000200000400"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: 0.5d
+			rewards: [{ id: "5A72000300000400", type: "xp", xp: 2 }]
+			tasks: [{ id: "5A72000200000400", type: "checkmark" }]
+			x: 1.50d
+			y: 0.50d
 		}
 		{
 			dependencies: ["5A72000100000004"]
-			icon: {
-				id: "waystones:waystone"
-			}
+			icon: { id: "waystones:waystone" }
 			id: "5A72000100000005"
-			rewards: [{
-				id: "5A72000300000500"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				advancement: "tensura_guida:missioni/place_waystones_waystone"
-				criterion: ""
-				icon: {
-					id: "waystones:waystone"
-				}
-				id: "5A72000200000500"
-				type: "advancement"
-			}]
-			x: 3.0d
-			y: 0.5d
+			rewards: [{ id: "5A72000300000500", type: "xp", xp: 5 }]
+			tasks: [{ advancement: "tensura_guida:missioni/place_waystones_waystone", criterion: "", icon: { id: "waystones:waystone" }, id: "5A72000200000500", type: "advancement" }]
+			x: 3.00d
+			y: 0.50d
 		}
 		{
 			dependencies: ["5A72000100000001"]
-			icon: {
-				id: "sophisticatedbackpacks:backpack"
-			}
+			icon: { id: "sophisticatedbackpacks:backpack" }
 			id: "5A72000100000006"
-			rewards: [{
-				id: "5A72000300000600"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "5A72000200000600"
-				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 1.5d
+			rewards: [{ id: "5A72000300000600", type: "xp", xp: 5 }]
+			tasks: [{ id: "5A72000200000600", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
+			x: 1.50d
+			y: 1.50d
 		}
 		{
 			dependencies: ["5A72000100000006"]
-			icon: {
-				id: "comforts:sleeping_bag_white"
-			}
+			icon: { id: "comforts:sleeping_bag_white" }
 			id: "5A72000100000007"
-			rewards: [{
-				id: "5A72000300000700"
-				type: "xp"
-				xp: 4
-			}]
-			tasks: [{
-				id: "5A72000200000700"
-				item: { count: 1, id: "comforts:sleeping_bag_white" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 1.5d
+			rewards: [{ id: "5A72000300000700", type: "xp", xp: 4 }]
+			tasks: [{ id: "5A72000200000700", item: { count: 1, id: "comforts:sleeping_bag_white" }, type: "item" }]
+			x: 3.00d
+			y: 1.50d
 		}
 		{
 			dependencies: ["5A72000100000001"]
-			icon: {
-				id: "mebahelrpgrquest:quest_board_compass"
-			}
+			icon: { id: "mebahelrpgrquest:quest_board_compass" }
 			id: "5A72000100000008"
-			rewards: [{
-				id: "5A72000300000800"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "5A72000200000800"
-				item: { count: 1, id: "mebahelrpgrquest:quest_board_compass" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 2.5d
+			rewards: [{ id: "5A72000300000800", type: "xp", xp: 5 }]
+			tasks: [{ id: "5A72000200000800", item: { count: 1, id: "mebahelrpgrquest:quest_board_compass" }, type: "item" }]
+			x: 1.50d
+			y: 2.50d
 		}
 	]
 }

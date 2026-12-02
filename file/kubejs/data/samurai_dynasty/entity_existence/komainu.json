@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ],
+  "type": "samurai_dynasty:komainu",
+  "abilities": [
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 500,
+  "max_magicule": 700,
+  "min_aura": 500,
+  "max_aura": 800,
+  "spiritualHealth": 50
+}

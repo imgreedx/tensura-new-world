@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_alchemy"
+    }
+  ],
+  "type": "irons_alchemy:ascended_aptos",
+  "abilities": [
+    "tensura:fire_aspectual",
+    "tensura:fire_lance",
+    "tensura:strengthen_body",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 40000,
+  "max_magicule": 48000,
+  "min_aura": 20000,
+  "max_aura": 27000,
+  "spiritualHealth": 2000
+}

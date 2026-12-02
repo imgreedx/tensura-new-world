@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_boss"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "minecraft:wither_skeleton_skull"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70030100000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000001"
 			rewards: [{
 				id: "5A6F080000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				entity: "mowziesmobs:ferrous_wroughtnaut"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000002"
 				type: "kill"
 				value: 1L
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000004"
 			rewards: [{
 				id: "5A6F080000000006"
@@ -38,6 +67,17 @@
 			}]
 			tasks: [{
 				entity: "mowziesmobs:frostmaw"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000005"
 				type: "kill"
 				value: 1L
@@ -47,6 +87,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000007"
 			rewards: [{
 				id: "5A6F080000000009"
@@ -55,6 +104,17 @@
 			}]
 			tasks: [{
 				entity: "block_factorys_bosses:yeti"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000008"
 				type: "kill"
 				value: 1L
@@ -64,6 +124,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F08000000000A"
 			rewards: [{
 				id: "5A6F08000000000C"
@@ -72,6 +141,17 @@
 			}]
 			tasks: [{
 				entity: "block_factorys_bosses:sandworm"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F08000000000B"
 				type: "kill"
 				value: 1L
@@ -81,6 +161,15 @@
 		}
 		{
 			dependencies: ["5A6F08000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F08000000000D"
 			rewards: [{
 				id: "5A6F08000000000F"
@@ -89,6 +178,17 @@
 			}]
 			tasks: [{
 				entity: "aquamirae:captain_cornelia"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F08000000000E"
 				type: "kill"
 				value: 1L
@@ -98,6 +198,15 @@
 		}
 		{
 			dependencies: ["5A6F08000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000010"
 			rewards: [{
 				id: "5A6F080000000012"
@@ -106,6 +215,17 @@
 			}]
 			tasks: [{
 				entity: "cataclysm:ender_guardian"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000011"
 				type: "kill"
 				value: 1L
@@ -115,6 +235,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000013"
 			rewards: [{
 				id: "5A6F080000000015"
@@ -123,6 +252,17 @@
 			}]
 			tasks: [{
 				entity: "cataclysm:ignis"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000014"
 				type: "kill"
 				value: 1L
@@ -132,6 +272,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000016"
 			rewards: [{
 				id: "5A6F080000000018"
@@ -140,6 +289,17 @@
 			}]
 			tasks: [{
 				entity: "cataclysm:netherite_monstrosity"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000017"
 				type: "kill"
 				value: 1L
@@ -149,6 +309,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000019"
 			rewards: [{
 				id: "5A6F08000000001B"
@@ -157,6 +326,17 @@
 			}]
 			tasks: [{
 				entity: "cataclysm:the_harbinger"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F08000000001A"
 				type: "kill"
 				value: 1L
@@ -166,6 +346,15 @@
 		}
 		{
 			dependencies: ["5A6F080000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F08000000001C"
 			rewards: [{
 				id: "5A6F08000000001E"
@@ -174,6 +363,17 @@
 			}]
 			tasks: [{
 				entity: "block_factorys_bosses:infernal_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F08000000001D"
 				type: "kill"
 				value: 1L
@@ -183,6 +383,15 @@
 		}
 		{
 			dependencies: ["5A6F08000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F08000000001F"
 			rewards: [{
 				id: "5A6F080000000021"
@@ -191,6 +400,17 @@
 			}]
 			tasks: [{
 				entity: "block_factorys_bosses:kraken"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000020"
 				type: "kill"
 				value: 1L
@@ -200,6 +420,15 @@
 		}
 		{
 			dependencies: ["5A6F08000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F080000000022"
 			rewards: [{
 				id: "5A6F080000000024"
@@ -208,6 +437,17 @@
 			}]
 			tasks: [{
 				entity: "cataclysm:the_leviathan"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F080000000023"
 				type: "kill"
 				value: 1L

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_crepuscolo"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "twilightforest:magic_map_focus"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A7002010000000B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000001"
 			rewards: [{
 				id: "5A6F070000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				dimension: "twilightforest:twilight_forest"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000002"
 				type: "dimension"
 			}]
@@ -29,6 +49,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000004"
 			rewards: [{
 				id: "5A6F070000000006"
@@ -37,6 +66,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000005"
 				item: { count: 1, id: "twilightforest:ironwood_ingot" }
 				type: "item"
@@ -46,6 +86,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000007"
 			rewards: [{
 				id: "5A6F070000000009"
@@ -54,6 +103,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:naga"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000008"
 				type: "kill"
 				value: 1L
@@ -63,6 +123,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F07000000000A"
 			rewards: [{
 				id: "5A6F07000000000C"
@@ -71,6 +140,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:lich"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F07000000000B"
 				type: "kill"
 				value: 1L
@@ -80,6 +160,15 @@
 		}
 		{
 			dependencies: ["5A6F07000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F07000000000D"
 			rewards: [{
 				id: "5A6F07000000000F"
@@ -88,6 +177,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F07000000000E"
 				item: { count: 1, id: "twilightforest:steeleaf_ingot" }
 				type: "item"
@@ -97,6 +197,15 @@
 		}
 		{
 			dependencies: ["5A6F07000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000010"
 			rewards: [{
 				id: "5A6F070000000012"
@@ -105,6 +214,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:minoshroom"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000011"
 				type: "kill"
 				value: 1L
@@ -114,6 +234,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000013"
 			rewards: [{
 				id: "5A6F070000000015"
@@ -122,6 +251,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:hydra"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000014"
 				type: "kill"
 				value: 1L
@@ -131,6 +271,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000016"
 			rewards: [{
 				id: "5A6F070000000018"
@@ -139,6 +288,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000017"
 				item: { count: 1, id: "twilightforest:knightmetal_ingot" }
 				type: "item"
@@ -148,6 +308,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000019"
 			rewards: [{
 				id: "5A6F07000000001B"
@@ -156,6 +325,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:knight_phantom"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F07000000001A"
 				type: "kill"
 				value: 1L
@@ -165,6 +345,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F07000000001C"
 			rewards: [{
 				id: "5A6F07000000001E"
@@ -173,6 +362,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:ur_ghast"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F07000000001D"
 				type: "kill"
 				value: 1L
@@ -182,6 +382,15 @@
 		}
 		{
 			dependencies: ["5A6F07000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F07000000001F"
 			rewards: [{
 				id: "5A6F070000000021"
@@ -190,6 +399,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:alpha_yeti"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000020"
 				type: "kill"
 				value: 1L
@@ -199,6 +419,15 @@
 		}
 		{
 			dependencies: ["5A6F07000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000022"
 			rewards: [{
 				id: "5A6F070000000024"
@@ -207,6 +436,17 @@
 			}]
 			tasks: [{
 				entity: "twilightforest:snow_queen"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000023"
 				type: "kill"
 				value: 1L
@@ -216,6 +456,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000022"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000025"
 			rewards: [{
 				id: "5A6F070000000027"
@@ -225,6 +474,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_twilight_forge_twilight_forge"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "twilight_forge:twilight_forge"
 				}
@@ -236,6 +496,15 @@
 		}
 		{
 			dependencies: ["5A6F070000000025"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F070000000028"
 			rewards: [{
 				id: "5A6F07000000002A"
@@ -243,6 +512,17 @@
 				xp: 3
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F070000000029"
 				item: { count: 1, id: "twilight_forge:zenithium_ingot" }
 				type: "item"

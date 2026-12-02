@@ -4,11 +4,11 @@
   "scales": "none",
   "summary": "Individua i punti deboli di un bersaglio visibile e accumula cumuli di Death Poison con i colpi velenosi andati a segno. Le normali difese del bersaglio restano valide.",
   "text": [
-   "Individua i punti deboli di un bersaglio visibile e accumula cumuli di Death Poison con i colpi velenosi andati a segno. Le normali difese del bersaglio restano valide.",
-   "Weakness Identification: tieni sotto mira un bersaglio visibile entro {ncfg:fox_samael.analysisRange} blocchi per {ncfg:fox_samael.analysisHoldTicks|sec} secondi; completare l'analisi costa {ncfg:fox_samael.analysisMpCost} MP e dura {ncfg:fox_samael.analysisDurationTicks|sec} secondi. Il veleno contro il bersaglio analizzato viene moltiplicato per {ncfg:fox_samael.analyzedPoisonMultiplier}.",
-   "Death World: carica per {ncfg:fox_samael.deathWorldChargeTicks|sec} secondi, poi spendi {ncfg:fox_samael.deathWorldMpCost} MP. Il suo liquido dura {ncfg:fox_samael.deathWorldDurationTicks|sec} secondi entro {ncfg:fox_samael.deathWorldRadius} blocchi e infligge {ncfg:fox_samael.deathWorldDamage} danni base al secondo a ogni bersaglio che lo tocca. Ricarica: {ncfg:fox_samael.deathWorldCooldownTicks|sec} secondi.",
-   "Cumulo del veleno, analisi e mitigazione mantengono il comportamento originale; Death World non giustizia i bersagli all'istante.",
-   "Con padronanza: le due modalità mantengono carica, durata, danni e costi configurati; la padronanza non aggiunge un moltiplicatore separato a Death World."
+   "I tuoi colpi velenosi accumulano Death Poison sul bersaglio.",
+   "Weakness Identification (tieni premuto): mira un bersaglio entro {ncfg:fox_samael.analysisRange} blocchi per {ncfg:fox_samael.analysisHoldTicks|sec}. Poi il tuo veleno su di lui fa x{ncfg:fox_samael.analyzedPoisonMultiplier}.",
+   "L'analisi dura {ncfg:fox_samael.analysisDurationTicks|sec} e costa {ncfg:fox_samael.analysisMpCost} magicule.",
+   "Death World (carica e rilascia): un liquido velenoso copre {ncfg:fox_samael.deathWorldRadius} blocchi per {ncfg:fox_samael.deathWorldDurationTicks|sec} e fa {ncfg:fox_samael.deathWorldDamage} danni al secondo a chi lo tocca.",
+   "Death World costa {ncfg:fox_samael.deathWorldMpCost} magicule, ricarica {ncfg:fox_samael.deathWorldCooldownTicks|sec}."
   ],
   "block": [
    "Individua i punti deboli di un bersaglio visibile e accumula cumuli di Death Poison con i colpi velenosi andati a segno. Le normali difese del bersaglio restano valide.",

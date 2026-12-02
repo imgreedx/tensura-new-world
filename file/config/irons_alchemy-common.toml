@@ -1,0 +1,49 @@
+#How many levels above a spell's legendary maximum mythic ink can push it.
+#A spell that caps at 10 reaches level 13 at the default of 3.
+#Mythic ink always forges the first level above legendary regardless of this value.
+# Default: 3
+# Range: 1 ~ 64
+mythicLevelsAboveLegendary = 1
+#How much stronger a mythic scroll is than a legendary one.
+#Scales its spell power and the spell damage dealt while holding one. Mana cost and
+#cast time are the spell's own. 1.25 is the shipped +25%.
+# Default: 1.25
+# Range: 1.0 ~ 5.0
+mythicStatMultiplier = 1.1
+#Scales the Cryarch's health, and its ice mantle by the same amount so the shield
+#keeps the same share of the fight. 1.0 is the shipped 750 health and 180-point mantle.
+#Applied whenever the boss loads, so raising it mid-fight leaves it below full health.
+# Default: 1.0
+# Range: 0.1 ~ 20.0
+cryarchHealthMultiplier = 1.0
+#Whether Glacial Rift changes the world.
+#On: every block the fracture crosses is torn out, thrown, and set down where it lands,
+#and water it crosses freezes into permanent ice.
+#Off: the blocks thrown are copies and the ground stays exactly as it was, and water freezes
+#into frost walker ice that melts away on its own. The spell looks and hurts the same.
+#Read on the server, so a dedicated server's value is the one that counts.
+glacialRiftGriefing = false
+#Shake the ground when a brew lands in Iron's Spellbooks' Alchemist Cauldron.
+#Off restores stock ISS brewing exactly: same cook time, same recipes, no shake.
+ironsAlchemyBrewJuice = true
+
+[tyros_first_flamebearer]
+	#Scales the health of Tyros, First Flamebearer and his three guardians.
+	#1.0 is the shipped 3,000 health before multiplayer scaling.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	tyrosHealthMultiplier = 1.0
+	#Scales every point of damage Tyros and his guardians deal.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	tyrosDamageMultiplier = 1.0
+	#Whether Aptos, Aegis and Pyromus answer when Tyros falls to 34% health.
+	tyrosGuardiansEnabled = true
+	#Radius of the Pyre, the burning ring he fights inside. Shrinks by 8 in his final phase.
+	# Default: 26
+	# Range: 16 ~ 64
+	tyrosPyreRadius = 26
+	#How many of his projectiles may exist at once before the oldest cheap ones are removed.
+	# Default: 150
+	# Range: 60 ~ 300
+	tyrosProjectileBudget = 150

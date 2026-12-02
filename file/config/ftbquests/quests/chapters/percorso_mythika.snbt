@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_mythika"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "mythika:minotaur_spawn_egg"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A7001010000000B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F180000000001"
 			rewards: [{
 				id: "5A6F180000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				entity: "mythika:satyr"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F180000000002"
 				type: "kill"
 				value: 1L
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F180000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F180000000004"
 			rewards: [{
 				id: "5A6F180000000006"
@@ -38,6 +67,17 @@
 			}]
 			tasks: [{
 				entity: "mythika:minotaur"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F180000000005"
 				type: "kill"
 				value: 1L
@@ -47,6 +87,15 @@
 		}
 		{
 			dependencies: ["5A6F180000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F180000000007"
 			rewards: [{
 				id: "5A6F180000000009"
@@ -55,6 +104,17 @@
 			}]
 			tasks: [{
 				entity: "mythika:cyclops"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F180000000008"
 				type: "kill"
 				value: 1L

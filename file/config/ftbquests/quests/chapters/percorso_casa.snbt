@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_casa"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "cookingforblockheads:cooking_table"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70000100000005"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000001"
 			rewards: [{
 				id: "5A6F150000000003"
@@ -20,6 +29,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000002"
 				item: { count: 1, id: "handcrafted:hammer" }
 				type: "item"
@@ -29,6 +49,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000004"
 			rewards: [{
 				id: "5A6F150000000006"
@@ -36,6 +65,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000005"
 				item: { count: 1, id: "handcrafted:oak_chair" }
 				type: "item"
@@ -45,6 +85,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000007"
 			rewards: [{
 				id: "5A6F150000000009"
@@ -52,6 +101,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000008"
 				item: { count: 1, id: "handcrafted:oak_table" }
 				type: "item"
@@ -61,6 +121,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F15000000000A"
 			rewards: [{
 				id: "5A6F15000000000C"
@@ -68,6 +137,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F15000000000B"
 				item: { count: 1, id: "handcrafted:oak_fancy_bed" }
 				type: "item"
@@ -77,6 +157,15 @@
 		}
 		{
 			dependencies: ["5A6F15000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F15000000000D"
 			rewards: [{
 				id: "5A6F15000000000F"
@@ -84,6 +173,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F15000000000E"
 				item: { count: 1, id: "mcwroofs:roofing_hammer" }
 				type: "item"
@@ -93,6 +193,15 @@
 		}
 		{
 			dependencies: ["5A6F15000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000010"
 			rewards: [{
 				id: "5A6F150000000012"
@@ -101,6 +210,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000011"
 				item: { count: 1, id: "mcwroofs:oak_roof" }
 				type: "item"
@@ -110,6 +230,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000013"
 			rewards: [{
 				id: "5A6F150000000015"
@@ -117,6 +246,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000014"
 				item: { count: 1, id: "cookingforblockheads:cooking_table" }
 				type: "item"
@@ -126,6 +266,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000016"
 			rewards: [{
 				id: "5A6F150000000018"
@@ -133,6 +282,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000017"
 				item: { count: 1, id: "cookingforblockheads:sink" }
 				type: "item"
@@ -142,6 +302,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F150000000019"
 			rewards: [{
 				id: "5A6F15000000001B"
@@ -149,6 +318,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F15000000001A"
 				item: { components: { "ftbquests:missing_item": "cookingforblockheads:fridge" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
@@ -158,6 +338,15 @@
 		}
 		{
 			dependencies: ["5A6F150000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F15000000001C"
 			rewards: [{
 				id: "5A6F15000000001E"
@@ -165,6 +354,17 @@
 				xp: 1
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F15000000001D"
 				item: { components: { "ftbquests:missing_item": "cookingforblockheads:oven" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
@@ -174,6 +374,15 @@
 		}
 		{
 			dependencies: ["5A6F15000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F15000000001F"
 			rewards: [{
 				id: "5A6F150000000021"
@@ -182,6 +391,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F150000000020"
 				item: { count: 1, id: "cookingforblockheads:connector" }
 				type: "item"

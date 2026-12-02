@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "circle"
 	filename: "chapter_13_tensura_skills_and_addon_arts"
-	group: "1000000000000004"
+	group: "5A7F000000000004"
 	icon: {
 		id: "minecraft:experience_bottle"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70030100000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			icon: {
@@ -27,6 +36,17 @@
 			shape: "circle"
 			size: 1.0d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:book"
 				}
@@ -39,6 +59,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000002"
 			rewards: [{
 				id: "0DB3000000000002"
@@ -49,6 +78,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:magic_sense"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000002"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -58,6 +98,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000002"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000003"
 			rewards: [
 				{
@@ -79,6 +128,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "tensura:magic_sense"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000003"
 				status: "MASTERED"
 				type: "tensura_ftb:ability"
@@ -88,6 +148,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000004"
 			rewards: [{
 				id: "0DB3000000000004"
@@ -98,6 +167,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:analytical_appraisal"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000004"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -107,6 +187,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000005"
 			rewards: [{
 				id: "0DB3000000000005"
@@ -117,6 +206,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:thought_acceleration"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000005"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -126,6 +226,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000006"
 			rewards: [
 				{
@@ -147,6 +256,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:spatial_motion"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000006"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -156,6 +276,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000007"
 			rewards: [{
 				id: "0DB3000000000007"
@@ -166,6 +295,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:multilayer_barrier"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000007"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -175,6 +315,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000008"
 			rewards: [{
 				id: "0DB3000000000008"
@@ -185,6 +334,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:self_regeneration"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000008"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -194,6 +354,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000008"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000009"
 			rewards: [
 				{
@@ -215,6 +384,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "tensura:self_regeneration"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000009"
 				status: "MASTERED"
 				type: "tensura_ftb:ability"
@@ -224,6 +404,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000A"
 			rewards: [{
 				id: "0DB300000000000A"
@@ -234,6 +423,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:water_blade"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000A"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -243,6 +443,15 @@
 		}
 		{
 			dependencies: ["0DB100000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000B"
 			rewards: [{
 				id: "0DB300000000000B"
@@ -253,6 +462,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "tensura:water_blade"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000B"
 				status: "MASTERED"
 				type: "tensura_ftb:ability"
@@ -262,6 +482,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000C"
 			rewards: [
 				{
@@ -283,6 +512,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:telepathy"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000C"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -292,6 +532,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000D"
 			rewards: [{
 				id: "0DB300000000000D"
@@ -302,6 +551,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:poison_resistance"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000D"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -311,6 +571,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000E"
 			rewards: [{
 				id: "0DB300000000000E"
@@ -321,6 +590,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:great_sage"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000E"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -330,6 +610,15 @@
 		}
 		{
 			dependencies: ["0DB100000000000E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000000F"
 			rewards: [
 				{
@@ -351,6 +640,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "tensura:great_sage"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000000F"
 				status: "MASTERED"
 				type: "tensura_ftb:ability"
@@ -360,6 +660,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000010"
 			rewards: [{
 				id: "0DB3000000000010"
@@ -370,6 +679,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:predator"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000010"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -379,6 +699,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000011"
 			rewards: [{
 				id: "0DB3000000000011"
@@ -389,6 +718,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:gluttony"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000011"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -398,6 +738,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000012"
 			rewards: [
 				{
@@ -419,6 +768,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:degenerate"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000012"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -428,6 +788,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000013"
 			rewards: [{
 				id: "0DB3000000000013"
@@ -438,6 +807,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:healer"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000013"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -447,6 +827,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000014"
 			rewards: [{
 				id: "0DB3000000000014"
@@ -457,6 +846,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:traveler"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000014"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -466,6 +866,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000015"
 			rewards: [
 				{
@@ -487,6 +896,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura:creator"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000015"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -496,6 +916,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000016"
 			rewards: [{
 				id: "0DB3000000000016"
@@ -506,6 +935,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:deadly_poison"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000016"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -515,6 +955,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:cobweb"
 			}
@@ -528,6 +977,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:spider_movement"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:cobweb"
 				}
@@ -540,6 +1000,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:armor_stand"
 			}
@@ -564,6 +1033,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:humanification"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:armor_stand"
 				}
@@ -576,6 +1056,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:iron_sword"
 			}
@@ -589,6 +1078,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:weapon_creation"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:iron_sword"
 				}
@@ -601,6 +1101,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:iron_sword"
 			}
@@ -614,6 +1123,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "tensura_kumodesu:weapon_creation"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:iron_sword"
 				}
@@ -626,6 +1146,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:shield"
 			}
@@ -650,6 +1179,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:resolve"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:shield"
 				}
@@ -662,6 +1202,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:totem_of_undying"
 			}
@@ -675,6 +1224,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "tensura_kumodesu:perseverance"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:totem_of_undying"
 				}
@@ -687,6 +1247,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:amethyst_shard"
 			}
@@ -700,6 +1269,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:crystal_dust"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:amethyst_shard"
 				}
@@ -712,6 +1292,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:amethyst_cluster"
 			}
@@ -736,6 +1325,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:refractive_shell"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:amethyst_cluster"
 				}
@@ -748,6 +1348,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:golden_sword"
 			}
@@ -761,6 +1370,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:photon_blade"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:golden_sword"
 				}
@@ -773,6 +1393,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:heart_of_the_sea"
 			}
@@ -786,6 +1415,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:resonant_core"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:heart_of_the_sea"
 				}
@@ -798,6 +1438,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000020"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:heart_of_the_sea"
 			}
@@ -822,6 +1471,17 @@
 			size: 1.1d
 			tasks: [{
 				ability: "traddon:resonant_core"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:heart_of_the_sea"
 				}
@@ -834,6 +1494,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:glass"
 			}
@@ -847,6 +1516,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:total_reflection"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:glass"
 				}
@@ -859,6 +1539,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:tnt"
 			}
@@ -872,6 +1561,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "traddon:devastator"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:tnt"
 				}
@@ -884,6 +1584,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -908,6 +1617,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:inner_world"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:filled_map"
 				}
@@ -920,6 +1640,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000025"
 			rewards: [{
 				id: "0DB3000000000025"
@@ -930,6 +1659,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:concentrator"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000025"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -939,6 +1679,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000026"
 			rewards: [{
 				id: "0DB3000000000026"
@@ -949,6 +1698,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:mystic_aura"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000026"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -958,6 +1718,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:end_crystal"
 			}
@@ -982,6 +1751,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:multidimensional_barrier"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:end_crystal"
 				}
@@ -994,6 +1774,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:clock"
 			}
@@ -1007,6 +1796,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:spacetime_manipulation"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:clock"
 				}
@@ -1019,6 +1819,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB1000000000029"
 			rewards: [{
 				id: "0DB3000000000029"
@@ -1029,6 +1838,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:infinity"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB2000000000029"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -1038,6 +1858,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000002A"
 			rewards: [
 				{
@@ -1059,6 +1888,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:snatch"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000002A"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
@@ -1068,6 +1908,15 @@
 		}
 		{
 			dependencies: ["0DB1000000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0DB100000000002B"
 			rewards: [{
 				id: "0DB300000000002B"
@@ -1078,6 +1927,17 @@
 			size: 1.0d
 			tasks: [{
 				ability: "trnightmare:sunshine"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0DB200000000002B"
 				status: "LEARNT"
 				type: "tensura_ftb:ability"

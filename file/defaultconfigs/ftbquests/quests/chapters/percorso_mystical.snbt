@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_mystical"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "mysticalagriculture:inferium_seeds"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000001"
 			rewards: [{
 				id: "5A6F090000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 16L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000002"
 				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000004"
 			rewards: [{
 				id: "5A6F090000000006"
@@ -37,6 +66,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000005"
 				item: { count: 1, id: "mysticalagriculture:inferium_seeds" }
 				type: "item"
@@ -46,6 +86,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000007"
 			rewards: [{
 				id: "5A6F090000000009"
@@ -54,6 +103,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000008"
 				item: { count: 1, id: "mysticalagriculture:prosperity_shard" }
 				type: "item"
@@ -63,6 +123,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F09000000000A"
 			rewards: [{
 				id: "5A6F09000000000C"
@@ -72,6 +141,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mysticalagriculture_infusion_altar"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mysticalagriculture:infusion_altar"
 				}
@@ -83,6 +163,15 @@
 		}
 		{
 			dependencies: ["5A6F09000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F09000000000D"
 			rewards: [{
 				id: "5A6F09000000000F"
@@ -90,6 +179,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F09000000000E"
 				item: { count: 1, id: "mysticalagriculture:iron_seeds" }
 				type: "item"
@@ -99,6 +199,15 @@
 		}
 		{
 			dependencies: ["5A6F09000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000010"
 			rewards: [{
 				id: "5A6F090000000012"
@@ -106,6 +215,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000011"
 				item: { count: 1, id: "mysticalagriculture:silver_seeds" }
 				type: "item"
@@ -115,6 +235,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000013"
 			rewards: [{
 				id: "5A6F090000000015"
@@ -123,6 +252,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000014"
 				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
 				type: "item"
@@ -132,6 +272,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000016"
 			rewards: [{
 				id: "5A6F090000000018"
@@ -140,6 +289,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F090000000017"
 				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
 				type: "item"
@@ -149,6 +309,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F090000000019"
 			rewards: [{
 				id: "5A6F09000000001B"
@@ -157,6 +326,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F09000000001A"
 				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
 				type: "item"
@@ -166,6 +346,15 @@
 		}
 		{
 			dependencies: ["5A6F090000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F09000000001C"
 			rewards: [{
 				id: "5A6F09000000001E"
@@ -174,6 +363,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F09000000001D"
 				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
 				type: "item"

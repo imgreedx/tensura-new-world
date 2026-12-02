@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "percorso_mekanism"
-	group: "5A6F0000000000FF"
+	group: "5A7F000000000004"
 	icon: {
 		id: "mekanism:metallurgic_infuser"
 	}
@@ -13,6 +13,15 @@
 	quests: [
 		{
 			dependencies: ["5A70020100000009"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000001"
 			rewards: [{
 				id: "5A6F020000000003"
@@ -21,6 +30,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F020000000002"
 				item: { count: 1, id: "mekanism:ingot_osmium" }
 				type: "item"
@@ -30,6 +50,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000001"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000004"
 			rewards: [{
 				id: "5A6F020000000006"
@@ -39,6 +68,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_metallurgic_infuser"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:metallurgic_infuser"
 				}
@@ -50,6 +90,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000004"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000007"
 			rewards: [{
 				id: "5A6F020000000009"
@@ -59,6 +108,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanismgenerators_heat_generator"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanismgenerators:heat_generator"
 				}
@@ -70,6 +130,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000007"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F02000000000A"
 			rewards: [{
 				id: "5A6F02000000000C"
@@ -78,6 +147,17 @@
 			}]
 			tasks: [{
 				count: 8L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F02000000000B"
 				item: { count: 1, id: "mekanism:basic_universal_cable" }
 				type: "item"
@@ -87,6 +167,15 @@
 		}
 		{
 			dependencies: ["5A6F02000000000A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F02000000000D"
 			rewards: [{
 				id: "5A6F02000000000F"
@@ -94,6 +183,17 @@
 				xp: 2
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F02000000000E"
 				item: { count: 1, id: "mekanism:steel_casing" }
 				type: "item"
@@ -103,6 +203,15 @@
 		}
 		{
 			dependencies: ["5A6F02000000000D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000010"
 			rewards: [{
 				id: "5A6F020000000012"
@@ -112,6 +221,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_enrichment_chamber"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:enrichment_chamber"
 				}
@@ -123,6 +243,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000010"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000013"
 			rewards: [{
 				id: "5A6F020000000015"
@@ -132,6 +261,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_crusher"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:crusher"
 				}
@@ -143,6 +283,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000013"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000016"
 			rewards: [{
 				id: "5A6F020000000018"
@@ -152,6 +301,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_basic_energy_cube"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:basic_energy_cube"
 				}
@@ -163,6 +323,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000016"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000019"
 			rewards: [{
 				id: "5A6F02000000001B"
@@ -172,6 +341,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanismgenerators_solar_generator"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanismgenerators:solar_generator"
 				}
@@ -183,6 +363,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000019"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F02000000001C"
 			rewards: [{
 				id: "5A6F02000000001E"
@@ -192,6 +381,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_purification_chamber"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:purification_chamber"
 				}
@@ -203,6 +403,15 @@
 		}
 		{
 			dependencies: ["5A6F02000000001C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F02000000001F"
 			rewards: [{
 				id: "5A6F020000000021"
@@ -211,6 +420,17 @@
 			}]
 			tasks: [{
 				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5A6F020000000020"
 				item: { count: 1, id: "mekanism:alloy_reinforced" }
 				type: "item"
@@ -220,6 +440,15 @@
 		}
 		{
 			dependencies: ["5A6F02000000001F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000022"
 			rewards: [{
 				id: "5A6F020000000024"
@@ -229,6 +458,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_chemical_injection_chamber"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:chemical_injection_chamber"
 				}
@@ -240,6 +480,15 @@
 		}
 		{
 			dependencies: ["5A6F020000000022"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5A6F020000000025"
 			rewards: [{
 				id: "5A6F020000000027"
@@ -249,6 +498,17 @@
 			tasks: [{
 				advancement: "tensura_guida:missioni/place_mekanism_digital_miner"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "mekanism:digital_miner"
 				}

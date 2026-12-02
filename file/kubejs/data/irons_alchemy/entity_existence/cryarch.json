@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_alchemy"
+    }
+  ],
+  "type": "irons_alchemy:cryarch",
+  "abilities": [
+    "tensura:blizzard",
+    "tensura:ice_breaker",
+    "tensura:icicle_lance",
+    "tensura:freeze",
+    "tensura:ice_wall",
+    "tensura:cold_resistance",
+    "tensura:water_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_sense",
+    "tensura:self_regeneration"
+  ],
+  "min_magicule": 90000,
+  "max_magicule": 100000,
+  "min_aura": 30000,
+  "max_aura": 35000,
+  "spiritualHealth": 4000
+}

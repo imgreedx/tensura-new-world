@@ -4,10 +4,9 @@
   "scales": "none",
   "summary": "End of Days costa {cfg:traddon_skill.devastator.endOfDaysCost|int} Magicule e arriva a {cfg:traddon_skill.devastator.endOfDaysRadius} blocchi.",
   "text": [
-   "End of Days costa {cfg:traddon_skill.devastator.endOfDaysCost|int} Magicule e arriva a {cfg:traddon_skill.devastator.endOfDaysRadius} blocchi.",
-   "Tyrant's Haki: esercita una pressione schiacciante che prosciuga la stamina dei bersagli vicini.",
-   "End of Days: costringe i bersagli con meno EP a una prova dell'anima.",
-   "Con padronanza: il moltiplicatore dei danni spirituali passa da {cfg:traddon_skill.devastator.spiritualDamageMultiplier} a {cfg:traddon_skill.devastator.masterDamageMultiplier}."
+   "Tyrant's Haki: una pressione schiacciante prosciuga la stamina dei bersagli vicini.",
+   "End of Days: i bersagli con meno EP di te entro {cfg:traddon_skill.devastator.endOfDaysRadius} blocchi affrontano una prova dell'anima. Costa {cfg:traddon_skill.devastator.endOfDaysCost|int} magicule.",
+   "Con la padronanza il moltiplicatore dei danni spirituali passa da {cfg:traddon_skill.devastator.spiritualDamageMultiplier} a {cfg:traddon_skill.devastator.masterDamageMultiplier}."
   ],
   "block": [
    "End of Days costa {cfg:traddon_skill.devastator.endOfDaysCost|int} Magicule e arriva a {cfg:traddon_skill.devastator.endOfDaysRadius} blocchi.",
@@ -22,9 +21,7 @@
   "scales": "none",
   "summary": "Evoca una nube di polvere di cristallo che oscura la vista e danneggia i nemici nell'area.",
   "text": [
-   "Evoca una nube di polvere di cristallo che oscura la vista e danneggia i nemici nell'area.",
-   "Danni della polvere: {cfg:traddon_skill.CrystalDust.dustDamage}.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Rilasci una nube di polvere di cristallo che oscura la vista. Chi la respira subisce {cfg:traddon_skill.CrystalDust.dustDamage} danni dall'interno e viene rallentato."
   ],
   "block": [
    "Evoca una nube di polvere di cristallo che oscura la vista e danneggia i nemici nell'area.",
@@ -38,10 +35,8 @@
   "scales": "none",
   "summary": "Evoca una lama di pura luce capace di tagliare quasi tutto.",
   "text": [
-   "Evoca una lama di pura luce capace di tagliare quasi tutto.",
-   "Photon Blade aggiunge {cfg:traddon_skill.PhotonBlade.photonBladeBaseDamage} danni base, più altri {cfg:traddon_skill.PhotonBlade.photonBladeMasteredExtraDamage} dopo la padronanza. I danni extra arrivano dal rivestimento, non da un proiettile separato.",
-   "Con il rivestimento, un attacco idoneo del giocatore attiva un colpo separato da {cfg:traddon_skill.PhotonBlade.photonBladeBaseDamage} danni di luce, che dopo la padronanza diventa {cfg:traddon_skill.PhotonBlade.photonBladeMasteredExtraDamage}. Il valore con padronanza sostituisce quello normale; non si somma.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Attivata: ogni tuo attacco fa un colpo di luce in più da {cfg:traddon_skill.PhotonBlade.photonBladeBaseDamage} danni.",
+   "Con la padronanza quel colpo fa {cfg:traddon_skill.PhotonBlade.photonBladeMasteredExtraDamage} danni."
   ],
   "block": [
    "Evoca una lama di pura luce capace di tagliare quasi tutto.",
@@ -56,8 +51,9 @@
   "scales": "none",
   "summary": "Moltiplicatore della velocità di movimento con Dispersion attiva: {cfg:traddon_skill.RefractiveShell.refractiveShellSpeed}.",
   "text": [
-   "Moltiplicatore della velocità di movimento con Dispersion attiva: {cfg:traddon_skill.RefractiveShell.refractiveShellSpeed}.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Passiva: subisci meno danni magici.",
+   "Refractive Guard (tieni premuto): blocchi i danni magici spendendo magicule.",
+   "Con Dispersion attiva la velocità di movimento è moltiplicata per {cfg:traddon_skill.RefractiveShell.refractiveShellSpeed}."
   ],
   "block": [
    "Moltiplicatore della velocità di movimento con Dispersion attiva: {cfg:traddon_skill.RefractiveShell.refractiveShellSpeed}.",
@@ -70,11 +66,8 @@
   "scales": "none",
   "summary": "Rifrange gli attacchi in arrivo e sovraccarica i sensi di un nemico.",
   "text": [
-   "Rifrange gli attacchi in arrivo e sovraccarica i sensi di un nemico.",
-   "Spectral Refraction: divide un incantesimo in arrivo in più versioni elementali deboli; subisci solo parte dei danni e ne rifletti una parte all'attaccante.",
-   "Spectral Refraction: un colpo magico di Tensura intercettato si riduce a un settimo del valore originale; anche chi attacca subisce quello stesso settimo.",
-   "Resonant Overload: mentre questa abilità è in uno slot e pronta, colpire un nemico ne rallenta movimento e scavo e gli causa nausea.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Spectral Refraction: un incantesimo che ti colpisce si divide in versioni deboli. Subisci solo un settimo dei danni e chi attacca subisce lo stesso settimo.",
+   "Resonant Overload: mentre l'abilità è in uno slot e pronta, colpire un nemico lo rallenta nel movimento e nello scavo e gli dà nausea."
   ],
   "block": [
    "Rifrange gli attacchi in arrivo e sovraccarica i sensi di un nemico.",
@@ -90,12 +83,8 @@
   "scales": "none",
   "summary": "Riflette gli attacchi in arrivo e ne accumula la forza per una raffica di rappresaglia.",
   "text": [
-   "Riflette gli attacchi in arrivo e ne accumula la forza per una raffica di rappresaglia.",
-   "Full Vector Reversal: tieni premuto per mantenere attivo Full Vector Reversal, pagandone il mantenimento.",
-   "Full Vector Reversal: un riflesso fisico idoneo restituisce all'attaccante il 100% del colpo che lo ha innescato, salvo il pagamento in MP e i controlli di riflesso.",
-   "Prismatic Fracture: accumula i danni dagli attacchi.",
-   "Prismatic Fracture: conserva al massimo {cfg:traddon_skill.TotalReflection.maxStoredDamage} danni in arrivo. Il rilascio scaglia cinque proiettili, ognuno con il 75% della quantità conservata, poi svuota la riserva. L'immunità ai colpi del bersaglio può impedire che ogni proiettile applichi tutti i suoi danni.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Full Vector Reversal (tieni premuto): rimandi all'attaccante il 100% dei colpi fisici, pagando magicule per mantenerlo.",
+   "Prismatic Fracture: accumuli fino a {cfg:traddon_skill.TotalReflection.maxStoredDamage} danni subiti. Al rilascio scagli cinque proiettili, ognuno con il 75% della riserva."
   ],
   "block": [
    "Riflette gli attacchi in arrivo e ne accumula la forza per una raffica di rappresaglia.",

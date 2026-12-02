@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_alchemy"
+    }
+  ],
+  "type": "irons_alchemy:citadel_guardian",
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:holy_attack_resistance"
+  ],
+  "min_magicule": 6000,
+  "max_magicule": 9000,
+  "min_aura": 9000,
+  "max_aura": 14000,
+  "spiritualHealth": 800
+}

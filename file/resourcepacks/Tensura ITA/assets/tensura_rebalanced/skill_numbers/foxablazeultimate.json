@@ -11,7 +11,8 @@
    "Separate (premi): separa abilità. Costa {cfg:fox_raphael.Raphael.magiculeCostSeparate} magicule.",
    "Authority Management (premi): passa da Normal Assistance a Emergency Takeover.",
    "Passiva: impari e padroneggi le abilità più in fretta.",
-   "Con la padronanza costa meno, la copia sale al {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct} e le ricariche si accorciano."
+   "Con la padronanza costa meno, la copia sale al {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct} e le ricariche si accorciano.",
+   "Come ottenerla: padroneggia Fox Raphael (che si perde) con il risveglio da True Hero o True Demon Lord, integra 5 Charybdis Core, raffina 64 oggetti e dagli un nome scendendo sotto il 25% di HP in combattimento."
   ],
   "block": [
    "Ha registrato in silenzio tutto del suo padrone fino al momento in cui ha ricevuto un nome, e solo allora si è concesso di uscire dall'ombra.",
@@ -39,7 +40,8 @@
    "La barriera costa {cfg:fox_fortuna.Fortuna.barrierMagiculeCostPerSecond} magicule al secondo, ricarica {cfg:fox_fortuna.Fortuna.barrierCooldownSeconds} s.",
    "Sacred Haki (premi): spaventa i nemici entro {cfg:extra.Haki.hakiRadius} blocchi. Costa {cfg:extra.SacredHaki.magiculeCost} magicule, ricarica {cfg:extra.Haki.cooldown} s.",
    "Haki Coat (premi): riveste di haki sacro i tuoi colpi. Costa {cfg:extra.SacredHaki.magiculeCostCoat} magicule.",
-   "Con la padronanza Sacred Haki si ricarica in {cfg:extra.Haki.cooldownMastered} s."
+   "Con la padronanza Sacred Haki si ricarica in {cfg:extra.Haki.cooldownMastered} s.",
+   "Come ottenerla: padroneggia Mathematician e Usurper, con il risveglio da True Hero o True Demon Lord. Servono 500.000 MP attuali e le due abilità si perdono."
   ],
   "block": [
    "Sacred Haki: costo base {cfg:extra.SacredHaki.magiculeCost} MP.",
@@ -64,7 +66,8 @@
    "Infinite Sniping (serve la padronanza): {cfg:fox_hell_sniper.HellSniper.infiniteCircleCount} cerchi sparano da soli ai nemici vicini per {cfg:fox_hell_sniper.HellSniper.infiniteDurationSeconds} s.",
    "Infinite Sniping costa {cfg:fox_hell_sniper.HellSniper.infiniteMagiculeCost} magicule, ricarica {cfg:fox_hell_sniper.HellSniper.infiniteCooldownSeconds} s.",
    "Con la padronanza ogni ago fa {cfg:fox_hell_sniper.HellSniper.damageMastered} danni.",
-   "Non colpisce giocatori e alleati."
+   "Non colpisce giocatori e alleati.",
+   "Come ottenerla: padroneggia Sniper, con il risveglio da True Hero o True Demon Lord. Servono 3.000.000 MP e costa 1.000.000 MP massimi."
   ],
   "block": [
    "Tieni premuto per caricare, poi rilascia per schierare un cerchio di mira. Sniping scaglia un ago contro il nemico selezionato; la padronanza sblocca una formazione fissa che spara raffiche ripetute in automatico. Entrambe le modalità colpiscono nemici viventi non giocatori ed escludono gli alleati.",
@@ -85,7 +88,8 @@
    "Modalità: Heart Control, Greed Flare, Death Wish, Multilayer Barrier, Life Steal e Skill Steal.",
    "Passiva: pensiero accelerato, canti più in fretta e schivi meglio.",
    "Life Steal e Skill Steal ricaricano l'energia dell'abilità.",
-   "Multilayer Barrier (premi): una barriera su di te o su un alleato, che cresce con la sua salute massima. Ricarica {cfg:extra.MultilayerBarrier.cooldown} s."
+   "Multilayer Barrier (premi): una barriera su di te o su un alleato, che cresce con la sua salute massima. Ricarica {cfg:extra.MultilayerBarrier.cooldown} s.",
+   "Come ottenerla: padroneggia Greed, con il risveglio da True Hero o True Demon Lord. Costa 1.000.000 MP massimi."
   ],
   "block": [
    "Applica l'accelerazione del pensiero: bonus fisso alla velocità di canto {cfg:extra.ThoughtAcceleration.chantSpeed}.",
@@ -108,7 +112,8 @@
    "Synthesise (premi): unisce abilità. Costa {cfg:fox_raphael.Raphael.magiculeCostSynthesise} magicule.",
    "Separate (premi): separa abilità. Costa {cfg:fox_raphael.Raphael.magiculeCostSeparate} magicule.",
    "Passiva: impari e padroneggi le abilità più in fretta.",
-   "Con la padronanza costa meno, la copia sale al {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct} e le ricariche si accorciano."
+   "Con la padronanza costa meno, la copia sale al {cfg:fox_raphael.Raphael.analysisCopyChanceMastered|pct} e le ricariche si accorciano.",
+   "Come ottenerla: padroneggia Great Sage e Degenerate, con il risveglio da Hero Egg, True Hero, Demon Lord Seed o True Demon Lord. Le due abilità si perdono nella fusione."
   ],
   "block": [
    "Ascolta i principi di tutte le cose; in silenzio, deduci cause ed effetti; riduci i mille poteri a un'unica risposta vera.",
@@ -130,7 +135,8 @@
   "summary": "Costo di apprendimento dagli MP massimi: 0.0.",
   "text": [
    "Modalità: Wrath Domination e Stampede Release.",
-   "L'energia si carica ogni secondo mentre tieni premuta l'abilità."
+   "L'energia si carica ogni secondo mentre tieni premuta l'abilità.",
+   "Come ottenerla: padroneggia Wrath e fai uccidere da un altro un mob a cui hai dato un nome. Servono 25.000 punti anima e Wrath si perde."
   ],
   "block": [
    "L'energia si paga ogni 1 s mentre tieni premuta l'abilità. Gli importi MP/AP qui sotto sono costi base; sconti e modalità selezionata possono cambiare quanto paghi.",
@@ -147,7 +153,8 @@
    "Ability Duplication: copi su di te un'abilità registrata che non hai. Costa il 2% degli EP massimi, ricarica 300 s.",
    "Ability Bestowal: doni un'abilità registrata a un sottoposto con nome o a un alleato entro 24 blocchi. Costa il 25% delle magicule attuali, ricarica 300 s.",
    "Niente resistenze, Unique Skill o Ultimate Skill.",
-   "Raccogliendo i raccolti maturi trovi a volte un Harvest Crystal. Con 10 cristalli puoi bloccare l'abilità contro le pergamene di reset."
+   "Raccogliendo i raccolti maturi trovi a volte un Harvest Crystal. Con 10 cristalli puoi bloccare l'abilità contro le pergamene di reset.",
+   "Come ottenerla: serve True Demon Lord con 2.000.000 EP massimi: padroneggia Fox Raphael o Ciel, Uriel e Beelzebuth e almeno 20 abilità, poi scegli Shub-Niggurath nel menu Synthesise."
   ],
   "block": [
    "La copia su te stesso è limitata alle abilità innate, comuni ed extra: 2% di EP base permanenti, con 300 secondi di ricarica.",
@@ -168,7 +175,8 @@
    "Multilayer Barrier (premi): una barriera su di te o su un alleato. Costa {cfg:fox_uriel.Uriel.barrierMagiculeCost} magicule, ricarica {cfg:fox_uriel.Uriel.barrierCooldown} s.",
    "Dimension Ray (tieni premuto): un raggio di {cfg:fox_uriel.Uriel.rayRange} blocchi. Costa {cfg:fox_uriel.Uriel.rayMagiculeCost} magicule, ricarica {cfg:fox_uriel.Uriel.rayCooldown} s.",
    "Dimension Storm (premi): {cfg:fox_uriel.Uriel.stormRayCount} raggi da {cfg:fox_uriel.Uriel.stormDamage} danni. Costa {cfg:fox_uriel.Uriel.stormMagiculeCost} magicule, ricarica {cfg:fox_uriel.Uriel.stormCooldown} s.",
-   "Con la padronanza ricariche più brevi e più potenza."
+   "Con la padronanza ricariche più brevi e più potenza.",
+   "Come ottenerla: possiedi Fox Raphael e padroneggia Infinity Prison, poi scegli l'evoluzione Uriel dal menu Synthesise di Raphael. Infinity Prison si perde."
   ],
   "block": [
    "Imprison: costo base {cfg:fox_uriel.Uriel.magiculeCostImprison} MP.",
@@ -192,7 +200,8 @@
    "Storm Lightning (premi): un fulmine nero cade sul nemico che miri.",
    "Storm Domain (premi): scateni una tempesta attorno a te.",
    "Black Lightning (tieni premuto, con una spada): cali la spada e tieni davanti a te una nebbia di fulmini neri da {cfg:fox_veldora.Veldora.slashDamage} danni per colpo. Puoi muoverti e mirare.",
-   "Con la padronanza Black Lightning fa {cfg:fox_veldora.Veldora.slashDamageMastered} danni."
+   "Con la padronanza Black Lightning fa {cfg:fox_veldora.Veldora.slashDamageMastered} danni.",
+   "Come ottenerla: uccidi l'Ender Dragon, tieni almeno 400.000 EP e 400.000 MP e padroneggia un'abilità del vento come Wind Manipulation. Costa 400.000 MP massimi."
   ],
   "block": [
    "Soffia fulmini, colpisci con le tempeste e crea un dominio di tempesta che infligge danni. Con una spada puoi canalizzare un fendente prolungato di fulmine nero.",
@@ -210,7 +219,8 @@
   "scales": "none",
   "custom_cost": false,
   "text": [
-   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente."
+   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata in questo pack: ottenimento e uso normali disattivati.",
@@ -230,7 +240,8 @@
   "scales": "none",
   "custom_cost": false,
   "text": [
-   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente."
+   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata in questo pack: ottenimento e uso normali disattivati.",
@@ -247,7 +258,8 @@
   "scales": "none",
   "custom_cost": false,
   "text": [
-   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente."
+   "Abilità ritirata: non si può ottenere né usare, e tutte le sue modalità sono spente.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata in questo pack: ottenimento e uso normali disattivati.",

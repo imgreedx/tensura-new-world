@@ -26,7 +26,8 @@
    "Gourmet Mist: una nebbia che divora in un raggio di {cfg:nightmare_ult.Beelzebub.predationRadius} blocchi. Costa {cfg:nightmare_ult.Beelzebub.predationMpCost} magicule.",
    "Guardian Grant: dai Guarded a un alleato. Ricarica 60 s. Guardian Wall: +40 armatura.",
    "Attiva: Ultraspeed Regeneration ti cura consumando magicule.",
-   "Con la padronanza Guardian Wall dà +80 armatura e più resistenza al contraccolpo."
+   "Con la padronanza Guardian Wall dà +80 armatura e più resistenza al contraccolpo.",
+   "Come ottenerla: evoluzione di Gourmet e Guardian dal menu delle evoluzioni: padroneggia entrambe e abbi 25 sottoposti vicino a te. Servono 120.000 MP massimi."
   ],
   "block": [
    "Corrosion: costo base {cfg:nightmare_ult.Beelzebub.corrosionMpDrain} MP.",
@@ -83,7 +84,8 @@
    "Magicule Breeder Reactor (tieni premuto): il reattore genera energia. Più potenza usi, più rischi la Rampage.",
    "Drago Nova (tieni premuto, rilascia a carica piena): una nova da {cfg:nightmare_ult.DragoNova.novaMinDamage} a {cfg:nightmare_ult.DragoNova.novaMaxDamage} danni in base alla carica. Se rilasci troppo presto si annulla.",
    "Drago Buster (tieni premuto, rilascia a carica piena): {cfg:nightmare_ult.DragoNova.busterBeams} raggi da {cfg:nightmare_ult.DragoNova.busterMinDamage} a {cfg:nightmare_ult.DragoNova.busterMaxDamage} danni ciascuno.",
-   "Con la padronanza il reattore resta acceso e regoli la potenza con la rotella fino al 200%. Anche il rischio di Rampage raddoppia."
+   "Con la padronanza il reattore resta acceso e regoli la potenza con la rotella fino al 200%. Anche il rischio di Rampage raddoppia.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Aumenta la tua potenza in combattimento e alimenta un Magicule Breeder Reactor.",
@@ -105,7 +107,8 @@
    "Skill Storage (premi): apre l'elenco delle abilità che hai avuto. Puoi ricrearne una persa pagando padronanza, o cancellarne una per guadagnarla.",
    "Skill Creation (premi): crei un'abilità che non hai. È permanente ma non si padroneggia e costa magicule.",
    "Skill Duplication (premi): ricrei le abilità fatte più di tre volte. Si possono padroneggiare e non costano magicule.",
-   "Skill Gifting (premi): doni a un alleato un'abilità analizzata. Le Unique e Ultimate costano magicule a entrambi e a volte il bersaglio non è compatibile."
+   "Skill Gifting (premi): doni a un alleato un'abilità analizzata. Le Unique e Ultimate costano magicule a entrambi e a volte il bersaglio non è compatibile.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
@@ -148,7 +151,8 @@
    "Time Stop (premi): fermi il tempo per {cfg:nightmare_ult.YogSothoth.timeStopDurationTicks|sec}. Costa {cfg:nightmare_ult.YogSothoth.timeStopMagiculeCost} magicule, ricarica {cfg:nightmare_ult.YogSothoth.timeStopCooldownSeconds} s.",
    "Time Leap: quando muori torni indietro e recuperi HP, ma le modalità vanno in ricarica per {cfg:nightmare_ult.YogSothoth.timeLeapDeathCooldownSeconds} s. Reverse Fate agisce in {cfg:nightmare_ult.YogSothoth.reverseFateRadius} blocchi.",
    "Absolute Coating: i tuoi attacchi fanno {cfg:nightmare_ult.YogSothoth.coatingDamage} danni in più e danno Severance Blade.",
-   "Con la padronanza rubi e copi più spesso, Absolute End fa {cfg:nightmare_ult.YogSothoth.absoluteEndDamageMastered} danni e Time Stop dura {cfg:nightmare_ult.YogSothoth.timeStopDurationTicksMastered|sec}."
+   "Con la padronanza rubi e copi più spesso, Absolute End fa {cfg:nightmare_ult.YogSothoth.absoluteEndDamageMastered} danni e Time Stop dura {cfg:nightmare_ult.YogSothoth.timeStopDurationTicksMastered|sec}.",
+   "Come ottenerla: evoluzione dal menu delle evoluzioni: tieni Time Traveler e padroneggia Usurper, Infinity Prison e Absolute Severance, con almeno 26 salvataggi di Time Traveler. Costa 1.101.000 MP massimi e le quattro abilità si perdono."
   ],
   "block": [
    "Tentativo di controllo dello spirito: applica Controllo mentale al destinatario, amplificatore 0, durata {cfg:unique.Usurper.takeoverDuration} normalmente; {cfg:unique.Usurper.takeoverDurationMastered} con padronanza, in tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -173,7 +177,8 @@
    "Limitless World (attiva/disattiva): un'area di 24 blocchi con Spatial Blockade. Dura 3 minuti, 6 con la padronanza.",
    "Nihility: facendo danni spaziali accumuli Nihility, fino a {cfg:nightmare_ult.Abaddon.maxNihility}.",
    "Limit Breaker: rigeneri magicule e Aura più in fretta e le magicule possono superare il massimo fino a {cfg:nightmare_ult.Abaddon.limitBreakerMpCapMultiplier} volte.",
-   "Rapture: per {cfg:nightmare_ult.Abaddon.raptureDurationSeconds} s entri in estasi e consumi Nihility, punendo i nemici vicini. Poi arriva il contraccolpo. Ricarica {cfg:nightmare_ult.Abaddon.raptureSkillCooldownSeconds} s."
+   "Rapture: per {cfg:nightmare_ult.Abaddon.raptureDurationSeconds} s entri in estasi e consumi Nihility, punendo i nemici vicini. Poi arriva il contraccolpo. Ricarica {cfg:nightmare_ult.Abaddon.raptureSkillCooldownSeconds} s.",
+   "Come ottenerla: evoluzione suprema di Breaker dal menu delle evoluzioni: padroneggia Breaker, Spatial Domination e Multilayer Barrier, 30 magie e 5 arti Battlewill, uccidi 5.000 mob e tieni 25 Daemon Essence. Servono 750.000 MP massimi."
   ],
   "block": [
    "Quando subisci danni: modifica la quantità di danni idonea di * 0.7 normalmente; 0.5 con padronanza.",
@@ -221,7 +226,8 @@
    "Giga Flare: {cfg:nightmare_ult.Acnologia.gigaFlareDamage} danni magici a colpo, {cfg:nightmare_ult.Acnologia.gigaFlareDamageMastered} con la padronanza.",
    "Eternal Flare: stelle da {cfg:nightmare_ult.Acnologia.eternalFlareDamage} danni da gravità l'una, {cfg:nightmare_ult.Acnologia.eternalFlareDamageMastered} con la padronanza.",
    "Light Plunge: {cfg:nightmare_ult.Acnologia.lightPlungeDamage} danni magici.",
-   "Hegemony: un'aura da {cfg:nightmare_ult.Acnologia.hegemonyDamage} danni magici che dà Weakness."
+   "Hegemony: un'aura da {cfg:nightmare_ult.Acnologia.hegemonyDamage} danni magici che dà Weakness.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Hegemony: applica Debolezza al bersaglio, amplificatore 1, durata 60 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -240,7 +246,8 @@
    "Flame Authority (attiva): i tuoi danni da fiamma x6.",
    "Blast Blow: un colpo da {cfg:nightmare_ult.Agni.blastBlowFlameDamage} danni da fiamma ({cfg:nightmare_ult.Agni.blastBlowFlameDamageMastered} con la padronanza). Uccide all'istante chi ha molti meno EP di te.",
    "Blazeball e Maximum Blazeball: palle di fuoco, la seconda più grande e veloce.",
-   "Blaze Wave: un'onda di fiamme di 10 blocchi da 50 danni a colpo."
+   "Blaze Wave: un'onda di fiamme di 10 blocchi da 50 danni a colpo.",
+   "Come ottenerla: dal menu delle evoluzioni, partendo da Raguel, Lord of Charity (si perde): padroneggia Flame Manipulation, Flame Domination e Heat Wave, usa 10 Blaze Powder su Raguel ed evolvi nel Nether. Costa 5.000.000 MP massimi."
   ],
   "block": [
    "Mentre è attiva, i danni da fiamma sono moltiplicati per 6.0.",
@@ -281,7 +288,8 @@
    "Residual Breeder Reactor: ogni {cfg:nightmare_ult.AkashicRecords.reactorIntervalTicks|sec} ti ridà una parte delle magicule massime.",
    "Material Creation: crei materiali spendendo magicule.",
    "Altre modalità: Informational Understanding, Star Order e Information Re-Creation.",
-   "Con la padronanza il reattore ti ridà più magicule."
+   "Con la padronanza il reattore ti ridà più magicule.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Costo di apprendimento dagli MP massimi: {cfg:nightmare_ult.AkashicRecords.mpAcquireRequirement}.",
@@ -322,7 +330,8 @@
    "Enemy Identification: analizza un nemico entro {cfg:nightmare_ult.Alternative.enemyIdentificationRange} blocchi.",
    "Parallel Existence: crei fino a {cfg:nightmare_ult.Alternative.parallelMaxClones} cloni. Ricarica {cfg:nightmare_ult.Alternative.parallelCooldownSeconds} s.",
    "Soul Protect: protegge la tua anima per {cfg:nightmare_ult.Alternative.soulProtectActiveTicks|sec}, poi si ricarica per {cfg:nightmare_ult.Alternative.soulProtectCooldownTicks|sec}.",
-   "Subjugation Conquest: impulsi di danni sacri da {cfg:nightmare_ult.Alternative.subjugationHolyDamage}. Con la padronanza salgono a {cfg:nightmare_ult.Alternative.subjugationHolyDamageMastered}."
+   "Subjugation Conquest: impulsi di danni sacri da {cfg:nightmare_ult.Alternative.subjugationHolyDamage}. Con la padronanza salgono a {cfg:nightmare_ult.Alternative.subjugationHolyDamageMastered}.",
+   "Come ottenerla: nasce dall'ego di Body Double: evolvilo fino a Einherjar, poi in Manas con un nome e un risveglio da True Hero o True Demon Lord, oppure un corpo fisico. Si ottiene anche in modo temporaneo da un alleato con Michael, Angel of Locks."
   ],
   "block": [
    "Occultamento completo per tick: applica Occultamento della presenza al bersaglio, amplificatore 4, durata 40 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -347,7 +356,8 @@
    "Hundred Petals Rush: una raffica di colpi. Costa {cfg:nightmare_ult.Amaterasu.magiculeCostPetals} magicule e {cfg:nightmare_ult.Amaterasu.auraCostPetals} Aura.",
    "Prominence Acceleration: scatti alla velocità della luce e dai Black Flame al bersaglio. Costa {cfg:nightmare_ult.Amaterasu.magiculeCostProminence} magicule e {cfg:nightmare_ult.Amaterasu.auraCostProminence} Aura.",
    "Altre modalità: Thought Communication (Movement e Targeting) e Thought Domination.",
-   "Con la padronanza Hundred Petals Rush fa il doppio dei danni e Inspiration sale di un livello."
+   "Con la padronanza Hundred Petals Rush fa il doppio dei danni e Inspiration sale di un livello.",
+   "Come ottenerla: evoluzione di Commander dal menu delle evoluzioni: padroneggia Commander, Flame Domination e Spatial Domination, dai un nome a 20 creature e tieni la salute al 60% o meno. Servono 350.000 MP massimi."
   ],
   "block": [
    "Mentre è attiva: applica Inspiration a chi la riceve, amplificatore {cfg:nightmare_ult.Amaterasu.inspirationLevel}, durata 120 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -372,7 +382,8 @@
    "Refine: apre la creazione ripetuta. Accovacciati e premi per la raffinazione automatica.",
    "Smithing: apre la tua forgia portatile.",
    "Craftsmen: apre il magazzino del laboratorio. Accovacciati e premi per gestire gli incantesimi copiati.",
-   "Precision Miner nello slot ti dà Luck V e triplica i minerali che raccogli."
+   "Precision Miner nello slot ti dà Luck V e triplica i minerali che raccogli.",
+   "Come ottenerla: evoluzione di Godly Craftsman dal menu delle evoluzioni: padroneggia Godly Craftsman e Law Manipulation e incidi 100 tipi diversi di oggetti. Servono 600.000 MP massimi."
   ],
   "block": [
    "Porta con te un laboratorio magico per fondere, creare, forgiare, raffinare e custodire incantamenti.",
@@ -431,7 +442,8 @@
    "Studia gli aspetti delle creature, assumi identità registrate e crea imitazioni.",
    "Actor: registri la creatura che stai studiando o scegli un aspetto appreso. Accovacciati e premi per tornare alla tua forma.",
    "Stage Crew: imprimi l'aspetto della creatura scelta nella tua collezione.",
-   "Gallery Fake: apri la galleria degli aspetti appresi per creare un'imitazione registrata."
+   "Gallery Fake: apri la galleria degli aspetti appresi per creare un'imitazione registrata.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Studia gli aspetti, assumi identità registrate e crea imitazioni.",
@@ -454,7 +466,8 @@
    "Death Blessing (tieni premuto): agisce in un raggio di {cfg:nightmare_ult.Asmodeus.deathBlessRadius} blocchi. Costa {cfg:nightmare_ult.Asmodeus.magiculeCostDeathBlessing} magicule, ricarica {cfg:nightmare_ult.Asmodeus.cooldownDeathBlessing} s.",
    "Memory End Requiem: prosciuga i nemici con meno EP di te, e più sono deboli più perdono. Costa {cfg:nightmare_ult.Asmodeus.magiculeCostMemoryEndRequiem} magicule, ricarica {cfg:nightmare_ult.Asmodeus.requiemCooldown} s.",
    "Rebirth: costa {cfg:nightmare_ult.Asmodeus.magiculeCostRebirth} magicule.",
-   "Con la padronanza Arousal si ricarica in {cfg:nightmare_ult.Asmodeus.cooldownArousalMastered} s e l'abbraccio di Fall To Me è più forte."
+   "Con la padronanza Arousal si ricarica in {cfg:nightmare_ult.Asmodeus.cooldownArousalMastered} s e l'abbraccio di Fall To Me è più forte.",
+   "Come ottenerla: evoluzione di Lust dal menu delle evoluzioni: padroneggia Lust, dai un nome a 25 creature e fai riprodurre gli animali 100 volte. Servono 1.200.000 MP massimi."
   ],
   "block": [
    "Rebirth: costo base {cfg:nightmare_ult.Asmodeus.magiculeCostRebirth} MP.",
@@ -497,7 +510,8 @@
    "Fallen One: accumula magicule ogni minuto.",
    "World of Nightmares: crea un mondo caduto con raggio di {cfg:nightmare_ult.Astaroth.fallenWorldRadius} blocchi.",
    "Altre modalità: Skill Domination, Sacrilegious Creation, Destruction e Skill Evolution.",
-   "Con la padronanza Phantasmal Style, Fallen Strike e Fallen Sleep diventano più forti."
+   "Con la padronanza Phantasmal Style, Fallen Strike e Fallen Sleep diventano più forti.",
+   "Come ottenerla: evoluzione dal menu delle evoluzioni: padroneggia Astarte, Lord of Heaven e Belphegor, Lord of Sloth (si perdono), ricicla 10 abilità diverse con Astarte e accumula 100.000 MP temporanei con Belphegor. Costa 3.900.000 MP massimi, più fino a 100.000 per abilità extra."
   ],
   "block": [
    "Cast Fallen Catastrophe: applica Sonnolenza al destinatario, amplificatore 4, durata {cfg:nightmare_ult.Astaroth.fallenCatastropheDrowsinessDuration} tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -522,7 +536,8 @@
    "True Apocrypha: prosciuga energia e ti dà +{cfg:nightmare_ult.Astarte.apocryphaAtkBonus} danni d'attacco e +{cfg:nightmare_ult.Astarte.apocryphaArmorBonus} armatura.",
    "Divine Darkness (tieni premuto): spari una raffica di oscurità divina da {cfg:nightmare_ult.Astarte.divineDarknessDamage} danni. Costa una parte delle magicule ogni secondo.",
    "Altre modalità: Skill Evolution e Recycle.",
-   "Con la padronanza Divine Darkness fa {cfg:nightmare_ult.Astarte.divineDarknessDamageMastered} danni, e Magicule Furnace e True Apocrypha rendono di più."
+   "Con la padronanza Divine Darkness fa {cfg:nightmare_ult.Astarte.divineDarknessDamageMastered} danni, e Magicule Furnace e True Apocrypha rendono di più.",
+   "Come ottenerla: evoluzione di Designer dal menu delle evoluzioni: padroneggia Designer e 100 abilità, uccidi 500 mob. Servono 1.900.000 MP massimi."
   ],
   "block": [
    "Modificatori di Apocrypha: bonus fisso ai danni d'attacco {cfg:nightmare_ult.Astarte.apocryphaAtkBonus} normalmente; {cfg:nightmare_ult.Astarte.apocryphaAtkBonusMastered} con padronanza.",
@@ -544,7 +559,8 @@
    "Crea protezioni divine, concedile ad altri e rafforza l'arma sacra che impugni.",
    "Blessing Creation: apre il menu per creare una protezione divina.",
    "Blessing Bestowal: dai una protezione divina a te stesso o a un sottoposto scelto.",
-   "Sword Saint: incidi Holy Weapon fino al livello {cfg:nightmare_ult.Astraea.swordSaintMaxHolyWeapon} sull'oggetto che hai in mano."
+   "Sword Saint: incidi Holy Weapon fino al livello {cfg:nightmare_ult.Astraea.swordSaintMaxHolyWeapon} sull'oggetto che hai in mano.",
+   "Come ottenerla: evoluzione di Gift dal menu delle evoluzioni: padroneggia Gift e 50 abilità, uccidi 500 mob, vinci 50 raid e dai un nome a 50 creature. Servono 750.000 MP massimi."
   ],
   "block": [
    "Crea protezioni divine, concedile ad altri e rafforza un'arma sacra impugnata.",
@@ -567,7 +583,8 @@
    "Material Creation: apri la trasmutazione dei materiali. Accovacciati e premi per studiare l'oggetto o il blocco che guardi.",
    "Memory Restoration: ripristina i ricordi perduti. Un Amnesiac con nome può recuperare l'arma della memoria.",
    "Directive Imprint: gestisci l'ego direttivo impresso con questa abilità.",
-   "Con la padronanza sblocchi altre creazioni supreme, puoi fare due creazioni temporanee e padroneggi subito una creazione Anti-Skill."
+   "Con la padronanza sblocchi altre creazioni supreme, puoi fare due creazioni temporanee e padroneggi subito una creazione Anti-Skill.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Crea abilità idonee, ricostruisci il tuo corpo e recupera le conoscenze registrate.",
@@ -653,7 +670,8 @@
    "True Dragon Nucleation e True Dragon Release (tieni premuto 2 secondi): crei il nucleo di un True Dragon assorbito o lo evochi in forma umana.",
    "Null (attiva): resistenze nemiche più deboli, schivate annullate e immunità ai colpi critici.",
    "Impararla ti dà anche Multidimensional Barrier.",
-   "Con la padronanza Imaginary Blade costa {cfg:nightmare_ult.Azathoth.imaginaryBladeNihilityMastered} Nihility invece di {cfg:nightmare_ult.Azathoth.imaginaryBladeNihility}."
+   "Con la padronanza Imaginary Blade costa {cfg:nightmare_ult.Azathoth.imaginaryBladeNihilityMastered} Nihility invece di {cfg:nightmare_ult.Azathoth.imaginaryBladeNihility}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Controlla una dimensione di deposito privata, divora i bersagli con la nebbia di predazione, scaglia una sfera del vuoto crescente, genera Nihility, potenzia gli attacchi in mischia e usa i Veri Draghi assorbiti.",
@@ -684,7 +702,8 @@
    "Severed Realm: imprigioni il bersaglio scelto nel tuo mondo interiore.",
    "End of World: il mondo interiore collassa e dà un colpo devastante a chi è dentro. Requiem colpisce un solo bersaglio con danni spirituali e del vuoto.",
    "Punitive Domination: scegli i bersagli e la punizione da dare.",
-   "Con la padronanza Charm Domination dura 600 secondi invece di 300 e si sbloccano altre abilità copiate."
+   "Con la padronanza Charm Domination dura 600 secondi invece di 300 e si sbloccano altre abilità copiate.",
+   "Come ottenerla: evoluzione di Seeker e Tempter dal menu delle evoluzioni: padroneggia entrambe e Multilayer Barrier, 50 magie aspettuali, dai un nome a 25 creature e vinci 10 raid. Servono 940.000 MP massimi."
   ],
   "block": [
    "Ammalia e imprigiona i nemici nel tuo mondo interiore, poi punisci o distruggi chi resta intrappolato.",
@@ -793,7 +812,8 @@
    "Predation: divora i bersagli entro {cfg:nightmare_ult.Beelzebuth.predationRange} blocchi. Costa {cfg:nightmare_ult.Beelzebuth.costPredation} magicule.",
    "Gluttonous Darkness (tieni premuto): un'oscurità che attira e fa {cfg:nightmare_ult.Beelzebuth.darknessDamage} danni. Costa {cfg:nightmare_ult.Beelzebuth.costGluttonousDarkness} magicule.",
    "Corrosion: corrode chi è entro {cfg:nightmare_ult.Beelzebuth.corrosionRadius} blocchi e gli ruba EP. Costa {cfg:nightmare_ult.Beelzebuth.costCorrosion} magicule.",
-   "Con la padronanza Predation arriva a {cfg:nightmare_ult.Beelzebuth.predationRangeMastered} blocchi."
+   "Con la padronanza Predation arriva a {cfg:nightmare_ult.Beelzebuth.predationRangeMastered} blocchi.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata: ottenimento e uso disattivati.",
@@ -819,7 +839,8 @@
    "White Flare: un bagliore bianco con raggio di {cfg:nightmare_ult.Belial.whiteFlareRadius} blocchi, fino a {cfg:nightmare_ult.Belial.whiteFlareRange} blocchi di distanza. Ricarica 10 s.",
    "Nihility Supply: ricarica la tua Nihility, fino a {cfg:nightmare_ult.Belial.maxNihility}.",
    "Nihilistic End: il colpo finale. Costa {cfg:nightmare_ult.Belial.magiculeCostNihilisticEnd} magicule, ricarica {cfg:nightmare_ult.Belial.nihilisticEndCooldown} s.",
-   "Con la padronanza White Flare ha raggio {cfg:nightmare_ult.Belial.whiteFlareRadiusMastered} e portata {cfg:nightmare_ult.Belial.whiteFlareRangeMastered} blocchi."
+   "Con la padronanza White Flare ha raggio {cfg:nightmare_ult.Belial.whiteFlareRadiusMastered} e portata {cfg:nightmare_ult.Belial.whiteFlareRangeMastered} blocchi.",
+   "Come ottenerla: evoluzione di Freezing Flame dal menu delle evoluzioni: padroneggia Freezing Flame, 5 abilità Flame, Spatial Domination e Multilayer Barrier, uccidi 4.500 mob e dai un nome a 15 creature. Servono 900.000 MP massimi."
   ],
   "block": [
    "Nihilistic World: costo base {cfg:nightmare_ult.Belial.magiculeCostNihilisticWorld} MP.",
@@ -846,7 +867,8 @@
    "Fallen Strike: tienila nello slot e i tuoi colpi tolgono una parte degli SHP del bersaglio. Costa {cfg:nightmare_ult.Belphegor.magiculeCostFallenStrike} magicule.",
    "True Sleep (tieni premuto): dormi, ti curi ogni secondo e accumuli magicule per curare gli alleati vicini. Ricarica {cfg:nightmare_ult.Belphegor.trueSleepCooldown} s.",
    "Phantasmal Style: i tuoi colpi tolgono SHP e possono dare Drowsiness.",
-   "Con la padronanza Phantasmal Style e Fallen Strike sono più forti e True Sleep cura di più."
+   "Con la padronanza Phantasmal Style e Fallen Strike sono più forti e True Sleep cura di più.",
+   "Come ottenerla: evoluzione di Sloth dal menu delle evoluzioni: padroneggia Sloth, accumula 25.000 magicule con Sloth Rest, riposa 10 minuti su un letto e uccidi 1.000 mob. Servono 1.000.000 MP massimi."
   ],
   "block": [
    "Fallen Catastrophe: costo base {cfg:nightmare_ult.Belphegor.magiculeCostFallenCatastrophe} MP.",
@@ -1064,7 +1086,8 @@
    "Parallel Existence (premi): crei un corpo parallelo che agisce da solo.",
    "Scorch Excitation (tieni premuto): porta le magicule degli alleati vicini oltre il massimo e dà potenziamenti. A lungo dà Follia. Accovacciati per farlo solo su di te.",
    "Cardinal Acceleration (tieni premuto): disponibile quando la sblocchi.",
-   "Con la padronanza Cardinal Acceleration fa più danni da fiamma: {cfg:nightmare_ult.Raguel.cardinalBeamFlameDamageMastered} col raggio e {cfg:nightmare_ult.Raguel.cardinalDashFlameDamageMastered} con lo scatto, che è anche più veloce."
+   "Con la padronanza Cardinal Acceleration fa più danni da fiamma: {cfg:nightmare_ult.Raguel.cardinalBeamFlameDamageMastered} col raggio e {cfg:nightmare_ult.Raguel.cardinalDashFlameDamageMastered} con lo scatto, che è anche più veloce.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Potenzia gli alleati con il calore e l'energia accumulata mentre controlli lo spazio.",
@@ -1094,7 +1117,8 @@
    "Complete Fixation: ferma il tempo in un campo di 64 blocchi per 15 secondi. Ricarica {cfg:nightmare_ult.Cthulhu.completeFixationCooldownSeconds} s.",
    "Snow Crystal: un guscio di ghiaccio di 10 blocchi che prosciuga le magicule di chi ci sta dentro.",
    "Inferior: dura {cfg:nightmare_ult.Cthulhu.inferiorDuration|sec}, ricarica {cfg:nightmare_ult.Cthulhu.inferiorCooldown} s.",
-   "Con la padronanza Inferior dura {cfg:nightmare_ult.Cthulhu.inferiorDurationMastered|sec} e ha ricarica {cfg:nightmare_ult.Cthulhu.inferiorCooldownMastered} s."
+   "Con la padronanza Inferior dura {cfg:nightmare_ult.Cthulhu.inferiorDurationMastered|sec} e ha ricarica {cfg:nightmare_ult.Cthulhu.inferiorCooldownMastered} s.",
+   "Come ottenerla: evoluzione di Gabriel, Lord of Patience e Leviathan, Lord of Envy dal menu delle evoluzioni: padroneggiale, uccidi 15.000 mob e soffri di Insanity IV o più. Costa 3.000.000 MP massimi."
   ],
   "block": [
    "Da attiva: applica Fortuna al destinatario, amplificatore {cfg:nightmare_ult.Cthulhu.fortuneLuckLevel} - 1, durata 400 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -1693,7 +1717,8 @@
    "Dragon Festival (premi): un'area di sfortuna intorno a te. Costa {cfg:nightmare_ult.Leviathan.costDragonFestival} magicule, ricarica {cfg:nightmare_ult.Leviathan.dragonFestivalCooldown} s.",
    "Inferior (premi): per un po' i danni che subisci hanno un tetto massimo. Costa {cfg:nightmare_ult.Leviathan.costInferior} magicule, ricarica {cfg:nightmare_ult.Leviathan.inferiorCooldown} s.",
    "Crushing Jealousy (premi): rendi il bersaglio Envied e gli rubi la fortuna. Costa {cfg:nightmare_ult.Leviathan.costCrushingJealousy} magicule.",
-   "Con la padronanza le ricariche sono più brevi, Festival è più difficile da resistere e Inferior dura di più."
+   "Con la padronanza le ricariche sono più brevi, Festival è più difficile da resistere e Inferior dura di più.",
+   "Come ottenerla: nasce dall'ego di Envy: evolvi Envy in Leviathan, Lord of Envy, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Quando subisci danni: modifica la quantità di danni idonea di * 0.5.",
@@ -1731,7 +1756,8 @@
    "Analytical Appraisal (premi): analizzi un bersaglio, livello {cfg:nightmare_ult.Faust.appraisalLevel}.",
    "Probability Manipulation (premi): il tuo prossimo colpo è critico e ottieni Luck.",
    "Altre modalità: Pursuit of Truth, Book of Truth, Pursuit of Tutelage.",
-   "Con la padronanza Analytical Appraisal sale al livello {cfg:nightmare_ult.Faust.appraisalLevelMastered}."
+   "Con la padronanza Analytical Appraisal sale al livello {cfg:nightmare_ult.Faust.appraisalLevelMastered}.",
+   "Come ottenerla: evoluzione di Investigator dal menu delle evoluzioni: padroneggia Investigator e investiga a fondo 10 bersagli diversi. Servono 750.000 MP massimi."
   ],
   "block": [
    "Attivata: bonus fisso alla probabilità di schivata automatica in mischia {cfg:nightmare_ult.Faust.dodgeChance}.",
@@ -1924,7 +1950,8 @@
    "Heat Death (premi): un cubo letale di 30 blocchi. Chi sopravvive resta indebolito. Ricarica {cfg:nightmare_ult.Gabriel.heatDeathCooldownSeconds} s.",
    "Counter Freeze (premi): per {cfg:nightmare_ult.Gabriel.counterFreezeWindowTicks|sec} rispondi ai colpi congelando chi attacca. Ricarica {cfg:nightmare_ult.Gabriel.counterFreezeCooldownSeconds} s.",
    "Air Wall (tieni premuto): un muro d'aria, costa {cfg:nightmare_ult.Gabriel.airWallMagiculePerSecond} magicule al secondo. Altre modalità: Eternal World, Block Acceleration, Snow Crystal.",
-   "Con la padronanza Time Control rallenta di più il tempo."
+   "Con la padronanza Time Control rallenta di più il tempo.",
+   "Come ottenerla: evoluzione di Cadence dal menu delle evoluzioni: padroneggia Cadence, vinci 10 raid e usa Time Freeze con successo 50 volte. Costa 1.500.000 MP massimi."
   ],
   "block": [
    "Try heat death: applica Gabriel Heat Death al bersaglio, amplificatore 0, durata {cfg:nightmare_ult.Gabriel.heatDeathEffectDurationTicks} tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -1993,7 +2020,8 @@
    "King's Storehouse e Storehouse Of Myth (premi): apri il tuo magazzino di tesori.",
    "Phantasmal Recreation (premi): ricrei un Noble Phantasm. Spell Codex (premi): scegli e lanci gli incantesimi conservati.",
    "Enkidu Manas (premi): attivi o disattivi l'aiuto di Enkidu.",
-   "Con la padronanza i colpi dai portali fanno almeno 500 danni."
+   "Con la padronanza i colpi dai portali fanno almeno 500 danni.",
+   "Come ottenerla: evoluzione dal menu delle evoluzioni: padroneggia Gilgamesh, Lord of Treasure e Gilgamesh, King of Uruk (si perdono). Servono 2.000.000 MP massimi."
   ],
   "block": [
    "Comanda equipaggiamento mitico, portali di armi e ricreazioni fantasma.",
@@ -2022,7 +2050,8 @@
    "Omniscient Omnipotent Star (premi): vedi tutto ciò che succede sul campo intorno a te.",
    "Territory Creation (premi): crei il tuo territorio. Melammu Dingir lo usa insieme all'arsenale.",
    "Spell Codex (premi): scegli e lanci gli incantesimi conservati.",
-   "Con la padronanza i colpi dai portali fanno almeno 250 danni."
+   "Con la padronanza i colpi dai portali fanno almeno 250 danni.",
+   "Come ottenerla: parti da Gilgamesh, Lord of Treasure padroneggiata, con 12.000.000 EP massimi e spirito della luce al livello 4. Porta con te 4 Block of Orichalcum, l'armatura Hihi'Irokane completa e il Tempest Scale Shield; servono 1.200.000 MP massimi."
   ],
   "block": [
    "Comanda un arsenale e stabilisci un territorio da cui attaccare.",
@@ -2050,7 +2079,8 @@
    "King's Storehouse (premi): apri il tuo deposito di equipaggiamento. Accovacciati per cambiare categoria.",
    "Ea: Sword of Rupture e Golden Mythic Armor (premi): evochi la spada Ea o l'armatura d'oro.",
    "Enuma Elish (tieni premuto, poi rilascia): un raggio da 100 danni Genesis a colpo.",
-   "Con la padronanza i colpi dai portali fanno almeno 150 danni e i portali sparano più armi."
+   "Con la padronanza i colpi dai portali fanno almeno 150 danni e i portali sparano più armi.",
+   "Come ottenerla: evoluzione di Babylon dal menu delle evoluzioni: padroneggia Babylon, abbi 2.000.000 EP massimi e 6 spiriti elementali oltre il livello 3. Servono 800.000 MP massimi."
   ],
   "block": [
    "Custodisci equipaggiamento leggendario e scaglialo attraverso portali delle armi.",
@@ -2092,7 +2122,8 @@
    "Corrosion (premi): corrodi i nemici entro {cfg:nightmare_ult.Beelzebuth.corrosionRadius} blocchi e rubi i loro EP. Costa {cfg:nightmare_ult.Beelzebuth.costCorrosion} magicule.",
    "Soul Steal (premi): rubi l'anima al bersaglio. Costa {cfg:nightmare_ult.Beelzebuth.costSoulSteal} magicule.",
    "Altre modalità: Soul Devour, Imaginary Space, Mimicry, Food Chain, Imaginary Space: Isolation.",
-   "Con la padronanza Predation arriva a {cfg:nightmare_ult.Beelzebuth.predationRangeMastered} blocchi."
+   "Con la padronanza Predation arriva a {cfg:nightmare_ult.Beelzebuth.predationRangeMastered} blocchi.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Danni applicati mentre è attiva: 50.0 danni base per ogni colpo andato a segno.",
@@ -2166,7 +2197,8 @@
    "Mammon Flare: costa {cfg:nightmare_ult.Mammon.magiculeCostFlare} magicule, ricarica {cfg:nightmare_ult.Mammon.flareCooldown} s ({cfg:nightmare_ult.Mammon.flareCooldownMastered} s con la padronanza).",
    "Death Wish (tieni premuto): blocca i movimenti del bersaglio. Costa {cfg:nightmare_ult.Mammon.magiculeCostDeathWish} magicule.",
    "Skill Steal: ruba un'abilità pagando desiderio, di più per Unique e Ultimate. Costa {cfg:nightmare_ult.Mammon.magiculeCostSkillSteal} magicule, ricarica {cfg:nightmare_ult.Mammon.skillStealCooldown} s.",
-   "Un'abilità rubata va analizzata per {cfg:nightmare_ult.Mammon.skillStealAnalysisTime|sec} prima di usarla."
+   "Un'abilità rubata va analizzata per {cfg:nightmare_ult.Mammon.skillStealAnalysisTime|sec} prima di usarla.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Control Heart: costo base {cfg:nightmare_ult.Mammon.magiculeCostControlHeart} MP.",
@@ -2187,7 +2219,8 @@
   "summary": "Padronanza generica suprema: {cfg:nightmare_ult.ultMasteryConfig.masteryGenericUlt}",
   "text": [
    "Grimoire è il Libro della Magia, un Ultimate Gift che ti permette di padroneggiare ogni forma di magia.",
-   "Non costa magicule."
+   "Non costa magicule.",
+   "Come ottenerla: padroneggia 20 magie, Thought Acceleration, Universal Perception, Demon Lord Haki e Analytical Appraisal, poi uccidi 15.000 umanoidi. Servono 300.000 MP massimi."
   ],
   "block": [
    "Punti padronanza massimi per le abilità supreme generiche: {cfg:nightmare_ult.ultMasteryConfig.masteryGenericUlt}."
@@ -2200,7 +2233,8 @@
   "text": [
    "Attiva: ti rigeneri, percepisci le minacce nascoste e migliori schivate, colpi critici e apprendimento delle abilità.",
    "Conserva il {cfg:nightmare_ult.Hamiel.swapMultiplier|pct} dell'ultimo colpo subito e lo aggiunge al tuo prossimo attacco.",
-   "Un nuovo colpo subito sostituisce quello conservato, non si somma."
+   "Un nuovo colpo subito sostituisce quello conservato, non si somma.",
+   "Come ottenerla: evoluzione di Haniel, Lord of Glory dal menu delle evoluzioni: padroneggia Haniel e Day-Night Inversion, vinci 12 raid e trovati nell'Ancient Forest. Servono 900.000 MP massimi."
   ],
   "block": [
    "Ti rigeneri quando è attiva, percepisci le minacce nascoste e migliori schivate, colpi critici e apprendimento delle abilità. Accumula parte dei danni subiti e aggiungili al prossimo attacco.",
@@ -2269,7 +2303,8 @@
   "summary": "Il Grande Arcangelo della salute ti benedice con la sua energia: forse non potrai combattere, ma non subirai alcun danno.",
   "text": [
    "Il Grande Arcangelo della salute ti benedice: forse non potrai combattere, ma non subirai danni.",
-   "Con la padronanza la probabilità di schivata passa da {cfg:nightmare_ult.Haniel.dodgeChance} a {cfg:nightmare_ult.Haniel.dodgeChanceProjectile}."
+   "Con la padronanza la probabilità di schivata passa da {cfg:nightmare_ult.Haniel.dodgeChance} a {cfg:nightmare_ult.Haniel.dodgeChanceProjectile}.",
+   "Come ottenerla: evoluzione di Glorious dal menu delle evoluzioni: padroneggia Glorious, vinci 6 raid e arriva a 100 di armatura. Servono 750.000 MP massimi."
   ],
   "block": [
    "Il Grande Arcangelo della salute ti benedice con la sua energia: forse non potrai combattere, ma non subirai alcun danno.",
@@ -2289,7 +2324,8 @@
    "Turbulence: correndo accumuli velocità. A cariche piene ti avvolge un vento nero che ferisce chi tocchi.",
    "Multilayer Barrier: barriere su di te e sugli alleati che assorbono danni consumando magicule. Ricarica {cfg:nightmare_ult.Hastur.barrierCooldown} s.",
    "Apocalypse Howling (tieni premuto): diventi invisibile e ancora più veloce. Al rilascio fulmini neri fanno {cfg:nightmare_ult.Hastur.apocalypseReleaseDamage} danni attorno a te.",
-   "Con la padronanza Thought Acceleration ti rende ancora più veloce."
+   "Con la padronanza Thought Acceleration ti rende ancora più veloce.",
+   "Come ottenerla: padroneggia 35 abilità, Thought Acceleration, Universal Perception, Demon Lord Haki, Weather, Sound, Wind e Spatial Domination, Voice Cannon e Multilayer Barrier, e dai un nome a 30 creature. Servono 550.000 MP massimi."
   ],
   "block": [
    "Applica l'accelerazione del pensiero: bonus fisso alla velocità di recitazione {cfg:nightmare_ult.Hastur.chantSpeedBonus}.",
@@ -2438,7 +2474,8 @@
    "Fortitude: quando colpisci prosciughi il bersaglio, di più se ha meno EP di te. Ricarica {cfg:nightmare_ult.Sariel.fortitudeCooldownSeconds} s.",
    "Life Domination: Reconstruction (tieni premuto): consuma {cfg:nightmare_ult.Sariel.reconstructionMagiculeDrainPerSecond} magicule al secondo. Ricarica {cfg:nightmare_ult.Sariel.reconstructionCooldownSeconds} s.",
    "Gli effetti e le cure arrivano ai sottoposti entro {cfg:nightmare_ult.Sariel.subordinateEffectRadius} blocchi.",
-   "Con la padronanza annulli più facilmente gli attacchi magici."
+   "Con la padronanza annulli più facilmente gli attacchi magici.",
+   "Come ottenerla: nasce dall'ego di Unyielding: evolvi Unyielding in Sariel, Lord of Hope, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Potenziamento al lancio: bonus fisso al degrado delle resistenze {cfg:nightmare_ult.Sariel.empowerDegradeBonus}.",
@@ -2587,7 +2624,8 @@
    "Stockpile (premi): accumuli forza che rende più potente il colpo successivo.",
    "Parallel Existence (premi): crei un corpo parallelo che agisce da solo.",
    "Cardinal Acceleration (tieni premuto): uno scatto o un raggio di fiamme, in base allo stile scelto.",
-   "Con la padronanza scatto e raggio fanno più danni da fiamma e aumentano velocità di movimento e d'attacco."
+   "Con la padronanza scatto e raggio fanno più danni da fiamma e aumentano velocità di movimento e d'attacco.",
+   "Come ottenerla: nasce dall'ego di Endorse: possiedi Raguel, Lord of Charity in modo permanente, fai crescere l'ego fino alla fase 4 e poi dagli un nome. Il nome costa circa 2.900.000 MP massimi."
   ],
   "block": [
    "Sostieni te stesso o un alleato, accumula potenza di combattimento e crea corpi paralleli.",
@@ -2644,7 +2682,8 @@
    "Regalia Dominion (tieni premuto): provi a dominare il bersaglio scelto. Chi ha abilità del Peccato resiste.",
    "Ultimate Dominion: controlli i poteri supremi di un sottoposto. Ultimate Enchantment: gli presti un potere supremo per un po'.",
    "Alternative: dai al bersaglio una variante Alternative. Accovacciati per toglierla.",
-   "Con la padronanza Armageddon evoca {cfg:nightmare_ult.Michael.armageddonSummonCountMastered} cavalieri più resistenti e i canti durano meno."
+   "Con la padronanza Armageddon evoca {cfg:nightmare_ult.Michael.armageddonSummonCountMastered} cavalieri più resistenti e i canti durano meno.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Comanda le forze angeliche e domina i seguaci idonei con l'autorità regale.",
@@ -2740,7 +2779,8 @@
    "Dragon Festival (premi): sfortuna su un'area di {cfg:nightmare_ult.Leviathan.dragonFestivalRadius} blocchi. Costa {cfg:nightmare_ult.Leviathan.costDragonFestival} magicule, ricarica {cfg:nightmare_ult.Leviathan.dragonFestivalCooldown} s.",
    "Inferior (premi): per un po' i danni che subisci hanno un limite massimo. Costa {cfg:nightmare_ult.Leviathan.costInferior} magicule, ricarica {cfg:nightmare_ult.Leviathan.inferiorCooldown} s.",
    "Crushing Jealousy (premi): il bersaglio diventa Envied e gli rubi la fortuna. Costa {cfg:nightmare_ult.Leviathan.costCrushingJealousy} magicule.",
-   "Con la padronanza le ricariche scendono ({cfg:nightmare_ult.Leviathan.powerSiphonCooldownMastered} s per Power Siphon, {cfg:nightmare_ult.Leviathan.dragonFestivalCooldownMastered} s per Dragon Festival) e Inferior dura di più."
+   "Con la padronanza le ricariche scendono ({cfg:nightmare_ult.Leviathan.powerSiphonCooldownMastered} s per Power Siphon, {cfg:nightmare_ult.Leviathan.dragonFestivalCooldownMastered} s per Dragon Festival) e Inferior dura di più.",
+   "Come ottenerla: evoluzione di Envy dal menu delle evoluzioni: padroneggia Envy e vinci 5 raid. Servono 1.500.000 MP massimi."
   ],
   "block": [
    "Power Siphon: costo base {cfg:nightmare_ult.Leviathan.costPowerSiphon} MP.",
@@ -2825,7 +2865,8 @@
    "Arroganz: quando vieni colpito hai una probabilità ({cfg:nightmare_ult.Lucifer.copyChance}) di copiare l'abilità che ti ha colpito. Portata {cfg:nightmare_ult.Lucifer.copyRange} blocchi.",
    "Copied Skill: usi le abilità copiate.",
    "L'analisi con gli occhi ha una ricarica di {cfg:nightmare_ult.Lucifer.ocularAnalysisCooldown} s.",
-   "Con la padronanza la probabilità di copiare sale a {cfg:nightmare_ult.Lucifer.copyChanceMastered}."
+   "Con la padronanza la probabilità di copiare sale a {cfg:nightmare_ult.Lucifer.copyChanceMastered}.",
+   "Come ottenerla: evoluzione di Pride dal menu delle evoluzioni: padroneggia Pride e 100 abilità, con la salute al 40% o meno. Servono 1.700.000 MP massimi."
   ],
   "block": [
    "Costo di apprendimento dagli MP massimi: {cfg:nightmare_ult.Lucifer.mpAcquirement}.",
@@ -2875,7 +2916,8 @@
    "Seduction (tieni premuto): ferisci lo spirito del bersaglio e lo controlli quando è debole. Costa {cfg:nightmare_ult.Asmodeus.magiculeCostSeduction} magicule, ricarica {cfg:nightmare_ult.Asmodeus.cooldownSeduction} s.",
    "Arousal (premi): costa {cfg:nightmare_ult.Asmodeus.magiculeCostArousal} magicule, ricarica {cfg:nightmare_ult.Asmodeus.cooldownArousal} s.",
    "Death Blessing (tieni premuto): costa {cfg:nightmare_ult.Asmodeus.magiculeCostDeathBlessing} magicule, ricarica {cfg:nightmare_ult.Asmodeus.cooldownDeathBlessing} s.",
-   "Memory End Requiem: costa {cfg:nightmare_ult.Asmodeus.magiculeCostMemoryEndRequiem} magicule, ricarica {cfg:nightmare_ult.Asmodeus.requiemCooldown} s."
+   "Memory End Requiem: costa {cfg:nightmare_ult.Asmodeus.magiculeCostMemoryEndRequiem} magicule, ricarica {cfg:nightmare_ult.Asmodeus.requiemCooldown} s.",
+   "Come ottenerla: nasce dall'ego di Lust: evolvi Lust in Asmodeus, Lord of Lust, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Rebirth: costo base {cfg:nightmare_ult.Asmodeus.magiculeCostRebirth} MP.",
@@ -2955,7 +2997,8 @@
    "Mammon Flare: costa {cfg:nightmare_ult.Mammon.magiculeCostFlare} magicule, ricarica {cfg:nightmare_ult.Mammon.flareCooldown} s.",
    "Death Wish (tieni premuto): blocca i movimenti del bersaglio. Costa {cfg:nightmare_ult.Mammon.magiculeCostDeathWish} magicule.",
    "Skill Steal: rubi un'abilità al bersaglio pagando desiderio. Costa {cfg:nightmare_ult.Mammon.magiculeCostSkillSteal} magicule, ricarica {cfg:nightmare_ult.Mammon.skillStealCooldown} s.",
-   "Con la padronanza Mammon Flare ricarica in {cfg:nightmare_ult.Mammon.flareCooldownMastered} s."
+   "Con la padronanza Mammon Flare ricarica in {cfg:nightmare_ult.Mammon.flareCooldownMastered} s.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata: ottenimento e uso disattivati.",
@@ -3056,7 +3099,8 @@
    "Disintegration costa {cfg:nightmare_ult.Metatron.mpDisintegrationRequirement} magicule e {cfg:nightmare_ult.Metatron.spDisintegrationRequirement} Spiritron Points.",
    "Spiritron Coat: generi Spiritron Points (massimo {cfg:nightmare_ult.Metatron.spMax}) e li usi per purificare gli attacchi che ricevi, rispondendo con danni sacri.",
    "Holy Miracle: aumenta i tuoi danni sacri ma ti ferisce un po'.",
-   "Con la padronanza generi più Spiritron Points (massimo {cfg:nightmare_ult.Metatron.spMaxMastered}) e Disintegration fa {cfg:nightmare_ult.Metatron.disintegrationDamageMastered} danni."
+   "Con la padronanza generi più Spiritron Points (massimo {cfg:nightmare_ult.Metatron.spMaxMastered}) e Disintegration fa {cfg:nightmare_ult.Metatron.disintegrationDamageMastered} danni.",
+   "Come ottenerla: evoluzione di Saint dal menu delle evoluzioni: padroneggia Saint e 5 magie sacre e vinci 7 raid. Servono 950.000 MP massimi."
   ],
   "block": [
    "Danni mentre è attiva: 20.0 danni base per ogni colpo andato a segno.",
@@ -3082,7 +3126,8 @@
    "Alternative: dai al bersaglio una variante Alternative. Accovacciati per toglierla.",
    "Ultimate Enchantment: dai un potere supremo temporaneo a un sottoposto.",
    "Con la padronanza Armageddon si carica in {cfg:nightmare_ult.Michael.armageddonHoldTicksMastered|sec} ed evoca {cfg:nightmare_ult.Michael.armageddonSummonCountMastered} cavalieri da {cfg:nightmare_ult.Michael.armageddonSummonHpMastered} HP.",
-   "Con la padronanza Regalia si carica in {cfg:nightmare_ult.Michael.regaliaHoldTicksMastered|sec} e Castle Guard consuma {cfg:nightmare_ult.Michael.castleGuardMpDrainMastered} magicule."
+   "Con la padronanza Regalia si carica in {cfg:nightmare_ult.Michael.regaliaHoldTicksMastered|sec} e Castle Guard consuma {cfg:nightmare_ult.Michael.castleGuardMpDrainMastered} magicule.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Comanda le forze angeliche e domina i seguaci idonei con l'autorità regale.",
@@ -3126,7 +3171,8 @@
    "Mood Booster (premi): dà un potenziamento che dura {cfg:nightmare_ult.MoodMaker.moodBoosterDuration|sec} e si accumula fino a {cfg:nightmare_ult.MoodMaker.moodBoosterMaxStacks} volte. Ricarica {cfg:nightmare_ult.MoodMaker.moodBoosterCooldown} s.",
    "Unexpected Manipulation: quando i tuoi HP sono bassi ottieni forza, velocità e resistenza ai danni.",
    "Attivata: dà Fate Change a chi la riceve.",
-   "Con la padronanza Fate Change sale al livello II."
+   "Con la padronanza Fate Change sale al livello II.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Mentre è attiva: applica Fate Change al destinatario, amplificatore 0 normalmente, 1 con padronanza, durata 240 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -3187,7 +3233,8 @@
    "Legion Command: cambi lo schieramento dei tuoi sottoposti.",
    "Soul Possession: in forma spirituale possiedi un bersaglio.",
    "Mental Crush: fino a 50.000 danni agli HP spirituali del bersaglio.",
-   "Mental Crush fa 10.000 danni in meno per ogni difesa del bersaglio: forma spirituale, razza divina, True Demon Lord o True Hero, Ultimate Skill, più EP di te."
+   "Mental Crush fa 10.000 danni in meno per ogni difesa del bersaglio: forma spirituale, razza divina, True Demon Lord o True Hero, Ultimate Skill, più EP di te.",
+   "Come ottenerla: evoluzione di Holy Demonic Inversion dal menu delle evoluzioni: padroneggialo con 20 magie, Thought Acceleration, Universal Perception, Demon Lord Haki e Analytical Appraisal. Usa le sue due modalità 51 volte ciascuna e uccidi 45.000 umanoidi; servono 300.000 MP massimi."
   ],
   "block": [
    "Cambia l'allineamento sacro/demoniaco e attacca o possiedi le anime.",
@@ -3256,7 +3303,8 @@
    "Soul Gluttony (tieni premuto): una nebbia divora le anime. Accovacciati e premi per scegliere quali blocchi o fluidi consuma.",
    "Imaginary Space (premi): apre il tuo magazzino privato. Accovacciati e premi per entrare o uscire dal tuo Imaginary Space.",
    "Catastrophic Eclipse: per ora non ha un attacco, restano solo i bonus passivi.",
-   "Può copiare le abilità con probabilità {cfg:nightmare_ult.Lucifer.copyChance}, che sale a {cfg:nightmare_ult.Lucifer.copyChanceMastered} con la padronanza."
+   "Può copiare le abilità con probabilità {cfg:nightmare_ult.Lucifer.copyChance}, che sale a {cfg:nightmare_ult.Lucifer.copyChanceMastered} con la padronanza.",
+   "Come ottenerla: evoluzione di Lucifer, Lord of Pride dal menu delle evoluzioni: abbi 40.000.000 EP massimi, padroneggia 150 abilità e fai analizzare a Lucifer 8 modalità Ultimate. Costa 3.400.000 MP massimi, più le modalità copiate."
   ],
   "block": [
    "Divora anime, mantieni uno spazio privato e usa le abilità copiate.",
@@ -3294,7 +3342,8 @@
    "Disintegration costa {cfg:nightmare_ult.Metatron.mpDisintegrationRequirement} magicule e {cfg:nightmare_ult.Metatron.spDisintegrationRequirement} Spiritron Points.",
    "Melt Cut: i tuoi colpi fanno {cfg:nightmare_ult.Metatron.meltDamage} danni sacri. Ricarica {cfg:nightmare_ult.Metatron.meltCooldown} s.",
    "Spiritron Coat: generi Spiritron Points (massimo {cfg:nightmare_ult.Metatron.spMax}) e li usi per purificare gli attacchi che ricevi.",
-   "Con la padronanza Disintegration fa {cfg:nightmare_ult.Metatron.disintegrationDamageMastered} danni e gli Spiritron Points salgono a {cfg:nightmare_ult.Metatron.spMaxMastered}."
+   "Con la padronanza Disintegration fa {cfg:nightmare_ult.Metatron.disintegrationDamageMastered} danni e gli Spiritron Points salgono a {cfg:nightmare_ult.Metatron.spMaxMastered}.",
+   "Come ottenerla: nasce dall'ego di Saint: evolvi Saint in Metatron, Lord of Purity, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Quando infliggi danni: modifica la quantità di danni idonea di * 2.0.",
@@ -3319,7 +3368,8 @@
    "Parallel Existence (premi): crea un sosia che combatte per te.",
    "Book of Truth (premi): apre il Book of Truth.",
    "Pursuit of Tutelage (premi): insegna una tua abilità al bersaglio. Si sblocca con la padronanza.",
-   "Con la padronanza migliora anche la valutazione e la tua barriera."
+   "Con la padronanza migliora anche la valutazione e la tua barriera.",
+   "Come ottenerla: evoluzione di Faust, Lord of Investigation dal menu delle evoluzioni: abbi 30.000.000 EP massimi, padroneggia 5 Domination, Multilayer Barrier e Body Double e investiga a fondo 30 bersagli con Faust. Servono 1.550.000 MP massimi."
   ],
   "block": [
    "Analizza il mondo e piega la probabilità per migliorare le tue possibilità in combattimento.",
@@ -3380,7 +3430,8 @@
    "Absolute End (premi): un taglio da {cfg:nightmare_ult.UrielVow.absoluteEndDamage} danni. Costa {cfg:nightmare_ult.UrielVow.absoluteEndCost} magicule, ricarica {cfg:nightmare_ult.UrielVow.absoluteEndCooldown} s.",
    "Nova Break (premi): spacca il terreno davanti a te con danni spaziali, sacri e di recisione. Costa {cfg:nightmare_ult.UrielVow.novaBreakCost} magicule, ricarica {cfg:nightmare_ult.UrielVow.novaBreakCooldown} s.",
    "Imaginary Space (premi): apre un magazzino privato da {cfg:nightmare_ult.UrielVow.imaginarySpaceSlots} slot.",
-   "Con la padronanza Imprison dura {cfg:nightmare_ult.UrielVow.imprisonDurationMastered} s e Absolute End fa {cfg:nightmare_ult.UrielVow.absoluteEndDamageMastered} danni con un taglio più grande."
+   "Con la padronanza Imprison dura {cfg:nightmare_ult.UrielVow.imprisonDurationMastered} s e Absolute End fa {cfg:nightmare_ult.UrielVow.absoluteEndDamageMastered} danni con un taglio più grande.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Proiettile di Absolute End: {cfg:nightmare_ult.UrielVow.absoluteEndDamage} normalmente; {cfg:nightmare_ult.UrielVow.absoluteEndDamageMastered} danni base con padronanza.",
@@ -3408,7 +3459,8 @@
    "Counter Freeze (premi): per {cfg:nightmare_ult.Gabriel.counterFreezeWindowTicks|sec} congeli chi ti attacca. Ricarica {cfg:nightmare_ult.Gabriel.counterFreezeCooldownSeconds} s.",
    "Snow Crystal: ti chiudi in un guscio di cristallo di neve.",
    "Block Acceleration (premi): accelera i blocchi. Ricarica {cfg:nightmare_ult.Gabriel.blockAccelCooldownSeconds} s.",
-   "Con la padronanza Time Control rallenta il tempo ancora di più."
+   "Con la padronanza Time Control rallenta il tempo ancora di più.",
+   "Come ottenerla: nasce dall'ego di Cadence: evolvi Cadence in Gabriel, Lord of Patience, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Try heat death: applica Gabriel Heat Death al bersaglio, amplificatore 0, durata {cfg:nightmare_ult.Gabriel.heatDeathEffectDurationTicks} tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -3431,7 +3483,8 @@
    "End Deal (premi): chiudi il contratto scelto.",
    "Storage (premi): apre il magazzino del contratto.",
    "Skill Crystallize (premi): trasforma un'abilità conservata in un cristallo.",
-   "Enter Mind (premi): entri nella mente di chi è sotto contratto con te."
+   "Enter Mind (premi): entri nella mente di chi è sotto contratto con te.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Vincola i bersagli con i contratti e gestisci il potere che racchiudono.",
@@ -3541,7 +3594,8 @@
   "text": [
    "Observation Mode (tieni premuto): osservi le abilità di un bersaglio.",
    "Per copiarle serve un portatore di copia compatibile, come Lucifer o Nodens.",
-   "La copia dipende dalla padronanza che il bersaglio ha nelle sue abilità."
+   "La copia dipende dalla padronanza che il bersaglio ha nelle sue abilità.",
+   "Come ottenerla: nasce dall'ego di Pride: evolvi Pride in Lucifer, Lord of Pride, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Osserva le abilità e conserva le copie idonee in un contenitore di copie compatibile.",
@@ -3620,7 +3674,8 @@
    "Parallel Existence: crei un corpo parallelo che agisce da solo.",
    "Cardinal Acceleration (tieni premuto): uno scatto o un raggio di fiamme, in base allo stile scelto.",
    "Include anche Thought Acceleration: più velocità di movimento e d'attacco (non si somma).",
-   "Con la padronanza il raggio e lo scatto Cardinal fanno più danni da fiamma e lo scatto è più veloce."
+   "Con la padronanza il raggio e lo scatto Cardinal fanno più danni da fiamma e lo scatto è più veloce.",
+   "Come ottenerla: si ottiene con Lucifer, Pride Manas e Nodens, God of Abyss: osserva Velgrynd con Pride Observation, poi usa Ultimate Arroganz e Skill Storage per ricevere Raguel in modo permanente."
   ],
   "block": [
    "Sostieni te stesso o un alleato, accumula potenza di combattimento e crea corpi paralleli.",
@@ -3647,7 +3702,8 @@
    "Integrate: integri Raphael in un ospite adatto, o annulli l'integrazione.",
    "Reconnaissance: scansioni i bersagli vicini.",
    "Alteration: apre il banco di alterazione.",
-   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}."
+   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Valuta, studia e lavora i materiali con una serie di strumenti di analisi.",
@@ -3672,7 +3728,8 @@
    "Integrate: integri Raphael in un ospite adatto, o annulli l'integrazione.",
    "Reconnaissance: scansioni i bersagli vicini. Alteration: apre il banco di alterazione.",
    "Synthesize: combini i materiali scelti o separi gli oggetti adatti.",
-   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}."
+   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Valuta, studia e lavora i materiali con una serie di strumenti di analisi.",
@@ -3782,7 +3839,8 @@
    "Nihilistic Poison: tocchi un nemico spendendo Nihility. A 100 di dose fa danni spirituali e del Vuoto.",
    "Nihility Supply (serve padronanza): nello slot genera Nihility dalla dose e dai danni spaziali.",
    "Multidimensional Barrier (premi): attiva o disattiva la barriera. Con la padronanza è più resistente.",
-   "Limit End (serve padronanza): inietta il veleno in una creatura, poi premi di nuovo per far esplodere le iniezioni vicine."
+   "Limit End (serve padronanza): inietta il veleno in una creatura, poi premi di nuovo per far esplodere le iniezioni vicine.",
+   "Come ottenerla: evoluzione di Deadly Poison dal menu delle evoluzioni: padroneggia Deadly Poison, Spatial Domination, Multilayer Barrier e Spatial Motion, uccidi 1.500 mob e porta la Lethal Dose al 100% per 25 volte. Servono 900.000 MP massimi."
   ],
   "block": [
    "Raffina un veleno mortale e diffondi un regno di veleno letale.",
@@ -3808,7 +3866,8 @@
    "Dispel: togli gli effetti benefici. Ricarica {cfg:nightmare_ult.Sandalphon.dispelCooldown} s.",
    "Eraser: uccidi i bersagli sotto il {cfg:nightmare_ult.Sandalphon.eraserKillEpRatio|pct} dei tuoi EP. Ai più forti togli magicule.",
    "Necrosis: blocchi la rigenerazione e dai Necrosis per {cfg:nightmare_ult.Sandalphon.necrosisDuration} s.",
-   "Judgement: tutti gli effetti insieme in un colpo, più danni extra. Ricarica {cfg:nightmare_ult.Sandalphon.judgementCooldown} s."
+   "Judgement: tutti gli effetti insieme in un colpo, più danni extra. Ricarica {cfg:nightmare_ult.Sandalphon.judgementCooldown} s.",
+   "Come ottenerla: evoluzione di Murderer dal menu delle evoluzioni: padroneggia Murderer e 25 abilità e vinci 15 raid. Servono 500.000 MP massimi."
   ],
   "block": [
    "Aggiungi effetti di esecuzione ai tuoi attacchi mentre la modalità scelta è inserita.",
@@ -3830,7 +3889,8 @@
    "Remove ricarica {cfg:nightmare_ult.Sandalphon.removeCooldown} s, Dispel {cfg:nightmare_ult.Sandalphon.dispelCooldown} s, Eraser {cfg:nightmare_ult.Sandalphon.eraserCooldown} s.",
    "Necrosis ricarica {cfg:nightmare_ult.Sandalphon.necrosisCooldown} s, Judgement {cfg:nightmare_ult.Sandalphon.judgementCooldown} s.",
    "Existence Concealment (attiva): ti muovi in silenzio con Presence Concealment e fai {cfg:nightmare_ult.Sandalphon.concealAttackBonus} danni in più.",
-   "Sure Hit of Assassination: scatti verso il bersaglio fino a {cfg:nightmare_ult.Sandalphon.sureHitDashRange} blocchi e colpisci con danni x{cfg:nightmare_ult.Sandalphon.sureHitDamageMultiplier}. Ricarica {cfg:nightmare_ult.Sandalphon.sureHitCooldown} s."
+   "Sure Hit of Assassination: scatti verso il bersaglio fino a {cfg:nightmare_ult.Sandalphon.sureHitDashRange} blocchi e colpisci con danni x{cfg:nightmare_ult.Sandalphon.sureHitDamageMultiplier}. Ricarica {cfg:nightmare_ult.Sandalphon.sureHitCooldown} s.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Mentre è attiva: applica Occultamento della presenza a chi la riceve, amplificatore {cfg:nightmare_ult.Sandalphon.concealmentLevel} - 1, durata 220 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -3869,7 +3929,8 @@
    "Fortitude: quando colpisci prosciughi il nemico, di più se ha meno EP di te. Ricarica {cfg:nightmare_ult.Sariel.fortitudeCooldownSeconds} s.",
    "Life Domination: Reconstruction (tieni premuto): consuma {cfg:nightmare_ult.Sariel.reconstructionMagiculeDrainPerSecond} magicule al secondo. Ricarica {cfg:nightmare_ult.Sariel.reconstructionCooldownSeconds} s.",
    "Effetti e cure arrivano ai sottoposti entro {cfg:nightmare_ult.Sariel.subordinateEffectRadius} blocchi.",
-   "Con la padronanza annulli più facilmente gli attacchi magici."
+   "Con la padronanza annulli più facilmente gli attacchi magici.",
+   "Come ottenerla: evoluzione di Unyielding dal menu delle evoluzioni: padroneggia Unyielding, vinci 10 raid, dai un nome a 25 creature e uccidi 100 mob. Servono 500.000 MP massimi."
   ],
   "block": [
    "Potenziamento al lancio: bonus fisso al degrado delle resistenze {cfg:nightmare_ult.Sariel.empowerDegradeBonus}.",
@@ -4042,7 +4103,8 @@
    "True Sleep (tieni premuto): ti cura {cfg:nightmare_ult.Belphegor.trueSleepHealHP} HP al secondo e accumuli magicule. Ricarica {cfg:nightmare_ult.Belphegor.trueSleepCooldown} s.",
    "Le magicule accumulate con True Sleep curano gli alleati entro {cfg:nightmare_ult.Belphegor.trueSleepAllyRadius} blocchi.",
    "Phantasmal Style: i tuoi colpi tolgono HP spirituali e a volte danno Sonnolenza.",
-   "Con la padronanza Fallen Strike sale al {cfg:nightmare_ult.Belphegor.fallenStrikePercentMastered}% e True Sleep cura di più."
+   "Con la padronanza Fallen Strike sale al {cfg:nightmare_ult.Belphegor.fallenStrikePercentMastered}% e True Sleep cura di più.",
+   "Come ottenerla: nasce dall'ego di Sloth: evolvi Sloth in Belphegor, Lord of Sloth, fai crescere l'ego fino alla fase 4 e poi dagli un nome."
   ],
   "block": [
    "Induci il sonno: applica Rest al bersaglio, amplificatore 0, durata 100 tick di gioco (amplificatore 0 = livello I; 20 tick = 1 s).",
@@ -4357,7 +4419,8 @@
    "Disintegration (lancia e rilascia): colpo da {cfg:nightmare_ult.Surya.disintegrationDamage} danni che rallenta. Costa {cfg:nightmare_ult.Surya.mpDisintegrationRequirement} magicule e {cfg:nightmare_ult.Surya.spDisintegrationRequirement} Spiritron.",
    "Spiritron Coat: riveste i colpi di disintegrazione, {cfg:nightmare_ult.Surya.disCoatDamage} danni puri. Costa {cfg:nightmare_ult.Surya.disCoatReq} Spiritron.",
    "Puoi tenere al massimo {cfg:nightmare_ult.Surya.spMax} Spiritron.",
-   "Con la padronanza generi più Spiritron, ne tieni fino a {cfg:nightmare_ult.Surya.spMaxMastered} e Disintegration fa {cfg:nightmare_ult.Surya.disintegrationDamageMastered} danni."
+   "Con la padronanza generi più Spiritron, ne tieni fino a {cfg:nightmare_ult.Surya.spMaxMastered} e Disintegration fa {cfg:nightmare_ult.Surya.disintegrationDamageMastered} danni.",
+   "Come ottenerla: evoluzione di Metatron, Lord of Purity dal menu delle evoluzioni: padroneggia Metatron e 5 magie sacre, vinci 15 raid e spendi 10.000 Spiritron. Servono 1.500.000 MP massimi."
   ],
   "block": [
    "Danni quando infliggi danni: {cfg:nightmare_ult.Surya.meltDamage} danni base per ogni colpo andato a segno.",
@@ -4378,7 +4441,8 @@
    "Evoluzione di Chaotic Fate. Distorce gli effetti ostili e ti protegge con un campo di faglia spaziale.",
    "True Chaotic Fate: annulla gli effetti sulla creatura mirata. Accovacciati per usarla su di te.",
    "Minus Break: alza una barriera a più strati e attiva il campo di faglia spaziale.",
-   "Con la padronanza la barriera è più resistente."
+   "Con la padronanza la barriera è più resistente.",
+   "Come ottenerla: evoluzione di Cook dal menu delle evoluzioni: padroneggia Cook e 45 abilità e uccidi 350 mob. Servono 600.000 MP massimi."
   ],
   "block": [
    "Distorci gli effetti ostili e proteggiti con un campo di faglia spaziale.",
@@ -4412,7 +4476,8 @@
    "Evil Charisma: affascina i nemici spaventati che hai attorno.",
    "Soul Crushing Haki (tieni premuto): spaventa i nemici più deboli e danneggia i loro HP spirituali. Più EP hai rispetto a loro, più danni fai ({cfg:nightmare_ult.Tantalus.soulCrushingDamagePerStep} per ogni 20% in più).",
    "Soul Destruction: sacrifica i sottoposti vicini per prendere le loro anime e a volte copiarne le abilità.",
-   "Con la padronanza il fascino dura {cfg:intrinsic.Charm.controlDurationMastered|sec} invece di {cfg:intrinsic.Charm.controlDuration|sec}."
+   "Con la padronanza il fascino dura {cfg:intrinsic.Charm.controlDurationMastered|sec} invece di {cfg:intrinsic.Charm.controlDuration|sec}.",
+   "Come ottenerla: evoluzione di Villain dal menu delle evoluzioni: padroneggia Villain, abbi 2.000.000 EP e uccidi 2.500 umani, poi guadagna No Remorse, No Love e No Shame con tre uccisioni particolari prima di morire. Costa 600.000 MP massimi."
   ],
   "block": [
    "Spezza le anime deboli con paura, fascino e sacrificio.",
@@ -4459,7 +4524,8 @@
    "Soul Transmogrification (tieni premuto): conserva i ricordi di Skill Storage durante un reset.",
    "Soul Storage: rianima il sottoposto morto che hai custodito.",
    "Skill Transmogrification (tieni premuto): lavora sulle anime e sulle abilità custodite.",
-   "Soul Mimicry: apre un menu per imitare i poteri supremi dei tuoi sottoposti."
+   "Soul Mimicry: apre un menu per imitare i poteri supremi dei tuoi sottoposti.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Accumula anime e usale per preservare o ripristinare seguaci e abilità. Questa abilità resta solo in modalità Hardcore.",
@@ -4531,7 +4597,8 @@
    "Hero's Haki (tieni premuto): una pressione eroica contro i nemici vicini. Ricarica {cfg:extra.Haki.cooldown}.",
    "Hero's Charisma: sostiene o recluta seguaci.",
    "Einherjar: richiama gli Einherjar dal tuo stendardo usando le Memories.",
-   "Con la padronanza la ricarica di Haki scende a {cfg:extra.Haki.cooldownMastered}."
+   "Con la padronanza la ricarica di Haki scende a {cfg:extra.Haki.cooldownMastered}.",
+   "Come ottenerla: evoluzione di Chosen One dal menu delle evoluzioni: padroneggia Chosen One, ottieni il risveglio da True Hero, abbi 5.000.000 EP massimi e completa le tre prove di Courage e la prova di True Love. Servono 900.000 MP massimi."
   ],
   "block": [
    "Conserva i seguaci caduti come ricordi e potenzia una forza combattente fedele.",
@@ -4557,7 +4624,8 @@
    "Assassinate si sblocca dopo {cfg:nightmare_ult.Tsukiyomi.assassinateRequiredUses} usi di Instant Kill.",
    "Thousand Shadow Deaths: ombre che fanno {cfg:nightmare_ult.Tsukiyomi.shadowDeathDarknessDamage} danni oscuri e bloccano il bersaglio.",
    "Parallel Existence: crea fino a {cfg:nightmare_ult.Raguel.parallelMaxClones} cloni. Ricarica {cfg:nightmare_ult.Raguel.parallelCooldownSeconds} s.",
-   "Con la padronanza Instant Kill fa {cfg:nightmare_ult.Tsukiyomi.killDamageMastered} danni e Assassinate {cfg:nightmare_ult.Tsukiyomi.assassinateDamageMastered}, e Ultraspeed Action va più lontano."
+   "Con la padronanza Instant Kill fa {cfg:nightmare_ult.Tsukiyomi.killDamageMastered} danni e Assassinate {cfg:nightmare_ult.Tsukiyomi.assassinateDamageMastered}, e Ultraspeed Action va più lontano.",
+   "Come ottenerla: evoluzione di Shadow Striker dal menu delle evoluzioni: padroneggia Shadow Striker, con la salute al 50% o meno, e uccidi 500 mob. Servono 600.000 MP massimi."
   ],
   "block": [
    "Instant Kill: {cfg:nightmare_ult.Tsukiyomi.killMagiculeCost} MP di costo base.",
@@ -4581,7 +4649,8 @@
    "Arroganz: apre il menu delle abilità che hai copiato.",
    "Arroganz Alteration: apre il menu per modificare le copie salvate.",
    "Abyss Weapon: trasforma un Imaginary Blade. Serve Material Creation.",
-   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Lucifer.copyChance} a {cfg:nightmare_ult.Lucifer.copyChanceMastered}."
+   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Lucifer.copyChance} a {cfg:nightmare_ult.Lucifer.copyChanceMastered}.",
+   "Come ottenerla: si ottiene insieme a Nodens, God of Abyss: quando impari Nodens, ricevi anche Ultimate Arroganz."
   ],
   "block": [
    "Gestisci le abilità copiate, modifica le copie salvate e trasforma un'arma adatta attraverso l'abisso.",
@@ -4635,7 +4704,8 @@
    "Imprison: chiude il bersaglio in una prigione dimensionale per {cfg:nightmare_ult.UrielOath.imprisonDuration}.",
    "Universal Barrier: alza la tua Universal Barrier.",
    "Insulated Prison: crea una prigione isolata attorno al bersaglio per {cfg:nightmare_ult.UrielOath.insulatedPrisonDuration}.",
-   "Con la padronanza Imprison dura {cfg:nightmare_ult.UrielOath.imprisonDurationMastered} e Insulated Prison {cfg:nightmare_ult.UrielOath.insulatedPrisonDurationMastered}."
+   "Con la padronanza Imprison dura {cfg:nightmare_ult.UrielOath.imprisonDurationMastered} e Insulated Prison {cfg:nightmare_ult.UrielOath.insulatedPrisonDurationMastered}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Imprigiona i nemici e difenditi con barriere dimensionali.",
@@ -4658,7 +4728,8 @@
    "Absolute End: un taglio da {cfg:nightmare_ult.UrielVow.absoluteEndDamage} danni. Costa {cfg:nightmare_ult.UrielVow.absoluteEndCost} magicule, ricarica {cfg:nightmare_ult.UrielVow.absoluteEndCooldown} s.",
    "Nova Break: un fendente a terra che fa danni spaziali, sacri e di recisione. Costa {cfg:nightmare_ult.UrielVow.novaBreakCost} magicule, ricarica {cfg:nightmare_ult.UrielVow.novaBreakCooldown} s.",
    "Imaginary Space: un deposito che accumula l'energia bloccata.",
-   "Con la padronanza Imprison dura di più e Absolute End fa {cfg:nightmare_ult.UrielVow.absoluteEndDamageMastered} danni con un taglio più grande."
+   "Con la padronanza Imprison dura di più e Absolute End fa {cfg:nightmare_ult.UrielVow.absoluteEndDamageMastered} danni con un taglio più grande.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Ritirata: ottenimento e uso disattivati.",
@@ -4682,7 +4753,8 @@
    "True Dragon della tempesta. Nello slot ti dà la magia Storm.",
    "Dragon Summon (tieni premuto): evoca la forma umana di Veldora. Servono i soliti requisiti dei True Dragon.",
    "Storm Break (serve Melt Strike): attacco di fulmine in linea retta da {cfg:nightmare_ult.TrueDragon.breakDamage} danni. Costa {cfg:nightmare_ult.TrueDragon.breakMagiculeCost} magicule, ricarica {cfg:nightmare_ult.TrueDragon.breakCooldown|duration}.",
-   "Con la padronanza devi tenere premuto meno tempo per evocare il drago."
+   "Con la padronanza devi tenere premuto meno tempo per evocare il drago.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
@@ -4699,7 +4771,8 @@
   "summary": "Evocazione umana in arrivo. Usa Pseudo Dragon Body per la forma di drago.",
   "text": [
    "True Dragon della terra. Nello slot ti dà la magia Earth.",
-   "L'evocazione della forma umana non c'è ancora. Per la forma di drago usa Pseudo Dragon Body."
+   "L'evocazione della forma umana non c'è ancora. Per la forma di drago usa Pseudo Dragon Body.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Evocazione umana in arrivo. Usa Pseudo Dragon Body per la forma di drago.",
@@ -4717,7 +4790,8 @@
    "True Dragon del fuoco. Nello slot ti dà la magia Scorch.",
    "Dragon Summon (tieni premuto): evoca la forma umana di Velgrynd. Servono i soliti requisiti dei True Dragon.",
    "Scorch Break (serve Melt Strike): attacco di fuoco in linea retta da {cfg:nightmare_ult.TrueDragon.breakDamage} danni. Costa {cfg:nightmare_ult.TrueDragon.breakMagiculeCost} magicule, ricarica {cfg:nightmare_ult.TrueDragon.breakCooldown|duration}.",
-   "Con la padronanza devi tenere premuto meno tempo per evocare il drago."
+   "Con la padronanza devi tenere premuto meno tempo per evocare il drago.",
+   "Come ottenerla: servono Inner World, più di 100.000 EP e 1.000 MP massimi: uccidi Velgrynd per il suo seme di drago, consumalo e porta il vostro rapporto a 500. Poi ha il 5% di insegnartela a ogni tentativo e costa 1.000.000 MP massimi."
   ],
   "block": [
    "Tieni premuto per evocare la forma umana di Velgrynd.",
@@ -4736,7 +4810,8 @@
    "True Dragon del gelo. Nello slot ti dà la magia Frost.",
    "Dragon Summon (tieni premuto): evoca la forma umana di Velzard. Servono i soliti requisiti dei True Dragon.",
    "Frost Break (serve Melt Strike): attacco di ghiaccio in linea retta da {cfg:nightmare_ult.TrueDragon.breakDamage} danni. Costa {cfg:nightmare_ult.TrueDragon.breakMagiculeCost} magicule, ricarica {cfg:nightmare_ult.TrueDragon.breakCooldown|duration}.",
-   "Con la padronanza devi tenere premuto meno tempo per evocare il drago."
+   "Con la padronanza devi tenere premuto meno tempo per evocare il drago.",
+   "Come ottenerla: servono Inner World, più di 100.000 EP e 1.000 MP massimi: uccidi Velzard per il suo seme di drago, consumalo e porta il vostro rapporto a 500. Poi ha il 5% di insegnartela a ogni tentativo e costa 1.000.000 MP massimi."
   ],
   "block": [
    "Tieni premuto per evocare la forma umana di Velzard.",
@@ -4883,7 +4958,8 @@
    "Integrate: integra Raphael in un ospite adatto, o annulla l'integrazione.",
    "Reconnaissance: scansiona i bersagli vicini per raccogliere informazioni.",
    "Alteration: apre il banco di alterazione.",
-   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}."
+   "Con la padronanza la probabilità di copia passa da {cfg:nightmare_ult.Raphael.copyChance} a {cfg:nightmare_ult.Raphael.copyChanceMastered}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Valuta, studia e lavora i materiali con una serie di strumenti di analisi.",
@@ -4951,7 +5027,8 @@
    "Magicule Breeder Reactor (tieni premuto): attiva il reattore che genera energia da combattimento.",
    "Drago Nova (tieni premuto e rilascia): da {cfg:nightmare_ult.DragoNova.novaMinDamage} a {cfg:nightmare_ult.DragoNova.novaMaxDamage} danni in base alla carica, divisi su {cfg:nightmare_ult.DragoNova.novaPulses} impulsi.",
    "Drago Buster (tieni premuto e rilascia): {cfg:nightmare_ult.DragoNova.busterBeams} raggi da {cfg:nightmare_ult.DragoNova.busterMinDamage} a {cfg:nightmare_ult.DragoNova.busterMaxDamage} danni ciascuno in base alla carica.",
-   "Con la padronanza il reattore resta sempre attivo e la resa arriva al 200%."
+   "Con la padronanza il reattore resta sempre attivo e la resa arriva al 200%.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Aumenta la tua potenza in combattimento e alimenta un Magicule Breeder Reactor.",
@@ -4977,7 +5054,8 @@
    "Justice: usa Castle Guard, l'evocazione di angeli o il dominio; accovacciati e premi per scorrere le azioni.",
    "Hope: usa supporto, potenziamento o cura; accovacciati e premi per scorrere le azioni.",
    "Con padronanza: la ricarica passa da {cfg:extra.Haki.cooldown} a {cfg:extra.Haki.cooldownMastered}.",
-   "Con padronanza: il prosciugamento di MP di Castle Guard passa da {cfg:nightmare_ult.Michael.castleGuardMpDrain} a {cfg:nightmare_ult.Michael.castleGuardMpDrainMastered}."
+   "Con padronanza: il prosciugamento di MP di Castle Guard passa da {cfg:nightmare_ult.Michael.castleGuardMpDrain} a {cfg:nightmare_ult.Michael.castleGuardMpDrainMastered}.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Unisce furto di potere, attacchi dimensionali, supporto eroico e recupero.",
@@ -4999,7 +5077,8 @@
    "Abilità ritirata. Crei e doni benedizioni divine con il potere degli spiritron.",
    "Divine Creation (premi): crea una benedizione divina dalla sua schermata.",
    "Divine Gift (premi): dona una benedizione divina a un bersaglio.",
-   "Divine Blessing of The Paladin (nello slot): i tuoi attacchi aggiungono un colpo sacro pari al 5% degli spiritron accumulati. Non scatta su colpi già sacri o di luce."
+   "Divine Blessing of The Paladin (nello slot): i tuoi attacchi aggiungono un colpo sacro pari al 5% degli spiritron accumulati. Non scatta su colpi già sacri o di luce.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Crea e concedi benedizioni divine grazie al potere degli spiritroni.",
@@ -5141,7 +5220,8 @@
    "Divine Slayer (tieni premuto e rilascia): carichi fino a dieci secondi e scateni una raffica su un bersaglio entro {cfg:nightmare_ult.Balin.slayerRange} blocchi. Costa {cfg:nightmare_ult.Balin.slayerCost} magicule.",
    "Physical Clone: crei un clone con il {cfg:nightmare_ult.Balin.cloneEpRatio|pct} dei tuoi EP. Costa {cfg:nightmare_ult.Balin.cloneCost} magicule, ricarica {cfg:nightmare_ult.Balin.cloneCooldown} s.",
    "Revenge Counter: finché è nello slot accumula i danni che subisci. Premi per scatenarli in un'area. Costa {cfg:nightmare_ult.Balin.revengeCost} magicule.",
-   "Con la padronanza Full Counter rimanda danni per {cfg:nightmare_ult.Balin.reflectMultiplierMastered}, Dark Prominence sale al {cfg:nightmare_ult.Balin.prominenceBonusMastered|pct} e Divine Slayer fa più colpi."
+   "Con la padronanza Full Counter rimanda danni per {cfg:nightmare_ult.Balin.reflectMultiplierMastered}, Dark Prominence sale al {cfg:nightmare_ult.Balin.prominenceBonusMastered|pct} e Divine Slayer fa più colpi.",
+   "Come ottenerla: evoluzione di Coffin of Darkness (si perde) dal menu delle evoluzioni: padroneggialo, porta con te una Hihiirokane Short Sword e tieni 25.000 punti anima. Non devi avere altre Ultimate e costa 2.500.000 MP massimi."
   ],
   "block": [
    "Un'abilità suprema evoluta da Coffin of Darkness. Le sue modalità di combattimento hanno costi e ricariche propri; impararla rende Majin anche un possessore che non lo è.",
@@ -5165,7 +5245,8 @@
    "Absolute Cancel costa {cfg:nightmare_ult.Merlin.absoluteCancelMagiculeCost} magicule, ricarica {cfg:nightmare_ult.Merlin.absoluteCancelCooldownTicks|sec}.",
    "Analyze (tieni premuto {cfg:nightmare_ult.Merlin.analyzeHoldTicks|sec}): copia un incantesimo che vedi. Costa {cfg:nightmare_ult.Merlin.analyzeMagiculeCost} magicule, ricarica {cfg:nightmare_ult.Merlin.analyzeCooldownTicks|sec}.",
    "Chrono Coffin (premi): un impulso congela il tempo per {cfg:nightmare_ult.Merlin.chronoDurationTicks|sec}. Costa {cfg:nightmare_ult.Merlin.chronoMagiculeCost} magicule, ricarica {cfg:nightmare_ult.Merlin.chronoCooldownTicks|sec}.",
-   "Con la padronanza Chrono Coffin dura {cfg:nightmare_ult.Merlin.chronoDurationTicksMastered|sec}."
+   "Con la padronanza Chrono Coffin dura {cfg:nightmare_ult.Merlin.chronoDurationTicksMastered|sec}.",
+   "Come ottenerla: evoluzione di Infinity (si perde) dal menu delle evoluzioni: padroneggia Infinity e 20 magie, impara Sage e Forbidden Knowledge e conserva 10 magie copiate in Infinity."
   ],
   "block": [
    "Aldan, The Morning Star: l'ID di registro resta trnightmare:merlin. Apprenderla concede gli incantesimi elementali, le ricette e i progetti da fabbro disponibili.",
@@ -5187,7 +5268,8 @@
    "Fusion (premi): apre il menu di fusione. Paghi i requisiti di abilità e padronanza della fusione scelta.",
    "Transmutation (premi): gestisci o attivi una fusione trasmutata. Ogni azione ha i suoi costi e ricariche.",
    "Analytical Appraisal (attiva/disattiva): mostra la valutazione. Premi accovacciato per scegliere entità, blocchi o entrambi.",
-   "Analyze (premi): analizza il bersaglio selezionato."
+   "Analyze (premi): analizza il bersaglio selezionato.",
+   "Come ottenerla: evoluzione dal menu delle evoluzioni: impara Analyst e Manufacturer (si perdono), padroneggia 100 abilità e 40 magie e vinci 3 raid. Servono più di 2.000.000 MP massimi."
   ],
   "block": [
    "Un'abilità suprema che unisce Analyst e Nightmare Manufacturer. Impararla concede gli incantesimi elementali, le ricette e i progetti da fabbro disponibili; mantiene i comandi compatibili di fusione e sottomodalità delegate.",
@@ -5270,7 +5352,8 @@
    "Impararla ti dà anche Spacetime Manipulation, Rebirth e una barriera multidimensionale.",
    "Break Down Restoration (premi): spendi punti barriera per recuperare HP. Accovacciati e premi per passare al recupero di magicule.",
    "Dimensional Domination (premi): entri nel tuo mondo interiore eretico per {cfg:nightmare_ult.Lilith.worldDurationTicks|sec}. Costa {cfg:nightmare_ult.Lilith.worldOfHeresyCost} magicule. Lì i colpi fisici normali vengono riflessi.",
-   "Con la padronanza il mondo interiore dà Burden ai nemici vicini, in base ai punti barriera accumulati."
+   "Con la padronanza il mondo interiore dà Burden ai nemici vicini, in base ai punti barriera accumulati.",
+   "Come ottenerla: evoluzione dal menu delle evoluzioni: padroneggia Elegy, Barrier, Multilayer Barrier e Reinforced Barrier e porta l'attributo Barrier a 2.000. Costa 2.000.000 MP massimi."
   ],
   "block": [
    "Quando è attiva, genera ogni secondo punti barriera pari al {cfg:nightmare_ult.Lilith.barrierGenerationPerSecond|pct} degli HP massimi, fino a sei volte gli HP massimi. Disattivarla azzera la riserva.",
@@ -5292,7 +5375,8 @@
    "Water Barrage (premi): due colpi d'acqua da {cfg:nightmare_ult.Livyatan.waterBarrageDamage} danni. Costa {cfg:nightmare_ult.Livyatan.waterBarrageCost} magicule. Accovacciati: sei colpi per {cfg:nightmare_ult.Livyatan.waterBarrageShiftCost} magicule.",
    "Rejection (tieni premuto): impulsi che indeboliscono i nemici. Accovacciati e premi per cambiare postura tra Normal, Defense e Offense.",
    "Slip (tieni premuto): scivoli veloce in orizzontale dove guardi.",
-   "Con la padronanza Flood the Sky dura il doppio e ogni colpo fa 175 danni; Slip è più veloce."
+   "Con la padronanza Flood the Sky dura il doppio e ogni colpo fa 175 danni; Slip è più veloce.",
+   "Come ottenerla: evoluzione di Deluge (si perde) dal menu delle evoluzioni: padroneggia Deluge, Mana Manipulation e Law Manipulation e abbi 2.000.000 EP massimi. Costa 1.800.000 MP massimi."
   ],
   "block": [
    "Quando è attiva, in questo pack moltiplica i danni da acqua al massimo per {ncfg:new_balance.LIVYATAN_WATER_MULTIPLIER}. Crea doppi d'acqua e controlla i campi di battaglia allagati.",
@@ -5363,7 +5447,8 @@
   "text": [
    "Questa abilità suprema non è completa nell'addon installato e al momento non offre poteri attivi separati.",
    "Default: per questa modalità non è implementata alcuna azione attiva.",
-   "Con padronanza: non cambia di per sé danni, costi, ricariche o modalità. Le abilità padroneggiate possono servire per le evoluzioni successive indicate in Unlock."
+   "Con padronanza: non cambia di per sé danni, costi, ricariche o modalità. Le abilità padroneggiate possono servire per le evoluzioni successive indicate in Unlock.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Questa abilità suprema non è completa nell'addon installato e al momento non offre poteri attivi separati.",
@@ -5379,7 +5464,8 @@
   "text": [
    "Memorial Service: scegli fino a tre abilità commemorative. Accovacciati e premi per sistemare i loro slot.",
    "Name Erasure (nello slot): ogni colpo ha l'1% di probabilità di cancellare il nome di un Manas. Premi mirando una creatura colpita per ridarle il nome.",
-   "Con la padronanza usa i valori di analisi e copia di Raphael con padronanza."
+   "Con la padronanza usa i valori di analisi e copia di Raphael con padronanza.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Conserva le abilità commemorative e interferisci con i nomi dei Manas nemici.",
@@ -5416,7 +5502,8 @@
    "Ink Manipulation: con l'abilità nello slot, i colpi fisici danno Inked ai nemici.",
    "Confined Secrets: sigilli per un po' un'abilità del bersaglio. Con una Ultimate può fallire.",
    "Secretive Intentions: tieni selezionata questa modalità per nascondere la tua identità.",
-   "Erase (serve padronanza): cancelli un nemico con abbastanza Inked e provi a tenerne le abilità."
+   "Erase (serve padronanza): cancelli un nemico con abbastanza Inked e provi a tenerne le abilità.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Nascondi la tua identità, sigilla abilità e cancella i nemici marchiati con l'inchiostro.",
@@ -5492,7 +5579,8 @@
    "A mezzogiorno ne fa {calc:compact.product:nightmare_ult.Galatine.cruelSunDamagePerScale~nightmare_ult.Galatine.cruelSunPowerScaleNoon}.",
    "Solar Charged (tieni premuto di giorno): accumuli energia solare. Con una carica piena riporti il giorno di notte.",
    "Crazy Prominence (premi): una raffica di palle di fuoco a ricerca da {cfg:nightmare_ult.Galatine.prominenceDamage} danni ciascuna. Più sole c'è, più palle lanci.",
-   "Altre modalità: Pinnacle of Creation, The One."
+   "Altre modalità: Pinnacle of Creation, The One.",
+   "Come ottenerla: evoluzione di Sunshine dal menu delle evoluzioni: padroneggia Sunshine, ottieni il risveglio da True Hero, sii di una razza divina, abbi 3.000.000 EP massimi e uccidi un True Demon Lord. Servono 4.500.000 MP massimi."
   ],
   "block": [
    "Trai forza dal sole. La luce del giorno potenzia corpo e attacchi; la notte li indebolisce.",
@@ -5515,7 +5603,8 @@
    "Retribution: colpisce i nemici marchiati entro {cfg:nightmare_ult.Azrael.retributionRadius} blocchi con {cfg:nightmare_ult.Azrael.retributionDamagePerLevel} danni spirituali per ogni livello di Salvation.",
    "Purgatory (tieni premuto): insegui e colpisci i nemici marchiati. Quelli molto più deboli possono essere giustiziati e contano come anime salvate.",
    "Polar Star: se è pronta, sopravvivi da solo a un colpo mortale e torni a {calc:compact.azrael.polar_hp} HP. Ricarica {cfg:nightmare_ult.Azrael.polarStarCooldownSeconds} s.",
-   "Con la padronanza Hostility Erasure si attiva con una pressione."
+   "Con la padronanza Hostility Erasure si attiva con una pressione.",
+   "Come ottenerla: non si ottiene in sopravvivenza."
   ],
   "block": [
    "Placa i nemici, segnali per la salvezza e trasforma le anime salvate in una protezione più forte.",

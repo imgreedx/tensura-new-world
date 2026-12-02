@@ -35,7 +35,8 @@
   "summary": "Attivala per aggiungere armatura naturale e robustezza dell'armatura.",
   "text": [
    "Attivala per aggiungere armatura naturale e robustezza dell'armatura.",
-   "Con padronanza: nessun danno, costo, ricarica o modalità in più."
+   "Con padronanza: nessun danno, costo, ricarica o modalità in più.",
+   "Come ottenerla: padroneggia Crocodile Skin, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord. Costa 1.000 MP massimi."
   ],
   "block": [
    "Attivala per aggiungere armatura naturale e robustezza dell'armatura.",
@@ -84,7 +85,8 @@
    "Livello di Paura che un bersaglio deve avere per essere ucciso all'istante dall'aura di Soul Steal: {cfg:elite_ability.BeelzebuthSkill.stealFear}.",
    "Moltiplicatore della salute massima del bersaglio inflitto come danni letali di Soul Steal: {cfg:elite_ability.BeelzebuthSkill.stealDamageMultiplier}.",
    "Padronanza: confronta i valori indicati come \"con padronanza\" qui sopra con quelli normali: portata di predazione, ricarica della conversione di Isolate e ricarica di Provide con padronanza.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Gluttony e Merciless, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Soul Consume: costo base {cfg:elite_ability.BeelzebuthSkill.soulConsumeMagiculeCost} MP.",
@@ -149,7 +151,8 @@
    "Livello della nazione richiesto per imparare Gaia: {cfg:elite_ability.GaiaSkill.requiredNationLevel}.",
    "Chunk rivendicati necessari per apprendere Gaia, in alternativa al livello della nazione: {cfg:elite_ability.GaiaSkill.requiredClaimedChunks}.",
    "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Earth Wall e Stone Shot, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Tectonic Spikes: costo base {cfg:elite_ability.GaiaSkill.spikesCost} MP.",
@@ -252,7 +255,8 @@
    "Magicule prosciugate a ogni tick dell'abilità mentre Ore Sense è attiva: {cfg:elite_ability.HephaestusSkill.oreSenseDrainPerTick|sec}.",
    "Punti qualità di forgiatura fissi concessi a ogni membro della nazione del possessore: {cfg:elite_ability.HephaestusSkill.nationBoonQualityFlat}.",
    "Padronanza: questa classe non prevede miglioramenti numerici separati con padronanza; restano validi il comportamento ereditato dell'abilità e i requisiti di evoluzione.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Godly Craftsman e Creator, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Engrave: costo base {cfg:elite_ability.HephaestusSkill.engraveCostPerLevel} MP.",
@@ -421,7 +425,8 @@
    "Frazione dei danni totali inflitti restituita come cura: {cfg:elite_ability.OuroborosSkill.mawHealFraction}.",
    "Ricarica di Maw: {cfg:elite_ability.OuroborosSkill.mawCooldown} s (unità di ricarica dell'abilità).",
    "Padronanza: confronta i valori indicati come padroneggiati sopra con quelli normali: ricarica della muta con padronanza.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Survivor e Gourmet, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Timeless Fangs: costo base {cfg:elite_ability.OuroborosSkill.fangsCost} MP.",
@@ -483,7 +488,8 @@
    "Di quanti livelli Rapheal può superare il livello massimo di un incantamento: {cfg:elite_ability.RaphealSkill.maxBonusLevel}.",
    "Probabilità percentuale di ottenere una Curse Engraving per ogni incisione sull'oggetto: {cfg:elite_ability.RaphealSkill.curseChance}.",
    "Padronanza: confronta i valori con padronanza indicati sopra con quelli normali: livello di analisi con padronanza, raggio di analisi con padronanza.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Great Sage e Godly Craftsman, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Attivata: bonus fisso ai punti di apprendimento delle abilità {cfg:elite_ability.RaphealSkill.learningPoint}.",
@@ -629,7 +635,8 @@
    "Ricarica di Soul Collapse con padronanza: {cfg:elite_ability.VoidSovereign.soulCollapseCooldownMastered} s (unità di ricarica dell'abilità).",
    "Costo di acquisizione in Magicule: {cfg:elite_ability.VoidSovereign.mpAcquirement}.",
    "Padronanza: confronta i valori con padronanza indicati sopra con quelli normali: livello di occultamento e danni passivi del dominio; danni, dimensione, durata e ricarica di Null Slash; portata, bonus ai danni e ricarica di Event Horizon; danni base, moltiplicatore di carica, raggio del colpo e ricarica di Soul Collapse, tutti con padronanza.",
-   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo."
+   "I valori dei danni sono base, prima di attributi, scalatura con gli EP e difese del bersaglio. Un moltiplicatore agisce sulla sua categoria di danni, non su ogni incantesimo.",
+   "Come ottenerla: padroneggia Voidedge, servono 10.000.000 EP massimi e il risveglio da True Hero o True Demon Lord. Costa 50.000 MP massimi."
   ],
   "block": [
    "Null Slash: costo base {cfg:elite_ability.VoidSovereign.nullSlashMagiculeCost} MP.",

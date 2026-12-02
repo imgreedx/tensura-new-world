@@ -221,7 +221,8 @@
    "Non prende mai giocatori, boss, sottoposti o alleati.",
    "Hunger (tieni premuto): una nebbia rosa di {ncfg:ascension.EVIL_MAJIN_HUNGER_RANGE|int} blocchi fa {ncfg:ascension.EVIL_MAJIN_HUNGER_DAMAGE|int} danni, ruba magicule e a volte un'abilità. Ricarica {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS|int} s.",
    "Accovacciati e premi per scegliere cosa inghiotte Hunger: niente, blocchi, fluidi o tutto.",
-   "Con la padronanza le ricariche scendono a {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS_M|int} s."
+   "Con la padronanza le ricariche scendono a {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS_M|int} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Bubble Majin (che si perde), mangia 50 Majin Candy, servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Attiva: cura completa ogni 10 s · purificazione ogni 5 s · riflette x{ncfg:ascension.EVIL_MAJIN_REFLECT_SPEED_MULT|1} velocità, x{ncfg:ascension.EVIL_MAJIN_REFLECT_DAMAGE_MULT|1} danni",
@@ -461,7 +462,8 @@
    "Accovacciati con Suppress guardando una creatura: la pietra prende i suoi EP invece dei tuoi, e lei li perde per sempre.",
    "Enough is Enough (premi): togli un'abilità a caso alla creatura che guardi e la ricevi come Skill Stone. Ricarica {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS|int} s.",
    "Servono {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO|int}x i suoi EP, {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO_UNIQUE|int}x per una Unique Skill. Non funziona su giocatori e boss protetti.",
-   "Con la padronanza Suppress sale al {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct} e le ricariche si accorciano."
+   "Con la padronanza Suppress sale al {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct} e le ricariche si accorciano.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Sealer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e porta una Suppression Stone con almeno 400.000 tra AP e MP immagazzinati."
   ],
   "block": [
    "Bonus uccisione: +{ncfg:ascension.ONE_WHO_SEALS_KILL_BONUS_PER_KILL|1} SHP massimi per uccisione · limite +{ncfg:ascension.ONE_WHO_SEALS_KILL_BONUS_CAP|int}",
@@ -550,7 +552,8 @@
    "Dragon Infusion (premi): mangi un Dragon Heart che hai in mano per +{ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN|int} EP massimi. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_COOLDOWN_SECONDS|int} s.",
    "Draconic Rage (premi): per {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_DURATION_SECONDS|int} s molti più danni e danni subiti ridotti. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_COOLDOWN_SECONDS|int} s.",
    "Dragon King Roar (tieni premuto): spari insieme i tre soffi, più grandi, a {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE|int} danni per colpo. Ogni soffio paga il suo costo. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_COOLDOWN_SECONDS|int} s.",
-   "Con la padronanza Dragon Infusion dà {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN_MASTERED|int} EP e il ruggito fa {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE_MASTERED|int} danni."
+   "Con la padronanza Dragon Infusion dà {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN_MASTERED|int} EP e il ruggito fa {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE_MASTERED|int} danni.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Dragon Slayer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e porta 30 oggetti Dragon Essence."
   ],
   "block": [
    "Drago ucciso: +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_EP_BONUS|int} EP massimi · +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_ARMOR_BONUS|int} armatura (quando è attiva)",
@@ -573,7 +576,8 @@
    "Se hai almeno {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_INSTAKILL_RATIO|1}x i suoi EP, ogni impulso toglie fino a 20.000 HP.",
    "Zoltraak costa il {ncfg:fix_timeless_mage.MP_PER_SECOND|pct} delle magicule massime al secondo mentre colpisce. Ricarica {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS|int} s.",
    "Magic Dominate (premi): la creatura che guardi entro 30 blocchi dimentica per sempre una magia a caso. Ricarica {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS|int} s.",
-   "Con la padronanza le ricariche scendono a {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS_M|int} s."
+   "Con la padronanza le ricariche scendono a {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS_M|int} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Great Mage (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e impara almeno una magia da ogni scuola tranne MISC."
   ],
   "block": [
    "Attiva: guadagno di padronanza +{ncfg:ascension.TIMELESS_MAGE_PASSIVE_BONUS|int} (x30) · Analisi 3 a 30 blocchi · volo",
@@ -635,7 +639,8 @@
    "Curtain Call (premi): tutto entro {ncfg:ascension.UNBOUND_JESTER_CURTAIN_RADIUS|int} blocchi subisce danni pari alla tua salute attuale, due volte. Ricarica {ncfg:ascension.UNBOUND_JESTER_CURTAIN_COOLDOWN_SECONDS|int} s.",
    "Final Punishment (premi): chi guardi perde il {ncfg:ascension.UNBOUND_JESTER_PUNISH_HP_FRACTION|pct} della salute massima al secondo per {ncfg:ascension.UNBOUND_JESTER_PUNISH_DURATION_SECONDS|int} s.",
    "Se muore in quel tempo assorbi il {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_ABSORB|pct} dei suoi EP. Servono {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_RATIO|1}x i suoi EP. Ricarica {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS|int} s.",
-   "Con la padronanza Chaos Theater e Final Punishment si ricaricano in {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS_M|int} s."
+   "Con la padronanza Chaos Theater e Final Punishment si ricaricano in {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS_M|int} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Imprisoned Jester (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e infliggi 1.000.000 di danni spirituali con Imprisoned Jester."
   ],
   "block": [
    "Nello slot: fisici +{ncfg:ascension.UNBOUND_JESTER_PHYSICAL_BONUS|pct} · magici +{ncfg:ascension.UNBOUND_JESTER_MAGIC_BONUS|pct} · critico {ncfg:ascension.UNBOUND_JESTER_CRIT_CHANCE|pct} per +{ncfg:ascension.UNBOUND_JESTER_CRIT_DAMAGE|pct}",
@@ -657,7 +662,8 @@
    "Sanguine Domain (tieni premuto): ogni secondo togli il {ncfg:ascension.BS_DOMAIN_PERCENT|pct} degli HP massimi ai nemici entro {ncfg:ascension.BS_DOMAIN_RADIUS} blocchi e ti curi. Ricarica {ncfg:ascension.BS_DOMAIN_COOLDOWN} s.",
    "Blood Ascension (premi): HP pieni e forti potenziamenti per {ncfg:ascension.BS_ASCENSION_SECONDS} s. Ricarica {ncfg:ascension.BS_ASCENSION_COOLDOWN} s.",
    "Crimson Judgement (premi): togli il {ncfg:ascension.BS_JUDGEMENT_PERCENT|pct} degli HP massimi a ogni nemico entro {ncfg:ascension.BS_JUDGEMENT_RADIUS} blocchi e ti curi di tutto. Ricarica {ncfg:ascension.BS_JUDGEMENT_COOLDOWN} s.",
-   "Con la padronanza le ricariche scendono a {ncfg:ascension.BS_DOMAIN_COOLDOWN_M} s, {ncfg:ascension.BS_ASCENSION_COOLDOWN_M} s e {ncfg:ascension.BS_JUDGEMENT_COOLDOWN_M} s."
+   "Con la padronanza le ricariche scendono a {ncfg:ascension.BS_DOMAIN_COOLDOWN_M} s, {ncfg:ascension.BS_ASCENSION_COOLDOWN_M} s e {ncfg:ascension.BS_JUDGEMENT_COOLDOWN_M} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Deus Sanguis (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Gli attacchi di sangue prosciugano salute e ripristinano la tua. Attivala per il furto vita in mischia, limitato al {ncfg:new_balance.BLOOD_LIFESTEAL_CAP|pct} dei danni che arrivano davvero a un nemico; colpi annullati e alleati non curano.",
@@ -682,7 +688,8 @@
    "Time Sight (premi): {ncfg:ascension.AST_TIME_SECONDS} s di invulnerabilità con Velocità, Rigenerazione e Resistenza. Ricarica {ncfg:ascension.AST_TIME_COOLDOWN} s.",
    "Judgement Ray (premi): danni magici pari al {ncfg:ascension.AST_RAY_PERCENT|pct} degli HP massimi del nemico che guardi. Ricarica {ncfg:ascension.AST_RAY_COOLDOWN} s.",
    "Perfect Analysis (premi): copi un'abilità a caso dalla creatura che guardi, se non la hai già. Ricarica {ncfg:ascension.AST_COPY_COOLDOWN} s, {ncfg:ascension.ALL_SEEING_TRUTH_UNIQUE_COPY_COOLDOWN} s se copi una Unique Skill.",
-   "Con la padronanza le ricariche si accorciano: Time Sight {ncfg:ascension.AST_TIME_COOLDOWN_M} s, Judgement Ray {ncfg:ascension.AST_RAY_COOLDOWN_M} s, Perfect Analysis {ncfg:ascension.AST_COPY_COOLDOWN_M} s."
+   "Con la padronanza le ricariche si accorciano: Time Sight {ncfg:ascension.AST_TIME_COOLDOWN_M} s, Judgement Ray {ncfg:ascension.AST_RAY_COOLDOWN_M} s, Perfect Analysis {ncfg:ascension.AST_COPY_COOLDOWN_M} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Eye of Mind (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Conferisce valutazione di livello IV a 40 blocchi di portata. Mentre è attiva puoi schivare i normali danni in arrivo e moltiplicare la padronanza ottenuta dalle altre abilità; il bonus di padronanza ha un limite di {ncfg:new_balance.TRUTH_MASTERY_BONUS|pct}.",
@@ -710,7 +717,8 @@
    "Domain of Death si ricarica in {ncfg:ascension.ROD_DOMAIN_COOLDOWN} s.",
    "Reversed Curse (premi): HP pieni e ricariche delle altre abilità azzerate. Ricarica {ncfg:ascension.ROD_REVERSE_COOLDOWN} s.",
    "Sovereign Slash (premi): un ampio fendente fino a {ncfg:ascension.ROD_SLASH_RANGE} blocchi toglie il {ncfg:ascension.ROD_SLASH_PERCENT|pct} degli HP massimi. Ricarica {ncfg:ascension.ROD_SLASH_COOLDOWN} s.",
-   "Con la padronanza Reversed Curse si ricarica in {ncfg:ascension.ROD_REVERSE_COOLDOWN_M} s e Sovereign Slash in {ncfg:ascension.ROD_SLASH_COOLDOWN_M} s."
+   "Con la padronanza Reversed Curse si ricarica in {ncfg:ascension.ROD_REVERSE_COOLDOWN_M} s e Sovereign Slash in {ncfg:ascension.ROD_SLASH_COOLDOWN_M} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia King of Curses (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Finché la possiedi, il tuo allineamento diventa Caos. Quando è attiva, Death's Grip assorbe ogni secondo il {ncfg:ascension.ROD_GRIP_PERCENT|pct} degli HP massimi dei nemici entro {ncfg:ascension.ROD_GRIP_RADIUS} blocchi.",
@@ -735,7 +743,8 @@
    "Lucky Break (premi): per {ncfg:ascension.GOF_LUCKY_SECONDS} s ogni colpo fa da {ncfg:ascension.GOF_LUCKY_MIN}× a {ncfg:ascension.GOF_LUCKY_MAX}× danni. Ricarica {ncfg:ascension.GOF_LUCKY_COOLDOWN} s.",
    "Jackpot (premi): azzera le ricariche delle altre abilità. Ricarica {ncfg:ascension.GOF_JACKPOT_COOLDOWN} s.",
    "Divine Duplication (premi): copia la pila che hai in mano. Non funziona su contenitori e pietre speciali. Ricarica {ncfg:ascension.GOF_DUPE_COOLDOWN} s.",
-   "Con la padronanza le ricariche scendono a {ncfg:ascension.GOF_ROLL_COOLDOWN_M} s, {ncfg:ascension.GOF_LUCKY_COOLDOWN_M} s, {ncfg:ascension.GOF_JACKPOT_COOLDOWN_M} s e {ncfg:ascension.GOF_DUPE_COOLDOWN_M} s."
+   "Con la padronanza le ricariche scendono a {ncfg:ascension.GOF_ROLL_COOLDOWN_M} s, {ncfg:ascension.GOF_LUCKY_COOLDOWN_M} s, {ncfg:ascension.GOF_JACKPOT_COOLDOWN_M} s e {ncfg:ascension.GOF_DUPE_COOLDOWN_M} s.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Trash Gamer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Aggiunge fino a {ncfg:new_balance.FORTUNE_MASTERY_BONUS} di padronanza ai guadagni delle altre abilità. Mentre è attivata, limita un normale colpo subito al {ncfg:ascension.GOF_DAMAGE_CAP|pct} dei tuoi HP massimi; i danni che superano l'invulnerabilità sono esclusi.",
@@ -760,7 +769,8 @@
    "Head Collector (tieni premuto): ogni {ncfg:ascension.APOCALYPSE_BIRD_HEAD_INTERVAL} s {ncfg:ascension.APOCALYPSE_BIRD_HEAD_DAMAGE} danni ai nemici vicini e altrettanti allo spirito. Costa {ncfg:ascension.APOCALYPSE_BIRD_HEAD_MP} magicule al secondo.",
    "Absolute Sentence (premi): zittisce le abilità nemiche che si possono togliere, con {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_DAMAGE} danni per ognuna. Costa {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_MP} magicule.",
    "PUNISHMENT!!! (tieni premuto): rimanda i colpi a chi li ha lanciati. Più tieni premuto, più ne rimandi, fino al colpo intero.",
-   "Non colpisce alleati, sottoposti e giocatori protetti."
+   "Non colpisce alleati, sottoposti e giocatori protetti.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Big Bird, Punishing Bird e Judgement Bird (che si perdono), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Unisce le tre abilità degli uccelli in un'abilità suprema a tema vuoto. I suoi attacchi possono danneggiare la salute fisica e spirituale.",
@@ -887,7 +897,8 @@
    "Shadow Army (premi): gestisci le tue ombre.",
    "Shadow Exchange (premi): scambi posto con una tua ombra.",
    "Ruler's Authority (premi): sollevi un nemico visibile entro 32 blocchi e lo schianti a terra. Costa magicule.",
-   "Monarch's Domain (attiva/disattiva): rafforza le tue ombre nella sua area."
+   "Monarch's Domain (attiva/disattiva): rafforza le tue ombre nella sua area.",
+   "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Shadow Necromancer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
   "block": [
    "Ottieni esperienza dalle ricompense di EP idonee, dalle missioni giornaliere, dai dungeon e dalla progressione del System. Spendi i punti ottenuti nel menu di stato. I bonus alle statistiche sono limitati al {ncfg:new_balance.SYSTEM_STAT_CAP|pct} degli attributi base; oltre quel limite non puoi spendere.",

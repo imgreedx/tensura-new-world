@@ -1,0 +1,444 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "campagna_secondarie"
+	group: "5A7F000000000003"
+	icon: { id: "minecraft:bow" }
+	id: "5A71FF0000000000"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "fangs_n_claws:wild_wolf_spawn_egg" }
+			id: "5A71010100000001"
+			rewards: [{ id: "5A71010300000100", type: "xp", xp: 4 }, { id: "5A71010300000101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:wild_wolf", entityTypeTag: "tensura_voci:cacce/lupi_selvaggi", id: "5A71010200000100", type: "kill", value: 4L }]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "village_taverns:barrel" }
+			id: "5A71010100000002"
+			rewards: [{ id: "5A71010300000200", type: "xp", xp: 4 }, { id: "5A71010300000201", item: { count: 4, id: "minecraft:bread" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71010200000200", item: { count: 1, id: "village_taverns:barrel" }, type: "item" }]
+			x: 1.50d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "vanilla_claws:iron_claws" }
+			id: "5A71010100000003"
+			rewards: [{ id: "5A71010300000300", type: "xp", xp: 4 }]
+			optional: true
+			tasks: [{ id: "5A71010200000300", item: { count: 1, id: "vanilla_claws:iron_claws" }, type: "item" }]
+			x: 3.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "krafted_katanas:iron_katana" }
+			id: "5A71010100000004"
+			rewards: [{ id: "5A71010300000400", type: "xp", xp: 4 }]
+			optional: true
+			tasks: [{ id: "5A71010200000400", item: { count: 1, id: "krafted_katanas:iron_katana" }, type: "item" }]
+			x: 4.50d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A71010100000004"]
+			icon: { id: "krafted_katanas:tamahagane_ingot" }
+			id: "5A71010100000005"
+			rewards: [{ id: "5A71010300000500", type: "xp", xp: 5 }]
+			optional: true
+			tasks: [{ id: "5A71010200000500", item: { count: 1, id: "krafted_katanas:tamahagane_ingot" }, type: "item" }]
+			x: 6.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "fangs_n_claws:fur" }
+			id: "5A71010100000006"
+			rewards: [{ id: "5A71010300000600", type: "xp", xp: 4 }]
+			optional: true
+			tasks: [{ count: 4L, id: "5A71010200000600", item: { count: 1, id: "fangs_n_claws:fur" }, type: "item" }]
+			x: 7.50d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A71010100000006"]
+			icon: { id: "fangs_n_claws:fur_chestplate" }
+			id: "5A71010100000007"
+			rewards: [{ id: "5A71010300000700", type: "xp", xp: 4 }]
+			optional: true
+			tasks: [{ id: "5A71010200000700", item: { count: 1, id: "fangs_n_claws:fur_chestplate" }, type: "item" }]
+			x: 9.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "alexsmobs:animal_dictionary" }
+			id: "5A71010100000008"
+			rewards: [{ id: "5A71010300000800", type: "xp", xp: 3 }]
+			optional: true
+			tasks: [{ id: "5A71010200000800", item: { count: 1, id: "alexsmobs:animal_dictionary" }, type: "item" }]
+			x: 10.50d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70010100000001"]
+			icon: { id: "aquaculture:iron_fishing_rod" }
+			id: "5A71010100000009"
+			rewards: [{ id: "5A71010300000900", type: "xp", xp: 4 }, { id: "5A71010300000901", item: { count: 4, id: "minecraft:cooked_cod" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71010200000900", item: { count: 1, id: "aquaculture:iron_fishing_rod" }, type: "item" }]
+			x: 12.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "fangs_n_claws:scorpion_spawn_egg" }
+			id: "5A71020100000001"
+			rewards: [{ id: "5A71020300000100", type: "xp", xp: 5 }, { id: "5A71020300000101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:scorpion", entityTypeTag: "tensura_voci:cacce/scorpioni", id: "5A71020200000100", type: "kill", value: 4L }]
+			x: 0.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "fangs_n_claws:werewolf_spawn_egg" }
+			id: "5A71020100000002"
+			rewards: [{ id: "5A71020300000200", type: "xp", xp: 5 }, { id: "5A71020300000201", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:werewolf", id: "5A71020200000200", type: "kill", value: 2L }]
+			x: 1.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "samurai_dynasty:steel_ingot" }
+			id: "5A71020100000003"
+			rewards: [{ id: "5A71020300000300", type: "xp", xp: 5 }]
+			optional: true
+			tasks: [{ id: "5A71020200000300", item: { count: 1, id: "samurai_dynasty:steel_ingot" }, type: "item" }]
+			x: 3.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A71020100000003"]
+			icon: { id: "samurai_dynasty:katana" }
+			id: "5A71020100000004"
+			rewards: [{ id: "5A71020300000400", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000400", item: { count: 1, id: "samurai_dynasty:katana" }, type: "item" }]
+			x: 4.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A71020100000004"]
+			icon: { id: "samurai_dynasty:light_samurai_chestplate" }
+			id: "5A71020100000005"
+			rewards: [{ id: "5A71020300000500", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000500", item: { count: 1, id: "samurai_dynasty:light_samurai_chestplate" }, type: "item" }]
+			x: 6.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "wizard_samurai:wizard_samurai_crafting_table" }
+			id: "5A71020100000006"
+			rewards: [{ id: "5A71020300000600", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000600", item: { count: 1, id: "wizard_samurai:wizard_samurai_crafting_table" }, type: "item" }]
+			x: 7.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A71020100000006"]
+			icon: { id: "wizard_samurai:omamori_empty" }
+			id: "5A71020100000007"
+			rewards: [{ id: "5A71020300000700", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000700", item: { count: 1, id: "wizard_samurai:omamori_empty" }, type: "item" }]
+			x: 9.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "hazennstuff:chlorophyte_ingot" }
+			id: "5A71020100000008"
+			rewards: [{ id: "5A71020300000800", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000800", item: { count: 1, id: "hazennstuff:chlorophyte_ingot" }, type: "item" }]
+			x: 10.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "ars_elemental:lesser_fire_focus" }
+			id: "5A71020100000009"
+			rewards: [{ id: "5A71020300000900", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000900", item: { count: 1, id: "ars_elemental:lesser_fire_focus" }, type: "item" }]
+			x: 12.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "fangs_n_claws:ogre_spawn_egg" }
+			id: "5A71030100000001"
+			rewards: [{ id: "5A71030300000100", type: "xp", xp: 8 }, { id: "5A71030300000101", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:ogre", entityTypeTag: "tensura_voci:cacce/ogre", id: "5A71030200000100", type: "kill", value: 3L }]
+			x: 0.00d
+			y: 5.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "wyrmroost:overworld_drake_spawn_egg" }
+			id: "5A71030100000002"
+			rewards: [{ id: "5A71030300000200", type: "xp", xp: 8 }, { id: "5A71030300000201", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "wyrmroost:overworld_drake", id: "5A71030200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 5.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "irons_alchemy:arcane_smithing_table" }
+			id: "5A71030100000003"
+			rewards: [{ id: "5A71030300000300", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71030200000300", item: { count: 1, id: "irons_alchemy:arcane_smithing_table" }, type: "item" }]
+			x: 3.00d
+			y: 5.50d
+		}
+		{
+			dependencies: ["5A71030100000003"]
+			icon: { id: "irons_alchemy:alchemical_tablet" }
+			id: "5A71030100000004"
+			rewards: [{ id: "5A71030300000400", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71030200000400", item: { count: 1, id: "irons_alchemy:alchemical_tablet" }, type: "item" }]
+			x: 4.50d
+			y: 5.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "apotheosis:gem" }
+			id: "5A71030100000005"
+			rewards: [{ id: "5A71030300000500", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71030200000500", item: { count: 1, id: "apotheosis:gem" }, type: "item" }]
+			x: 6.00d
+			y: 5.50d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "veildragons:gravemantle_spawn_egg" }
+			id: "5A71040100000001"
+			rewards: [{ id: "5A71040300000100", type: "xp", xp: 10 }, { id: "5A71040300000101", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "veildragons:anchorjaw_isopod", entityTypeTag: "tensura_voci:cacce/draghi_velo", id: "5A71040200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "wyrmroost:royal_red_spawn_egg" }
+			id: "5A71040100000002"
+			rewards: [{ id: "5A71040300000200", type: "xp", xp: 10 }, { id: "5A71040300000201", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "wyrmroost:royal_red", entityTypeTag: "tensura_voci:cacce/wyrm", id: "5A71040200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "threateningly_mobs:basalt_wyvern_spawn_egg" }
+			id: "5A71040100000003"
+			rewards: [{ id: "5A71040300000300", type: "xp", xp: 10 }, { id: "5A71040300000301", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "threateningly_mobs:basalt_wyvern", entityTypeTag: "tensura_voci:cacce/viverne", id: "5A71040200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "fangs_n_claws:owlbear_spawn_egg" }
+			id: "5A71040100000004"
+			rewards: [{ id: "5A71040300000400", type: "xp", xp: 10 }, { id: "5A71040300000401", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:owlbear", entityTypeTag: "tensura_voci:cacce/orsogufi", id: "5A71040200000400", type: "kill", value: 2L }]
+			x: 4.50d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "withersweapons:brimwrought_ingot" }
+			id: "5A71040100000005"
+			rewards: [{ id: "5A71040300000500", type: "xp", xp: 10 }]
+			optional: true
+			tasks: [{ id: "5A71040200000500", item: { count: 1, id: "withersweapons:brimwrought_ingot" }, type: "item" }]
+			x: 6.00d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "veildragons:gravemantle_alpha_spawn_egg" }
+			id: "5A71050100000001"
+			rewards: [{ id: "5A71050300000100", type: "xp", xp: 15 }, { id: "5A71050300000101", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "veildragons:anchorjaw_isopod_alpha", entityTypeTag: "tensura_voci:cacce/draghi_velo_alfa", id: "5A71050200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 11.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "trnightmare:wild_dragon_spawn_egg" }
+			id: "5A71050100000002"
+			rewards: [{ id: "5A71050300000200", type: "xp", xp: 15 }, { id: "5A71050300000201", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:wild_dragon", id: "5A71050200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 11.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "threateningly_mobs:terra_dragon_re_spawn_egg" }
+			id: "5A71050100000003"
+			rewards: [{ id: "5A71050300000300", type: "xp", xp: 15 }, { id: "5A71050300000301", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "block_factorys_bosses:infernal_dragon", entityTypeTag: "tensura_voci:cacce/draghi_fuoco_terra", id: "5A71050200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 11.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "irons_alchemy:ice_key" }
+			id: "5A71050100000004"
+			rewards: [{ id: "5A71050300000400", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ id: "5A71050200000400", item: { count: 1, id: "irons_alchemy:ice_key" }, type: "item" }]
+			x: 4.50d
+			y: 11.00d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "minecraft:dragon_head" }
+			id: "5A71060100000001"
+			rewards: [{ id: "5A71060300000100", type: "xp", xp: 10 }, { id: "5A71060300000101", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:dragon_lord", id: "5A71060200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 13.75d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "trnightmare:death_knight_spawn_egg" }
+			id: "5A71060100000002"
+			rewards: [{ id: "5A71060300000200", type: "xp", xp: 10 }, { id: "5A71060300000201", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:death_knight", entityTypeTag: "tensura_voci:cacce/cavalieri_morte", id: "5A71060200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 13.75d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "threateningly_mobs:abyss_fang_spawn_egg" }
+			id: "5A71060100000003"
+			rewards: [{ id: "5A71060300000300", type: "xp", xp: 10 }, { id: "5A71060300000301", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "threateningly_mobs:abyss_fang", entityTypeTag: "tensura_voci:cacce/abisso", id: "5A71060200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 13.75d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "irons_alchemy:profaned_soulcaller" }
+			id: "5A71060100000004"
+			rewards: [{ id: "5A71060300000400", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71060200000400", item: { count: 1, id: "irons_alchemy:profaned_soulcaller" }, type: "item" }]
+			x: 4.50d
+			y: 13.75d
+		}
+		{
+			dependencies: ["5A70070100000001"]
+			icon: { id: "trnightmare:chaos_dragon_spawn_egg" }
+			id: "5A71070100000001"
+			rewards: [{ id: "5A71070300000100", type: "xp", xp: 6 }, { id: "5A71070300000101", item: { count: 10, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:dragon_clone_veldora", entityTypeTag: "tensura_voci:cacce/cloni_draghi", id: "5A71070200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 16.50d
+		}
+		{
+			dependencies: ["5A70070100000001"]
+			icon: { id: "trnightmare:void_serpent_spawn_egg" }
+			id: "5A71070100000002"
+			rewards: [{ id: "5A71070300000200", type: "xp", xp: 6 }, { id: "5A71070300000201", item: { count: 10, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:void_serpent", entityTypeTag: "tensura_voci:cacce/serpenti_vuoto", id: "5A71070200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 16.50d
+		}
+	]
+}

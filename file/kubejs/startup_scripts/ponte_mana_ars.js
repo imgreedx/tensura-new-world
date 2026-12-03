@@ -7,7 +7,7 @@
 //  - i danni degli incantesimi di Ars sono moltiplicati come quelli di Iron's, per stare alla pari con Tensura
 // Va in startup_scripts: gli eventi nativi vanno registrati una sola volta, all'avvio del gioco.
 
-const RAPPORTO = 50          // DEVE restare 50 finche MixinManaArsMagicula (Java) usa 50: il passaggio a 200 e in Fase C
+const RAPPORTO = 200         // uguale a MixinManaArsMagicula (Java) e a Iron's (fase C, 03/12)
 const MOLTIPLICATORE_DANNI = 4 // danni di Ars: 4 (Iron's usa 6). Fase B 03/12/2026
 
 // TensuraAttributes NON va caricata all'avvio: la sua inizializzazione legge la config di Tensura,

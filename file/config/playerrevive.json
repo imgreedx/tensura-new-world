@@ -1,7 +1,7 @@
 {
   "banPlayerAfterDeath": false,
   "bleeding": {
-    "bleedTime": 1200,
+    "bleedTime": 600,
     "triggerForCreative": true,
     "bleedingMessage": true,
     "bleedingMessageTrackingOnly": true,
@@ -18,7 +18,7 @@
     "affectHunger": true,
     "remainingHunger": 6,
     "initialDamageCooldown": 10,
-    "bleedingHealth": 10,
+    "bleedingHealth": 4,
     "disableMobDamage": true,
     "disablePlayerDamage": false,
     "disableOtherDamage": false,

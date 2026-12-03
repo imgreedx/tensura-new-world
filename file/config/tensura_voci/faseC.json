@@ -1,0 +1,26 @@
+{
+  "tetti_attributi": {
+    "attivo": true,
+    "nota": "Valore massimo dell'attributo (totale finale). Chiave = id dell'attributo.",
+    "massimi": {
+      "apothic_attributes:dodge_chance": 0.6,
+      "apothic_attributes:life_steal": 0.15,
+      "apothic_attributes:crit_damage": 3.0,
+      "apothic_attributes:cooldown_reduction": 0.5,
+      "irons_spellbooks:spell_power": 2.0,
+      "irons_spellbooks:cooldown_reduction": 1.5
+    }
+  },
+  "anelli_ward": {
+    "attivo": true,
+    "protezione": 0.5
+  },
+  "killing_spell": {
+    "non_sui_boss": true,
+    "vita_da_boss": 300.0
+  },
+  "seconde_vite": {
+    "attivo": true,
+    "ricarica_totem_minuti": 10
+  }
+}

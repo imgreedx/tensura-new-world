@@ -1,0 +1,1370 @@
+{
+ "attivo": true,
+ "nota": "Requisiti oltre agli EP (EP 50% + requisito 50%). Si applicano solo alle razze che oggi chiedono solo EP. Tipi: uccisioni, abilita, consumo, porta, boss. Si modifica senza ricompilare.",
+ "razze": {
+  "ascension:abyssal_dragonewt": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "ascension:archangel": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "ascension:beholder": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:blood_noble": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "ascension:bog_ancient": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "ascension:chaos_dragon": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:chaotic_deity": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:cosmic_deity": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:death_knight": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "ascension:death_tyrant": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:dullahan": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "ascension:frog_monarch": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:giant_frog": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "ascension:kindred_bloodfiend": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "ascension:lich": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "ascension:mage_skeleton": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "ascension:monkey_martial_artist": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "ascension:monkey_warrior": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": false
+  },
+  "ascension:phantom_djinn": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "ascension:poison_toad": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "ascension:seraphim": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "ascension:six_tail_fox": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "ascension:spectator_gazer": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "ascension:swamp_sovereign": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "ascension:trickster_djinn": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "ascension:undead_skeleton": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "ascension:venom_lord": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "ascension:void_dragonewt": {
+   "tipo": "abilita",
+   "id": "tensura:spatial_manipulation",
+   "padroneggiata": true
+  },
+  "mysticism:arch_angel": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "mysticism:arch_fallen": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "mysticism:army_wasp": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:army_wasp_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:black_fang": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": false
+  },
+  "mysticism:blue_centipede": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "mysticism:blue_centipede_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "mysticism:divine_army_wasp": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_blue_centipede": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_drone_beetle": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_elemental": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_fire_ant": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_hardshell_ant": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_lixivant_mantis": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_loxodrome_scorpion": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_majin_elemental": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_preying_mantis": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_purple_centipede": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_queen_wasp": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_singularity_scorpion": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_stag_beetle": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_tengu": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_wolf": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:divine_yellow_centipede": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:drone_beetle": {
+   "tipo": "abilita",
+   "id": "tensura:lightning_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:drone_beetle_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:elemental_lord": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "mysticism:empty": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "mysticism:fallen_arch_angel": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "mysticism:fallen_greater_angel": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": false
+  },
+  "mysticism:field_officer": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": false
+  },
+  "mysticism:fire_ant": {
+   "tipo": "abilita",
+   "id": "tensura:flame_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:fire_ant_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:general": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "mysticism:greater_angel": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "mysticism:greater_elemental": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "mysticism:greater_fallen": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": false
+  },
+  "mysticism:hardshell_ant": {
+   "tipo": "abilita",
+   "id": "tensura:flame_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:hardshell_ant_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:heavenly_restriction": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:lixivant_mantis": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:lixivant_mantis_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:loxodrome_scorpion": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "mysticism:loxodrome_scorpion_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "mysticism:medium_elemental": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "mysticism:preying_mantis": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:preying_mantis_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:purple_centipede": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "mysticism:purple_centipede_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "mysticism:queen_wasp": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:queen_wasp_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:reaper_aberration": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:remnant": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "mysticism:restricted_saint": {
+   "tipo": "abilita",
+   "id": "tensura:steel_strength",
+   "padroneggiata": true
+  },
+  "mysticism:singularity_scorpion": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "mysticism:singularity_scorpion_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "mysticism:soul_aberration": {
+   "tipo": "abilita",
+   "id": "tensura:sound_manipulation",
+   "padroneggiata": true
+  },
+  "mysticism:soul_shrieker": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature del sottosuolo"
+  },
+  "mysticism:staff_officer": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "mysticism:stag_beetle": {
+   "tipo": "abilita",
+   "id": "tensura:lightning_manipulation",
+   "padroneggiata": false
+  },
+  "mysticism:stag_beetle_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:true_dragonoid": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "mysticism:warden": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "mysticism:whole": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "mysticism:yellow_centipede": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "mysticism:yellow_centipede_insectar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "tensura:arch_daemon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "tensura:beast_lord": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_haki",
+   "padroneggiata": true
+  },
+  "tensura:death_oni": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:divine_beast": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_bird": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_boar": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_dragon": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_dwarf": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_elf": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_fighter": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_fish": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_giant": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_human": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_oni": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_skeleton": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:divine_vampire": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:enlightened_dwarf": {
+   "tipo": "abilita",
+   "id": "tensura:steel_strength",
+   "padroneggiata": true
+  },
+  "tensura:enlightened_elf": {
+   "tipo": "abilita",
+   "id": "tensura:multilayer_barrier",
+   "padroneggiata": true
+  },
+  "tensura:enlightened_hobgoblin": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": true
+  },
+  "tensura:enlightened_human": {
+   "tipo": "abilita",
+   "id": "tensura:thought_acceleration",
+   "padroneggiata": true
+  },
+  "tensura:enlightened_merfolk": {
+   "tipo": "abilita",
+   "id": "tensura:water_domination",
+   "padroneggiata": true
+  },
+  "tensura:enlightened_ogre": {
+   "tipo": "abilita",
+   "id": "tensura:steel_strength",
+   "padroneggiata": true
+  },
+  "tensura:giant": {
+   "tipo": "uccisioni",
+   "n": 10,
+   "rango": "B",
+   "famiglia": "giganti"
+  },
+  "tensura:god_slime": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura:greater_daemon": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": false
+  },
+  "tensura:harpy_queen": {
+   "tipo": "abilita",
+   "id": "tensura:wind_domination",
+   "padroneggiata": true
+  },
+  "tensura:high_orc": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "bestie"
+  },
+  "tensura:hobgoblin": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "bestie"
+  },
+  "tensura:spirit_bird": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:spirit_boar": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:spirit_oni": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:spirit_skeleton": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:true_dragonewt": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura:vampire_lord": {
+   "tipo": "boss",
+   "n": 2
+  },
+  "tensura:vampire_overcomer": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "tensura:wight_king": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": true
+  },
+  "tensura_kumodesu:arachne": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura_kumodesu:arch_taratect": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura_kumodesu:ede_saine": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "tensura_kumodesu:great_poison_taratect": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura_kumodesu:great_taratect": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "tensura_kumodesu:greater_taratect": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "tensura_kumodesu:lesser_poison_taratect": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "tensura_kumodesu:lesser_taratect": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "tensura_kumodesu:orthocadinaht": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura_kumodesu:poison_taratect": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "tensura_kumodesu:queen_taratect": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "tensura_kumodesu:small_poison_taratect": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "tensura_kumodesu:small_taratect": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_poison",
+   "padroneggiata": false
+  },
+  "tensura_kumodesu:taratect": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "tensura_kumodesu:zoa_ele": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_corrosion",
+   "padroneggiata": true
+  },
+  "tensura_voci:abyssal_merfolk": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:arcidiavolo": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "tensura_voci:ascetic_human": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:attore_pandora": {
+   "tipo": "abilita",
+   "id": "tensura:thought_acceleration",
+   "padroneggiata": true
+  },
+  "tensura_voci:awakened_human": {
+   "tipo": "abilita",
+   "id": "tensura:danger_sense",
+   "padroneggiata": false
+  },
+  "tensura_voci:battle_oni": {
+   "tipo": "boss",
+   "n": 2
+  },
+  "tensura_voci:battlewill_human": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "qualsiasi"
+  },
+  "tensura_voci:beast_champion": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": false
+  },
+  "tensura_voci:beast_warrior": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "tensura_voci:beastketeer": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "tensura_voci:custode_suprema": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "tensura_voci:dragonewt_lord": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_haki",
+   "padroneggiata": true
+  },
+  "tensura_voci:elder_dwarf": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "tensura_voci:elder_elf": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:elfo_oscuro_supremo": {
+   "tipo": "abilita",
+   "id": "tensura:multilayer_barrier",
+   "padroneggiata": true
+  },
+  "tensura_voci:forest_elf": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "creature magiche"
+  },
+  "tensura_voci:forge_dwarf": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 6
+  },
+  "tensura_voci:gale_harpy": {
+   "tipo": "abilita",
+   "id": "tensura:wind_manipulation",
+   "padroneggiata": false
+  },
+  "tensura_voci:giant_warlord": {
+   "tipo": "porta",
+   "oggetto": "minecraft:ancient_debris",
+   "n": 8
+  },
+  "tensura_voci:goblin_lord": {
+   "tipo": "consumo",
+   "oggetto": "tensura:royal_blood",
+   "n": 3
+  },
+  "tensura_voci:goblin_rider": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "tensura_voci:grave_wight": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "non morti"
+  },
+  "tensura_voci:great_slime": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "slime"
+  },
+  "tensura_voci:harpy_elder": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:high_dragonewt": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:high_dwarf": {
+   "tipo": "abilita",
+   "id": "tensura:earth_manipulation",
+   "padroneggiata": false
+  },
+  "tensura_voci:high_elf": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "tensura_voci:high_hobgoblin": {
+   "tipo": "abilita",
+   "id": "tensura:abilita_strength",
+   "padroneggiata": false
+  },
+  "tensura_voci:high_merfolk": {
+   "tipo": "abilita",
+   "id": "tensura:water_manipulation",
+   "padroneggiata": false
+  },
+  "tensura_voci:iron_dwarf": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "creature del sottosuolo"
+  },
+  "tensura_voci:lizardman_chief": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature di palude"
+  },
+  "tensura_voci:lizardman_warrior": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "creature di palude"
+  },
+  "tensura_voci:magic_slime": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "slime"
+  },
+  "tensura_voci:magisteel_slime": {
+   "tipo": "porta",
+   "oggetto": "tensura:pure_magisteel_nugget",
+   "n": 8
+  },
+  "tensura_voci:ogre_chieftain": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": false
+  },
+  "tensura_voci:ogre_hermit": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "tensura_voci:ogre_warrior": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "demoni"
+  },
+  "tensura_voci:orc_general": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "tensura_voci:orc_king": {
+   "tipo": "boss",
+   "n": 1
+  },
+  "tensura_voci:overlord": {
+   "tipo": "boss",
+   "n": 2
+  },
+  "tensura_voci:reef_merfolk": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "creature marine"
+  },
+  "tensura_voci:sage_oni": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "tensura_voci:signora_vampiri": {
+   "tipo": "boss",
+   "n": 2
+  },
+  "tensura_voci:sky_harpy": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature volanti"
+  },
+  "tensura_voci:slime_lord": {
+   "tipo": "abilita",
+   "id": "tensura:multilayer_barrier",
+   "padroneggiata": true
+  },
+  "tensura_voci:spirit_pact_elf": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature magiche"
+  },
+  "tensura_voci:tide_merfolk": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature marine"
+  },
+  "tensura_voci:trained_human": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "D",
+   "famiglia": "qualsiasi"
+  },
+  "tensura_voci:vampire_noble": {
+   "tipo": "boss",
+   "n": 1
+  },
+  "tensura_voci:wight_knight": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": false
+  },
+  "tensura_voci:wight_lord": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "traddon:diamond_sovereign": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "traddon:geode_golem": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "traddon:prism_knight": {
+   "tipo": "abilita",
+   "id": "tensura:earth_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:abyss_scourge": {
+   "tipo": "abilita",
+   "id": "tensura:flame_manipulation",
+   "padroneggiata": false
+  },
+  "trnightmare:abyss_wing": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:apewolf_oni": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "trnightmare:axolotl_knight": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:axolotl_steel_spirit": {
+   "tipo": "abilita",
+   "id": "tensura:water_manipulation",
+   "padroneggiata": false
+  },
+  "trnightmare:axolotl_wizard": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:big_cutie": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "trnightmare:burning_emperor_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:calamity_sage_beast": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "trnightmare:contractor": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:dark_sage_beast": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "trnightmare:death_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:death_meister": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "costrutti"
+  },
+  "trnightmare:demon_knight": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:demon_prince": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:divine_chimera": {
+   "tipo": "abilita",
+   "id": "tensura:steel_strength",
+   "padroneggiata": true
+  },
+  "trnightmare:divine_demonoid": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:divine_enroki": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "demoni"
+  },
+  "trnightmare:divine_fox": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:divine_gehenna_dragon": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:divine_vivid_elf": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:divine_void_dragon": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:dragon_lord": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:dread_wyvern": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature di drago"
+  },
+  "trnightmare:earthshaker_dancer": {
+   "tipo": "abilita",
+   "id": "tensura:earth_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:eidolon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:einherjar": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:ender_dragon_prince": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:enlightened_sage_beast": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "trnightmare:enlightened_vivid_elf": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "creature magiche"
+  },
+  "trnightmare:evolved_meister": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "costrutti"
+  },
+  "trnightmare:fairy_druid": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:fairy_princess": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "trnightmare:fang_of_earth": {
+   "tipo": "abilita",
+   "id": "tensura:earth_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:fracture_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:gehenna_dragon": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:giant_dancer": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "trnightmare:giant_elder": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "trnightmare:giant_king": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:giant_queen": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:giant_warrior": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "trnightmare:god_of_earth": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:greater_mystic_fox": {
+   "tipo": "abilita",
+   "id": "tensura:flame_manipulation",
+   "padroneggiata": false
+  },
+  "trnightmare:greater_next_generation": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "umanoidi"
+  },
+  "trnightmare:greater_shadow_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:guardian_of_the_tree": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:hell_rizer": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:hermit": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:high_class_demon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:infernal_wing": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:jedidiah": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:knight_black": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:lesser_shadow_dragon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:medium_ender_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:medium_zombie_dragon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:mid_class_demon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:daemon_essence",
+   "n": 3
+  },
+  "trnightmare:mutant_giant": {
+   "tipo": "porta",
+   "oggetto": "tensura:magic_ore",
+   "n": 12
+  },
+  "trnightmare:myrddin": {
+   "tipo": "boss",
+   "n": 6
+  },
+  "trnightmare:nameless_goddess": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "trnightmare:ninehead": {
+   "tipo": "abilita",
+   "id": "tensura:flame_manipulation",
+   "padroneggiata": true
+  },
+  "trnightmare:ninetail": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:one_eyed_god": {
+   "tipo": "abilita",
+   "id": "tensura:earth_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:parallel_existence": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": false
+  },
+  "trnightmare:perfect_doppelganger": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:princess_of_goddess": {
+   "tipo": "abilita",
+   "id": "tensura:magic_aura",
+   "padroneggiata": true
+  },
+  "trnightmare:royal_demon": {
+   "tipo": "abilita",
+   "id": "tensura:mortal_fear",
+   "padroneggiata": true
+  },
+  "trnightmare:ruin_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:saint_sage_beast": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "bestie"
+  },
+  "trnightmare:saint_vivid_elf": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "trnightmare:salamander_assassin": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:salamander_warlock": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:serpent_zinnia_slime": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "slime"
+  },
+  "trnightmare:shadow_mimic": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "umanoidi"
+  },
+  "trnightmare:shatter_dragon": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:sorcerer": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:soul_beast": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:thought_leech": {
+   "tipo": "abilita",
+   "id": "tensura:shadow_motion",
+   "padroneggiata": false
+  },
+  "trnightmare:trickster_sage_beast": {
+   "tipo": "abilita",
+   "id": "tensura:magic_sense",
+   "padroneggiata": false
+  },
+  "trnightmare:tyrant_shadow_dragon": {
+   "tipo": "abilita",
+   "id": "tensura:flame_domination",
+   "padroneggiata": true
+  },
+  "trnightmare:vile_pitch_elf": {
+   "tipo": "uccisioni",
+   "n": 15,
+   "rango": "C",
+   "famiglia": "demoni"
+  },
+  "trnightmare:void_dragon": {
+   "tipo": "boss",
+   "n": 4
+  },
+  "trnightmare:wanderer": {
+   "tipo": "consumo",
+   "oggetto": "tensura:elemental_essence",
+   "n": 3
+  },
+  "trnightmare:witch_hunter_meister": {
+   "tipo": "abilita",
+   "id": "tensura:strengthen_body",
+   "padroneggiata": false
+  }
+ }
+}

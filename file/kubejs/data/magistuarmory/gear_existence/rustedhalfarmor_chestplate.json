@@ -1,0 +1,13 @@
+{
+  "type": "magistuarmory:rustedhalfarmor_chestplate",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "magistuarmory:brigandine_chestplate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmory"
+    }
+  ]
+}

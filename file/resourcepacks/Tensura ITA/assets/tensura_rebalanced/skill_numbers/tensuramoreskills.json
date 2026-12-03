@@ -47,14 +47,14 @@
   "scales": "none",
   "summary": "Costo di Ars Weiss con padronanza: {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCostMastered}",
   "text": [
-   "Magia di acqua e ghiaccio con tre modalità.",
+   "Magia di acqua e ghiaccio con tre modalità. Si attiva e si disattiva.",
    "Attivata: i tuoi danni d'acqua e ghiaccio sono moltiplicati per {ncfg:tensuramoreskills.GRAND.albisVina.toggledWaterIceDamageMultiplier} e i colpi possono dare Albis Diamond Dust.",
-   "Ars Weiss: evochi {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCloneCount} cloni che attaccano con raggi e lance. Costa {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCost} magicule.",
-   "Riville Calantibium: un colpo da {ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamage} danni, portata {ncfg:tensuramoreskills.GRAND.albisVina.rivilleRange} blocchi, che trapassa i bersagli.",
+   "Ars Weiss (premi): evochi {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCloneCount} cloni che attaccano con raggi e lance. Costa {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCost} magicule.",
+   "Riville Calantibium (tieni premuto 0,6 s, rilascia mirando): {ncfg:tensuramoreskills.GRAND.albisVina.rivilleDamage} danni, portata {ncfg:tensuramoreskills.GRAND.albisVina.rivilleRange} blocchi, trapassa i bersagli.",
    "Riville Calantibium costa {ncfg:tensuramoreskills.GRAND.albisVina.rivilleCost} magicule.",
-   "Stellas Natea: lanci {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearCount} lance da {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamage} danni l'una, portata {ncfg:tensuramoreskills.GRAND.albisVina.stellasRange} blocchi.",
+   "Stellas Natea (tieni premuto 0,9 s, rilascia mirando): {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearCount} lance da {ncfg:tensuramoreskills.GRAND.albisVina.stellasSpearDamage} danni, portata {ncfg:tensuramoreskills.GRAND.albisVina.stellasRange} blocchi.",
    "Stellas Natea costa {ncfg:tensuramoreskills.GRAND.albisVina.stellasCost} magicule.",
-   "Con la padronanza costi più bassi, più cloni e lance, danni e portata maggiori."
+   "Con la padronanza costi diversi, ma più cloni, lance, danni e portata, e il tempo di tenuta scende a 0,4 s e 0,7 s."
   ],
   "block": [
    "Ars Weiss: con padronanza ? {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCostMastered} : {ncfg:tensuramoreskills.GRAND.albisVina.arsWeissCost} MP di costo base.",
@@ -126,8 +126,10 @@
   "scales": "none",
   "summary": "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
   "text": [
-   "Lionheart (tieni premuto): dopo la carica salva il tuo stato e ti tiene bloccato lì finché tieni premuto. In cambio perdi parte della vita massima.",
-   "Little King: metti un cuore finto su una creatura vicina. Finché resta lì, la tua vita, vita spirituale, magicule, Aura, EP ed effetti non cambiano.",
+   "Lionheart (tieni premuto 1 s): dopo la carica salva il tuo stato e ti tiene bloccato lì finché tieni premuto.",
+   "Per 5 s è sicuro. Dopo, ogni 5 s perdi il 20% delle magicule massime e il 20% della vita massima (per 5 minuti).",
+   "Little King (premi): metti un cuore finto sul sottoposto che guardi. Deve essere vivo e vicino, entro {ncfg:tensuramoreskills.GRAND.authorityOfGreed.heartRange} blocchi.",
+   "Finché il cuore resta lì, la tua vita, vita spirituale, magicule, Aura, EP ed effetti non cambiano.",
    "Con la padronanza la portata di Heart passa da {ncfg:tensuramoreskills.GRAND.authorityOfGreed.heartRange} a {ncfg:tensuramoreskills.GRAND.authorityOfGreed.heartRangeMastered}."
   ],
   "block": [
@@ -145,14 +147,14 @@
   "scales": "none",
   "summary": "Riduzione passiva dei danni: {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.passiveDamageReduction}",
   "text": [
-   "Riduce i danni che subisci, riflette i proiettili e ti fa contrattaccare.",
-   "Glass Prophecy: un copione di vetro con portata {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.rippleScriptRange} blocchi che aumenta i tuoi danni.",
-   "Mirrorfield: un campo di specchi di {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldRadius} blocchi colpisce i nemici con {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldDamage} danni e li rallenta.",
-   "Moment of Truth: consumi i ricordi raccolti e colpisci entro {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthRadius} blocchi, fino a {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamage} danni, e accechi.",
-   "Planetfall: un impatto di {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallRadius} blocchi da {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamage} danni più una parte della vita. Acceca e indebolisce.",
-   "Costi: Glass Prophecy {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.rippleScriptCost}, Mirrorfield {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldCost} magicule.",
-   "Moment of Truth {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthCost}, Planetfall {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallCost} magicule.",
-   "Inversion: alla morte ottieni Magic Barrier e Self Regeneration.",
+   "Attivata riduce del 40% i danni che subisci, riflette i proiettili e ti fa contrattaccare.",
+   "Glass Prophecy (premi guardando un nemico): un copione di vetro con portata {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.rippleScriptRange} blocchi che aumenta i tuoi danni su di lui.",
+   "Mirrorfield (tieni premuto): un campo di specchi di {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldRadius} blocchi colpisce i nemici con {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldDamage} danni e li rallenta.",
+   "Moment of Truth (premi): consumi i ricordi raccolti e colpisci entro {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthRadius} blocchi, fino a {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthMaxDamage} danni, e accechi.",
+   "Planetfall (premi): un impatto di {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallRadius} blocchi da {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallBaseDamage} danni più una parte della vita. Acceca e indebolisce.",
+   "Costi: Glass Prophecy {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.rippleScriptCost} e Mirrorfield {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.mirrorfieldCost} magicule.",
+   "Costi: Moment of Truth {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.truthCost} e Planetfall {ncfg:tensuramoreskills.GRAND.axiomLordOfReflectedJudgment.planetfallCost} magicule.",
+   "Inversion: con la padronanza e l'abilità attivata, un colpo mortale non ti uccide: recuperi vita e ottieni Magic Barrier e Self Regeneration.",
    "Con la padronanza Planetfall e Moment of Truth crescono in raggio e danni, e il contrattacco diventa più forte.",
    "Come ottenerla: padroneggia Reflector. Costa 500.000 MP massimi."
   ],
@@ -237,13 +239,13 @@
   "scales": "none",
   "summary": "Brandisci un'alabarda cinerea e diffondi un regno di conquista rosso sangue.",
   "text": [
-   "Conquest: un fendente da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestSweepDamage} danni, {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestChargedDamage} se caricato.",
-   "Conquest costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestCost} magicule.",
-   "Plague and Pestilence: fendenti da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueBaseDamage} danni che danno penalità a caso. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueCost} magicule.",
-   "Bang: un'esplosione da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangDamage} danni, {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.totalWarBangDamage} in Total War.",
-   "Bang costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangCost} magicule.",
-   "Cloud the Skies: copre il cielo di nubi. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.cloudCost} magicule.",
-   "Fang and Serpent (Guilt): accumuli colpa che aumenta i danni finali. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.fangCost} magicule.",
+   "Colpa (Guilt): la risorsa di Caedros. Sale piano da sola e ogni 10.000 sale di un livello (massimo 10). Fang and Serpent la usa, Cloud the Skies la consuma tutta.",
+   "Conquest: evochi un'alabarda cinerea, scatti e fendi: {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestSweepDamage} danni. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestCost} magicule.",
+   "Conquest, premi ancora: carichi 5 s e scagli un'onda in avanti da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.conquestChargedDamage} danni.",
+   "Plague and Pestilence: fendenti da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueBaseDamage} danni con penalità a caso. Premi ancora per teleportarti sul bersaglio. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueCost} magicule.",
+   "Bang: linea in avanti da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangDamage} danni, {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.totalWarBangDamage} in Total War. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.bangCost} magicule.",
+   "Cloud the Skies: carichi 5 s e consumi tutta la colpa: per 2 minuti nemici indeboliti e tu potenziato. Chi uccidi perde le abilità. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.cloudCost} magicule.",
+   "Fang and Serpent (Guilt): usa la colpa per un attacco che aumenta i danni finali. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.fangCost} magicule.",
    "Construct: crei un costrutto da {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructDamage} danni. Costa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.constructCost} magicule.",
    "Con la padronanza Plague fa {ncfg:tensuramoreskills.GRAND.caedrosGodOfConquest.plagueMasteredDamage} danni con più fendenti e più portata, e Construct arriva più lontano.",
    "Come ottenerla: entra in Paths con almeno 5.000.000 EP massimi, evoca Feldway con un Mithril block su una base 3x3 di Pure Magisteel e sconfiggi l'Awakened Feldway, poi scegli questa autorità nella schermata della ricompensa."
@@ -324,13 +326,13 @@
   "summary": "Costo di Ars Weiss con padronanza: {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.arsWeissCostMastered}",
   "text": [
    "Rafforza la tua magia: danni d'acqua e ghiaccio x{ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.waterIceDamageMultiplier}, tutti i danni magici x{ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.allMagicDamageMultiplier}.",
-   "Ars Weiss: Grand Choir: evochi {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.arsWeissCloneCount} cloni che combattono con te. Costa {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.arsWeissCost} magicule.",
-   "El Ten: Myrdas Fridoliete: entri in forma Myrdas, un'aura di gelo di {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.myrdasFreezeAuraRadius} blocchi ferisce e rallenta i nemici.",
-   "El Two: Stellas Natea: lanci {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearCount} lance di ghiaccio da {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.stellasSpearDamage} danni l'una.",
-   "El Seven: Fruzel Cardeneia: punte di ghiaccio da {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaSpikeDamage} danni in {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.fruzelCardeneiaRadius} blocchi.",
-   "Glacia Last Albis: un colpo di ghiaccio da {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisDamage} danni su {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.glaciaLastAlbisRadius} blocchi.",
-   "Rinascita: se muori torni in vita (massimo {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.maxRevivesPerDay} volte al giorno), congeli i nemici vicini e ottieni Self Regeneration e Haki Coat.",
-   "Parallel Body: possiedi un corpo parallelo entro {ncfg:tensuramoreskills.GRAND.elfariaTheHallowedIcemaiden.parallelBodyPossessRange} blocchi. Se il clone muore torni nel tuo corpo.",
+   "Ars Weiss: Grand Choir (premi): evochi 2 cloni che restano con te. Costa 80.000 magicule. Premi di nuovo per congedarli.",
+   "Parallel Body: accovacciati e premi Ars Weiss per entrare nel clone più vicino, entro 80 blocchi. Il tuo corpo resta fermo: se lo distruggono muori. Se il clone muore torni indietro.",
+   "El Ten: Myrdas Fridoliete (premi, 60.000 magicule): forma Myrdas per 120 secondi. Un'aura di gelo di 9 blocchi ferisce e rallenta i nemici.",
+   "Rinascita: mentre Myrdas è attiva, se muori torni in vita (una volta al giorno), congeli i nemici vicini e ottieni Self Regeneration e Haki Coat.",
+   "El Two: Stellas Natea (tieni premuto e rilascia, 85.000 magicule): 80 lance di ghiaccio da 380 danni l'una dove miri, entro 48 blocchi.",
+   "El Seven: Fruzel Cardeneia (tieni premuto e rilascia, 160.000 magicule): punte di ghiaccio da 480 danni in 18 blocchi attorno a te.",
+   "Glacia Last Albis (tieni premuto e rilascia, 260.000 magicule): un colpo di ghiaccio da 2.400 danni su 12 blocchi, mirando fino a 64 blocchi.",
    "Con la padronanza costi più bassi, più cloni e lance, danni e raggi maggiori.",
    "Come ottenerla: padroneggia Albis Vina. Costa 850.000 MP massimi."
   ],
@@ -368,10 +370,10 @@
   "scales": "none",
   "summary": "I valori qui sotto descrivono le meccaniche dell'addon, a titolo di riferimento.",
   "text": [
-   "Analyze (premi): prendi a caso un effetto attivo dal bersaglio che guardi.",
-   "Workshop (premi): apre la schermata con gli effetti raccolti e i punti di potenziamento.",
-   "Configure (premi): crei un equipaggiamento con gli effetti raccolti.",
-   "Spread (premi): diffondi quegli effetti ai nemici vicini.",
+   "Analyze (premi): prendi a caso un effetto attivo dal bersaglio che guardi. Accovacciato analizzi te stesso. Ogni effetto ha un contatore, che sale se lo rianalizzi.",
+   "Workshop (premi): apre la schermata con gli effetti raccolti e i punti di potenziamento. Coi contatori migliori durata o livello di un effetto.",
+   "Configure (premi): crei un equipaggiamento con gli effetti raccolti. Accovacciati e premi per svuotarlo.",
+   "Spread (premi): diffondi a caso gli effetti dell'equipaggiamento ai nemici vicini. Accovacciati e premi per applicarli a te.",
    "Con la padronanza gli slot del Workshop passano da {ncfg:tensuramoreskills.GRAND.fungusInfection.workshopLimitNormal} a {ncfg:tensuramoreskills.GRAND.fungusInfection.workshopLimitMastered}.",
    "Con la padronanza le diffusioni passano da {ncfg:tensuramoreskills.GRAND.fungusInfection.spreadCountNormal} a {ncfg:tensuramoreskills.GRAND.fungusInfection.spreadCountMastered}."
   ],
@@ -481,7 +483,8 @@
    "Stasis {ncfg:tensuramoreskills.GRAND.istaroth.stasisCost}, Rewind {ncfg:tensuramoreskills.GRAND.istaroth.rewindCost}, Causality {ncfg:tensuramoreskills.GRAND.istaroth.causalityCost} magicule.",
    "Loop {ncfg:tensuramoreskills.GRAND.istaroth.loopCost}, Temporal Banishment {ncfg:tensuramoreskills.GRAND.istaroth.banishmentCost} magicule.",
    "World of Still Seconds {ncfg:tensuramoreskills.GRAND.istaroth.worldOfStillSecondsCost}, The Last Second of Creation {ncfg:tensuramoreskills.GRAND.istaroth.lastSecondCost} magicule.",
-   "World of Still Seconds: fermi il mondo finché tieni premuto.",
+   "Ogni modalità ha una versione normale (premi) e una accovacciata. Per esempio Chronicle accovacciato fissa un punto a cui tornare con Rewind.",
+   "World of Still Seconds: tieni premuto per fermare il mondo, al massimo 7,5 secondi (11,5 con la padronanza). Rilascia per Clockbreak Release, una grande esplosione.",
    "Con la padronanza le modalità costano meno e i bonus passivi crescono.",
    "Come ottenerla: entra in Paths con almeno 5.000.000 EP massimi, evoca Feldway con un Mithril block su una base 3x3 di Pure Magisteel e sconfiggi l'Awakened Feldway, poi scegli questa autorità nella schermata della ricompensa."
   ],
@@ -505,6 +508,9 @@
   "text": [
    "Raddoppia gli EP che ottieni, ruba magicule, indebolisce i nemici vicini e impone Infinite Imprisonment.",
    "Costi: Taker's Will 25.000, Power Hunger 35.000, Room 45.000, Isolation 15.000 e Divine Lifesteal 60.000 magicule.",
+   "Taker's Will (premi mirando un bersaglio entro 30 blocchi): gli abbassa la vita a poco a poco. Power Hunger (bersaglio entro 20 blocchi): copi alcune sue abilità.",
+   "Isolation: tieni lo sguardo per 10 secondi su un bersaglio entro 20 blocchi per disattivare le sue abilità.",
+   "Room: crea uno spazio piccolo (1,5 blocchi di raggio) per 30 secondi, dove chi entra subisce Infinite Imprisonment. Divine Lifesteal: danneggia chi è entro 2,5 blocchi.",
    "Come ottenerla: padroneggia Infinity Prison. Costa 1.000.000 MP massimi, più 2.000.000 MP attuali se li hai."
   ],
   "block": [
@@ -537,14 +543,14 @@
   "scales": "none",
   "summary": "Evoca chiavi divine e usale per sigillare, liberare e attaccare.",
   "text": [
-   "Summon: Key Form: evochi l'arma chiave di Michael.",
-   "Segva: The Key of Sealing: sigilli un bersaglio, che perde movimento e abilità man mano che il sigillo si completa.",
-   "Lataib: The Key of Unleashing: apri buchi spaziali attorno al bersaglio e lo colpisci con una raffica da {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibBarrageDamage} danni a colpo.",
-   "Lataib: Spatial Storage: apre il magazzino spaziale della chiave.",
-   "Lataib: Severing Space: un colpo d'alabarda spaziale da {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamage} danni ({ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.lataibHalberdShotDamageMastered} con la padronanza).",
-   "Shifuru: Key of Release: prepari il rilascio, poi tieni premuto e rilascia per far piovere meteore. Le piccole fanno 138 danni all'impatto, 185 con la padronanza.",
-   "Jerez: Key of Solution: un taglio da 80 danni che indebolisce l'armatura del bersaglio.",
-   "Keter: Key of Crown (tieni premuto): un raggio distruttivo da {ncfg:tensuramoreskills.GRAND.michaelAngelOfLocks.keterDamagePerHalfSecond} danni a impulso.",
+   "Summon: Key Form: evochi l'arma chiave di Michael. Non costa magicule.",
+   "Segva: The Key of Sealing (15.000 magicule): colpisci un bersaglio entro 18 blocchi per metterci un Seal Mark. Con 3 marchi guardalo 5 secondi di fila: perde movimento e abilità.",
+   "Lataib: The Key of Unleashing (10.000 magicule): apri buchi spaziali attorno al bersaglio entro 15 blocchi e per 20 secondi lo colpisci con una raffica da 75 danni a colpo.",
+   "Lataib: Spatial Storage (3.000 magicule): apre il magazzino spaziale della chiave, con 108 posti e pile da 999.",
+   "Lataib: Severing Space (35.000 magicule, serve la forma alabarda): un colpo spaziale entro 9 blocchi (14 con la padronanza) da 500 danni (650 con la padronanza).",
+   "Shifuru: Key of Release (10.000 magicule): trasformi la chiave in alabarda. Poi tieni premuto 10 secondi e rilascia per far piovere meteore (60.000 magicule). Le piccole fanno 138 danni all'impatto, 185 con la padronanza.",
+   "Jerez: Key of Solution (40.000 magicule): un taglio da 80 danni sul bersaglio entro 18 blocchi che ne indebolisce l'armatura.",
+   "Keter: Key of Crown (tieni premuto): un raggio distruttivo da 100 danni a impulso, entro 24 blocchi (30 con la padronanza). Costa 750 magicule al secondo e parte dopo 2,5 secondi di carica.",
    "Come ottenerla: padroneggia Infinity Prison. Costa 5.000.000 MP massimi."
   ],
   "block": [
@@ -658,10 +664,11 @@
   "scales": "none",
   "summary": "Costo di Almighty Push: {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushCost}",
   "text": [
-   "Almighty Push (carica e rilascia): respingi tutto davanti a te, fino a {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushMaxDamage} danni. Costa {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.almightyPushCost} magicule.",
+   "Almighty Push (tieni premuto da 1 a 60 s e rilascia): più carichi, più grande è l'onda che respinge tutto, fino a 9.000 danni (14.000 con la padronanza). Costa 120.000 magicule.",
    "Universal Pull: attiri un bersaglio entro {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.universalPullRange} blocchi e lo rallenti. Costa {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.universalPullCost} magicule.",
-   "Six Paths: Deva respinge, Asura spara colpi esplosivi, Human prosciuga l'anima, Animal evoca creature, Preta assorbe proiettili e magia, Naraka ti cura.",
-   "Heavenly Rupture: un colpo dall'alto da {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamage} danni che dà Burden. Costa {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureCost} magicule.",
+   "Six Paths: Deva respinge, Asura spara colpi esplosivi, Human prosciuga l'anima di un bersaglio entro 6 blocchi, Animal evoca creature su un bersaglio entro 48 blocchi, Preta assorbe proiettili e magia, Naraka ti cura.",
+   "Costo dei Sei Sentieri in magicule: Deva 65.000, Asura 90.000, Human 160.000, Animal 140.000, Preta 90.000, Naraka 180.000.",
+   "Heavenly Rupture: un colpo dall'alto fino a 54 blocchi, da {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureDamage} danni che dà Burden. Costa {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.heavenlyRuptureCost} magicule.",
    "Planetary Devastation: attiri blocchi e creature in un pianeta che poi cade ed esplode. Costa {ncfg:tensuramoreskills.GRAND.painLordOfSixPaths.planetaryDevastationCost} magicule.",
    "Con la padronanza Almighty Push e Heavenly Rupture fanno più danni, Universal Pull arriva più lontano e Path Animal evoca più creature.",
    "Come ottenerla: padroneggia Oppressor e possiedi Gravity Manipulation, con almeno 1.000.000 EP. Costa 1.000.000 MP massimi."
@@ -768,10 +775,9 @@
   "summary": "Costo Devouring Shadows: {ncfg:tensuramoreskills.GRAND.satella.devouringShadowsCost}",
   "text": [
    "Passiva: guadagni e rigeneri più magicule.",
-   "Shadow Tendrils: {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsCount} tentacoli d'ombra fino a {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsRange} blocchi.",
+   "Shadow Tendrils (premi): 5 tentacoli d'ombra (10 con la padronanza) fino a 34 blocchi. Costa 35.000 magicule. Ricarica 20 s.",
    "Ogni tentacolo fa {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsPhysicalDamage} danni fisici e {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsSpiritualDamage} spirituali.",
-   "Shadow Tendrils costa {ncfg:tensuramoreskills.GRAND.satella.shadowTendrilsCost} magicule.",
-   "Devouring Shadows: ombre che divorano un'area che si allarga fino a 25 blocchi. Costa {ncfg:tensuramoreskills.GRAND.satella.devouringShadowsCost} magicule.",
+   "Devouring Shadows (premi): ombre che divorano un'area che si allarga fino a 25 blocchi. Costa 90.000 magicule. Ricarica 200 s.",
    "Con la padronanza hai più tentacoli e guadagni ancora più magicule."
   ],
   "block": [
@@ -836,7 +842,7 @@
   "text": [
    "Per impararla serve Greed padroneggiata, che viene consumata.",
    "Lionheart: blocchi il tuo stato finché tieni premuto, ma perdi un po' di vita ogni secondo in più.",
-   "Little King: metti un cuore su una creatura entro {ncfg:tensuramoreskills.GRAND.trueAuthorityOfGreed.heartRange} blocchi. Finché resta, il tuo stato è protetto, per al massimo 60 s. Ricarica 300 s.",
+   "Little King (premi): metti un cuore su un tuo sottoposto vivo che guardi entro {ncfg:tensuramoreskills.GRAND.trueAuthorityOfGreed.heartRange} blocchi. Finché resta, il tuo stato è protetto, per al massimo 60 s. Ricarica 300 s.",
    "Le magicule e l'Aura spese mentre sono attive non vengono restituite.",
    "Con la padronanza il cuore arriva a {ncfg:tensuramoreskills.GRAND.trueAuthorityOfGreed.heartRangeMastered} blocchi e i tuoi colpi raggiungono più lontano.",
    "Come ottenerla: padroneggia Greed. Costa 1.000.000 MP massimi."
@@ -878,14 +884,14 @@
   "scales": "none",
   "summary": "Costo dei tentacoli d'ombra: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsCost}",
   "text": [
-   "Shadow Tendrils: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsCount} tentacoli fino a {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsRange} blocchi.",
-   "Shadow Tendrils costa {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsCost} magicule.",
-   "Shadow Hand: una mano d'ombra afferra e rallenta un bersaglio fino a {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandRange} blocchi. Costa {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandCost} magicule.",
-   "Shadow Hands: {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandsCount} mani d'ombra colpiscono fino a {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandsRange} blocchi.",
-   "Shadow Hands costa {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandsCost} magicule.",
-   "Authority of Envy: costa {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.authorityOfEnvyCost} magicule. Da accovacciato salvi un checkpoint ({ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.checkpointCost} magicule).",
-   "Devouring Shadows: ombre che divorano un'area che si allarga fino a 25 blocchi. Costa {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.devouringShadowsCost} magicule.",
-   "Se muori puoi rinascere {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.revives} volte, pagando magicule. Passiva: guadagni e rigeneri più magicule.",
+   "Shadow Tendrils (premi): {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsCount} tentacoli fino a {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowTendrilsRange} blocchi. Costa 5.000 magicule.",
+   "Shadow Hand (tieni premuto): una mano d'ombra afferra e rallenta un bersaglio fino a 20 blocchi, finché non rilasci. Costa 7.000 magicule, pagate anche ogni secondo. Si spezza oltre 28 blocchi.",
+   "Shadow Hands (premi): {ncfg:tensuramoreskills.GRAND.witchOfEnvySatella.shadowHandsCount} mani d'ombra colpiscono fino a 48 blocchi. Costa 12.000 magicule.",
+   "Authority of Envy (premi): scegli un alleato entro 40 blocchi e gli dai Return by Death, cioè la rinascita al suo checkpoint. Costa 20.000 magicule.",
+   "Checkpoint (Authority of Envy da accovacciato): salvi vita, magicule, Aura ed EP dell'alleato scelto. Costa 8.000 magicule. Ogni 5 minuti se ne crea uno da solo.",
+   "Devouring Shadows (premi): ombre che divorano un'area che si allarga fino a 25 blocchi. Costa 90.000 magicule.",
+   "Return by Death: se muori rinasci 5 volte ogni 20 minuti (10 con la padronanza). Ogni rinascita costa il 19% delle tue magicule massime (9% con la padronanza).",
+   "Passiva: guadagni e rigeneri più magicule.",
    "Con la padronanza più tentacoli e mani, più danni e più rinascite.",
    "Come ottenerla: padroneggia Satella. Costa 1.000.000 MP massimi."
   ],
@@ -929,10 +935,11 @@
   "summary": "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori.",
   "text": [
    "Passiva: annulla la schivata dei nemici e ne degrada le resistenze. Vale solo il livello più alto della stirpe Hellfire che hai.",
-   "Absolution: Beam (tieni premuto e rilascia): un raggio di fuoco da {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.beamDamage} danni a impulso.",
-   "Con una Ultimate Skill, accovacciati e premi per il raggio multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.multiDamage} danni a bersaglio.",
-   "Rip Apart and Consume (premi): ferisci il nemico che guardi con {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamage} danni da fuoco e ne consumi le abilità. I più deboli muoiono sul colpo.",
-   "Con la padronanza quel colpo fa {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamageMastered} danni e migliorano annullamento della schivata ed esecuzioni."
+   "Absolution: Beam (tieni premuto e rilascia): un raggio di fuoco da {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.beamDamage} danni a impulso. Costa 1.200 magicule al secondo; più carichi, più costa e più è forte.",
+   "Con una Ultimate Skill, accovacciati e premi per il raggio multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.multiDamage} danni a bersaglio. Costa 600 magicule al secondo.",
+   "Rip Apart and Consume (premi, 2.000 magicule): ferisci il nemico che guardi con {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamage} danni da fuoco e ne consumi le abilità. I più deboli muoiono sul colpo. Ricarica 120 secondi.",
+   "Con la padronanza quel colpo fa {ncfg:tensuramoreskills.GRAND.hellfireLine.hellfire.consumeDamageMastered} danni e migliorano annullamento della schivata ed esecuzioni.",
+   "Vanitas costa di più (2.000 magicule al secondo il raggio, 4.000 il colpo)."
   ],
   "block": [
    "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori.",
@@ -950,11 +957,11 @@
   "summary": "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori.",
   "text": [
    "Passiva: annulla la schivata dei nemici e ne degrada le resistenze. Vale solo il livello più alto della stirpe Hellfire che hai.",
-   "All Burning Flames (tieni premuto): un campo di fuoco attorno a te fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.fieldDamage} danni a impulso. Costa magicule all'inizio e ogni secondo.",
-   "Absolution: Beam (tieni premuto e rilascia): un raggio da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.beamDamage} danni a impulso.",
-   "Con una Ultimate Skill, accovacciati per il raggio multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.multiDamage} danni a bersaglio.",
-   "Sentry: Automatic (attiva/disattiva): una torretta colpisce da sola i nemici con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.sentryDamage} danni da fuoco.",
-   "Rip Apart and Consume (premi): ferisci il nemico che guardi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.consumeDamage} danni e ne consumi le abilità. I più deboli muoiono sul colpo.",
+   "All Burning Flames (tieni premuto): un campo di fuoco di 15 blocchi (20 con la padronanza) fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.fieldDamage} danni a impulso. Costa 1.000 magicule all'inizio e ogni secondo. Ricarica 5 s.",
+   "Absolution: Beam (tieni premuto il canto di 10 s e rilascia): un raggio fino a 64 blocchi da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.beamDamage} danni a impulso. Costa 1.200 magicule al secondo, di più con il canto. Ricarica 3 s.",
+   "Con una Ultimate Skill, accovacciati per il raggio multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.multiDamage} danni a bersaglio. Costa 600 magicule al secondo.",
+   "Sentry: Automatic (attiva/disattiva): una torretta colpisce da sola i nemici entro 10 blocchi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.sentryDamage} danni da fuoco. Costa 200 magicule al secondo.",
+   "Rip Apart and Consume (premi): ferisci il nemico che guardi entro 24 blocchi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.consumeDamage} danni e ne consumi le abilità. I più deboli muoiono sul colpo. Costa 2.000 magicule, ricarica 120 s.",
    "Con la padronanza quel colpo fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanir.consumeDamageMastered} danni e migliorano annullamento della schivata ed esecuzioni.",
    "Come ottenerla: visita il Nether, padroneggia Hellfire e Flame Domination e tieni almeno 750.000 MP massimi."
   ],
@@ -978,12 +985,13 @@
   "summary": "Un'abilità della stirpe Hellfire. Solo il livello più alto posseduto fornisce i bonus passivi di annullamento della schivata e degradazione delle resistenze; disattivarla rimuove quei modificatori.",
   "text": [
    "Passiva: annulla la schivata dei nemici e ne degrada le resistenze. Vale solo il livello più alto della stirpe Hellfire che hai.",
-   "All Burning Flames (tieni premuto): un campo di fuoco attorno a te fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.fieldDamage} danni a impulso. Costa magicule all'inizio e ogni secondo.",
-   "Absolution: Beam (tieni premuto e rilascia): un raggio da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.beamDamage} danni a impulso, o multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.multiDamage}.",
-   "Heaven: un colpo a parte da {ncfg:tensuramoreskills.GRAND.hellfireLine.heavenDamage} danni da fuoco.",
-   "Sentry: Automatic (attiva/disattiva): una torretta colpisce da sola i nemici con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.sentryDamage} danni da fuoco.",
-   "Rip Apart and Consume (premi): ferisci il nemico che guardi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.consumeDamage} danni e ne consumi abilità ed energia.",
-   "Domainbreaker (tieni premuto): completi il canto e spezzi i domini, con {ncfg:tensuramoreskills.GRAND.hellfireLine.domainDamage} danni da fuoco a bersaglio.",
+   "All Burning Flames (tieni premuto): un campo di fuoco di 30 blocchi fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.fieldDamage} danni a impulso. Costa 2.000 magicule all'inizio e ogni secondo. Ricarica 5 s.",
+   "Absolution: Beam (tieni premuto il canto di 10 s e rilascia): un raggio fino a 64 blocchi da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.beamDamage} danni a impulso. Costa 2.000 magicule al secondo, di più con il canto. Ricarica 3 s.",
+   "Accovacciato passi dal raggio singolo al multiplo da {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.multiDamage} danni a bersaglio (1.000 magicule al secondo).",
+   "Heaven: un colpo a parte da {ncfg:tensuramoreskills.GRAND.hellfireLine.heavenDamage} danni da fuoco. Costa 25.000 magicule. Ricarica 60 s.",
+   "Sentry: Automatic (attiva/disattiva): una torretta colpisce da sola i nemici entro 20 blocchi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.sentryDamage} danni da fuoco. Costa 200 magicule al secondo.",
+   "Rip Apart and Consume (premi): ferisci il nemico che guardi entro 24 blocchi con {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.consumeDamage} danni e ne consumi abilità ed energia. Costa 4.000 magicule, ricarica 120 s.",
+   "Domainbreaker (tieni premuto 20 s): completi il canto e spezzi i domini, con {ncfg:tensuramoreskills.GRAND.hellfireLine.domainDamage} danni da fuoco a bersaglio. Costa 10.000 magicule, ricarica 60 s. Se rilasci prima, il canto si annulla.",
    "Con la padronanza Rip Apart and Consume fa {ncfg:tensuramoreskills.GRAND.hellfireLine.vanitas.consumeDamageMastered} danni e migliorano gli altri attacchi.",
    "Come ottenerla: padroneggia Vanir, Lord of Hellfire e possiedi Mana Manipulation, Flare Circle e Sage, con almeno 750.000 MP massimi."
   ],

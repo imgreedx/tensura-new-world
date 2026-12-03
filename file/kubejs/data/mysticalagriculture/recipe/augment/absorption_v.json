@@ -1,0 +1,45 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "neoforge:conditions": [
+    {
+      "type": "mysticalagriculture:augment_enabled",
+      "augment": "mysticalagriculture:absorption_iv"
+    },
+    {
+      "type": "mysticalagriculture:augment_enabled",
+      "augment": "mysticalagriculture:absorption_v"
+    }
+  ],
+  "input": {
+    "item": "mysticalagriculture:absorption_iv_augment"
+  },
+  "ingredients": [
+    {
+      "item": "tensura:adamantite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "tensura:adamantite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "tensura:adamantite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "tensura:adamantite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:absorption_v_augment"
+  }
+}

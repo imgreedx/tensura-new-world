@@ -1,0 +1,13 @@
+{
+  "type": "dwarfs_tyranny:dwarf_armor_leggings",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "dwarfs_tyranny:mythril_armor_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dwarfs_tyranny"
+    }
+  ]
+}

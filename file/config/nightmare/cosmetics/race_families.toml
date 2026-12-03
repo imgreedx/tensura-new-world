@@ -1,11 +1,11 @@
 #Races counted as Daemons for cosmetics. Each entry is a race id (tensura:arch_daemon) or a race tag (#tensura:daemon).
 daemonRaces = ["#tensura:daemon", "tensura_voci:succubus", "tensura_voci:custode_suprema", "tensura_voci:diavolo", "tensura_voci:arcidiavolo"]
 #Races counted as Harpies for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-harpyRaces = ["tensura:harpy", "tensura:harpy_queen", "tensura:spirit_bird", "tensura:divine_bird"]
+harpyRaces = ["tensura:harpy", "tensura:harpy_queen", "tensura:spirit_bird", "tensura:divine_bird", "tensura_voci:sky_harpy", "tensura_voci:gale_harpy", "tensura_voci:harpy_elder"]
 #Races counted as Merfolk for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-merfolkRaces = ["tensura:merfolk", "tensura:enlightened_merfolk", "tensura:merfolk_saint", "tensura:divine_fish"]
+merfolkRaces = ["tensura:merfolk", "tensura:enlightened_merfolk", "tensura:merfolk_saint", "tensura:divine_fish", "tensura_voci:reef_merfolk", "tensura_voci:tide_merfolk", "tensura_voci:high_merfolk", "tensura_voci:abyssal_merfolk"]
 #Races counted as Oni for cosmetics, the Ogre to Oni line included. Each entry is a race id or a race tag (#namespace:tag).
-oniRaces = ["tensura:ogre", "tensura:enlightened_ogre", "tensura:kijin", "tensura:spirit_oni", "tensura:mystic_oni", "tensura:wicked_oni", "tensura:death_oni", "tensura:divine_oni", "tensura:divine_fighter", "trnightmare:true_oni", "trnightmare:apewolf_oni", "trnightmare:dark_apewolf_oni"]
+oniRaces = ["tensura:ogre", "tensura:enlightened_ogre", "tensura:kijin", "tensura:spirit_oni", "tensura:mystic_oni", "tensura:wicked_oni", "tensura:death_oni", "tensura:divine_oni", "tensura:divine_fighter", "trnightmare:true_oni", "trnightmare:apewolf_oni", "trnightmare:dark_apewolf_oni", "tensura_voci:ogre_warrior", "tensura_voci:ogre_chieftain", "tensura_voci:ogre_hermit", "tensura_voci:sage_oni", "tensura_voci:battle_oni"]
 #Races counted as Slimes for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
 slimeRaces = ["#tensura:slime", "trnightmare:imitation_slime"]
 #Races counted as Beastfolk for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
@@ -13,15 +13,15 @@ beastfolkRaces = ["#tensura:beastfolk"]
 #Races counted as Mystic Foxes for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
 mysticFoxRaces = ["trnightmare:lesser_mystic_fox", "trnightmare:greater_mystic_fox", "trnightmare:ninehead", "trnightmare:ninetail", "trnightmare:soul_beast", "trnightmare:divine_fox"]
 #Races counted as Goblins for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-goblinRaces = ["tensura:goblin", "tensura:hobgoblin", "tensura:enlightened_hobgoblin", "tensura:hobgoblin_saint"]
+goblinRaces = ["tensura:goblin", "tensura:hobgoblin", "tensura:enlightened_hobgoblin", "tensura:hobgoblin_saint", "tensura_voci:goblin_rider", "tensura_voci:high_hobgoblin", "tensura_voci:goblin_lord"]
 #Races counted as Elves for cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-elfRaces = ["tensura:elf", "tensura:enlightened_elf", "tensura:elf_saint", "tensura:divine_elf", "trnightmare:true_elf", "trnightmare:chaos_elf", "trnightmare:vivid_elf", "trnightmare:enlightened_vivid_elf", "trnightmare:saint_vivid_elf", "trnightmare:divine_vivid_elf", "trnightmare:pitch_elf", "trnightmare:ignorant_pitch", "trnightmare:devil_pitch_elf", "trnightmare:vile_pitch_elf", "tensura_voci:elfo_oscuro", "tensura_voci:elfo_oscuro_supremo"]
+elfRaces = ["tensura:elf", "tensura:enlightened_elf", "tensura:elf_saint", "tensura:divine_elf", "trnightmare:true_elf", "trnightmare:chaos_elf", "trnightmare:vivid_elf", "trnightmare:enlightened_vivid_elf", "trnightmare:saint_vivid_elf", "trnightmare:divine_vivid_elf", "trnightmare:pitch_elf", "trnightmare:ignorant_pitch", "trnightmare:devil_pitch_elf", "trnightmare:vile_pitch_elf", "tensura_voci:elfo_oscuro", "tensura_voci:elfo_oscuro_supremo", "tensura_voci:forest_elf", "tensura_voci:spirit_pact_elf", "tensura_voci:high_elf", "tensura_voci:elder_elf"]
 #Races counted as Lizardmen for cosmetics, the Dragonewt line included. Each entry is a race id or a race tag (#namespace:tag).
-lizardmanRaces = ["tensura:lizardman", "tensura:dragonewt", "tensura:true_dragonewt", "tensura:divine_dragon"]
+lizardmanRaces = ["tensura:lizardman", "tensura:dragonewt", "tensura:true_dragonewt", "tensura:divine_dragon", "tensura_voci:lizardman_warrior", "tensura_voci:lizardman_chief", "tensura_voci:high_dragonewt", "tensura_voci:dragonewt_lord"]
 #Races counted as the Wight line for the skeletal cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-wightRaces = ["tensura:wight", "tensura:wight_king", "tensura:spirit_skeleton", "tensura:divine_skeleton", "tensura_voci:lich", "tensura_voci:overlord"]
+wightRaces = ["tensura:wight", "tensura:wight_king", "tensura:spirit_skeleton", "tensura:divine_skeleton", "tensura_voci:lich", "tensura_voci:overlord", "tensura_voci:grave_wight", "tensura_voci:wight_knight", "tensura_voci:wight_lord"]
 #Races counted as Orcs for the boar-headed cosmetics, the Orc to Divine Boar line included. Each entry is a race id or a race tag (#namespace:tag).
-orcRaces = ["tensura:orc", "tensura:high_orc", "tensura:spirit_boar", "tensura:orc_lord", "tensura:orc_disaster", "tensura:divine_boar"]
+orcRaces = ["tensura:orc", "tensura:high_orc", "tensura:spirit_boar", "tensura:orc_lord", "tensura:orc_disaster", "tensura:divine_boar", "tensura_voci:orc_general", "tensura_voci:orc_king"]
 #Races counted as the demon-blooded Next Generation line for the Red and Grey Demon hybrid cosmetics. Each entry is a race id or a race tag (#namespace:tag).
 nextGenerationRaces = ["trnightmare:lesser_next_generation", "trnightmare:greater_next_generation", "trnightmare:demonoid", "trnightmare:divine_demonoid"]
 #Races counted as Dragons for the Dragon Form cosmetic. Each entry is a race id or a race tag (#namespace:tag).
@@ -41,4 +41,4 @@ customFamilies = []
 #Races counted as Direwolves for the wolf ears, tail, ruff, claws and horn cosmetics. Each entry is a race id or a race tag (#namespace:tag).
 direwolfRaces = ["mysticism:direwolf", "mysticism:divine_wolf", "mysticism:black_fang", "mysticism:mystical_black_fang", "mysticism:magic_spirit_wolf", "mysticism:blue_fang", "mysticism:mystical_blue_fang", "mysticism:ocean_spirit_wolf", "mysticism:brown_fang", "mysticism:mystical_brown_fang", "mysticism:mountain_spirit_wolf", "mysticism:darkness_fang", "mysticism:mystical_darkness_fang", "mysticism:penumbra_spirit_wolf", "mysticism:frost_wolf", "mysticism:nivalis_frost_wolf", "mysticism:glacier_spirit_wolf", "mysticism:green_fang", "mysticism:mystical_green_fang", "mysticism:gale_spirit_wolf", "mysticism:guitar_wolf", "mysticism:amped_guitar_wolf", "mysticism:string_spirit_wolf", "mysticism:light_fang", "mysticism:mystical_light_fang", "mysticism:antumbra_spirit_wolf", "mysticism:purple_fang", "mysticism:mystical_purple_fang", "mysticism:planet_spirit_wolf", "mysticism:red_fang", "mysticism:mystical_red_fang", "mysticism:volcanic_spirit_wolf", "mysticism:scorch_wolf", "mysticism:blazing_scorch_wolf", "mysticism:molten_spirit_wolf", "mysticism:star_wolf", "mysticism:tempest_star_wolf", "mysticism:storm_spirit_wolf"]
 #Races counted as Vampires for the fang, eye, ear, wing and blood-mark cosmetics. Each entry is a race id or a race tag (#namespace:tag).
-vampireRaces = ["tensura:vampire", "tensura:vampire_overcomer", "tensura:vampire_lord", "tensura:divine_vampire", "trnightmare:god_vampire", "trnightmare:true_vampire", "tensura_voci:vero_vampiro", "tensura_voci:signora_vampiri"]
+vampireRaces = ["tensura:vampire", "tensura:vampire_overcomer", "tensura:vampire_lord", "tensura:divine_vampire", "trnightmare:god_vampire", "trnightmare:true_vampire", "tensura_voci:vero_vampiro", "tensura_voci:signora_vampiri", "tensura_voci:vampire_noble"]

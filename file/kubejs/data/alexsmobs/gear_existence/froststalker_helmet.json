@@ -1,0 +1,13 @@
+{
+  "type": "alexsmobs:froststalker_helmet",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "tensura:monster_leather_helmet_c",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ]
+}

@@ -4,10 +4,12 @@
   "scales": "none",
   "summary": "Ferma i nemici idonei, difenditi restando immobile o usa attacchi di stasi. I costi sotto sono prezzi base prima dei modificatori di energia.",
   "text": [
-   "Stagnate Aura (tieni premuto): i nemici entro {cfg:mysticism_unique.Stagnator.stagnateAuraRadius} blocchi ricevono Stagnate e Silence. I boss non sono colpiti. Costa {cfg:mysticism_unique.Stagnator.stagnateAuraCost} magicule al secondo.",
-   "Inaction (tieni premuto): blocchi i danni non spirituali, ma non puoi muoverti né attaccare. Costa {cfg:mysticism_unique.Stagnator.inactionCost} magicule al secondo.",
-   "Stasis Coat (premi): Severance Blade per 5 s, +10 danni d'attacco. Gratis.",
-   "Stasis Shot (premi): un colpo rapido da {cfg:mysticism_unique.Stagnator.stasisShotDamage} danni. Gratis, ricarica {cfg:mysticism_unique.Stagnator.stasisShotCooldown} s.",
+   "Stagnate Aura (tieni premuto): i nemici entro {cfg:mysticism_unique.Stagnator.stagnateAuraRadius} blocchi ricevono Stagnate e Silence. I boss e chi ha troppi EP non sono colpiti. Costa {cfg:mysticism_unique.Stagnator.stagnateAuraCost} magicule al secondo.",
+   "Stagnate Aura ricarica {cfg:mysticism_unique.Stagnator.stagnateAuraCooldown|duration} dopo il rilascio.",
+   "Inaction (tieni premuto): blocchi i danni non spirituali, ma non puoi muoverti, saltare, volare, attaccare né interagire. Costa {cfg:mysticism_unique.Stagnator.inactionCost} magicule al secondo.",
+   "Ricarica {cfg:mysticism_unique.Stagnator.inactionCooldown|duration} dopo il rilascio.",
+   "Stasis Coat (premi): Severance Blade per 5 s, +10 danni d'attacco. Premi di nuovo per toglierla. Gratis.",
+   "Stasis Shot (premi): un colpo rapido da {cfg:mysticism_unique.Stagnator.stasisShotDamage} danni. Va prima imparata questa modalità. Gratis, ricarica {cfg:mysticism_unique.Stagnator.stasisShotCooldown} s.",
    "Con la padronanza le ricariche si accorciano e Stasis Shot fa {cfg:mysticism_unique.Stagnator.stasisShotMasteredDamage} danni."
   ],
   "block": [
@@ -32,7 +34,8 @@
   "text": [
    "Passiva: i colpi fisici marchiano i nemici. A 10 marchi il bersaglio riceve Rupturing e perde il 5% degli HP massimi al secondo.",
    "Rupturing dura al massimo {ncfg:antiskill.butcherBleedMaxSeconds|duration}.",
-   "Heighten (premi): velocità di movimento e d'attacco raddoppiate finché non lo spegni. Costa {cfg:mysticism_unique.Butcher.heightenCost} magicule, nessuna ricarica.",
+   "Heighten (premi): velocità di movimento e d'attacco raddoppiate e passo più alto, finché non lo spegni. Costa {cfg:mysticism_unique.Butcher.heightenCost} magicule una volta sola, nessuna ricarica.",
+   "Premi di nuovo Heighten per spegnerlo, gratis.",
    "Rupture e Bloody Love sono disattivate."
   ],
   "block": [
@@ -55,14 +58,14 @@
   "scales": "none",
   "summary": "Custodisci fino a 5 abilità copiate idonee senza togliere l'originale, dai le copie ai tuoi sottoposti e usa Charm al buio. Il deposito si svuota alla morte.",
   "text": [
-   "Passiva: gli alleati vicini ricevono Inspiration.",
-   "Attivata: Presence Concealment. Costa {cfg:mysticism_unique.HiddenRuler.vanishMagiculeCost} magicule e {cfg:mysticism_unique.HiddenRuler.vanishAuraCost} Aura ogni 5 s.",
-   "Copy (premi): copi un'abilità della creatura entro 5 blocchi ({calc:compact.chance_inclusive:mysticism_unique.HiddenRuler.copyChance}% di probabilità). Ne tieni fino a 5.",
-   "Copy costa {cfg:mysticism_unique.HiddenRuler.copyCost} magicule, ricarica {cfg:mysticism_unique.HiddenRuler.copyCooldown} s.",
-   "Paste (premi): doni un'abilità copiata a un tuo sottoposto. Costa {cfg:mysticism_unique.HiddenRuler.pasteCost} magicule, ricarica {cfg:mysticism_unique.HiddenRuler.pasteCooldown} s. Se fallisce, la copia si perde.",
-   "Clear Bank (premi, poi accovacciati e premi): svuoti le copie. Le perdi anche quando muori.",
-   "Darkness Conscription (premi): al buio usi Charm sul bersaglio. Ricarica {cfg:mysticism_unique.HiddenRuler.darknessConscriptionCooldown} s.",
-   "Con la padronanza Copy e Paste riescono più spesso e si ricaricano prima, e con Paste scegli quale abilità donare."
+   "Passiva: gli alleati vicini ricevono Inspiration. Attivata: Presence Concealment, {cfg:mysticism_unique.HiddenRuler.vanishMagiculeCost} magicule e {cfg:mysticism_unique.HiddenRuler.vanishAuraCost} Aura ogni 5 s. Si spegne se non paghi.",
+   "Copy (premi mirando una creatura entro 5 blocchi): copi un'abilità ({calc:compact.chance_inclusive:mysticism_unique.HiddenRuler.copyChance}% di probabilità). Ne tieni fino a 5. Ricarica {cfg:mysticism_unique.HiddenRuler.copyCooldown} s.",
+   "Copy funziona solo se il bersaglio ha al massimo il {cfg:mysticism_unique.HiddenRuler.failureThreshold|pct} dei tuoi EP massimi. Costa {cfg:mysticism_unique.HiddenRuler.copyCost} magicule anche se fallisce.",
+   "Paste (premi mirando un tuo sottoposto entro 5 blocchi): gli doni un'abilità copiata a caso. Costa {cfg:mysticism_unique.HiddenRuler.pasteCost} magicule, ricarica {cfg:mysticism_unique.HiddenRuler.pasteCooldown} s. Se fallisce, la copia si perde.",
+   "Clear Bank (premi, poi accovacciati e premi entro 3 s): svuoti le copie, che perdi anche quando muori. Accovacciati e premi Copy per vederle.",
+   "Darkness Conscription (premi): tu e il bersaglio al buio, sotto luce {cfg:mysticism_unique.HiddenRuler.lightLevel}. Usa Charm: paghi {cfg:intrinsic.Charm.magiculeCost} magicule più gli EP massimi del bersaglio.",
+   "Darkness Conscription ricarica {cfg:mysticism_unique.HiddenRuler.darknessConscriptionCooldown} s.",
+   "Con la padronanza Copy e Paste riescono più spesso e si ricaricano prima, e con Paste scegli con la rotella quale abilità donare."
   ],
   "block": [
    "Custodisci fino a 5 abilità copiate idonee senza togliere l'originale, dai le copie ai tuoi sottoposti e usa Charm al buio. Il deposito si svuota alla morte.",
@@ -89,9 +92,9 @@
   "text": [
    "Passiva: hai meno magicule ma molta più Aura, e respingi Lentezza, Paura e Burden.",
    "Attivata: più velocità, armatura e danni fisici, che crescono con la padronanza. Battlewill fa x{cfg:mysticism_unique.Restricted.battlewillMultiplier|mult} danni.",
-   "Dash (premi): scatti fino a {cfg:mysticism_unique.Restricted.decimateDistance} blocchi e colpisci i nemici sul percorso, con {cfg:mysticism_unique.Restricted.decimateDamage} danni bonus. Costa 500 Aura.",
+   "Dash (premi): dal suolo o dall'acqua scatti fino a {cfg:mysticism_unique.Restricted.decimateDistance} blocchi verso dove miri e colpisci i nemici sul percorso, con {cfg:mysticism_unique.Restricted.decimateDamage} danni bonus. Costa 500 Aura.",
    "Counter (premi): resti fermo in guardia per {cfg:mysticism_unique.Restricted.counterStateDuration|sec}. Il primo colpo fisico che ricevi viene annullato e l'attaccante perde l'equilibrio. Costa 1.500 Aura.",
-   "Counter ricarica in {cfg:mysticism_unique.Restricted.counterCooldown} s.",
+   "Premi Counter di nuovo per annullare la guardia senza ricarica. Altrimenti ricarica {cfg:mysticism_unique.Restricted.counterCooldown} s.",
    "Con la padronanza Dash arriva a {cfg:mysticism_unique.Restricted.decimateDistanceMastered} blocchi e Counter dura di più e ricarica prima."
   ],
   "block": [
@@ -128,10 +131,11 @@
   "summary": "Esibisciti per influenzare le creature sensibili, ispirare i seguaci e alternare Masquerade e Unveil. Con l'abilità equipaggiata concede periodicamente Eroe del villaggio V.",
   "text": [
    "Passiva: ricevi ogni tanto Eroe del villaggio V.",
-   "Performance (tieni premuto): le creature entro {cfg:mysticism_unique.Captivator.performanceRange} blocchi cadono sotto Mind Control per 30 s. I tuoi seguaci ricevono Inspiration.",
-   "Performance costa {cfg:mysticism_unique.Captivator.mpPerformanceCost} magicule, ricarica {cfg:mysticism_unique.Captivator.performanceCooldown} s.",
-   "Masquerade (premi): gli alleati entro {cfg:mysticism_unique.Captivator.masqueradeRange} blocchi ricevono Velocità, Strengthen e cure, i nemici restano accecati. Ricarica {cfg:mysticism_unique.Captivator.masqueradeCooldown} s.",
-   "Unveil (premi): paralizza per 10 s le creature entro {cfg:mysticism_unique.Captivator.unveilRange} blocchi, non i tuoi sottoposti. Ricarica {cfg:mysticism_unique.Captivator.unveilCooldown} s.",
+   "Performance (tieni premuto): le creature entro {cfg:mysticism_unique.Captivator.performanceRange} blocchi cadono sotto Mind Control per 30 s (solo 5 s se resistono agli attacchi spirituali). I tuoi seguaci ricevono Inspiration.",
+   "Performance costa {cfg:mysticism_unique.Captivator.mpPerformanceCost} magicule e finisce dopo circa 1 s, anche se rilasci prima. Poi ricarica {cfg:mysticism_unique.Captivator.performanceCooldown} s.",
+   "Ogni fine di Performance cambia modalità: da Masquerade a Unveil e viceversa.",
+   "Masquerade (premi): gli alleati entro {cfg:mysticism_unique.Captivator.masqueradeRange} blocchi ricevono Velocità, Strengthen e cure, i nemici restano accecati. Gratis, ricarica {cfg:mysticism_unique.Captivator.masqueradeCooldown} s.",
+   "Unveil (premi): paralizza per 10 s le creature entro {cfg:mysticism_unique.Captivator.unveilRange} blocchi, non i tuoi sottoposti. Gratis, ricarica {cfg:mysticism_unique.Captivator.unveilCooldown} s.",
    "Star Power (serve la padronanza): abbaglia chi ti guarda entro 20 blocchi. Ricarica {cfg:mysticism_unique.Captivator.starPowerCooldown} s.",
    "Con la padronanza tutti i potenziamenti sono più forti e Unveil aggiunge Marked for Death."
   ],
@@ -209,13 +213,14 @@
   ],
   "summary": "Conserva la salute attuale, registra e ripeti un valore di danni, o elimina per un po' i costi in MP e AP.",
   "text": [
-   "Constant: Health (tieni premuto): salvi i tuoi HP attuali e dopo ogni colpo tornano a quel valore. Dura {cfg:mysticism_unique.Constant.constantHealthHeldTicks|sec}.",
+   "Constant: Health (tieni premuto): salvi i tuoi HP attuali e dopo ogni colpo tornano a quel valore. Dura al massimo {cfg:mysticism_unique.Constant.constantHealthHeldTicks|sec}, finisce se rilasci.",
    "Health costa {cfg:mysticism_unique.Constant.constantHealthCost} magicule, più {cfg:mysticism_unique.Constant.constantHealthTickCost} al secondo. Ricarica {cfg:mysticism_unique.Constant.constantHealthCooldown|duration}.",
-   "Constant: Physical (premi): registra il colpo più forte che dai nei prossimi {cfg:mysticism_unique.Constant.constantPhysicalTimer|sec}. Ricarica {cfg:mysticism_unique.Constant.constantPhysicalCooldown|duration}.",
-   "Constant: Destruction (tieni premuto): ogni tuo colpo fa i danni registrati, fino a {cfg:mysticism_unique.Constant.constantDestructionMaxDamage}. Costa {cfg:mysticism_unique.Constant.constantDestructionCost} magicule al secondo.",
+   "Constant: Physical (premi): registra il colpo più forte che dai nei prossimi {cfg:mysticism_unique.Constant.constantPhysicalTimer|sec}. Serve per usare Destruction. Ricarica {cfg:mysticism_unique.Constant.constantPhysicalCooldown|duration}.",
+   "Constant: Destruction (tieni premuto, dopo Physical): ogni tuo colpo fa i danni registrati, fino a {cfg:mysticism_unique.Constant.constantDestructionMaxDamage}. Costa {cfg:mysticism_unique.Constant.constantDestructionCost} magicule al secondo.",
    "Destruction dura {cfg:mysticism_unique.Constant.constantDestructionHeldTicks|sec}, ricarica {cfg:mysticism_unique.Constant.constantDestructionCooldown|duration}.",
-   "Constant: Energy (serve la padronanza): per {cfg:mysticism_unique.Constant.constantEnergyDuration} s non paghi magicule né Aura. Ricarica {cfg:mysticism_unique.Constant.constantEnergyCooldown|duration}.",
-   "Con la padronanza le pressioni durano di più e le ricariche si accorciano."
+   "Constant: Energy (serve la padronanza, premi): per {cfg:mysticism_unique.Constant.constantEnergyDuration} s non paghi magicule né Aura. Ricarica {cfg:mysticism_unique.Constant.constantEnergyCooldown|duration}.",
+   "Se alla fine di Energy hai finito magicule o Aura, torni al 25% e non puoi riusarla per {cfg:mysticism_unique.Constant.constantEnergyDebuffDuration} s.",
+   "Con la padronanza le pressioni durano di più, le ricariche si accorciano e puoi attivare una protezione gratuita contro Cook e Severance."
   ],
   "block": [
    "Conserva la salute attuale, registra e ripeti un valore di danni, o elimina per un po' i costi in MP e AP.",
@@ -241,8 +246,8 @@
   "text": [
    "Attivata: i colpi fisici danno Corrosione di livello {cfg:mysticism_unique.Corroder.meleeCorrosionLevel} per {cfg:mysticism_unique.Corroder.meleeCorrosionDuration|sec}. Sei immune alla Corrosione.",
    "Dissolve (tieni premuto): ogni mezzo secondo {cfg:mysticism_unique.Corroder.dissolveDamage} danni da corrosione ai nemici entro {cfg:mysticism_unique.Corroder.dissolveRadius} blocchi. Costa {cfg:mysticism_unique.Corroder.dissolveCost} magicule al secondo.",
-   "Cross Corrosion (premi per armarla): il prossimo colpo con una spada fa {cfg:mysticism_unique.Corroder.crossCorrosionMultiplier|mult} i danni come corrosione.",
-   "Cross Corrosion costa {cfg:mysticism_unique.Corroder.crossCorrosionCost} magicule, ricarica {cfg:mysticism_unique.Corroder.crossCorrosionCooldown} s.",
+   "Cross Corrosion (premi per armarla o disarmarla, gratis): il prossimo colpo con una spada fa {cfg:mysticism_unique.Corroder.crossCorrosionMultiplier|mult} i danni come corrosione.",
+   "Cross Corrosion costa {cfg:mysticism_unique.Corroder.crossCorrosionCost} magicule, che paghi al colpo. Con un'arma che non è una spada paghi lo stesso e i danni non cambiano. Ricarica {cfg:mysticism_unique.Corroder.crossCorrosionCooldown} s.",
    "Con la padronanza Dissolve fa {cfg:mysticism_unique.Corroder.dissolveDamageMastered} danni su {cfg:mysticism_unique.Corroder.dissolveRadiusMastered} blocchi e Cross Corrosion si ricarica in {cfg:mysticism_unique.Corroder.crossCorrosionCooldownMastered} s."
   ],
   "block": [
@@ -260,9 +265,9 @@
   "scales": "none",
   "summary": "Tieni premuto per gli effetti di trasformazione e i danni di Corrosion configurati. Condivide il budget dei primi canali elementali: al massimo 3 secondi, seguiti da 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato a ogni tick. Le impostazioni principali del server possono cambiare questi valori.",
   "text": [
-   "Tieni premuto: ti trasformi e fai danni da Corrosione.",
+   "Tieni premuto: ti trasformi e fai danni da Corrosione alle creature vicine. Mentre dura ti muovi più piano.",
    "Dura al massimo 3 s, poi 10 s di recupero.",
-   "Costa il 2% delle magicule massime all'inizio e l'8% al secondo."
+   "Costa il 2% delle magicule massime all'inizio (minimo 100) e l'8% al secondo (minimo 400)."
   ],
   "block": [
    "Tieni premuto per gli effetti di trasformazione e i danni di Corrosion configurati. Condivide il budget dei primi canali elementali: al massimo 3 secondi, seguiti da 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato a ogni tick. Le impostazioni principali del server possono cambiare questi valori.",
@@ -275,11 +280,12 @@
   "scales": "none",
   "summary": "Usa un'aura distruttiva tenendo premuto o viaggia tra le dimensioni. Quando è attiva fornisce Thought Acceleration senza mantenimento in MP/AP.",
   "text": [
-   "Attivata: ti dà Thought Acceleration.",
-   "Destroyer Haki (tieni premuto): {cfg:mysticism_unique.Crasher.destroyerHakiDamage} danni del vuoto al secondo entro {cfg:mysticism_unique.Crasher.destroyerHakiRadius} blocchi, ignorando le resistenze.",
+   "Attivata (gratis): ti dà Thought Acceleration.",
+   "Destroyer Haki (tieni premuto): {cfg:mysticism_unique.Crasher.destroyerHakiDamage} danni del vuoto al secondo entro {cfg:mysticism_unique.Crasher.destroyerHakiRadius} blocchi, ignorando le resistenze. Nessuna ricarica.",
    "Destroyer Haki costa {cfg:mysticism_unique.Crasher.destroyerHakiCost} magicule al secondo.",
-   "Chi ha molti meno EP di te viene anche rallentato e a volte impazzisce.",
-   "Dimension Hopper (tieni premuto, scorri e rilascia): ti teletrasporti in un'altra dimensione. Ricarica {cfg:mysticism_unique.Crasher.dimensionHopperCooldown|duration}.",
+   "Chi ha al massimo il {cfg:mysticism_unique.Crasher.destroyerHakiEP|pct} dei tuoi EP viene rallentato. Ogni 10 s hai il {cfg:mysticism_unique.Crasher.insanityChance}% di cadere tu in Insanity.",
+   "Dimension Hopper (tieni premuto, scorri con la rotella e rilascia): scegli tra Overworld, Nether, End, Hell, Spirit Dimension e Kamui Dimension e ti teletrasporti lì. Gratis.",
+   "Se rilasci nella dimensione in cui sei già, non succede niente. Ricarica {cfg:mysticism_unique.Crasher.dimensionHopperCooldown|duration}.",
    "Con la padronanza Destroyer Haki fa {cfg:mysticism_unique.Crasher.destroyerHakiDamageMastered} danni e Dimension Hopper si ricarica in {cfg:mysticism_unique.Crasher.dimensionHopperCooldownMastered|duration}."
   ],
   "block": [
@@ -301,6 +307,7 @@
    "Attivata (gratis): danni da freddo {cfg:mysticism_extra.CryogenicCessation.cryogenicCessationBoost|mult} e i colpi in mischia danno Chill {cfg:mysticism_extra.CryogenicCessation.level} per {cfg:mysticism_extra.CryogenicCessation.duration|seconds2}.",
    "Ice Breath (tieni premuto): soffi ghiaccio da {cfg:mysticism_extra.CryogenicCessation.damage} danni per colpo. Costa {cfg:mysticism_extra.CryogenicCessation.iceBreathMPCost} magicule al secondo, nessuna ricarica.",
    "Freezing Point (premi): i blocchi attorno a te entro {cfg:mysticism_extra.CryogenicCessation.radius} blocchi diventano ghiaccio. Costa {cfg:mysticism_extra.CryogenicCessation.freezingPointMPCost} magicule.",
+   "Freezing Point funziona solo se le abilità possono distruggere i blocchi (skill griefing permesso).",
    "Freezing Point si ricarica in {cfg:mysticism_extra.CryogenicCessation.freezingPointCooldown|duration}, con la padronanza {cfg:mysticism_extra.CryogenicCessation.freezingPointCooldownMastered|duration}.",
    "Con la padronanza Ice Breath fa {cfg:mysticism_extra.CryogenicCessation.damageMastered} danni e Chill sale al livello {cfg:mysticism_extra.CryogenicCessation.levelMastered}."
   ],
@@ -409,10 +416,12 @@
   "summary": "Finché è equipaggiata, recuperi il {cfg:mysticism_unique.Dreamer.magiculeRecovery}% degli MP massimi ogni 5 s. Salva un punto di controllo del sogno, rendi i nemici sonnolenti e consuma i loro sogni.",
   "text": [
    "Passiva: recuperi il {cfg:mysticism_unique.Dreamer.magiculeRecovery}% delle magicule massime ogni 5 s.",
-   "Dream (premi): salvi posizione, salute, magicule e Aura. Premi di nuovo per tornare lì con quei valori. Costa {calc:compact.dreamer.setup_mp} magicule.",
-   "Un sogno salvato ti salva anche da un colpo mortale e ti riporta indietro. Ricarica {cfg:mysticism_unique.Dreamer.dreamCooldown|duration}.",
+   "Dream (premi): salvi posizione, salute, magicule e Aura. Ripremi per tornare lì con quei valori. Accovacciati e premi per annullare. Salvare costa {calc:compact.dreamer.setup_mp} magicule.",
+   "Tornare consuma il sogno e fa partire la ricarica di {cfg:mysticism_unique.Dreamer.dreamCooldown|duration}.",
+   "Un sogno salvato ti salva anche da un colpo mortale: torni al punto salvato, perdi tutti gli effetti e per 3 s non puoi essere colpito.",
    "Hypnosis (tieni premuto): i nemici entro {cfg:mysticism_unique.Dreamer.hypnosisRadius} blocchi diventano sonnolenti. Non costa nulla.",
-   "Dream Eater (tieni premuto su una creatura sonnolenta): dopo 5 s fa {cfg:mysticism_unique.Dreamer.dreamEaterDamage} danni e {cfg:mysticism_unique.Dreamer.dreamEaterSpiritualDamage} allo spirito, e accorcia la ricarica di Dream di 1 minuto.",
+   "Dream Eater (tieni premuto mirando una creatura sonnolenta entro {cfg:mysticism_unique.Dreamer.dreamEaterRange} blocchi): dopo 5 s fa {cfg:mysticism_unique.Dreamer.dreamEaterDamage} danni più danni allo spirito. Se rilasci riparti.",
+   "Ogni colpo di Dream Eater accorcia la ricarica di Dream di 1 minuto.",
    "Con la padronanza recuperi il {cfg:mysticism_unique.Dreamer.magiculeRecoveryMastered}% di magicule, Dream si ricarica in {cfg:mysticism_unique.Dreamer.dreamCooldownMastered|duration} e Hypnosis e Dream Eater sono più forti."
   ],
   "block": [
@@ -500,9 +509,9 @@
   "scales": "none",
   "summary": "Mentre è attivata, spendi {cfg:mysticism_unique.Gardener.cropMasteryCost} MP ogni 5 secondi, anche quando nessuna coltura può crescere. Entro 10 blocchi in orizzontale e 2 in verticale, ogni coltura o stelo idoneo ha il {cfg:mysticism_unique.Gardener.cropMasteryChance}% di probabilità per impulso di avanzare di uno stadio di crescita; Hipokute usa il {cfg:mysticism_unique.Gardener.cropMasteryChanceHipokute}%. Nessun costo di attivazione.",
   "text": [
-   "Attivata: ogni 5 s le colture entro 10 blocchi hanno il {cfg:mysticism_unique.Gardener.cropMasteryChance}% di crescere di uno stadio. Costa {cfg:mysticism_unique.Gardener.cropMasteryCost} magicule ogni 5 s.",
-   "Blessing (premi): benedici il cibo che hai in mano. Costa {cfg:mysticism_unique.Gardener.blessingCost} magicule per oggetto, ricarica {cfg:mysticism_unique.Gardener.blessingCooldown} s.",
-   "Il cibo benedetto all'alba dà Strengthen, a mezzogiorno Resistenza, di notte Velocità.",
+   "Attivata: ogni 5 s le colture entro 10 blocchi hanno il {cfg:mysticism_unique.Gardener.cropMasteryChance}% di crescere di uno stadio. Costa {cfg:mysticism_unique.Gardener.cropMasteryCost} magicule ogni 5 s, anche se non c'è niente da far crescere.",
+   "Blessing (premi): benedici tutto il cibo che hai in mano. Costa {cfg:mysticism_unique.Gardener.blessingCost} magicule per oggetto, ricarica {cfg:mysticism_unique.Gardener.blessingCooldown} s. Il cibo già benedetto viene rifiutato.",
+   "L'effetto dipende dall'ora in cui lo benedici: all'alba Strengthen, a mezzogiorno Resistenza, di notte Velocità. Lo ottiene chi mangia il cibo.",
    "Overgrow ed Entwine per ora non hanno effetto.",
    "Con la padronanza le colture crescono più spesso ({cfg:mysticism_unique.Gardener.cropMasteryChanceMastered}%) e Blessing costa meno e dà effetti più forti."
   ],
@@ -527,6 +536,7 @@
   "text": [
    "Tieni premuto per {cfg:mysticism_spiritual.GravitationalVoid.castTime|seconds2} e rilascia: davanti a te nasce un buco nero che cresce e attira le creature.",
    "Ogni colpo fa da {cfg:mysticism_spiritual.GravitationalVoid.baseGravityDamage} a {cfg:mysticism_spiritual.GravitationalVoid.maxGravityDamage} danni gravitazionali più danni magici. Dura {cfg:mysticism_spiritual.GravitationalVoid.lifespan|sec} e poi esplode.",
+   "L'esplosione fa 100 danni magici per livello di grandezza. Chi annulla gli attacchi gravitazionali non viene attirato né colpito dentro il buco.",
    "Costa {cfg:mysticism_spiritual.GravitationalVoid.magiculeCost} magicule, ricarica {cfg:mysticism_spiritual.GravitationalVoid.cooldown|duration}.",
    "Con la padronanza dura {cfg:mysticism_spiritual.GravitationalVoid.lifespanMastered|sec}, il canto è più breve e la ricarica scende a {cfg:mysticism_spiritual.GravitationalVoid.cooldownMastered|duration}."
   ],
@@ -616,10 +626,13 @@
   "summary": "Finché è equipaggiata, gli attaccanti vivi che ti feriscono ricevono Pressione I per {cfg:mysticism_unique.Kyurem.pressureEffectDuration|duration}, che moltiplica i loro costi in MP/AP per {cfg:mysticism_unique.Kyurem.pressureCostMultiplier|mult}. Questa rappresaglia non ha costi in energia né ricarica propri.",
   "text": [
    "Passiva: chi ti ferisce riceve Pressure e paga {cfg:mysticism_unique.Kyurem.pressureCostMultiplier|mult} magicule e Aura per {cfg:mysticism_unique.Kyurem.pressureEffectDuration|duration}.",
-   "Glaciate (tieni premuto): gela e rallenta i nemici entro {cfg:mysticism_unique.Kyurem.glaciateRange} blocchi, fino a {cfg:mysticism_unique.Kyurem.glaciateMaxDamage} danni. Costa magicule al secondo.",
+   "Glaciate (tieni premuto): gela e rallenta i nemici entro {cfg:mysticism_unique.Kyurem.glaciateRange} blocchi, fino a {cfg:mysticism_unique.Kyurem.glaciateMaxDamage} danni.",
+   "Glaciate costa {calc:compact.times:cfg:mysticism_unique.Kyurem.glaciateMPCost~20} magicule al secondo, anche senza bersagli. Ricarica {cfg:mysticism_unique.Kyurem.glaciateCooldown} s dopo il rilascio.",
    "Draconic Pulse (premi): un proiettile da {cfg:mysticism_unique.Kyurem.draconicPulseDamage} danni che esplode. Costa {cfg:mysticism_unique.Kyurem.draconicPulseMPCost} magicule, ricarica {cfg:mysticism_unique.Kyurem.draconicPulseCooldown} s.",
-   "Freeze Dry (tieni premuto su una creatura): {cfg:mysticism_unique.Kyurem.freezeDryDamage} danni da gelo di continuo e rallentamento. Costa {calc:compact.times:cfg:mysticism_unique.Kyurem.freezeDryMPCost~20} magicule al secondo.",
-   "Blizzard (tieni premuto): una tempesta di {cfg:mysticism_unique.Kyurem.blizzardRadius} blocchi fa {cfg:mysticism_unique.Kyurem.blizzardDamage} danni al secondo. Costa {cfg:mysticism_unique.Kyurem.blizzardMPCost} magicule ogni 5 s.",
+   "Freeze Dry (tieni premuto su una creatura entro 5 blocchi): {cfg:mysticism_unique.Kyurem.freezeDryDamage} danni da gelo di continuo e rallentamento.",
+   "Freeze Dry costa {calc:compact.times:cfg:mysticism_unique.Kyurem.freezeDryMPCost~20} magicule al secondo. Ricarica {cfg:mysticism_unique.Kyurem.freezeDryCooldown} s dopo il rilascio.",
+   "Blizzard (tieni premuto): una tempesta di {cfg:mysticism_unique.Kyurem.blizzardRadius} blocchi fa {cfg:mysticism_unique.Kyurem.blizzardDamage} danni al secondo. Costa {cfg:mysticism_unique.Kyurem.blizzardMPCost} magicule all'inizio e ogni 5 s.",
+   "Blizzard ricarica {cfg:mysticism_unique.Kyurem.blizzardCooldown} s dopo il rilascio.",
    "Con la padronanza Glaciate arriva a {cfg:mysticism_unique.Kyurem.glaciateMaxDamageMastered} danni e Draconic Pulse e Freeze Dry si ricaricano prima."
   ],
   "block": [
@@ -645,7 +658,7 @@
   "scales": "none",
   "summary": "Come Re degli Scorpioni, il tuo veleno è estremamente pericoloso.",
   "text": [
-   "Veleno potenziato del King Scorpion e della sua linea evolutiva.",
+   "Passiva: il tuo veleno colpisce chi attacchi, a livello {cfg:mysticism_intrinsic.LethalPoison.level}. Solo per il King Scorpion e la sua linea evolutiva.",
    "Con la padronanza puoi attivarla: il tuo veleno diventa Fatal Poison e sale dal livello {cfg:mysticism_intrinsic.LethalPoison.level} al {cfg:mysticism_intrinsic.LethalPoison.levelMastered}."
   ],
   "block": [
@@ -660,8 +673,9 @@
   "summary": "Attivala per moltiplicare i tuoi danni di luce per {cfg:mysticism_extra.LightManipulation.dominationBoost}. L'interruttore non costa MP né AP e non ha mantenimento. Scegli Light Arrows per una raffica alla pressione o Light Beam per il raggio continuo ereditato.",
   "text": [
    "Attivata (gratis): danni di luce x{cfg:mysticism_extra.LightManipulation.dominationBoost}.",
-   "Light Arrows (premi): {cfg:mysticism_extra.LightManipulation.arrowNumber} frecce da {cfg:mysticism_extra.LightManipulation.damage} danni verso dove miri. Costa {cfg:mysticism_extra.LightManipulation.magiculeCost} magicule, ricarica 3 s.",
-   "Light Beam (tieni premuto): un raggio di luce fino a {cfg:mysticism_extra.LightManipulation.range} blocchi, {cfg:mysticism_extra.LightManipulation.damage} danni per colpo.",
+   "Light Arrows (premi): {cfg:mysticism_extra.LightManipulation.arrowNumber} frecce da {cfg:mysticism_extra.LightManipulation.damage} danni verso la creatura o il punto che miri entro {cfg:mysticism_extra.LightManipulation.range} blocchi.",
+   "Costa {cfg:mysticism_extra.LightManipulation.magiculeCost} magicule, ricarica 3 s.",
+   "Light Beam (tieni premuto): un raggio di luce fino a {cfg:mysticism_extra.LightManipulation.range} blocchi, {cfg:mysticism_extra.LightManipulation.damage} danni per colpo. Lo fermi rilasciando.",
    "Con la padronanza le frecce sono {cfg:mysticism_extra.LightManipulation.arrowNumberMastered} e, con almeno {cfg:mysticism_extra.LightManipulation.resistDegradationAcquirement} EP, passi meglio le resistenze alla luce."
   ],
   "block": [
@@ -735,9 +749,11 @@
    "Attivata: le abilità di terra e di resistenza imparano e migliorano più in fretta. Nessuna modalità costa magicule o Aura.",
    "Alchemy (premi): i tuoi danni diventano del tipo scelto per {cfg:mysticism_unique.Malleable.alchemyDuration|sec}. Ricarica {cfg:mysticism_unique.Malleable.alchemyCooldown|duration}.",
    "Per scegliere il tipo (fuoco, ghiaccio, sacro, veleno e altri) accovacciati, tieni premuto e usa la rotella.",
-   "Harden (tieni premuto): Rigenerazione, Resistenza e {cfg:mysticism_unique.Malleable.hardenArmorPoints} di armatura, ma resti fermo e non attacchi. Dura al massimo {cfg:mysticism_unique.Malleable.maximumHardenDuration|sec}.",
+   "Harden (tieni premuto): Rigenerazione, Resistenza e {cfg:mysticism_unique.Malleable.hardenArmorPoints} di armatura, ma resti fermo, non attacchi e non voli. Dura al massimo {cfg:mysticism_unique.Malleable.maximumHardenDuration|sec}.",
+   "Quando rilasci Harden ricarica {cfg:mysticism_unique.Malleable.hardenCooldown|duration}.",
    "Vessel (premi): crea un Golem di argilla immobile entro 10 blocchi, con {cfg:mysticism_unique.Malleable.vesselHP} HP. Puoi possederlo. Ricarica {cfg:mysticism_unique.Malleable.vesselCooldown|duration}.",
-   "Con la padronanza Alchemy può restare attiva finché la spegni, Harden dura di più e il vascello ha {cfg:mysticism_unique.Malleable.vesselHPMastered} HP."
+   "Con la padronanza Alchemy può restare attiva finché la spegni e il vascello ha {cfg:mysticism_unique.Malleable.vesselHPMastered} HP.",
+   "Harden dura {cfg:mysticism_unique.Malleable.maximumHardenDurationMastery|sec} e ricarica {cfg:mysticism_unique.Malleable.hardenCooldownMastered|duration}."
   ],
   "block": [
    "Attivala per aggiungere {cfg:mysticism_unique.Malleable.learningPoint} di apprendimento e {cfg:mysticism_unique.Malleable.masteryPoint} di padronanza alle abilità di terra e di resistenza. Al momento le tre modalità attive e quella attiva/disattiva non costano MP né AP.",
@@ -807,8 +823,8 @@
   "summary": "Tieni premuto per gli effetti e i danni di trasformazione di Paralysis configurati. Condivide il limite iniziale di canalizzazione elementale: al massimo 3 secondi, poi 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato a ogni tick. Le impostazioni server di Core possono cambiare questi valori.",
   "text": [
    "Tieni premuto: trasformazione di Paralysis, che paralizza e danneggia chi ti sta vicino.",
-   "Puoi tenerla al massimo 3 s, poi serve una pausa di 10 s.",
-   "Costa il 2% delle magicule massime per partire e l'8% al secondo mentre la tieni."
+   "Puoi tenerla al massimo 3 s, poi serve una pausa di 10 s. Vale anche se rilasci prima o finiscono le magicule.",
+   "Costa il 2% delle magicule massime per partire (minimo 100) e l'8% al secondo mentre la tieni (minimo 400)."
   ],
   "block": [
    "Tieni premuto per gli effetti e i danni di trasformazione di Paralysis configurati. Condivide il limite iniziale di canalizzazione elementale: al massimo 3 secondi, poi 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato a ogni tick. Le impostazioni server di Core possono cambiare questi valori.",
@@ -821,10 +837,12 @@
   "scales": "none",
   "summary": "Costo di Eye of Insight: {cfg:mysticism_unique.Phaser.eyeOfInsightCost}",
   "text": [
-   "Attivata: ottieni Presence Sense e la passiva Eye of Insight.",
-   "Eject (premi): apri portali che sparano oggetti da {cfg:mysticism_unique.Phaser.itemEjectDamage} danni. Ogni portale costa {cfg:mysticism_unique.Phaser.ejectCost} magicule.",
-   "Authority Of The Gods (premi): ti trasferisci nella dimensione Kamui. Costa {cfg:mysticism_unique.Phaser.kamuiCost} magicule, ricarica {cfg:mysticism_unique.Phaser.kamuiCooldown} s.",
-   "Intangibility (premi o attiva): diventi Intangible e gli attacchi ti attraversano. Costa {cfg:mysticism_unique.Phaser.intangibilityActiveCost} magicule.",
+   "Attivata: ottieni Presence Sense e la passiva Eye of Insight, che costa {cfg:mysticism_unique.Phaser.eyeOfInsightCost} magicule.",
+   "Eject (accovacciati e premi): apri lo spazio dove riponi i proiettili. Poi tieni premuto 3 s per aprire i portali e rilascia: ogni slot spara un proiettile da {cfg:mysticism_unique.Phaser.itemEjectDamage} danni.",
+   "Ogni portale costa {cfg:mysticism_unique.Phaser.ejectCost} magicule.",
+   "Authority Of The Gods (tieni premuto accovacciato): ti trasferisci nella dimensione Kamui. Se lasci prima, annulli. Costa {cfg:mysticism_unique.Phaser.kamuiCost} magicule, ricarica {cfg:mysticism_unique.Phaser.kamuiCooldown} s.",
+   "Intangibility: da passiva, il prossimo attacco ti attraversa e per 5 s sei intangibile, poi {cfg:mysticism_unique.Phaser.intangibilityPassiveCooldown} s di pausa. Se la attivi tu (premi), costa {cfg:mysticism_unique.Phaser.intangibilityActiveCost} magicule.",
+   "Ogni modalità usata riempie un contatore. A {cfg:mysticism_unique.Phaser.overuseCap} tutta l'abilità va in ricarica lunga. Se riposi 15 s si azzera.",
    "Con la padronanza gli oggetti espulsi fanno {cfg:mysticism_unique.Phaser.itemEjectDamageMastered} danni e i portali si preparano prima."
   ],
   "block": [
@@ -846,8 +864,8 @@
   "summary": "Tieni premuto per gli effetti e i danni della trasformazione Poison configurati. Condivide il budget dei primi canali elementali: al massimo 3 secondi, seguiti da 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato ogni tick. Le impostazioni principali del server possono cambiare questi valori.",
   "text": [
    "Tieni premuto: trasformazione di Poison, che avvelena e danneggia chi ti sta vicino.",
-   "Puoi tenerla al massimo 3 s, poi serve una pausa di 10 s.",
-   "Costa il 2% delle magicule massime per partire e l'8% al secondo mentre la tieni."
+   "Puoi tenerla al massimo 3 s, poi serve una pausa di 10 s. Vale anche se rilasci prima o finiscono le magicule.",
+   "Costa il 2% delle magicule massime per partire (minimo 100) e l'8% al secondo mentre la tieni (minimo 400)."
   ],
   "block": [
    "Tieni premuto per gli effetti e i danni della trasformazione Poison configurati. Condivide il budget dei primi canali elementali: al massimo 3 secondi, seguiti da 10 secondi di recupero. L'attivazione costa il 2% degli MP massimi (minimo 100), il mantenimento l'8% degli MP massimi al secondo (minimo 400), addebitato ogni tick. Le impostazioni principali del server possono cambiare questi valori.",
@@ -862,7 +880,8 @@
   "text": [
    "Attivata: i danni da fuoco sono moltiplicati per {cfg:mysticism_extra.ProfanedProminence.profanedProminenceBoost} e i tuoi colpi incendiano i nemici per {cfg:mysticism_extra.ProfanedProminence.prominenceBurnTick|sec}. Gratis.",
    "Fire Breath (tieni premuto): soffio di fuoco da {cfg:mysticism_extra.ProfanedProminence.damage} danni a colpo. Costa {cfg:mysticism_extra.ProfanedProminence.fireBreathMPCost} magicule al secondo.",
-   "Providence (premi): il terreno sotto di te diventa lava per {cfg:mysticism_extra.ProfanedProminence.radius} blocchi per lato. Non funziona se c'è acqua. Costa {cfg:mysticism_extra.ProfanedProminence.providenceMPCost} magicule.",
+   "Providence (premi): il terreno sotto di te diventa lava per {cfg:mysticism_extra.ProfanedProminence.radius} blocchi per lato. Non funziona se c'è acqua o se le abilità non possono modificare i blocchi (skill griefing).",
+   "Costa {cfg:mysticism_extra.ProfanedProminence.providenceMPCost} magicule.",
    "Providence ricarica in {cfg:mysticism_extra.ProfanedProminence.providenceCooldown|duration}.",
    "Con la padronanza il soffio fa {cfg:mysticism_extra.ProfanedProminence.damageMastered} danni, l'incendio dura il doppio e Providence ricarica in {cfg:mysticism_extra.ProfanedProminence.providenceCooldownMastered|duration}."
   ],
@@ -913,8 +932,10 @@
   "summary": "Aggiunge per sempre {cfg:mysticism_unique.Reducer.magiculeRegenerationMultiplierBuff} al moltiplicatore di rigenerazione MP e {cfg:mysticism_unique.Reducer.auraRegenerationMultiplierBuff} al moltiplicatore di rigenerazione AP. Attivala per ridurre il moltiplicatore del costo magico di {cfg:mysticism_unique.Reducer.purificationReduction}. Attivarla è gratis e non richiede mantenimento.",
   "text": [
    "Passiva: magicule e Aura si rigenerano più in fretta. Attivata: le magie costano meno. Gratis.",
-   "Emancipation (premi): ogni colpo in mischia aggiunge un colpo sacro pari ai tuoi danni x{cfg:mysticism_unique.Reducer.emancipationMultiplier}. Costa {cfg:mysticism_unique.Reducer.emancipationCost} magicule più altre al secondo.",
-   "Purity Edge (premi): il prossimo colpo aggiunge danni sacri pari al {cfg:mysticism_unique.Reducer.purityEdgeDamagePercentage|pct} degli HP massimi del bersaglio. Costa {cfg:mysticism_unique.Reducer.purityEdgeCost} magicule.",
+   "Emancipation (premi): ogni colpo in mischia aggiunge un colpo sacro pari ai tuoi danni x{cfg:mysticism_unique.Reducer.emancipationMultiplier}. Resta attiva finché premi di nuovo o finiscono le magicule.",
+   "Emancipation costa {cfg:mysticism_unique.Reducer.emancipationCost} magicule per partire e {cfg:mysticism_unique.Reducer.emancipationMaintainCost} al secondo.",
+   "Purity Edge (premi): il prossimo colpo in mischia aggiunge danni sacri pari al {cfg:mysticism_unique.Reducer.purityEdgeDamagePercentage|pct} degli HP massimi del bersaglio. Costa {cfg:mysticism_unique.Reducer.purityEdgeCost} magicule.",
+   "Premi di nuovo per annullare.",
    "Se non colpisci entro {cfg:mysticism_unique.Reducer.purityEdgeRecoilTime|sec} perdi il {cfg:mysticism_unique.Reducer.purityEdgeRecoil|pct} dei tuoi HP massimi. Ricarica {cfg:mysticism_unique.Reducer.purityEdgeCooldown|duration}.",
    "Con la padronanza Purity Edge toglie il {cfg:mysticism_unique.Reducer.purityEdgeDamagePercentageMastered|pct} degli HP massimi e le magie costano ancora meno."
   ],
@@ -959,7 +980,7 @@
   "text": [
    "Attivata: ogni colpo fisico si ripete una volta. Nessuna modalità costa magicule o Aura.",
    "Recursion Depth (premi): registra i tuoi colpi per {cfg:mysticism_unique.Repeater.recursionDepthTimer|sec}. Alla fine esplodono insieme con 1,5 volte i danni registrati. Ricarica {cfg:mysticism_unique.Repeater.recursionDepthCooldown} s.",
-   "Flarefrost Storehouse (premi): riponi o equipaggi le armi Axiom e Waltz. Si sblocca sconfiggendo Memoires.",
+   "Flarefrost Storehouse (premi): sposti le armi Axiom e Waltz nelle mani. Accovacciati e premi per aprire i due slot. Si sblocca sconfiggendo Memoires.",
    "Con la padronanza Recursion Depth ricarica in {cfg:mysticism_unique.Repeater.recursionDepthCooldownMastered} s."
   ],
   "block": [
@@ -979,11 +1000,13 @@
   "summary": "Attivala per aggiungere {cfg:mysticism_unique.Reshiram.flameBoostAmount} al tuo attributo di potenziamento dei danni da fuoco. Nessun prezzo di attivazione né mantenimento. Usa campi di fiamma, un proiettile draconico o il soffio di fuoco tenuto.",
   "text": [
    "Attivata: i tuoi danni da fuoco aumentano. Gratis.",
-   "Blue Flare (premi): crea per 5 s un'area di fiamme blu di {cfg:mysticism_unique.Reshiram.blueFlareRadius} blocchi, {cfg:mysticism_unique.Reshiram.blueFlareDamage} danni ogni mezzo secondo. Ricarica {cfg:mysticism_unique.Reshiram.blueFlareCooldown} s.",
-   "Fusion Flare (premi): campo di fiamme che attira i nemici, {cfg:mysticism_unique.Reshiram.fusionFlareDamage} danni ogni mezzo secondo. Ricarica {cfg:mysticism_unique.Reshiram.fusionFlareCooldown} s.",
-   "Con Zekrom equipaggiata Fusion Flare chiama anche fulmini, ma costa di più.",
+   "Blue Flare (premi): area di fiamme blu di {cfg:mysticism_unique.Reshiram.blueFlareRadius} blocchi per 5 s, {cfg:mysticism_unique.Reshiram.blueFlareDamage} danni ogni mezzo secondo.",
+   "Costa {cfg:mysticism_unique.Reshiram.blueFlareMPCost} magicule, ricarica {cfg:mysticism_unique.Reshiram.blueFlareCooldown} s.",
+   "Fusion Flare (premi): campo di fiamme che attira i nemici, {cfg:mysticism_unique.Reshiram.fusionFlareDamage} danni ogni mezzo secondo.",
+   "Costa {cfg:mysticism_unique.Reshiram.fusionFlareMPCost} magicule, ricarica {cfg:mysticism_unique.Reshiram.fusionFlareCooldown} s.",
+   "Con Zekrom equipaggiata Fusion Flare chiama anche fulmini e costa {calc:compact.product:cfg:mysticism_unique.Reshiram.fusionFlareMPCost~cfg:mysticism_unique.Reshiram.fusionFlareZekromMPCostBoost} magicule.",
    "Draconic Meteor (premi): proiettile che esplode con {cfg:mysticism_unique.Reshiram.draconicMeteorDamage} danni. Costa {cfg:mysticism_unique.Reshiram.draconicMeteorMPCost} magicule, ricarica {cfg:mysticism_unique.Reshiram.draconicMeteorCooldown} s.",
-   "Flamethrower (tieni premuto): soffio di fuoco da {cfg:mysticism_unique.Reshiram.flamethrowerDamage} danni. Costa {cfg:mysticism_unique.Reshiram.flamethrowerMPCost} magicule al secondo.",
+   "Flamethrower (tieni premuto): soffio di fuoco da {cfg:mysticism_unique.Reshiram.flamethrowerDamage} danni, {cfg:mysticism_unique.Reshiram.flamethrowerMPCost} magicule al secondo. Ricarica {cfg:mysticism_unique.Reshiram.flamethrowerCooldown} s dopo il rilascio.",
    "Con la padronanza Blue Flare ricarica in {cfg:mysticism_unique.Reshiram.blueFlareCooldownMastered} s."
   ],
   "block": [
@@ -1061,10 +1084,12 @@
   "text": [
    "Passiva: magicule e Aura costano la metà e subisci meno danni spirituali e fisici.",
    "Attivata: reciti, ti muovi e attacchi più in fretta. Nessuna modalità costa magicule o Aura.",
-   "Summon Scythe (premi a mano vuota): crei la Ritual Scythe. I colpi carichi feriscono l'anima, e più Soul Points hai più fanno male.",
+   "Soul Points: le anime che raccogli con Carve. Alimentano la falce e Enhance. Ogni nemico colpito da Carve ne dà {calc:compact.spiritualist.carve_souls|int}.",
+   "Summon Scythe (premi a mano vuota): crei la Ritual Scythe, e premi di nuovo con la falce in mano per farla sparire. Solo i colpi a piena carica feriscono l'anima: ora {calc:compact.spiritualist.scythe_damage} danni, che crescono con i Soul Points.",
+   "Gli altri fanno un decimo.",
    "Carve (premi con la falce): colpisci tutti i nemici entro {cfg:mysticism_unique.Spiritualist.carveRange} blocchi e raccogli Soul Points da ognuno. Ricarica 5 s.",
-   "Enhance (tieni premuto e usa la rotella): scegli quanti Soul Points spendere per rinforzare i danni da effetti naturali.",
-   "Con la padronanza ti muovi e attacchi ancora più veloce."
+   "Enhance (tieni premuto e usa la rotella): scegli da 0% a 100% dei Soul Points. I danni da effetti naturali che causi crescono del 10% più la percentuale scelta, e a ogni colpo la spendi. Con 0% non spendi nulla.",
+   "Con la padronanza ti muovi e attacchi ancora più veloce, e Carve ricarica in 10 s."
   ],
   "block": [
    "Mentre è equipaggiata, i costi in MP e AP sono dimezzati. I danni spirituali e da effetti naturali in arrivo sono ridotti del 25%, quelli degli attacchi fisici del 10%.",
@@ -1087,13 +1112,14 @@
   "summary": "Mentre è equipaggiata, i sottoposti entro {cfg:mysticism_unique.Subjugator.loyaltyRange} blocchi guadagnano {cfg:mysticism_unique.Subjugator.loyaltyPointGain} di lealtà a ogni impulso di 5 secondi e ricevono Resistenza {cfg:mysticism_unique.Subjugator.loyaltyResistance}. Nessun mantenimento. Il totale di lealtà conteggiato è limitato a {cfg:mysticism_unique.Subjugator.maximumTotalLoyaltyPoints}.",
   "text": [
    "Passiva: i sottoposti entro {cfg:mysticism_unique.Subjugator.loyaltyRange} blocchi diventano più leali e ottengono Resistenza.",
-   "Takeover (premi): prendi possesso per un po' di una creatura entro {cfg:mysticism_unique.Subjugator.takeoverDistance} blocchi. Ti servono molte più magicule di lei e ne spendi in base alla sua forza.",
-   "Takeover ricarica in {cfg:mysticism_unique.Subjugator.takeoverCooldown|duration}.",
+   "Takeover (premi): mira una creatura entro {cfg:mysticism_unique.Subjugator.takeoverDistance} blocchi per possederla. Il suo EP deve essere al massimo {cfg:mysticism_unique.Subjugator.baseMaxEPForMindControl}, più 100.000 per ogni magia Mental.",
+   "Servono magicule oltre {cfg:mysticism_unique.Subjugator.takeoverEPMultiplierRequirement|mult} il suo EP massimo e ne spendi altrettante del suo EP attuale. Ricarica {cfg:mysticism_unique.Subjugator.takeoverCooldown|duration}.",
    "Communication Movement (premi): ordini ai sottoposti entro {cfg:mysticism_unique.Subjugator.allyRadius} blocchi di restare, seguirti, vagare o proteggerti, e dai loro Inspiration. Accovacciati per sceglierne uno solo.",
    "Communication Targeting: scegli chi devono attaccare i sottoposti. Return: vedi la lealtà di un sottoposto.",
    "The Voice: con metà padronanza parli con la tua voce interiore.",
    "Unbreakable Defense per ora non dà protezione.",
-   "Con la padronanza Takeover arriva più lontano e la lealtà cresce più in fretta."
+   "Con la padronanza Takeover arriva a {cfg:mysticism_unique.Subjugator.takeoverDistanceMastery} blocchi e ricarica in {cfg:mysticism_unique.Subjugator.takeoverCooldownMastered|duration}.",
+   "Ma costa {cfg:mysticism_unique.Subjugator.takeoverEPMultiplierRequirementMastered|mult} il suo EP, e la lealtà cresce più in fretta."
   ],
   "block": [
    "Mentre è equipaggiata, i sottoposti entro {cfg:mysticism_unique.Subjugator.loyaltyRange} blocchi guadagnano {cfg:mysticism_unique.Subjugator.loyaltyPointGain} di lealtà a ogni impulso di 5 secondi e ricevono Resistenza {cfg:mysticism_unique.Subjugator.loyaltyResistance}. Nessun mantenimento. Il totale di lealtà conteggiato è limitato a {cfg:mysticism_unique.Subjugator.maximumTotalLoyaltyPoints}.",
@@ -1135,8 +1161,8 @@
   "scales": "none",
   "summary": "Tieni premuto Might per incutere paura; usa Tenacious Resolve per indebolire gli effetti nocivi.",
   "text": [
-   "Attivata: +10% di velocità d'attacco. Passiva: sei immune ad alcuni effetti.",
-   "Might (tieni premuto): un campo di Mortal Fear Haki spaventa chi ti sta intorno. Costa {cfg:mysticism_unique.VictoriousHarbinger.mightCost} magicule al secondo, ricarica {cfg:mysticism_unique.VictoriousHarbinger.mightCooldown} s.",
+   "Attivata: +10% di velocità d'attacco. Passiva: sei immune a paura e controllo mentale.",
+   "Might (tieni premuto, rilascia per fermarlo): un campo di Mortal Fear Haki spaventa chi hai intorno. Costa {cfg:mysticism_unique.VictoriousHarbinger.mightCost} magicule al secondo, ricarica {cfg:mysticism_unique.VictoriousHarbinger.mightCooldown} s.",
    "Tenacious Resolve (premi): gli effetti dannosi su di te durano il 25% in meno e si indeboliscono. Costa {cfg:mysticism_unique.VictoriousHarbinger.tenaciousResolveCost} magicule, ricarica 60 s."
   ],
   "block": [
@@ -1151,11 +1177,11 @@
   "summary": "Attivala per aggiungere {cfg:mysticism_unique.Zekrom.lightningBoostAmount} al tuo attributo di potenziamento dei danni da fulmine. Nessun prezzo di attivazione né mantenimento. Richiama fulmini, scatta con Fusion Bolt o mantieni il soffio draconico.",
   "text": [
    "Attivata: i tuoi danni da fulmine aumentano. Gratis.",
-   "Bolt Strike (premi): un fulmine entro 30 blocchi, {cfg:mysticism_unique.Zekrom.boltStrikeDamage} danni. Costa {cfg:mysticism_unique.Zekrom.boltStrikeMPCost} magicule, ricarica {cfg:mysticism_unique.Zekrom.boltStrikeCooldown} s.",
-   "Fusion Bolt (tieni premuto e rilascia): scatti fino a {cfg:mysticism_unique.Zekrom.fusionBoltRange} blocchi e colpisci chi trovi con {cfg:mysticism_unique.Zekrom.fusionBoltDamage} danni. Ricarica {cfg:mysticism_unique.Zekrom.fusionBoltCooldown} s.",
-   "Con Reshiram equipaggiata Fusion Bolt incendia anche i nemici, ma costa di più.",
-   "Draconic Breath (tieni premuto): soffio da {cfg:mysticism_unique.Zekrom.draconicBreathDamage} danni. Costa {cfg:mysticism_unique.Zekrom.draconicBreathMPCost} magicule al secondo.",
-   "Thunderbolt (premi): un fulmine da {cfg:mysticism_unique.Zekrom.thunderboltDamage} danni entro {cfg:mysticism_unique.Zekrom.thunderboltRange} blocchi. Costa {cfg:mysticism_unique.Zekrom.thunderboltMPCost} magicule, senza ricarica.",
+   "Bolt Strike (premi): un fulmine da {cfg:mysticism_unique.Zekrom.boltStrikeDamage} danni su creatura o punto entro 30 blocchi. Costa {cfg:mysticism_unique.Zekrom.boltStrikeMPCost} magicule, ricarica {cfg:mysticism_unique.Zekrom.boltStrikeCooldown} s.",
+   "Fusion Bolt (tieni premuto e rilascia): scatti fino a 15 blocchi e colpisci chi trovi con 60 danni. Costa 800 magicule al rilascio, ricarica 20 s.",
+   "Con Reshiram nello slot Fusion Bolt costa 1.600 magicule, fa {cfg:mysticism_unique.Zekrom.fusionBoltReshiramBonus} danni di fuoco e incendia.",
+   "Draconic Breath (tieni premuto): soffio da {cfg:mysticism_unique.Zekrom.draconicBreathDamage} danni. Costa {cfg:mysticism_unique.Zekrom.draconicBreathMPCost} magicule al secondo. Dopo il rilascio ricarica {cfg:mysticism_unique.Zekrom.draconicBreathCooldown} s.",
+   "Thunderbolt (premi): un fulmine da {cfg:mysticism_unique.Zekrom.thunderboltDamage} danni su creatura o punto entro {cfg:mysticism_unique.Zekrom.thunderboltRange} blocchi. Costa {cfg:mysticism_unique.Zekrom.thunderboltMPCost} magicule, senza ricarica.",
    "Con la padronanza Bolt Strike ricarica in {cfg:mysticism_unique.Zekrom.boltStrikeCooldownMastered} s."
   ],
   "block": [
@@ -1179,11 +1205,12 @@
   "scales": "none",
   "custom_cost": true,
   "text": [
-   "Tailed Beast Bomb (tieni premuto e rilascia): più carichi, più fa danni, fino a {calc:compact.jinchuriki.max_damage_normal} a carica piena. Oltre x{cfg:mysticism_unique.Jinchuriki.explosionThreshold} esplode anche.",
-   "Ogni livello di carica costa {cfg:mysticism_unique.Jinchuriki.mpCostPerCharge} magicule e {cfg:mysticism_unique.Jinchuriki.apCostPerCharge} Aura, pagati al rilascio. Nessuna ricarica.",
+   "Tailed Beast Bomb (tieni premuto e rilascia): più carichi, più fa danni, fino a {calc:compact.jinchuriki.max_damage_normal} a carica piena. Oltre x{cfg:mysticism_unique.Jinchuriki.explosionThreshold} esplode anche. Sotto x1 non parte e non paghi.",
+   "Ogni livello di carica costa {cfg:mysticism_unique.Jinchuriki.mpCostPerCharge} magicule e {cfg:mysticism_unique.Jinchuriki.apCostPerCharge} Aura, pagati al rilascio. Se non puoi pagare, il colpo fallisce. Nessuna ricarica.",
    "Tailed Beast Cloak (premi): un manto che dà danni, armatura e velocità per {cfg:mysticism_unique.Jinchuriki.cloakPreControlLifespan|duration}. Ricarica {cfg:mysticism_unique.Jinchuriki.tailedBeastCloakCooldown} s.",
    "Le prime {calc:compact.jinchuriki.uncontrolled_uses} volte comanda la bestia. Poi lo controlli tu e il manto diventa più forte a ogni uso.",
    "Accovacciati e premi per vedere i progressi del manto.",
+   "Attivata o spenta, l'abilità dà un bonus di +{calc:compact.times:cfg:mysticism_unique.Jinchuriki.epGainIncrease~0.5|int} alla crescita di magicule e Aura. Spegnerla non lo toglie.",
    "Con la padronanza la bomba arriva a {calc:compact.jinchuriki.max_damage_mastered} danni e il manto si ricarica in {cfg:mysticism_unique.Jinchuriki.tailedBeastCloakCooldownMastered} s."
   ],
   "block": [
@@ -1207,10 +1234,11 @@
   "custom_cost": true,
   "text": [
    "Passiva: hai Fortuna V.",
-   "Enkidu (premi): leghi la creatura entro {cfg:mysticism_unique.Gatekeeper.enkiduRange} blocchi per {cfg:mysticism_unique.Gatekeeper.enkiduDuration|duration}. Costa {cfg:mysticism_unique.Gatekeeper.enkiduCost} magicule.",
-   "Enkidu si ricarica in {cfg:mysticism_unique.Gatekeeper.enkiduCooldown} s. Premi su una creatura legata per liberarla.",
-   "Kings Storehouse (premi): un deposito da 10 armi.",
-   "Gate Of Babylon (tieni premuto): i portali sparano le armi del deposito. Accovacciati e premi per cambiare formazione. Costa {calc:compact.times:cfg:mysticism_unique.Gatekeeper.babylonContinousCost~2} magicule al secondo.",
+   "Enkidu (premi): leghi la creatura che guardi entro {cfg:mysticism_unique.Gatekeeper.enkiduRange} blocchi per {cfg:mysticism_unique.Gatekeeper.enkiduDuration|duration}: non si muove né usa abilità. Costa {cfg:mysticism_unique.Gatekeeper.enkiduCost} magicule.",
+   "Enkidu si ricarica in {cfg:mysticism_unique.Gatekeeper.enkiduCooldown} s, anche se manchi il bersaglio. Premi su una creatura legata per liberarla gratis.",
+   "Kings Storehouse (premi): un deposito da 10 armi. Si possono mettere solo armi e servono a Gate Of Babylon.",
+   "Gate Of Babylon (tieni premuto): i portali sparano le armi del deposito, fino a tre alle tue spalle o quattro intorno al bersaglio. Se il deposito è vuoto non si apre niente.",
+   "Accovacciati e premi per cambiare formazione, rilascia per chiuderli. Costa {calc:compact.times:cfg:mysticism_unique.Gatekeeper.babylonContinousCost~2} magicule al secondo.",
    "Con la padronanza il deposito sale a 20 armi e Enkidu dura {cfg:mysticism_unique.Gatekeeper.enkiduDurationMastered|duration}."
   ],
   "block": [

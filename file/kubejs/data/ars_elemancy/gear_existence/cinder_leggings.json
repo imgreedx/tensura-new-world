@@ -1,0 +1,13 @@
+{
+  "type": "ars_elemancy:cinder_leggings",
+  "minEP": 52000,
+  "maxEP": 225000,
+  "epGain": 0.006,
+  "evolution": "hazennstuff:garments_of_the_first_flamebearer_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_elemancy"
+    }
+  ]
+}

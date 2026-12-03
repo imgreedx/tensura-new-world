@@ -1,0 +1,13 @@
+{
+  "type": "samurai_dynasty:steel_ninja_helmet",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "samurai_dynasty:netherite_ninja_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ]
+}

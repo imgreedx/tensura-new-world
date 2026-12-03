@@ -4,9 +4,11 @@
   "scales": "none",
   "summary": "+{ncfg:ascension.ENERGY_CHARGE_AURA_PER_SEC|pct} AP/s per {ncfg:ascension.ENERGY_CHARGE_MAGICULE_COST_PER_SEC|pct} MP/s",
   "text": [
-   "Tieni premuto: spendi il {ncfg:ascension.ENERGY_CHARGE_MAGICULE_COST_PER_SEC|pct} delle magicule massime al secondo e recuperi il {ncfg:ascension.ENERGY_CHARGE_AURA_PER_SEC|pct} dell'Aura massima al secondo.",
-   "Dura al massimo {ncfg:ascension.ENERGY_CHARGE_MAX_HELD_SECONDS|int} s, poi ricarica {ncfg:ascension.ENERGY_CHARGE_COOLDOWN_SECONDS|int} s. Mentre canalizzi hai Lentezza II.",
+   "Tieni premuto: spendi il {ncfg:ascension.ENERGY_CHARGE_MAGICULE_COST_PER_SEC|pct} delle magicule massime al secondo e recuperi il {ncfg:ascension.ENERGY_CHARGE_AURA_PER_SEC|pct} dell'Aura massima al secondo. Non rigenera magicule: le converte in Aura.",
+   "Dura al massimo {ncfg:ascension.ENERGY_CHARGE_MAX_HELD_SECONDS|int} s, poi si rilascia da sola. La ricarica di {ncfg:ascension.ENERGY_CHARGE_COOLDOWN_SECONDS|int} s parte anche se lasci prima. Si ferma se le magicule non bastano a pagare.",
+   "Mentre canalizzi hai Lentezza II.",
    "Con la padronanza recuperi il {ncfg:ascension.ENERGY_CHARGE_AURA_PER_SEC_M|pct} dell'Aura al secondo.",
+   "Si impara da sola circa un minuto dopo aver padroneggiato Battlewill. Chi ha Restricted non la ottiene e la perde.",
    "Padroneggiata sblocca Maximum Charge e, insieme a Haki, Magicule Attunement."
   ],
   "block": [
@@ -39,10 +41,11 @@
   "scales": "none",
   "summary": "+{ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC|pct} AP/s per {ncfg:ascension.MAXIMUM_CHARGE_MAGICULE_COST_PER_SEC|pct} MP/s",
   "text": [
-   "Tieni premuto: spendi il {ncfg:ascension.MAXIMUM_CHARGE_MAGICULE_COST_PER_SEC|pct} delle magicule massime al secondo e recuperi il {ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC|pct} dell'Aura massima al secondo.",
-   "Dura al massimo {ncfg:ascension.MAXIMUM_CHARGE_MAX_HELD_SECONDS|int} s, poi ricarica {ncfg:ascension.MAXIMUM_CHARGE_COOLDOWN_SECONDS|int} s. Mentre canalizzi hai Lentezza IV.",
+   "Tieni premuto: spendi il {ncfg:ascension.MAXIMUM_CHARGE_MAGICULE_COST_PER_SEC|pct} delle magicule massime al secondo e recuperi il {ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC|pct} dell'Aura massima al secondo. Converte magicule in Aura.",
+   "Dura al massimo {ncfg:ascension.MAXIMUM_CHARGE_MAX_HELD_SECONDS|int} s, poi si rilascia da sola. La ricarica di {ncfg:ascension.MAXIMUM_CHARGE_COOLDOWN_SECONDS|int} s parte anche se lasci prima. Si ferma se le magicule non bastano a pagare.",
+   "Mentre canalizzi hai Lentezza IV.",
    "Con la padronanza recuperi il {ncfg:ascension.MAXIMUM_CHARGE_AURA_PER_SEC_M|pct} dell'Aura al secondo.",
-   "Si impara da sola circa un minuto dopo aver padroneggiato Energy Charge."
+   "Si impara da sola circa un minuto dopo aver padroneggiato Energy Charge. Chi ha Restricted non la ottiene e la perde."
   ],
   "block": [
    "Pressione: fino a {ncfg:ascension.MAXIMUM_CHARGE_MAX_HELD_SECONDS|int} s",
@@ -217,10 +220,11 @@
   "text": [
    "Attivata (gratis): ogni 10 s ti cura del tutto, ogni 5 s toglie gli effetti negativi e rimanda indietro i proiettili.",
    "Storage (premi): apre un inventario tascabile da 81 slot.",
-   "Candy for me! (premi): le creature deboli entro 12 blocchi diventano una sola Majin Candy con il {ncfg:ascension.EVIL_MAJIN_CANDY_EP_RETAINED|pct} dei loro EP e le loro abilità. Ricarica {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS|int} s.",
-   "Non prende mai giocatori, boss, sottoposti o alleati.",
-   "Hunger (tieni premuto): una nebbia rosa di {ncfg:ascension.EVIL_MAJIN_HUNGER_RANGE|int} blocchi fa {ncfg:ascension.EVIL_MAJIN_HUNGER_DAMAGE|int} danni, ruba magicule e a volte un'abilità. Ricarica {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS|int} s.",
-   "Accovacciati e premi per scegliere cosa inghiotte Hunger: niente, blocchi, fluidi o tutto.",
+   "Candy for me! (premi): ogni creatura entro 12 blocchi con EP massimi fino al {ncfg:fix_majin_candy.MAX_TARGET_EP_RATIO|pct} dei tuoi sparisce in una sola Majin Candy. Ricarica {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS|int} s.",
+   "La Majin Candy tiene il {ncfg:ascension.EVIL_MAJIN_CANDY_EP_RETAINED|pct} dei loro EP e le loro abilità comuni, Extra e innate. Mangiala per avere quegli EP massimi per sempre e le abilità.",
+   "Non prende mai giocatori, boss, sottoposti, alleati, evocazioni o creature di altri giocatori.",
+   "Hunger (tieni premuto): nebbia rosa di {ncfg:ascension.EVIL_MAJIN_HUNGER_RANGE|int} blocchi, {ncfg:ascension.EVIL_MAJIN_HUNGER_DAMAGE|int} danni, ruba magicule e a volte un'abilità.",
+   "Quando lasci Hunger ricarica {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS|int} s. Accovacciati e premi per scegliere cosa inghiotte: niente, blocchi, fluidi o tutto.",
    "Con la padronanza le ricariche scendono a {ncfg:ascension.EVIL_MAJIN_CANDY_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.EVIL_MAJIN_HUNGER_COOLDOWN_SECONDS_M|int} s.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Bubble Majin (che si perde), mangia 50 Majin Candy, servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
@@ -239,10 +243,11 @@
   "summary": "+{ncfg:ascension.EYE_OF_MIND_PASSIVE_BONUS|1} all'apprendimento e alla padronanza",
   "text": [
    "Attivata (gratis): apprendimento e padronanza crescono x2.",
-   "Analytical Appraisal (premi): vista di analisi fino a 20 blocchi, 30 con la padronanza.",
-   "Analysis (premi): 25% di probabilità di copiare un'abilità comune, Extra o innata della creatura che guardi. Ricarica 10 s.",
-   "Detrimental Gaze (premi): la creatura che guardi subisce Affaticamento, Debolezza e Lentezza per 60 s. Ricarica 60 s.",
-   "Ray of Death (tieni premuto): raggio nero di 20 blocchi, i danni crescono con i tuoi EP. Costa il {ncfg:ascension.EYE_OF_MIND_RAY_MAGICULE_PER_SEC|pct} delle magicule massime al secondo.",
+   "Analytical Appraisal (premi): accende o spegne la vista di analisi fino a 20 blocchi, 30 con la padronanza. Gratis.",
+   "Analysis (premi): guarda una creatura entro 20 blocchi: 25% di probabilità di copiare un'abilità comune, Extra o innata che ha e tu no. Ricarica 10 s se riesce, 5 s se no.",
+   "Analysis non funziona su giocatori e boss protetti: se rifiuta, non costa nulla e non parte la ricarica.",
+   "Detrimental Gaze (premi): la creatura che guardi entro 20 blocchi subisce Affaticamento, Debolezza e Lentezza per 60 s. Ricarica 60 s.",
+   "Ray of Death (tieni premuto): raggio nero di 20 blocchi, i danni crescono con i tuoi EP. Costa il {ncfg:ascension.EYE_OF_MIND_RAY_MAGICULE_PER_SEC|pct} delle magicule massime al secondo anche se non colpisce nulla. Finisce quando le magicule si esauriscono.",
    "Con la padronanza Analysis sale al 50%, Gaze diventa di livello II e il raggio fa x1.5 danni."
   ],
   "block": [
@@ -310,7 +315,7 @@
   "text": [
    "Ti dà più danni fisici e più probabilità di colpo critico. Il tuo allineamento diventa Chaos.",
    "Chaos Spades (tieni premuto): lanci un flusso di picche. Con i tuoi EP attuali ogni picca fa {calc:compact.ascension.spades_damage} danni.",
-   "Explosive Goodbye: sotto il {ncfg:ascension.IMPRISONED_JESTER_EXPLODE_HP_THRESHOLD|pct} della salute esplodi e muori, con {calc:compact.ascension.missing_health} danni fisici e spirituali a chi è vicino.",
+   "Explosive Goodbye (premi): si può usare solo sotto il {ncfg:ascension.IMPRISONED_JESTER_EXPLODE_HP_THRESHOLD|pct} della salute. Esplodi e muori, con {calc:compact.ascension.missing_health} danni fisici e spirituali a chi è entro 10 blocchi.",
    "Con la padronanza +{ncfg:ascension.IMPRISONED_JESTER_PHYSICAL_BONUS_MASTERED_ADD|pct} ai danni fisici e +{ncfg:ascension.IMPRISONED_JESTER_CRIT_CHANCE_MASTERED_ADD|pct} ai critici."
   ],
   "block": [
@@ -457,12 +462,14 @@
   "summary": "Ruba un'abilità con {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO|int}x EP",
   "text": [
    "Passiva: ogni uccisione dà +{ncfg:ascension.ONE_WHO_SEALS_KILL_BONUS_PER_KILL|1} di salute spirituale massima, fino a +{ncfg:ascension.ONE_WHO_SEALS_KILL_BONUS_CAP|int}.",
-   "Seal (premi): chiudi in una Sealing Stone la creatura che guardi entro {ncfg:ascension.SEALER_SEAL_RANGE|int} blocchi, se hai {ncfg:ascension.SEALER_SEAL_EP_THRESHOLD|int}x i suoi EP. Ricarica {ncfg:ascension.ONE_WHO_SEALS_SEAL_COOLDOWN_SECONDS|int} s.",
+   "Seal (premi): chiudi in una Sealing Stone la creatura che guardi entro {ncfg:ascension.SEALER_SEAL_RANGE|int} blocchi, mai un giocatore, se hai {ncfg:ascension.SEALER_SEAL_EP_THRESHOLD|int}x i suoi EP.",
+   "La Sealing Stone cade a terra: usala per liberare la creatura. Ricarica di Seal {ncfg:ascension.ONE_WHO_SEALS_SEAL_COOLDOWN_SECONDS|int} s.",
    "Suppress (premi): metti il {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION|pct} della tua Aura e delle tue magicule massime in una Suppression Stone. Ricarica {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_COOLDOWN_SECONDS|int} s.",
-   "Accovacciati con Suppress guardando una creatura: la pietra prende i suoi EP invece dei tuoi, e lei li perde per sempre.",
-   "Enough is Enough (premi): togli un'abilità a caso alla creatura che guardi e la ricevi come Skill Stone. Ricarica {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS|int} s.",
-   "Servono {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO|int}x i suoi EP, {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO_UNIQUE|int}x per una Unique Skill. Non funziona su giocatori e boss protetti.",
-   "Con la padronanza Suppress sale al {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct} e le ricariche si accorciano.",
+   "Chi usa la Suppression Stone ottiene quegli EP per sempre. Con la padronanza Suppress sale al {ncfg:ascension.ONE_WHO_SEALS_SUPPRESS_FRACTION_M|pct}.",
+   "Accovacciati e guarda una creatura entro {ncfg:ascension.ONE_WHO_SEALS_RANGE|int} blocchi: la pietra prende quella quota dei suoi EP e lei li perde per sempre.",
+   "Servono {ncfg:fix_one_who_seals.SUPPRESS_EP_RATIO|int}x i suoi EP massimi e ogni pietra tiene al massimo {ncfg:fix_one_who_seals.SUPPRESS_MAX_STONE_EP|int} EP. Non vale su giocatori, boss, sottoposti, alleati, evocazioni e villager.",
+   "Enough is Enough (premi): togli un'abilità a caso (non magia, Battlewill o Ultimate) alla creatura che guardi entro {ncfg:ascension.ONE_WHO_SEALS_RANGE|int} blocchi e la ricevi come Skill Stone.",
+   "Servono {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO|int}x i suoi EP, {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_EP_RATIO_UNIQUE|int}x per una Unique. Non vale su giocatori e boss protetti. Ricarica {ncfg:ascension.ONE_WHO_SEALS_ENOUGH_COOLDOWN_SECONDS|int} s.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Sealer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e porta una Suppression Stone con almeno 400.000 tra AP e MP immagazzinati."
   ],
   "block": [
@@ -509,9 +516,10 @@
   "summary": "Sigilla i mob a {ncfg:ascension.SEALER_SEAL_EP_THRESHOLD|int}x i loro EP",
   "text": [
    "Attivata (gratis): +{ncfg:ascension.SEALER_PASSIVE_SPIRIT_HP|int} di salute spirituale massima.",
-   "Seal (premi): chiudi in una Sealing Stone la creatura che guardi entro {ncfg:ascension.SEALER_SEAL_RANGE|int} blocchi, se hai {ncfg:ascension.SEALER_SEAL_EP_THRESHOLD|int}x i suoi EP. Ricarica {ncfg:ascension.SEALER_SEAL_COOLDOWN_SECONDS|int} s.",
-   "Suppress (premi): metti il {ncfg:ascension.SEALER_SUPPRESS_FRACTION|pct} della tua Aura e delle tue magicule massime in una Suppression Stone. Ricarica {ncfg:ascension.SEALER_SUPPRESS_COOLDOWN_SECONDS|int} s.",
-   "Chi usa la Suppression Stone ottiene quegli EP. Seal non funziona mai sui giocatori.",
+   "Seal (premi): chiudi in una Sealing Stone la creatura che guardi entro {ncfg:ascension.SEALER_SEAL_RANGE|int} blocchi, se hai {ncfg:ascension.SEALER_SEAL_EP_THRESHOLD|int}x i suoi EP. Ricarica {ncfg:ascension.SEALER_SEAL_COOLDOWN_SECONDS|int} s solo se riesce.",
+   "La pietra cade dove stava la creatura: usala per liberarla.",
+   "Suppress (premi): metti il {ncfg:ascension.SEALER_SUPPRESS_FRACTION|pct} della tua Aura e delle tue magicule massime in una Suppression Stone ai tuoi piedi. Ricarica {ncfg:ascension.SEALER_SUPPRESS_COOLDOWN_SECONDS|int} s.",
+   "Chi usa la Suppression Stone ottiene quegli EP come EP massimi per sempre. Seal non funziona mai sui giocatori.",
    "Stored Strength (premi): +{ncfg:ascension.SEALER_STRENGTH_PER_STACK|1} danni d'attacco a ogni pressione, fino a +{ncfg:ascension.SEALER_STRENGTH_CAP|int}, finché non muori. Ricarica {ncfg:ascension.SEALER_STRENGTH_COOLDOWN_SECONDS|int} s.",
    "Con la padronanza ricariche più brevi e Stored Strength fino a +{ncfg:ascension.SEALER_STRENGTH_CAP_M|int}.",
    "Padroneggiata, con una Suppression Stone da 400.000 EP e 5.000.000 di EP massimi, all'Awakening Altar diventa The One Who Seals."
@@ -546,12 +554,12 @@
   "scales": "magic",
   "summary": "+{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_EP_BONUS|int} EP massimi per ogni drago ucciso",
   "text": [
-   "Come Dragon Slayer: i draghi non ti attaccano, i soffi colpiscono a pieno e hai per sempre i tre soffi, Dragon Skin, Dragon Ear e Dragon Eye.",
-   "Attivata: ogni Dragon Essence o carne di drago mangiata dà +{ncfg:ascension.SLAYER_OF_DRAGONS_ESSENCE_MAX_HP_PER|int} di salute massima, che perdi alla morte.",
-   "Ogni drago ucciso dà per sempre +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_EP_BONUS|int} EP massimi e +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_ARMOR_BONUS|int} di armatura.",
+   "Attivata, come Dragon Slayer: i draghi non ti attaccano e i soffi colpiscono a pieno. Hai per sempre i tre soffi, Dragon Skin, Dragon Ear e Dragon Eye.",
+   "Mentre è attiva, ogni Dragon Essence o carne di drago mangiata dà +{ncfg:ascension.SLAYER_OF_DRAGONS_ESSENCE_MAX_HP_PER|int} di salute massima, che perdi alla morte.",
+   "Sempre da attiva, ogni drago ucciso dà per sempre +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_EP_BONUS|int} EP massimi e +{ncfg:ascension.SLAYER_OF_DRAGONS_KILL_ARMOR_BONUS|int} di armatura.",
    "Dragon Infusion (premi): mangi un Dragon Heart che hai in mano per +{ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN|int} EP massimi. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_COOLDOWN_SECONDS|int} s.",
    "Draconic Rage (premi): per {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_DURATION_SECONDS|int} s molti più danni e danni subiti ridotti. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_RAGE_COOLDOWN_SECONDS|int} s.",
-   "Dragon King Roar (tieni premuto): spari insieme i tre soffi, più grandi, a {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE|int} danni per colpo. Ogni soffio paga il suo costo. Ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_COOLDOWN_SECONDS|int} s.",
+   "Dragon King Roar (tieni premuto): spari insieme i tre soffi, più grandi, a {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE|int} danni per colpo. Ogni soffio paga il suo costo. Al rilascio ricarica {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_COOLDOWN_SECONDS|int} s.",
    "Con la padronanza Dragon Infusion dà {ncfg:ascension.SLAYER_OF_DRAGONS_INFUSION_EP_GAIN_MASTERED|int} EP e il ruggito fa {ncfg:ascension.SLAYER_OF_DRAGONS_ROAR_DAMAGE_MASTERED|int} danni.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Dragon Slayer (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e porta 30 oggetti Dragon Essence."
   ],
@@ -572,10 +580,11 @@
    "Appena la ottieni impari ogni magia elementale e spirituale già padroneggiata, e non devi più cantare.",
    "Attivata (gratis): padronanza x30, analisi fino a 30 blocchi, volo libero, e i tuoi danni ignorano resistenze e annullamenti.",
    "Create Tome (premi): scrivi una tua magia in un tomo per {ncfg:ascension.GREAT_MAGE_TOME_XP_COST|int} livelli di XP.",
-   "Zoltraak (tieni premuto): raggio bianco di 30 blocchi. Due volte al secondo toglie il {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_HP_FRACTION|pct} della salute massima, blocca le cure e spegne la rigenerazione.",
+   "Zoltraak (tieni premuto): raggio bianco di 30 blocchi. Due volte al secondo toglie il {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_HP_FRACTION|pct} della salute massima a chi guardi, blocca le cure e spegne la rigenerazione per 3 s.",
    "Se hai almeno {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_INSTAKILL_RATIO|1}x i suoi EP, ogni impulso toglie fino a 20.000 HP.",
-   "Zoltraak costa il {ncfg:fix_timeless_mage.MP_PER_SECOND|pct} delle magicule massime al secondo mentre colpisce. Ricarica {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS|int} s.",
-   "Magic Dominate (premi): la creatura che guardi entro 30 blocchi dimentica per sempre una magia a caso. Ricarica {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS|int} s.",
+   "Zoltraak costa il {ncfg:fix_timeless_mage.MP_PER_SECOND|pct} delle magicule massime al secondo, solo mentre colpisce; se finiscono, si ferma. Quando lasci parte la ricarica di {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS|int} s.",
+   "Magic Dominate (premi): la creatura che guardi entro 30 blocchi dimentica per sempre una magia a caso. Ricarica {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS|int} s, solo se le ha tolto una magia.",
+   "Zoltraak e Magic Dominate non colpiscono sottoposti, alleati, evocazioni e, con il PvP spento, i giocatori. Magic Dominate non vale neppure sui boss protetti.",
    "Con la padronanza le ricariche scendono a {ncfg:ascension.TIMELESS_MAGE_ZOLTRAAK_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.TIMELESS_MAGE_DOMINATE_COOLDOWN_SECONDS_M|int} s.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Great Mage (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e impara almeno una magia da ogni scuola tranne MISC."
   ],
@@ -631,14 +640,14 @@
   "scales": "ep",
   "summary": "+{ncfg:ascension.UNBOUND_JESTER_PHYSICAL_BONUS|pct} danni · {ncfg:ascension.UNBOUND_JESTER_CRIT_CHANCE|pct} critico x2",
   "text": [
-   "Passiva: +{ncfg:ascension.UNBOUND_JESTER_PHYSICAL_BONUS|pct} danni fisici e +{ncfg:ascension.UNBOUND_JESTER_MAGIC_BONUS|pct} danni magici, con il {ncfg:ascension.UNBOUND_JESTER_CRIT_CHANCE|pct} di critici.",
-   "Il tuo allineamento diventa Chaos.",
-   "Attivata: il {ncfg:ascension.UNBOUND_JESTER_REFLECT_FRACTION|pct} dei danni subiti torna all'attaccante. Una volta ogni 300 s un colpo mortale viene annullato e resti vivo.",
-   "Chaos Theater (premi o tieni premuto): danni fisici e spirituali entro {ncfg:ascension.UNBOUND_JESTER_THEATER_RADIUS|int} blocchi, che crescono con i tuoi EP. Costa il {ncfg:ascension.UNBOUND_JESTER_THEATER_AURA_FRACTION|pct} dell'Aura massima.",
-   "Chaos Theater si ricarica in {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS|int} s.",
-   "Curtain Call (premi): tutto entro {ncfg:ascension.UNBOUND_JESTER_CURTAIN_RADIUS|int} blocchi subisce danni pari alla tua salute attuale, due volte. Ricarica {ncfg:ascension.UNBOUND_JESTER_CURTAIN_COOLDOWN_SECONDS|int} s.",
-   "Final Punishment (premi): chi guardi perde il {ncfg:ascension.UNBOUND_JESTER_PUNISH_HP_FRACTION|pct} della salute massima al secondo per {ncfg:ascension.UNBOUND_JESTER_PUNISH_DURATION_SECONDS|int} s.",
-   "Se muore in quel tempo assorbi il {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_ABSORB|pct} dei suoi EP. Servono {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_RATIO|1}x i suoi EP. Ricarica {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS|int} s.",
+   "Passiva: +{ncfg:ascension.UNBOUND_JESTER_PHYSICAL_BONUS|pct} danni fisici e +{ncfg:ascension.UNBOUND_JESTER_MAGIC_BONUS|pct} danni magici, con il {ncfg:ascension.UNBOUND_JESTER_CRIT_CHANCE|pct} di critici. Allineamento Chaos.",
+   "Attivata: il {ncfg:ascension.UNBOUND_JESTER_REFLECT_FRACTION|pct} dei danni subiti torna all'attaccante.",
+   "The Bit Goes On (attivata): una volta ogni 300 s un colpo mortale è annullato: resti con almeno il 25% di salute e invulnerabile 5 s, ma Aura e magicule scendono al 5%.",
+   "Chaos Theater (premi o tieni premuto): impulso di danni fisici e spirituali entro {ncfg:ascension.UNBOUND_JESTER_THEATER_RADIUS|int} blocchi, che crescono con i tuoi EP. Tenendo premuto ne arriva uno al secondo.",
+   "Ogni impulso costa il {ncfg:ascension.UNBOUND_JESTER_THEATER_AURA_FRACTION|pct} dell'Aura massima; salta alleati e sottoposti. Al rilascio ricarica {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS|int} s.",
+   "Curtain Call (premi): tutto entro {ncfg:ascension.UNBOUND_JESTER_CURTAIN_RADIUS|int} blocchi, tranne alleati e sottoposti, subisce danni pari alla tua salute attuale, due volte. Gratis. Ricarica {ncfg:ascension.UNBOUND_JESTER_CURTAIN_COOLDOWN_SECONDS|int} s.",
+   "Final Punishment (premi): guardi una creatura entro {ncfg:ascension.UNBOUND_JESTER_PUNISH_RANGE|int} blocchi con {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_RATIO|1}x i suoi EP. Ricarica {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS|int} s.",
+   "Perde il {ncfg:ascension.UNBOUND_JESTER_PUNISH_HP_FRACTION|pct} della salute massima al secondo per {ncfg:ascension.UNBOUND_JESTER_PUNISH_DURATION_SECONDS|int} s. Se muore, assorbi il {ncfg:ascension.UNBOUND_JESTER_PUNISH_EP_ABSORB|pct} dei suoi EP.",
    "Con la padronanza Chaos Theater e Final Punishment si ricaricano in {ncfg:ascension.UNBOUND_JESTER_THEATER_COOLDOWN_SECONDS_M|int} s e {ncfg:ascension.UNBOUND_JESTER_PUNISH_COOLDOWN_SECONDS_M|int} s.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Imprisoned Jester (che si perde), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord e infliggi 1.000.000 di danni spirituali con Imprisoned Jester."
   ],
@@ -766,9 +775,10 @@
   "summary": "Unisce le tre abilità degli uccelli in un'abilità suprema a tema vuoto. I suoi attacchi possono danneggiare la salute fisica e spirituale.",
   "text": [
    "Unisce le tre abilità dei Bird. I suoi attacchi feriscono sia gli HP sia la salute spirituale.",
-   "Head Collector (tieni premuto): ogni {ncfg:ascension.APOCALYPSE_BIRD_HEAD_INTERVAL} s {ncfg:ascension.APOCALYPSE_BIRD_HEAD_DAMAGE} danni ai nemici vicini e altrettanti allo spirito. Costa {ncfg:ascension.APOCALYPSE_BIRD_HEAD_MP} magicule al secondo.",
+   "Head Collector (tieni premuto): ogni {ncfg:ascension.APOCALYPSE_BIRD_HEAD_INTERVAL} s {ncfg:ascension.APOCALYPSE_BIRD_HEAD_DAMAGE} danni ai nemici entro 20 blocchi e altrettanti allo spirito. Costa {ncfg:ascension.APOCALYPSE_BIRD_HEAD_MP} magicule al secondo.",
+   "Head Collector applica anche Mesmerized e Glowing. Quando lasci parte la ricarica.",
    "Absolute Sentence (premi): zittisce le abilità nemiche che si possono togliere, con {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_DAMAGE} danni per ognuna. Costa {ncfg:ascension.APOCALYPSE_BIRD_SENTENCE_MP} magicule.",
-   "PUNISHMENT!!! (tieni premuto): rimanda i colpi a chi li ha lanciati. Più tieni premuto, più ne rimandi, fino al colpo intero.",
+   "PUNISHMENT!!! (tieni premuto): costa 2.000 magicule e rimanda i colpi a chi li ha lanciati. Più tieni premuto, più ne rimandi, fino al colpo intero. Quando lasci la difesa finisce e parte la ricarica.",
    "Non colpisce alleati, sottoposti e giocatori protetti.",
    "Come ottenerla: rituale all'Awakening Altar con un Ultimate Catalyst: padroneggia Big Bird, Punishing Bird e Judgement Bird (che si perdono), servono 5.000.000 EP massimi e il risveglio da True Hero o True Demon Lord."
   ],
@@ -1026,9 +1036,11 @@
   "scales": "none",
   "summary": "Completa il canto sacro guardando un nemico. Paga il {ncfg:ascension.DISINTEGRATION_FRACTION|pct} dei tuoi MP attuali e marchia il bersaglio per un colpo fisico e spirituale ritardato di otto secondi. I danni dipendono dagli MP che avevi prima del pagamento, divisi per {ncfg:ascension.DISINTEGRATION_DIVISOR}. Il bersaglio marchiato resta immobilizzato durante la carica; gli alleati protetti non si possono scegliere.",
   "text": [
-   "Guarda un nemico e completa il canto: resta bloccato e dopo 8 s subisce un colpo fisico e uno spirituale.",
-   "Costa il {ncfg:ascension.DISINTEGRATION_FRACTION|pct} delle tue magicule attuali. I danni sono le magicule che avevi divise per {ncfg:ascension.DISINTEGRATION_DIVISOR}.",
-   "Il canto dura {ncfg:ascension.DISINTEGRATION_CAST|sec}, con la padronanza {ncfg:ascension.DISINTEGRATION_CAST_M|sec}."
+   "Guarda un nemico entro 40 blocchi e completa il canto: resta bloccato e dopo 8 s subisce un colpo fisico e uno spirituale. Non puoi scegliere alleati protetti.",
+   "Costa il {ncfg:ascension.DISINTEGRATION_FRACTION|pct} delle tue magicule attuali, pagato al lancio. I danni sono le magicule che avevi divise per {ncfg:ascension.DISINTEGRATION_DIVISOR}.",
+   "Il canto dura {ncfg:ascension.DISINTEGRATION_CAST|sec}, con la padronanza {ncfg:ascension.DISINTEGRATION_CAST_M|sec}. Ricarica 60 s.",
+   "La colonna di luce scava un cratere di circa 4 blocchi, se il gioco permette di distruggere i blocchi.",
+   "La impari da True Hero o True Demon Lord, con 20 magie padroneggiate."
   ],
   "block": [
    "Completa il canto sacro guardando un nemico. Paga il {ncfg:ascension.DISINTEGRATION_FRACTION|pct} dei tuoi MP attuali e marchia il bersaglio per un colpo fisico e spirituale ritardato di otto secondi. I danni dipendono dagli MP che avevi prima del pagamento, divisi per {ncfg:ascension.DISINTEGRATION_DIVISOR}. Il bersaglio marchiato resta immobilizzato durante la carica; gli alleati protetti non si possono scegliere.",

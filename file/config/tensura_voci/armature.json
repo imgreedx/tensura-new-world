@@ -1,0 +1,1035 @@
+{
+ "_nota": "Sistema unico delle armature. stadi: 0 F, 1 E, 2 E alto, 3 D (diamante), 4 C, 5 B, 6 A, 7 S. Gli stadi 1-3 evolvono da soli come in Tensura; verso gli stadi 4-7 serve la forgia allo Smithing Bench (accovacciati + clic destro col pezzo pieno): 'oggetto' per slot (pezzi) e lo 'schematic' del grado imparato (non consumato). 'arrivi' = pezzo di arrivo -> stadio. Generato da lavori/armature/gen/config_armature.py.",
+ "attivo": true,
+ "regola_portatore": 2.0,
+ "ep_dal_minimo": true,
+ "togli_modificatori": true,
+ "forgia_da_stadio": 4,
+ "avviso_ogni_secondi": 60,
+ "stadi_min_ep": [
+  0,
+  1000,
+  2500,
+  6000,
+  18000,
+  52000,
+  225000,
+  750000
+ ],
+ "forgia": {
+  "4": {
+   "oggetto": "tensura:high_magisteel_ingot",
+   "schematic": "tensura:high_magisteel_gear_schematic",
+   "pezzi": {
+    "head": 4,
+    "chest": 6,
+    "legs": 5,
+    "feet": 3
+   }
+  },
+  "5": {
+   "oggetto": "tensura:pure_magisteel_ingot",
+   "schematic": "tensura:pure_magisteel_gear_schematic",
+   "pezzi": {
+    "head": 4,
+    "chest": 6,
+    "legs": 5,
+    "feet": 3
+   }
+  },
+  "6": {
+   "oggetto": "tensura:adamantite_ingot",
+   "schematic": "tensura:adamantite_gear_schematic",
+   "pezzi": {
+    "head": 4,
+    "chest": 6,
+    "legs": 5,
+    "feet": 3
+   }
+  },
+  "7": {
+   "oggetto": "tensura:hihiirokane_ingot",
+   "schematic": "tensura:hihiirokane_gear_schematic",
+   "pezzi": {
+    "head": 4,
+    "chest": 6,
+    "legs": 5,
+    "feet": 3
+   }
+  }
+ },
+ "_compat_jar_vecchio": "prove e forge servono solo al jar tensura_voci di prima del 03/12: il jar nuovo usa forgia",
+ "prove": {},
+ "forge": {
+  "4": {
+   "metallo": {
+    "tensura:high_magisteel_ingot": 5
+   }
+  },
+  "5": {
+   "metallo": {
+    "tensura:pure_magisteel_ingot": 5
+   }
+  },
+  "6": {
+   "metallo": {
+    "tensura:adamantite_ingot": 5
+   }
+  },
+  "7": {
+   "metallo": {
+    "tensura:hihiirokane_ingot": 5
+   }
+  }
+ },
+ "arrivi": {
+  "aquaculture:neptunium_boots": [
+   3
+  ],
+  "aquaculture:neptunium_chestplate": [
+   3
+  ],
+  "aquaculture:neptunium_helmet": [
+   3
+  ],
+  "aquaculture:neptunium_leggings": [
+   3
+  ],
+  "aquamirae:abyssal_boots": [
+   4
+  ],
+  "aquamirae:abyssal_leggings": [
+   4
+  ],
+  "aquamirae:salvager_boots": [
+   2
+  ],
+  "aquamirae:salvager_helmet": [
+   2
+  ],
+  "ars_elemancy:cinder_boots": [
+   5
+  ],
+  "ars_elemancy:cinder_chestplate": [
+   5
+  ],
+  "ars_elemancy:cinder_hat": [
+   5
+  ],
+  "ars_elemancy:cinder_hood": [
+   5
+  ],
+  "ars_elemancy:cinder_leggings": [
+   5
+  ],
+  "ars_elemancy:cinder_pants": [
+   5
+  ],
+  "ars_elemancy:cinder_shoes": [
+   5
+  ],
+  "ars_elemancy:cinder_tunic": [
+   5
+  ],
+  "ars_elemancy:mire_boots": [
+   5
+  ],
+  "ars_elemancy:mire_chestplate": [
+   5
+  ],
+  "ars_elemancy:mire_hat": [
+   5
+  ],
+  "ars_elemancy:mire_hood": [
+   5
+  ],
+  "ars_elemancy:mire_leggings": [
+   5
+  ],
+  "ars_elemancy:mire_pants": [
+   5
+  ],
+  "ars_elemancy:mire_shoes": [
+   5
+  ],
+  "ars_elemancy:mire_tunic": [
+   5
+  ],
+  "ars_elemancy:tempest_boots": [
+   5
+  ],
+  "ars_elemancy:tempest_chestplate": [
+   5
+  ],
+  "ars_elemancy:tempest_hat": [
+   5
+  ],
+  "ars_elemancy:tempest_hood": [
+   5
+  ],
+  "ars_elemancy:tempest_leggings": [
+   5
+  ],
+  "ars_elemancy:tempest_pants": [
+   5
+  ],
+  "ars_elemancy:tempest_shoes": [
+   5
+  ],
+  "ars_elemancy:tempest_tunic": [
+   5
+  ],
+  "ars_elemancy:vapor_boots": [
+   5
+  ],
+  "ars_elemancy:vapor_chestplate": [
+   5
+  ],
+  "ars_elemancy:vapor_hat": [
+   5
+  ],
+  "ars_elemancy:vapor_hood": [
+   5
+  ],
+  "ars_elemancy:vapor_leggings": [
+   5
+  ],
+  "ars_elemancy:vapor_pants": [
+   5
+  ],
+  "ars_elemancy:vapor_shoes": [
+   5
+  ],
+  "ars_elemancy:vapor_tunic": [
+   5
+  ],
+  "ars_elemental:air_boots": [
+   4
+  ],
+  "ars_elemental:air_chestplate": [
+   4
+  ],
+  "ars_elemental:air_hat": [
+   4
+  ],
+  "ars_elemental:air_hood": [
+   4
+  ],
+  "ars_elemental:air_leggings": [
+   4
+  ],
+  "ars_elemental:air_robes": [
+   4
+  ],
+  "ars_elemental:earth_chestplate": [
+   4
+  ],
+  "ars_elemental:earth_hat": [
+   4
+  ],
+  "ars_nouveau:arcanist_boots": [
+   3
+  ],
+  "ars_nouveau:arcanist_hood": [
+   3
+  ],
+  "ars_nouveau:arcanist_leggings": [
+   3
+  ],
+  "ars_nouveau:arcanist_robes": [
+   3
+  ],
+  "ars_nouveau:sorcerer_boots": [
+   2
+  ],
+  "ars_nouveau:sorcerer_hood": [
+   2
+  ],
+  "ars_nouveau:sorcerer_leggings": [
+   2
+  ],
+  "ars_nouveau:sorcerer_robes": [
+   2
+  ],
+  "cataclysm:cursium_boots": [
+   5
+  ],
+  "cataclysm:cursium_chestplate": [
+   5
+  ],
+  "cataclysm:cursium_helmet": [
+   5
+  ],
+  "cataclysm:cursium_leggings": [
+   5
+  ],
+  "cataclysm:ignitium_boots": [
+   5
+  ],
+  "cataclysm:ignitium_chestplate": [
+   5
+  ],
+  "cataclysm:ignitium_helmet": [
+   5
+  ],
+  "cataclysm:ignitium_leggings": [
+   5
+  ],
+  "create:netherite_diving_helmet": [
+   4
+  ],
+  "dwarfs_tyranny:dwarf_armor_boots": [
+   2
+  ],
+  "dwarfs_tyranny:dwarf_armor_chestplate": [
+   2
+  ],
+  "dwarfs_tyranny:dwarf_armor_helmet": [
+   2
+  ],
+  "dwarfs_tyranny:dwarf_armor_leggings": [
+   2
+  ],
+  "dwarfs_tyranny:dwarf_netherite_armor_boots": [
+   4
+  ],
+  "dwarfs_tyranny:dwarf_netherite_armor_chestplate": [
+   4
+  ],
+  "dwarfs_tyranny:dwarf_netherite_armor_helmet": [
+   4
+  ],
+  "dwarfs_tyranny:dwarf_netherite_armor_leggings": [
+   4
+  ],
+  "dwarfs_tyranny:mythril_armor_boots": [
+   3
+  ],
+  "dwarfs_tyranny:mythril_armor_chestplate": [
+   3
+  ],
+  "dwarfs_tyranny:mythril_armor_helmet": [
+   3
+  ],
+  "dwarfs_tyranny:mythril_armor_leggings": [
+   3
+  ],
+  "fangs_n_claws:shrike_boots": [
+   3
+  ],
+  "fangs_n_claws:shrike_chestplate": [
+   3
+  ],
+  "fangs_n_claws:shrike_helmet": [
+   3
+  ],
+  "fangs_n_claws:shrike_leggings": [
+   3
+  ],
+  "goety:cursed_knight_boots": [
+   4
+  ],
+  "goety:cursed_knight_chestplate": [
+   4
+  ],
+  "goety:cursed_knight_helmet": [
+   4
+  ],
+  "goety:cursed_knight_leggings": [
+   4
+  ],
+  "hazennstuff:arbitrium_robes_boots": [
+   6
+  ],
+  "hazennstuff:arbitrium_robes_chestplate": [
+   6
+  ],
+  "hazennstuff:arbitrium_robes_helmet": [
+   6
+  ],
+  "hazennstuff:arbitrium_robes_leggings": [
+   6
+  ],
+  "hazennstuff:ascended_iron431_boots": [
+   6
+  ],
+  "hazennstuff:ascended_iron431_chestplate": [
+   6
+  ],
+  "hazennstuff:ascended_iron431_helmet": [
+   6
+  ],
+  "hazennstuff:ascended_iron431_leggings": [
+   6
+  ],
+  "hazennstuff:ascended_sacred_robes_boots": [
+   6
+  ],
+  "hazennstuff:ascended_sacred_robes_chestplate": [
+   6
+  ],
+  "hazennstuff:ascended_sacred_robes_helmet": [
+   6
+  ],
+  "hazennstuff:ascended_sacred_robes_leggings": [
+   6
+  ],
+  "hazennstuff:bishop_of_deceit_helmet": [
+   5
+  ],
+  "hazennstuff:dead_king_boots": [
+   6
+  ],
+  "hazennstuff:dead_king_chestplate": [
+   6
+  ],
+  "hazennstuff:dead_king_helmet": [
+   6
+  ],
+  "hazennstuff:dead_king_leggings": [
+   6
+  ],
+  "hazennstuff:gabriel_ultrakill_chestplate": [
+   5
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_boots": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_chestplate": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_helmet": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_leggings": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_soul_boots": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_soul_chestplate": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_soul_helmet": [
+   6
+  ],
+  "hazennstuff:garments_of_the_first_flamebearer_soul_leggings": [
+   6
+  ],
+  "hazennstuff:geckolib_arbitrium_robes_boots": [
+   6
+  ],
+  "hazennstuff:geckolib_arbitrium_robes_chestplate": [
+   6
+  ],
+  "hazennstuff:geckolib_arbitrium_robes_helmet": [
+   6
+  ],
+  "hazennstuff:geckolib_arbitrium_robes_leggings": [
+   6
+  ],
+  "immersive_armors:divine_boots": [
+   3
+  ],
+  "immersive_armors:divine_chestplate": [
+   3
+  ],
+  "immersive_armors:divine_helmet": [
+   3
+  ],
+  "immersive_armors:divine_leggings": [
+   3
+  ],
+  "immersive_armors:heavy_boots": [
+   3
+  ],
+  "immersive_armors:heavy_chestplate": [
+   3
+  ],
+  "immersive_armors:heavy_helmet": [
+   3
+  ],
+  "immersive_armors:heavy_leggings": [
+   3
+  ],
+  "irons_spellbooks:archevoker_boots": [
+   3
+  ],
+  "irons_spellbooks:archevoker_chestplate": [
+   3
+  ],
+  "irons_spellbooks:archevoker_helmet": [
+   3
+  ],
+  "irons_spellbooks:archevoker_leggings": [
+   3
+  ],
+  "irons_spellbooks:infernal_sorcerer_chestplate": [
+   4
+  ],
+  "irons_spellbooks:netherite_mage_boots": [
+   4
+  ],
+  "irons_spellbooks:netherite_mage_helmet": [
+   4
+  ],
+  "irons_spellbooks:netherite_mage_leggings": [
+   4
+  ],
+  "irons_spellbooks:paladin_chestplate": [
+   4
+  ],
+  "irons_spellbooks:tarnished_crown": [
+   4
+  ],
+  "irons_spellbooks:wizard_boots": [
+   2
+  ],
+  "irons_spellbooks:wizard_chestplate": [
+   2
+  ],
+  "irons_spellbooks:wizard_hat": [
+   2
+  ],
+  "irons_spellbooks:wizard_leggings": [
+   2
+  ],
+  "magistuarmory:brigandine_chestplate": [
+   2
+  ],
+  "magistuarmory:ceremonial_boots": [
+   2
+  ],
+  "magistuarmory:chainmail_helmet": [
+   2
+  ],
+  "magistuarmory:chainmail_leggings": [
+   2
+  ],
+  "magistuarmory:cuirassier_boots": [
+   3
+  ],
+  "magistuarmory:cuirassier_chestplate": [
+   3
+  ],
+  "magistuarmory:cuirassier_helmet": [
+   3
+  ],
+  "magistuarmory:cuirassier_leggings": [
+   3
+  ],
+  "magistuarmory:jousting_boots": [
+   4
+  ],
+  "magistuarmory:jousting_chestplate": [
+   4
+  ],
+  "magistuarmory:jousting_leggings": [
+   4
+  ],
+  "magistuarmory:maximilian_helmet": [
+   4
+  ],
+  "mekanismtools:lapis_lazuli_boots": [
+   3
+  ],
+  "mekanismtools:lapis_lazuli_chestplate": [
+   3
+  ],
+  "mekanismtools:lapis_lazuli_helmet": [
+   3
+  ],
+  "mekanismtools:lapis_lazuli_leggings": [
+   3
+  ],
+  "mekanismtools:refined_obsidian_boots": [
+   4
+  ],
+  "mekanismtools:refined_obsidian_chestplate": [
+   4
+  ],
+  "mekanismtools:refined_obsidian_helmet": [
+   4
+  ],
+  "mekanismtools:refined_obsidian_leggings": [
+   4
+  ],
+  "minecraft:iron_boots": [
+   2
+  ],
+  "minecraft:iron_chestplate": [
+   2
+  ],
+  "minecraft:iron_helmet": [
+   2
+  ],
+  "minecraft:iron_leggings": [
+   2
+  ],
+  "minecraft:netherite_boots": [
+   4
+  ],
+  "minecraft:netherite_chestplate": [
+   4
+  ],
+  "minecraft:netherite_helmet": [
+   4
+  ],
+  "minecraft:netherite_leggings": [
+   4
+  ],
+  "mysticalagriculture:awakened_supremium_boots": [
+   5
+  ],
+  "mysticalagriculture:awakened_supremium_chestplate": [
+   5
+  ],
+  "mysticalagriculture:awakened_supremium_helmet": [
+   5
+  ],
+  "mysticalagriculture:awakened_supremium_leggings": [
+   5
+  ],
+  "mysticalagriculture:imperium_boots": [
+   3
+  ],
+  "mysticalagriculture:imperium_chestplate": [
+   3
+  ],
+  "mysticalagriculture:imperium_helmet": [
+   3
+  ],
+  "mysticalagriculture:imperium_leggings": [
+   3
+  ],
+  "mysticalagriculture:prudentium_boots": [
+   2
+  ],
+  "mysticalagriculture:prudentium_chestplate": [
+   2
+  ],
+  "mysticalagriculture:prudentium_helmet": [
+   2
+  ],
+  "mysticalagriculture:prudentium_leggings": [
+   2
+  ],
+  "mysticalagriculture:supremium_boots": [
+   4
+  ],
+  "mysticalagriculture:supremium_chestplate": [
+   4
+  ],
+  "mysticalagriculture:supremium_helmet": [
+   4
+  ],
+  "mysticalagriculture:supremium_leggings": [
+   4
+  ],
+  "naturesaura:depth_chest": [
+   4
+  ],
+  "naturesaura:depth_helmet": [
+   4
+  ],
+  "naturesaura:depth_pants": [
+   4
+  ],
+  "naturesaura:depth_shoes": [
+   4
+  ],
+  "odyssey:heroic_boots": [
+   3
+  ],
+  "odyssey:heroic_chestplate": [
+   3
+  ],
+  "odyssey:heroic_helmet": [
+   3
+  ],
+  "odyssey:heroic_leggings": [
+   3
+  ],
+  "samurai_dynasty:light_samurai_helmet": [
+   2
+  ],
+  "samurai_dynasty:master_samurai_boots": [
+   4
+  ],
+  "samurai_dynasty:master_samurai_chestplate": [
+   4
+  ],
+  "samurai_dynasty:master_samurai_helmet": [
+   4
+  ],
+  "samurai_dynasty:master_samurai_leggings": [
+   4
+  ],
+  "samurai_dynasty:netherite_ninja_boots": [
+   3
+  ],
+  "samurai_dynasty:netherite_ninja_chestplate": [
+   3
+  ],
+  "samurai_dynasty:netherite_ninja_helmet": [
+   3
+  ],
+  "samurai_dynasty:netherite_samurai_boots": [
+   3
+  ],
+  "samurai_dynasty:netherite_samurai_chestplate": [
+   3
+  ],
+  "samurai_dynasty:netherite_samurai_helmet": [
+   3
+  ],
+  "samurai_dynasty:netherite_samurai_leggings": [
+   3
+  ],
+  "tensura:adamantite_boots": [
+   6
+  ],
+  "tensura:adamantite_chestplate": [
+   6
+  ],
+  "tensura:adamantite_helmet": [
+   6
+  ],
+  "tensura:adamantite_leggings": [
+   6
+  ],
+  "tensura:angry_pierrot_mask": [
+   3
+  ],
+  "tensura:anti_magic_mask": [
+   4
+  ],
+  "tensura:charybdis_scalemail_boots": [
+   5
+  ],
+  "tensura:charybdis_scalemail_helmet": [
+   5
+  ],
+  "tensura:charybdis_scalemail_leggings": [
+   5
+  ],
+  "tensura:dark_boots": [
+   4
+  ],
+  "tensura:dark_jacket": [
+   4
+  ],
+  "tensura:high_magisteel_boots": [
+   4
+  ],
+  "tensura:high_magisteel_chestplate": [
+   4
+  ],
+  "tensura:high_magisteel_helmet": [
+   4
+  ],
+  "tensura:high_magisteel_leggings": [
+   4
+  ],
+  "tensura:hihiirokane_boots": [
+   7
+  ],
+  "tensura:hihiirokane_chestplate": [
+   7
+  ],
+  "tensura:hihiirokane_helmet": [
+   7
+  ],
+  "tensura:hihiirokane_leggings": [
+   7
+  ],
+  "tensura:holy_armaments_boots": [
+   5
+  ],
+  "tensura:holy_armaments_chestplate": [
+   5
+  ],
+  "tensura:holy_armaments_leggings": [
+   5
+  ],
+  "tensura:knight_spider_carapace_chestplate": [
+   3
+  ],
+  "tensura:knight_spider_carapace_leggings": [
+   3
+  ],
+  "tensura:low_magisteel_boots": [
+   3
+  ],
+  "tensura:low_magisteel_chestplate": [
+   3
+  ],
+  "tensura:low_magisteel_helmet": [
+   3
+  ],
+  "tensura:low_magisteel_leggings": [
+   3
+  ],
+  "tensura:mithril_boots": [
+   5
+  ],
+  "tensura:mithril_chestplate": [
+   5
+  ],
+  "tensura:mithril_helmet": [
+   5
+  ],
+  "tensura:mithril_leggings": [
+   5
+  ],
+  "tensura:monster_leather_boots_a": [
+   4
+  ],
+  "tensura:monster_leather_boots_b": [
+   3
+  ],
+  "tensura:monster_leather_boots_c": [
+   2
+  ],
+  "tensura:monster_leather_boots_d": [
+   1
+  ],
+  "tensura:monster_leather_boots_special_a": [
+   5
+  ],
+  "tensura:monster_leather_chestplate_a": [
+   4
+  ],
+  "tensura:monster_leather_chestplate_b": [
+   3
+  ],
+  "tensura:monster_leather_chestplate_c": [
+   2
+  ],
+  "tensura:monster_leather_chestplate_d": [
+   1
+  ],
+  "tensura:monster_leather_chestplate_special_a": [
+   5
+  ],
+  "tensura:monster_leather_helmet_a": [
+   4
+  ],
+  "tensura:monster_leather_helmet_b": [
+   3
+  ],
+  "tensura:monster_leather_helmet_c": [
+   2
+  ],
+  "tensura:monster_leather_helmet_d": [
+   1
+  ],
+  "tensura:monster_leather_helmet_special_a": [
+   5
+  ],
+  "tensura:monster_leather_leggings_a": [
+   4
+  ],
+  "tensura:monster_leather_leggings_b": [
+   3
+  ],
+  "tensura:monster_leather_leggings_c": [
+   2
+  ],
+  "tensura:monster_leather_leggings_d": [
+   1
+  ],
+  "tensura:monster_leather_leggings_special_a": [
+   5
+  ],
+  "tensura:pure_magisteel_boots": [
+   5
+  ],
+  "tensura:pure_magisteel_chestplate": [
+   5
+  ],
+  "tensura:pure_magisteel_helmet": [
+   5
+  ],
+  "tensura:pure_magisteel_leggings": [
+   5
+  ],
+  "tensura:silver_boots": [
+   2
+  ],
+  "tensura:silver_chestplate": [
+   2
+  ],
+  "tensura:silver_helmet": [
+   2
+  ],
+  "tensura:silver_leggings": [
+   2
+  ],
+  "trnightmare:moonsilver_helmet": [
+   5
+  ],
+  "trnightmare:onna_musha_boots": [
+   6
+  ],
+  "trnightmare:onna_musha_chestplate": [
+   6
+  ],
+  "trnightmare:onna_musha_helmet": [
+   6
+  ],
+  "trnightmare:onna_musha_leggings": [
+   6
+  ],
+  "trnightmare:samurai_boots": [
+   6
+  ],
+  "trnightmare:samurai_chestplate": [
+   6
+  ],
+  "trnightmare:samurai_helmet": [
+   6
+  ],
+  "trnightmare:samurai_leggings": [
+   6
+  ],
+  "trnightmare:seraphic_boots": [
+   7
+  ],
+  "trnightmare:seraphic_chestplate": [
+   7
+  ],
+  "trnightmare:seraphic_helmet": [
+   7
+  ],
+  "trnightmare:seraphic_leggings": [
+   7
+  ],
+  "trnightmare:voidsteel_boots": [
+   7
+  ],
+  "trnightmare:voidsteel_chestplate": [
+   7
+  ],
+  "trnightmare:voidsteel_helmet": [
+   7
+  ],
+  "trnightmare:voidsteel_leggings": [
+   7
+  ],
+  "twilight_forge:frostsilver_boots": [
+   4
+  ],
+  "twilight_forge:frostsilver_chestplate": [
+   4
+  ],
+  "twilight_forge:frostsilver_helmet": [
+   4
+  ],
+  "twilight_forge:frostsilver_leggings": [
+   4
+  ],
+  "twilight_forge:leafsteel_boots": [
+   3
+  ],
+  "twilight_forge:leafsteel_chestplate": [
+   3
+  ],
+  "twilight_forge:leafsteel_helmet": [
+   3
+  ],
+  "twilight_forge:leafsteel_leggings": [
+   3
+  ],
+  "twilight_forge:twilight_alloy_boots": [
+   4
+  ],
+  "twilight_forge:twilight_alloy_chestplate": [
+   4
+  ],
+  "twilight_forge:twilight_alloy_helmet": [
+   4
+  ],
+  "twilight_forge:twilight_alloy_leggings": [
+   4
+  ],
+  "twilight_forge:zenithium_boots": [
+   5
+  ],
+  "twilight_forge:zenithium_chestplate": [
+   5
+  ],
+  "twilight_forge:zenithium_helmet": [
+   5
+  ],
+  "twilight_forge:zenithium_leggings": [
+   5
+  ],
+  "twilightforest:knightmetal_boots": [
+   3
+  ],
+  "twilightforest:knightmetal_chestplate": [
+   3
+  ],
+  "twilightforest:knightmetal_helmet": [
+   3
+  ],
+  "twilightforest:knightmetal_leggings": [
+   3
+  ],
+  "twilightforest:phantom_chestplate": [
+   4
+  ],
+  "twilightforest:phantom_helmet": [
+   4
+  ],
+  "twilightforest:yeti_boots": [
+   3
+  ],
+  "twilightforest:yeti_chestplate": [
+   3
+  ],
+  "twilightforest:yeti_helmet": [
+   3
+  ],
+  "twilightforest:yeti_leggings": [
+   3
+  ],
+  "veildragons:anchorjaw_isopod_deepshell_boots": [
+   4
+  ],
+  "veildragons:anchorjaw_isopod_deepshell_chestplate": [
+   4
+  ],
+  "veildragons:anchorjaw_isopod_deepshell_helmet": [
+   4
+  ],
+  "veildragons:anchorjaw_isopod_deepshell_leggings": [
+   4
+  ],
+  "wizard_samurai:amethyst_wizard_samurai_boots": [
+   5
+  ],
+  "wizard_samurai:amethyst_wizard_samurai_chestplate": [
+   5
+  ],
+  "wizard_samurai:amethyst_wizard_samurai_helmet": [
+   5
+  ],
+  "wizard_samurai:amethyst_wizard_samurai_leggings": [
+   5
+  ],
+  "wyrmroost:purple_geode_boots": [
+   4
+  ],
+  "wyrmroost:purple_geode_chestplate": [
+   4
+  ],
+  "wyrmroost:purple_geode_helmet": [
+   4
+  ],
+  "wyrmroost:purple_geode_leggings": [
+   4
+  ]
+ }
+}

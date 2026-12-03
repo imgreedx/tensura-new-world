@@ -22,7 +22,7 @@
 	#Same apply-once behavior as statScalingMeleeAmountMultiplier.
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
-	statScalingArmorAmountMultiplier = 1.0
+	statScalingArmorAmountMultiplier = 0.5
 	#Multiplier for EP gained from mob kills (1.0 = default TR rate)
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
@@ -34,7 +34,7 @@
 	#Base EP granted per block break to a tracked mining tool (main hand first, else off-hand)
 	# Default: 2.0
 	# Range: 0.0 ~ 1000.0
-	baseMiningEP = 2.0
+	baseMiningEP = 0.5
 	#Scales max EP for the current tier and the EP thresholds inside unique evolution milestones.
 	#Larger = longer time at each tier before evolving; does not multiply milestone attribute amounts (use statScaling*AmountMultiplier for that).
 	# Default: 1.0

@@ -65,7 +65,7 @@
   "summary": "Un ruggito lungo una linea di {cfg:common.Coercion.roarRange|int} blocchi davanti a te e 4 blocchi per lato, che colpisce ogni creatura sul percorso che non sia tua alleata. Ogni lancio pagato ha almeno 4 secondi di ricarica, compresi quelli con padronanza e quelli a vuoto.",
   "text": [
    "Premi: un ruggito lungo {cfg:common.Coercion.roarRange|int} blocchi colpisce i nemici davanti a te.",
-   "Dà Fear e Weakness, più forti se il bersaglio ha molti meno EP di te. Costa 30 magicule, ricarica 4 s."
+   "Dà Fear e Weakness, più forti se il bersaglio ha molti meno EP di te. Costa 50 magicule, ricarica 4 s."
   ],
   "block": [
    "Un ruggito lungo una linea di {cfg:common.Coercion.roarRange|int} blocchi davanti a te e 4 blocchi per lato, che colpisce ogni creatura sul percorso che non sia tua alleata. Ogni lancio pagato ha almeno 4 secondi di ricarica, compresi quelli con padronanza e quelli a vuoto."
@@ -116,11 +116,13 @@
   "scales": "none",
   "summary": "Combina o separa oggetti, incantesimi, creature spirituali e abilità idonee. L'azione dipende da cosa miri o da quale menu di creazione apri.",
   "text": [
-   "Crafting (premi): apri il menu per smontare oggetti e recuperarne i materiali. Accovacciati e premi per unire o separare incantesimi. Gratis.",
-   "Synthesise (premi su una creatura spirituale indebolita entro 4 blocchi): la fondi con te e puoi ottenere EP, abilità e livello spirituale. Ricarica {cfg:unique.Degenerate.synthesizeCooldown|duration}.",
-   "Separate (premi su una creatura molto più debole): le prendi le abilità comuni ed extra. Ricarica {cfg:unique.Degenerate.separateCooldown|duration}.",
-   "Separate a vuoto toglie i tuoi effetti. Sui blocchi estrae minerali, asciuga spugne e pulisce il rame.",
-   "Con la padronanza le ricariche si accorciano."
+   "Crafting (premi): apri il menu per smontare oggetti e recuperarne i materiali. Accovacciati e premi per unire o separare incantesimi, anche fino a {cfg:unique.Degenerate.maxBonusLevel} livelli oltre il massimo normale. Gratis.",
+   "Synthesise (premi mirando entro 4 blocchi una creatura spirituale non evocata, con al massimo il {cfg:unique.Degenerate.spiritualEntityHP|pct} di vita, mai un boss): la fondi con te. Ricarica {cfg:unique.Degenerate.synthesizeCooldown|duration}.",
+   "Synthesise: il bersaglio non supera il {ncfg:fix_tensura_misc.SYNTHESISE_EP_RATIO|pct} dei tuoi EP massimi. Ottieni EP (una volta per specie), abilità e livello spirituale, non le Unique e Ultimate. Un Charybdis Core entro 5 blocchi si consuma al suo posto.",
+   "Separate (premi mirando entro 4 blocchi una creatura con EP massimi sotto il {cfg:unique.Degenerate.separateEP|pct} dei tuoi): le prendi le abilità comuni ed extra. I bersagli protetti resistono. Ricarica {cfg:unique.Degenerate.separateCooldown|duration}.",
+   "Separate a vuoto toglie i tuoi effetti. Accovacciati e mira un tuo sottoposto per toglierli a lui. Costa {cfg:unique.Degenerate.magiculeCostEffect} magicule per livello di effetto (le paga la creatura curata), anche per quelli buoni, e parte la ricarica.",
+   "Separate su un blocco entro 5 blocchi: estrae minerali, asciuga spugne, toglie la cera o riduce l'ossidazione del rame. Gratis e senza ricarica.",
+   "Con la padronanza le ricariche scendono a {cfg:unique.Degenerate.synthesizeCooldownMastered|duration} (Synthesise) e {cfg:unique.Degenerate.separateCooldownMastered|duration} (Separate)."
   ],
   "block": [
    "Combina o separa oggetti, incantesimi, creature spirituali e abilità idonee. L'azione dipende da cosa miri o da quale menu di creazione apri.",
@@ -139,7 +141,8 @@
   "summary": "Premi per trasformarti per {cfg:unique.DivineBerserker.transformationDuration|seconds2}, ottenendo 60 danni d'attacco, 20 di armatura e 0,06 di velocità di movimento. I danni dello spirito combattivo diventano {cfg:unique.DivineBerserker.battlewillMultiplier|mult}. La forma ti infligge anche 10 danni da Energy Drain al secondo.",
   "text": [
    "Premi: ti trasformi per {cfg:unique.DivineBerserker.transformationDuration|seconds2} con +60 danni d'attacco, +20 armatura e più velocità. Battlewill fa x{cfg:unique.DivineBerserker.battlewillMultiplier|mult} danni.",
-   "Durante la forma perdi 10 HP al secondo. Premi di nuovo per finirla prima. Alla fine subisci gli effetti collaterali.",
+   "Durante la forma perdi 10 HP al secondo. Premi di nuovo per finirla prima: gli effetti collaterali e la ricarica arrivano comunque.",
+   "Alla fine subisci Paralysis, Fragility e Weakness per diversi minuti.",
    "Costa {cfg:unique.DivineBerserker.magiculeCost} magicule, ricarica {cfg:unique.DivineBerserker.cooldown|duration}.",
    "Con la padronanza dura {cfg:unique.DivineBerserker.transformationDurationMastered|seconds2} e i bonus raddoppiano, ma perdi 30 HP al secondo."
   ],
@@ -176,9 +179,9 @@
   "scales": "none",
   "summary": "Attivala per Engorgement I: ottieni {cfg:unique.Engorger.attack} danni d'attacco, {cfg:unique.Engorger.armor} armatura, {cfg:unique.Engorger.speed} velocità di movimento e di nuoto, {cfg:unique.Engorger.jumpBoost} forza di salto, {cfg:unique.Engorger.knockResistance|pct} resistenza al contraccolpo, {cfg:unique.Engorger.range} portata d'interazione e {cfg:unique.Engorger.size|mult} dimensione. Ogni secondo ripristina 1 punto fame ai giocatori, o {cfg:unique.Engorger.heal} HP alle altre creature. L'interruttore base non ha mantenimento in MP.",
   "text": [
-   "Attivata (Engorgement I): diventi più grande, con più attacco, armatura, velocità, salto e portata. Ogni secondo recuperi fame. Non consuma magicule.",
+   "Attivata (Engorgement I): diventi più grande, con più attacco, armatura, velocità, salto e portata. Ogni secondo recuperi fame. Non consuma magicule. Accovacciati e premi per attivarla.",
    "Engorgement II (premi mentre è attiva): raddoppia i bonus per 2 minuti. Costa {cfg:unique.Engorger.magiculeCost} magicule.",
-   "Scatto (premi con Engorgement II): scatti in avanti per {cfg:unique.Engorger.dashDuration|seconds2} e colpisci con i tuoi danni d'attacco moltiplicati. Costa {calc:compact.times:unique.Engorger.magiculeCost~0.5|auto} magicule.",
+   "Scatto (premi con Engorgement II, da terra solida o dall'acqua): scatti in avanti per {cfg:unique.Engorger.dashDuration|seconds2} e colpisci coi tuoi danni d'attacco. Costa {calc:compact.times:unique.Engorger.magiculeCost~0.5|auto} magicule, senza ricarica.",
    "Con la padronanza lo scatto fa {cfg:unique.Engorger.dashAttackBonusMastered} danni extra invece di {cfg:unique.Engorger.dashAttackBonus}."
   ],
   "block": [
@@ -194,9 +197,10 @@
   "scales": "none",
   "summary": "Nascondi la tua presenza, camuffa l'equipaggiamento visibile e crea un'esca della tua morte quando un attacco ti coglie mentre fingi di morire.",
   "text": [
-   "Presence Concealment (premi): nasconde la tua presenza per {cfg:unique.Falsifier.concealmentDuration|seconds2}. Costa {cfg:unique.Falsifier.magiculeCost} magicule, ricarica {cfg:unique.Falsifier.concealmentCooldown|duration}.",
-   "Illusion (premi): scegli che aspetto hanno gli oggetti in mano e l'armatura. Cambia solo l'aspetto. Gratis.",
-   "Fake Death (tieni premuto): ti muovi più piano. Il primo colpo che ricevi finisce su un'esca morta e tu resti nascosto per {cfg:unique.Falsifier.fakeConcealmentDuration|seconds2}. Ricarica 10 s.",
+   "Presence Concealment (premi): ti nasconde per {cfg:unique.Falsifier.concealmentDuration|seconds2} entro 40 blocchi. Costa {cfg:unique.Falsifier.magiculeCost} magicule, ricarica {cfg:unique.Falsifier.concealmentCooldown|duration}. Premi ancora per finire prima.",
+   "Illusion (premi): scegli che aspetto hanno gli oggetti in mano e l'armatura. Cambia solo l'aspetto. Attiva l'abilità per vedere il travestimento. Gratis.",
+   "Fake Death (tieni premuto fino a {cfg:unique.Falsifier.fakeMaxTime|seconds2}): ti muovi al {cfg:unique.Falsifier.fakeSpeedMultiplier|pct}. Il primo colpo ricevuto va su un'esca morta e resti nascosto per {cfg:unique.Falsifier.fakeConcealmentDuration|seconds2}.",
+   "Fake Death non salva dai danni che ignorano l'invulnerabilità. Se rilasci mentre sei nascosto, ricarica 10 s.",
    "Con la padronanza Presence Concealment ricarica in {cfg:unique.Falsifier.concealmentCooldownMastered|duration} e Fake Death ricarica in 5 s."
   ],
   "block": [
@@ -235,10 +239,12 @@
   "scales": "none",
   "summary": "Costo MP fusione: {cfg:unique.Fusionist.magiculeCostFuse}",
   "text": [
-   "Disassemble: assorbi l'ambiente e lo trasformi in punti materia.",
-   "Fuse: crei una mina che esplode con {cfg:unique.Fusionist.fuseBlastDamage|int} danni in un raggio di {cfg:unique.Fusionist.fuseBlastRadius}. Costa {cfg:unique.Fusionist.fuseMatterCost|int} materia e {cfg:unique.Fusionist.magiculeCostFuse} magicule.",
-   "Stone: lanci un proiettile esplosivo. Costa {cfg:unique.Fusionist.projectileMatterCost} materia e {cfg:unique.Fusionist.magiculeCostProjectile} magicule.",
-   "Con la padronanza la mina fa {cfg:unique.Fusionist.fuseBlastDamageMastered|int} danni e puoi caricarla con altra materia per renderla più grande."
+   "Disassemble (premi mirando un blocco): lo rompi e ottieni 1 punto materia invece dell'oggetto. Accovacciati e premi per usare gli oggetti in mano.",
+   "Fuse (premi mirando un blocco): mina da {cfg:unique.Fusionist.fuseBlastDamage|int} danni, raggio {cfg:unique.Fusionist.fuseBlastRadius}. Esplode al contatto o se premi ancora.",
+   "Fuse costa {cfg:unique.Fusionist.fuseMatterCost|int} materia e {cfg:unique.Fusionist.magiculeCostFuse} magicule.",
+   "Stone (premi): lanci un proiettile esplosivo, raggio {cfg:unique.Fusionist.projectileBlastRadius}. Costa {cfg:unique.Fusionist.projectileMatterCost} materia e {cfg:unique.Fusionist.magiculeCostProjectile} magicule.",
+   "Con la padronanza la mina fa {cfg:unique.Fusionist.fuseBlastDamageMastered|int} danni e si può caricare.",
+   "Fuse sulla mina da vicino: {cfg:unique.Fusionist.bonusBlastCost} materia per +{cfg:unique.Fusionist.bonusBlastDamage} danni e +{cfg:unique.Fusionist.bonusBlastRadius} raggio (max {cfg:unique.Fusionist.maxBlastRadius})."
   ],
   "block": [
    "Fuse: costo base {cfg:unique.Fusionist.magiculeCostFuse} MP.",
@@ -258,13 +264,14 @@
   "scales": "none",
   "summary": "Mantieni la nebbia divoratrice, corrodi i nemici, purifica gli effetti e scambia abilità con i sottoposti.",
   "text": [
-   "Predation (tieni premuto): una nebbia divora i nemici con {cfg:unique.Gluttony.predationDamage} danni, ruba magicule e a volte copia le loro abilità. La rotellina regola la portata. Gratis.",
-   "Stomach (premi): apre lo stomaco, un deposito da 81 slot.",
-   "Isolation (premi a mano vuota): toglie gli effetti negativi a te o alla creatura che miri. Ricarica {cfg:unique.Gluttony.isolationCooldown|duration}.",
+   "Predation (tieni premuto): una nebbia divora i nemici con {cfg:unique.Gluttony.predationDamage} danni, ruba magicule e a volte copia le loro abilità. La rotellina regola la portata da 3 a {cfg:unique.Gluttony.predationRange} blocchi. Gratis.",
+   "Predation: accovacciati e premi per scegliere se consumare anche blocchi e liquidi. Divora anche i proiettili.",
+   "Stomach (premi): apre lo stomaco, un deposito da 81 slot. Mimicry per ora non fa nulla.",
+   "Isolation (premi a mano vuota): toglie Severance o effetti negativi a te o a chi miri entro 5 blocchi. Costa {cfg:unique.Gluttony.magiculeCostIsolation} magicule per livello di effetto. Ricarica {cfg:unique.Gluttony.isolationCooldown|duration}.",
+   "Isolation con un oggetto adatto in mano: lo consumi e recuperi HP e magicule, gratis.",
    "Corrosion (tieni premuto): corrode i nemici entro {cfg:unique.Gluttony.corrosionRadius} blocchi con {cfg:unique.Gluttony.corrosionDamage} danni ogni mezzo secondo, ma ti rallenta. Costa {cfg:unique.Gluttony.magiculeCostCorrosion} magicule al secondo.",
-   "Receive (premi su un sottoposto): copi le sue abilità comuni, extra o innate.",
-   "Provide (premi su un sottoposto): gli dai una tua abilità comune o extra. Costa una parte delle tue magicule, ricarica {cfg:better_subs.SkillGranting.skillGrantCooldown|duration}.",
-   "Mimicry per ora non fa nulla.",
+   "Receive (premi mirando un tuo sottoposto entro 5 blocchi): copi le sue abilità comuni, extra o innate che ha imparato. Gratis.",
+   "Provide (premi mirando un sottoposto entro 8 blocchi): gli dai una tua abilità comune o extra. Costa prezzo di apprendimento x{cfg:better_subs.SkillGranting.ownerCostMultiplier} in magicule. Ricarica {cfg:better_subs.SkillGranting.skillGrantCooldown|duration}.",
    "Con la padronanza Predation arriva a {cfg:unique.Gluttony.predationRangeMastered} blocchi e Isolation ricarica in {cfg:unique.Gluttony.isolationCooldownMastered|duration}."
   ],
   "block": [
@@ -304,10 +311,11 @@
   "summary": "Divora i bersagli, corrodi i nemici vicini e scambia abilità con i sottoposti.",
   "text": [
    "Predation (premi): una nebbia arriva a {cfg:unique.Gourmet.predationRange} blocchi e divora con {cfg:unique.Gourmet.predationDamage} danni. Ruba magicule e a volte copia abilità. Gratis, ricarica {cfg:unique.Gourmet.predationCooldown|duration}.",
+   "Predation: accovacciati e premi per scegliere se consumare anche blocchi e liquidi.",
    "Corrosion (tieni premuto): corrode i nemici entro {cfg:unique.Gourmet.corrosionRadius} blocchi con {cfg:unique.Gourmet.corrosionDamage} danni ogni mezzo secondo, ma ti rallenta. Costa {cfg:unique.Gourmet.magiculeCostCorrosion} magicule al secondo.",
    "Stomach (premi): apre lo stomaco, un deposito da 63 slot.",
-   "Receive (premi su un sottoposto): copi le sue abilità comuni, extra o innate.",
-   "Provide (premi su un sottoposto): gli dai una tua abilità comune o extra. Costa una parte delle tue magicule, ricarica {cfg:better_subs.SkillGranting.skillGrantCooldown|duration}.",
+   "Receive (premi mirando un tuo sottoposto entro 5 blocchi): copi le sue abilità comuni, extra o innate che ha imparato. Gratis.",
+   "Provide (premi mirando un sottoposto entro 8 blocchi): gli dai una tua abilità comune o extra. Costa prezzo di apprendimento x{cfg:better_subs.SkillGranting.ownerCostMultiplier} in magicule. Ricarica {cfg:better_subs.SkillGranting.skillGrantCooldown|duration}.",
    "Con la padronanza Predation divora anche i proiettili e ricarica in {cfg:unique.Gourmet.predationCooldownMastered|duration}."
   ],
   "block": [
@@ -331,12 +339,15 @@
   ],
   "summary": "Domina per un po' una creatura, trasforma gli HP spirituali in forza d'attacco o canalizza Death Wish contro un nemico vicino.",
   "text": [
-   "Spiritual Domination (premi e tieni la mira): una creatura entro {cfg:unique.Greed.maxDistance} blocchi diventa un tuo sottoposto temporaneo. Più sei vicino, prima riesce. Gratis.",
-   "Greed Flare (premi): aggiungi ai tuoi danni d'attacco il {cfg:unique.Greed.flareBuff|pct1} dei tuoi HP spirituali. Costa magicule all'attivazione e a ogni colpo. Su un alleato gli dai lo stesso bonus.",
-   "Greed Flare su un nemico: un colpo di Death Wish da {calc:compact.sins.greed.attack_damage_normal} danni. Ricarica {cfg:unique.Greed.flareAttackCooldown|duration}.",
-   "Accovacciati e premi per togliere il potenziamento a te o a un alleato.",
-   "Death Wish (premi e tieni premuto): tieni il nemico a portata per {cfg:unique.Greed.deathTime|duration}. Alla fine paghi {cfg:unique.Greed.magiculeCostWish} magicule e lo colpisci con danni enormi. I nemici molto più forti perdono solo una parte della salute.",
-   "Con la padronanza Greed Flare dà un bonus più alto e ricarica in {cfg:unique.Greed.flareCooldownMastered|duration}."
+   "Spiritual Domination (premi e tieni la mira): una creatura entro {cfg:unique.Greed.maxDistance} blocchi diventa tuo sottoposto temporaneo dopo {cfg:unique.Greed.playerControl|duration} (giocatori) o {cfg:unique.Greed.entityControl|duration} (altre creature).",
+   "Sotto {cfg:unique.Greed.closeDistance} blocchi servono {cfg:unique.Greed.closeControl|duration} in meno, oltre {cfg:unique.Greed.farDistance} blocchi {cfg:unique.Greed.farControl|duration} in più. Se perdi la mira il tempo cala; se rilasci si azzera.",
+   "Greed Flare (premi senza bersaglio): +{cfg:unique.Greed.flareBuff|pct1} dei tuoi HP spirituali ai danni d'attacco. Paghi {cfg:unique.Greed.magiculeCostFlare} magicule per punto di bonus all'attivazione e a ogni colpo. Dura finché non lo togli.",
+   "Accovacciati e premi per togliere il bonus a te o a un alleato, o per liberare un sottoposto. Senza magicule il colpo è annullato e il bonus finisce.",
+   "Greed Flare su un alleato entro {cfg:unique.Greed.flareRange} blocchi: bonus del {cfg:unique.Greed.flareAllyBuff|pct1} dei SUOI HP spirituali, {cfg:unique.Greed.magiculeCostFlareAlly} magicule per punto. Ricarica {cfg:unique.Greed.flareCooldown|duration}.",
+   "Greed Flare su un nemico: colpo di Death Wish da {calc:compact.sins.greed.attack_damage_normal} danni per {calc:compact.sins.greed.attack_mp_normal} magicule. Ricarica {cfg:unique.Greed.flareAttackCooldown|duration}.",
+   "Death Wish (premi e tieni la mira): nemico entro 30 blocchi, tienilo a portata {cfg:unique.Greed.deathTime|duration}, rallentato; se rilasci riparti. Poi paghi {cfg:unique.Greed.magiculeCostWish} magicule: danni pari a 10 volte i suoi HP massimi.",
+   "Se i suoi EP massimi superano {ncfg:gates.greedEpRatio} volte i tuoi, perde solo il {ncfg:gates.greedFallbackFraction|pct} dei suoi HP massimi.",
+   "Con la padronanza Greed Flare dà il {cfg:unique.Greed.flareBuffMastery|pct1} (alleati {cfg:unique.Greed.flareAllyBuffMastery|pct1}) e ricarica in {cfg:unique.Greed.flareCooldownMastered|duration}."
   ],
   "block": [
    "Domina per un po' una creatura, trasforma gli HP spirituali in forza d'attacco o canalizza Death Wish contro un nemico vicino.",
@@ -363,9 +374,9 @@
   "scales": "none",
   "summary": "Tieni premuto per incutere paura in un campo di {cfg:extra.Haki.hakiRadius} blocchi attorno a te, rallentando e respingendo i nemici più deboli. Chi ha almeno metà dei tuoi EP massimi resiste; più è grande il divario di EP, più forte è la paura, e i mob possono fuggire.",
   "text": [
-   "Tieni premuto: i nemici entro {cfg:extra.Haki.hakiRadius} blocchi con meno della metà dei tuoi EP hanno paura, rallentano e vengono respinti. Più sono deboli, più l'effetto è forte.",
-   "Costa {cfg:extra.Haki.magiculeCost|int} magicule al secondo. Mentre tieni premuto ti muovi più piano. Ricarica {cfg:extra.Haki.cooldown} s.",
-   "Con la padronanza ti muovi più veloce, la ricarica scende a {cfg:extra.Haki.cooldownMastered} s e con la rotellina regoli quanti EP proietti.",
+   "Tieni premuto: i nemici entro {cfg:extra.Haki.hakiRadius} blocchi con meno della metà dei tuoi EP hanno paura, rallentano e vengono respinti. Più sono deboli, più l'effetto è forte e i mob possono scappare.",
+   "Costa {cfg:extra.Haki.magiculeCost|int} magicule al secondo e altrettante quando si forma un nuovo campo. Mentre tieni premuto ti muovi al {cfg:extra.Haki.speedMultiplier|pct} della velocità normale. Dopo il rilascio ricarica {cfg:extra.Haki.cooldown} s.",
+   "Con la padronanza ti muovi al {cfg:extra.Haki.speedMultiplierMastered|pct}, la ricarica scende a {cfg:extra.Haki.cooldownMastered} s e con la rotellina, tenendo premuto, regoli quanti EP proietti.",
    "Padroneggiarla ti permette di imparare Mortal Fear."
   ],
   "block": [
@@ -381,9 +392,9 @@
   "scales": "none",
   "summary": "Premi per colpire il bersaglio selezionato con {calc:compact.attack:battlewill.HeavySlash.meleeDamageMultiplier} danni base con i tuoi danni d'attacco attuali. Senza bersaglio selezionato, scatena invece un fendente in avanti da {calc:compact.attack:battlewill.HeavySlash.projectileDamageMultiplier} danni base per colpo andato a segno. Costa {cfg:battlewill.HeavySlash.auraCost} AP. Un lancio pagato ha 2 s di recupero.",
   "text": [
-   "Premi sul bersaglio: lo colpisci con {calc:compact.attack:battlewill.HeavySlash.meleeDamageMultiplier} danni.",
-   "Senza bersaglio: lanci in avanti un fendente da {calc:compact.attack:battlewill.HeavySlash.projectileDamageMultiplier} danni.",
-   "Costa {cfg:battlewill.HeavySlash.auraCost} Aura, ricarica 2 s.",
+   "Premi sul bersaglio selezionato entro {cfg:battlewill.HeavySlash.maxDistance} blocchi: lo colpisci con {calc:compact.attack:battlewill.HeavySlash.meleeDamageMultiplier} danni.",
+   "Senza bersaglio: lanci in avanti un fendente da {calc:compact.attack:battlewill.HeavySlash.projectileDamageMultiplier} danni per ogni colpo andato a segno.",
+   "Costa {cfg:battlewill.HeavySlash.auraCost} Aura, poi 2 s di recupero.",
    "Con la padronanza scegli il bersaglio dal doppio della distanza."
   ],
   "block": [
@@ -397,9 +408,10 @@
   "scales": "none",
   "summary": "Attivala per far ignorare resistenze e annullamenti ai colpi della tua magia e del tuo spirito combattivo padroneggiati, se hai almeno {cfg:extra.LawManipulation.resistBypassEP} EP massimi. La magia elementale e di evocazione padroneggiata può anche essere lanciata attraverso Anti Magic. Nessun mantenimento in MP.",
   "text": [
-   "Attivata: con almeno {cfg:extra.LawManipulation.resistBypassEP} EP, le magie e le tecniche che padroneggi ignorano resistenze e annullamenti. Puoi lanciarle anche dentro Anti Magic.",
+   "Attivata: con almeno {cfg:extra.LawManipulation.resistBypassEP} EP massimi, le magie e le tecniche che padroneggi ignorano resistenze e annullamenti. Puoi lanciare le magie padroneggiate anche dentro Anti Magic.",
    "Abnormality Cleanse (premi): rimuove Severance, Magic Interference e altri effetti strani. Accovacciati e premi per purificare una creatura entro {cfg:extra.LawManipulation.cleanseRange} blocchi. Gratis.",
-   "Takeover (con la padronanza, premi): prendi il controllo di un proiettile, una barriera o un cerchio magico entro {cfg:extra.LawManipulation.takeoverRange} blocchi, o lo distruggi. Gratis.",
+   "Takeover (con la padronanza, premi mirando): prendi il controllo di un proiettile, un campo o una barriera entro {cfg:extra.LawManipulation.takeoverRange} blocchi, chiudi un portale o distruggi un cerchio magico. Gratis.",
+   "Chi ha Law Manipulation attiva e almeno il {cfg:extra.LawManipulation.takeoverMultiplier|pct} dei tuoi EP resiste a Takeover.",
    "Quando distruggi un cerchio magico, quella magia va in ricarica per {cfg:extra.LawManipulation.brokenMagicCooldown|duration}."
   ],
   "block": [
@@ -422,11 +434,14 @@
   ],
   "summary": "Prosciuga MP e AP attuali degli avversari, recupera gli HP persi e stringi un bersaglio in un abbraccio che risucchia energia. La padronanza sblocca Death Blessing.",
   "text": [
-   "Drain (premi su una creatura): le rubi fino a {cfg:unique.Lust.drainEP} magicule e Aura. Costa {cfg:unique.Lust.magiculeCostDrain} magicule, ricarica {cfg:unique.Lust.cooldownDrain|duration}.",
-   "Invigorate (premi): curi la salute che ti manca e togli gli effetti negativi. Accovacciati per curare la creatura che miri. Costa {cfg:unique.Lust.magiculeCostHP} magicule per HP, ricarica {cfg:unique.Lust.cooldownInvigorate|duration}.",
-   "Embracing Drain (premi su una creatura vicina): la abbracci per {cfg:unique.Lust.embraceDuration|sec}. Nessuno dei due si muove e ogni secondo le rubi magicule e Aura. Costa {cfg:unique.Lust.magiculeCostEmbrace} magicule.",
+   "Drain (premi su una creatura entro 5 blocchi): le rubi fino a {cfg:unique.Lust.drainEP} magicule e Aura. Costa {cfg:unique.Lust.magiculeCostDrain} magicule, ricarica {cfg:unique.Lust.cooldownDrain|duration}.",
+   "Drain senza bersaglio: per {cfg:unique.Lust.drainDuration|sec} ogni tuo colpo in mischia ruba lo stesso.",
+   "Invigorate (premi): curi la salute che ti manca e togli gli effetti. Accovacciati e mira una creatura entro 5 blocchi per curare lei. Costa {cfg:unique.Lust.magiculeCostHP} magicule per HP, ricarica {cfg:unique.Lust.cooldownInvigorate|duration}.",
+   "Embracing Drain (premi su una creatura a portata): la abbracci per {cfg:unique.Lust.embraceDuration|sec}. Nessuno dei due si muove e ogni secondo le rubi {cfg:unique.Lust.embraceEP} magicule e Aura. Costa {cfg:unique.Lust.magiculeCostEmbrace} magicule.",
    "Rebirth per ora non fa nulla.",
-   "Death Blessing (con la padronanza, tieni premuto {cfg:unique.Lust.blessTime|sec}): un campo colpisce i nemici. Più sono deboli di te, più danni subiscono; i molto più forti non subiscono nulla. Tu recuperi energia.",
+   "Death Blessing (con la padronanza): tieni premuto {cfg:unique.Lust.blessTime|sec} mirando entro {cfg:unique.Lust.blessRange} blocchi. Un campo di {cfg:unique.Lust.blessRadius} blocchi rallenta i nemici; se rilasci prima non fa danni.",
+   "Death Blessing costa {cfg:unique.Lust.magiculeCostBless} magicule all'inizio e a ogni secondo tenuto. Ricarica {cfg:unique.Lust.cooldownBless|duration}.",
+   "Nemici con EP fino al {cfg:unique.Lust.blessEP|pct} dei tuoi EP massimi subiscono 10 volte i loro HP massimi; fino al {cfg:unique.Lust.blessHalfEP|pct}, metà degli HP; fino al 100%, un quarto. I più forti nulla. Tu recuperi energia.",
    "Con la padronanza Drain ed Embracing Drain rubano di più e Invigorate costa meno."
   ],
   "block": [
@@ -459,7 +474,7 @@
   "summary": "Costo AP: {cfg:unique.MartialMaster.auraCost}",
   "text": [
    "Attivata: più danni in mischia e con lo spirito combattivo, Thought Acceleration e schivata automatica del {cfg:unique.MartialMaster.meleeDodge|int}% in mischia e del {cfg:unique.MartialMaster.projectileDodge|int}% contro i proiettili.",
-   "Ultra Acceleration (premi): scatti di {cfg:unique.MartialMaster.ultraDistance} blocchi e colpisci il bersaglio con {cfg:unique.MartialMaster.ultraDamage|int} danni extra. Costa {cfg:unique.MartialMaster.auraCost|int} Aura.",
+   "Ultra Acceleration (premi): scatti di {cfg:unique.MartialMaster.ultraDistance} blocchi in avanti e colpisci chi trovi sulla strada con {cfg:unique.MartialMaster.ultraDamage|int} danni extra. Costa {cfg:unique.MartialMaster.auraCost|int} Aura.",
    "Con la padronanza scatti più lontano, fai {cfg:unique.MartialMaster.ultraDamageMastered|int} danni extra e Thought Acceleration è più forte."
   ],
   "block": [
@@ -480,8 +495,8 @@
   "scales": "none",
   "summary": "Consuma le anime vulnerabili attorno a te o prosciuga la salute spirituale con gli attacchi.",
   "text": [
-   "Soul Steal (tieni premuto): uccide i nemici entro {cfg:unique.Merciless.stealRadius} blocchi che hanno poca salute, pochi EP rispetto a te o paura. Costa {cfg:unique.Merciless.magiculeCostSteal} magicule al secondo.",
-   "Soul Consume (nello slot): i tuoi colpi danno Soul Drain per {cfg:unique.Merciless.drainDuration|seconds2}, che toglie HP spirituali. Costa {cfg:unique.Merciless.magiculeCostConsume} magicule a colpo."
+   "Soul Steal (tieni premuto): uccide i nemici entro {cfg:unique.Merciless.stealRadius} blocchi con meno del 10% di HP, meno del 10% dei tuoi EP massimi o paura di livello 5 o più. Costa {cfg:unique.Merciless.magiculeCostSteal} magicule al secondo.",
+   "Soul Consume (nello slot): ogni tuo colpo che fa danno dà Soul Drain per {cfg:unique.Merciless.drainDuration|seconds2}, che toglie 10 HP spirituali ogni mezzo secondo. Costa {cfg:unique.Merciless.magiculeCostConsume} magicule a colpo."
   ],
   "block": [
    "Consuma le anime vulnerabili attorno a te o prosciuga la salute spirituale con gli attacchi.",
@@ -518,7 +533,7 @@
    "Premi di nuovo per toglierla.",
    "Ogni punto di danno bloccato costa {cfg:extra.MultilayerBarrier.magiculeCost} magicule. Un colpo più forte della barriera la rompe. Si rompe anche se finisci le magicule.",
    "Non ferma danni mentali e spirituali, maledizioni, recisione e gli attacchi che ignorano le barriere.",
-   "Accovacciati e premi su un alleato entro 5 blocchi: gli dai una barriera pari al {cfg:extra.MultilayerBarrier.allyPointMultiplier|pct} della sua salute massima. Le magicule le paga lui."
+   "Accovacciati e premi mirando un alleato entro 5 blocchi: gli dai una barriera pari al {cfg:extra.MultilayerBarrier.allyPointMultiplier|pct} della sua salute massima. Le magicule le paga lui."
   ],
   "block": [
    "Premi per alzare una barriera che blocca fino a {calc:barrier.self|1} danni per colpo (il {cfg:extra.MultilayerBarrier.pointMultiplier|pct} dei tuoi HP massimi al momento in cui la alzi). Alzarla è gratis. Ricarica: {cfg:extra.MultilayerBarrier.cooldown|duration}; premi di nuovo per dissolverla.",
@@ -578,14 +593,15 @@
   "scales": "none",
   "summary": "Consuma nemici e materiali, raffina oggetti e custodisci i risultati nello stomaco. Quasi tutte le azioni sono gratis; Isolation si paga per rimuovere gli effetti dannosi.",
   "text": [
-   "Predation (premi): una nebbia divora tutto fino a {cfg:unique.Predator.predationRange} blocchi, {cfg:unique.Predator.predationDamage} danni per colpo, e ruba magicule. Ricarica 5 s.",
+   "Predation (premi): una nebbia divora tutto fino a {cfg:unique.Predator.predationRange} blocchi, {cfg:unique.Predator.predationDamage} danni per colpo, e ruba magicule. Gratis, ricarica 5 s.",
    "Ogni contatto ha il {calc:compact.times:unique.Predator.predationSkillChance~10|auto}% di rubare un'abilità. La prima uccisione di una specie può darti il {cfg:unique.Predator.predationEPSteal|pct} dei suoi EP.",
    "Accovacciati e premi per scegliere se divorare anche blocchi e fluidi.",
    "Analysis (premi): apri il menu per raffinare e combinare i materiali divorati.",
    "Stomach (premi): apri lo stomaco, 63 slot da 128 oggetti.",
-   "Isolation (premi a mano vuota): togli la recisione o gli effetti negativi a te o alla creatura che miri. Costa {cfg:unique.Predator.magiculeCostIsolation} magicule per livello di effetto, ricarica {cfg:unique.Predator.isolationCooldown|duration}.",
+   "Isolation (premi a mano vuota): togli recisione o effetti negativi a te o alla creatura che miri entro 5 blocchi. Costa {cfg:unique.Predator.magiculeCostIsolation} magicule per livello di effetto, ricarica {cfg:unique.Predator.isolationCooldown|duration}.",
+   "Isolation con un oggetto idoneo in mano: lo consumi per recuperare HP e magicule, gratis.",
    "Mimicry per ora non fa nulla.",
-   "Con la padronanza Predation divora anche i proiettili e ricarica in 3 s. Isolation ricarica in {cfg:unique.Predator.isolationCooldownMastered|duration}. Se hai Starved, ottieni Gluttony."
+   "Con la padronanza Predation divora i proiettili e ricarica in 3 s. Isolation ricarica in {cfg:unique.Predator.isolationCooldownMastered|duration}. Con Starved ottieni Gluttony."
   ],
   "block": [
    "Consuma nemici e materiali, raffina oggetti e custodisci i risultati nello stomaco. Quasi tutte le azioni sono gratis; Isolation si paga per rimuovere gli effetti dannosi.",
@@ -660,8 +676,8 @@
   "summary": "Raggio di analisi: {cfg:unique.Seeker.analyzeRange}",
   "text": [
    "Attivata: velocità di recitazione {cfg:unique.Seeker.chantSpeed|plus}, velocità di movimento +{cfg:extra.ThoughtAcceleration.movementSpeed} e velocità d'attacco +{cfg:extra.ThoughtAcceleration.attackSpeed}.",
-   "Analyze (tieni premuto): copi una magia entro {cfg:unique.Seeker.analyzeRange} blocchi tenendo premuto per {cfg:unique.Seeker.analyzeTime|sec}.",
-   "Non costa magicule.",
+   "Analyze (tieni premuto): mira un cerchio magico o una magia (barriera, campo, proiettile) entro {cfg:unique.Seeker.analyzeRange} blocchi e tieni premuto per {cfg:unique.Seeker.analyzeTime|sec} per copiarla.",
+   "Analyze non copia la magia spirituale né l'evocazione elementale. Non costa magicule.",
    "Con la padronanza copi una magia in {cfg:unique.Seeker.analyzeTimeMastered|sec}. Movimento e attacco salgono a +{cfg:extra.ThoughtAcceleration.movementSpeedMastered} e +{cfg:extra.ThoughtAcceleration.attackSpeedMastered}."
   ],
   "block": [
@@ -857,8 +873,8 @@
   "scales": "magic",
   "summary": "Spara dritta davanti a te una rapida lama d'acqua; devi essere in acqua o avere una scorta d'acqua nel magazzino spaziale.",
   "text": [
-   "Premi: spari dritta davanti a te una lama d'acqua veloce da {cfg:common.WaterBlade.damage|int} danni.",
-   "Devi essere in acqua o avere acqua nello Spatial Storage."
+   "Premi: spari dritta davanti a te una lama d'acqua veloce da {cfg:common.WaterBlade.damage|int} danni. Costa 10 magicule.",
+   "Devi essere in acqua o avere acqua nello Spatial Storage: ogni lama consuma una bottiglia d'acqua."
   ],
   "block": [
    "Spara dritta davanti a te una rapida lama d'acqua; devi essere in acqua o avere una scorta d'acqua nel magazzino spaziale.",
@@ -992,8 +1008,9 @@
   "scales": "magic",
   "summary": "Formula e rilascia una sfera acida da {cfg:aspectual.AcidShell.magicDamage} danni magici di elemento acqua. Un colpo toglie anche {cfg:aspectual.AcidShell.armorHurt} di durabilità a ogni pezzo d'armatura; la padronanza aggiunge Corrosione.",
   "text": [
-   "Lanci una sfera acida da {cfg:aspectual.AcidShell.magicDamage} danni d'acqua, che rovina anche l'armatura del bersaglio.",
-   "Con la padronanza il colpo dà anche Corrosion per {cfg:aspectual.AcidShell.corrosionDuration|sec}, che ferisce e consuma tutto l'equipaggiamento."
+   "Tieni premuto 4 s per il canto e rilascia: lanci una sfera acida da {cfg:aspectual.AcidShell.magicDamage} danni d'acqua, che rovina anche l'armatura del bersaglio.",
+   "Costa 38.000 magicule, ricarica 3 s.",
+   "Con la padronanza il colpo dà anche Corrosion per {cfg:aspectual.AcidShell.corrosionDuration|sec}, che ferisce e consuma tutto l'equipaggiamento. La ricarica scende a 1 s."
   ],
   "block": [
    "Formula e rilascia una sfera acida da {cfg:aspectual.AcidShell.magicDamage} danni magici di elemento acqua. Un colpo toglie anche {cfg:aspectual.AcidShell.armorHurt} di durabilità a ogni pezzo d'armatura; la padronanza aggiunge Corrosione.",
@@ -1098,9 +1115,9 @@
   "scales": "none",
   "summary": "Attivala per velocità di canto x{cfg:unique.Analyst.chantSpeed}, Thought Acceleration, +{cfg:unique.Analyst.learningPoint} all'apprendimento delle abilità e +{cfg:unique.Analyst.masteryPoint} alla padronanza. Nessun mantenimento in MP.",
   "text": [
-   "Attivata: reciti x{cfg:unique.Analyst.chantSpeed} più veloce, ottieni Thought Acceleration e impari e padroneggi le abilità più in fretta.",
+   "Attivata: reciti x{cfg:unique.Analyst.chantSpeed} più veloce, ottieni Thought Acceleration e impari e padroneggi le abilità più in fretta. Non costa magicule.",
    "Analytical Appraisal (premi): mostra le informazioni su creature e blocchi entro {cfg:unique.Analyst.analysisRadius} blocchi. Accovacciati e premi per scegliere cosa analizzare.",
-   "Analyze (tieni premuto): mira una magia in volo entro {cfg:unique.Analyst.analyzeRange} blocchi per impararla. Serve {cfg:unique.Analyst.analyzeTime|seconds2}.",
+   "Analyze (tieni premuto): mira una magia in volo entro {cfg:unique.Analyst.analyzeRange} blocchi per impararla. Serve {cfg:unique.Analyst.analyzeTime|seconds2}. Solo le magie copiabili vanno bene.",
    "Con la padronanza analizzi meglio e più in fretta, e ottieni Law Manipulation."
   ],
   "block": [
@@ -1281,10 +1298,11 @@
   "summary": "Attiva Flame Aura per aggiungere {calc:compact.sum:unique.Berserk.flameAuraBoost~-1} al tuo potenziamento dei danni da fuoco. Ogni colpo fisico o di Spirito combattivo idoneo costa {cfg:unique.Berserk.magiculeCostFlameAura} MP, aggiunge danni da fuoco pari al {cfg:unique.Berserk.flameAuraDamage|pct} di quel colpo e incendia il bersaglio per {cfg:unique.Berserk.flameAuraBurnTick|sec}. Nessun costo di attivazione né mantenimento a tempo.",
   "text": [
    "Flame Aura (attivata): i colpi fisici aggiungono danni da fuoco e incendiano. Ogni colpo costa {cfg:unique.Berserk.magiculeCostFlameAura} magicule.",
-   "Rage (premi): Strengthen {cfg:unique.Berserk.rageLevel} per {cfg:unique.Berserk.rageDuration|sec}. Costa {cfg:unique.Berserk.magiculeCostRage} magicule.",
-   "Mad Ogre (premi): per {cfg:unique.Berserk.madOgreDuration|sec} diventi gigante, con più attacco, armatura e portata. Costa {cfg:unique.Berserk.magiculeCostMadOgre} magicule.",
-   "In Mad Ogre la furia può guidare i tuoi attacchi. Alla fine resti debole e fragile per 10 minuti.",
-   "Con la padronanza Rage e Mad Ogre sono più forti, e in Mad Ogre spari sfere di fuoco da {cfg:unique.Berserk.orbDamage} danni."
+   "Rage (premi): Strengthen {cfg:unique.Berserk.rageLevel} per {cfg:unique.Berserk.rageDuration|sec}. Costa {cfg:unique.Berserk.magiculeCostRage} magicule. Premi ancora per toglierlo.",
+   "Mad Ogre (premi): per {cfg:unique.Berserk.madOgreDuration|sec} diventi gigante, con più attacco, armatura e portata. Costa {cfg:unique.Berserk.magiculeCostMadOgre} magicule. Premi ancora per finirla.",
+   "In Mad Ogre la furia può guidare i tuoi attacchi. Alla fine resti debole e fragile per 10 minuti, e la ricarica parte dopo la forma.",
+   "Con la padronanza Rage e Mad Ogre sono più forti. In Mad Ogre premi per sparare una sfera di fuoco da {cfg:unique.Berserk.orbDamage} danni.",
+   "Accovacciato in Mad Ogre non spari: una sfera si consuma per dimezzare un colpo diretto che subisci. Accovacciato e premi per finire la forma."
   ],
   "block": [
    "Attiva Flame Aura per aggiungere {calc:compact.sum:unique.Berserk.flameAuraBoost~-1} al tuo potenziamento dei danni da fuoco. Ogni colpo fisico o di Spirito combattivo idoneo costa {cfg:unique.Berserk.magiculeCostFlameAura} MP, aggiunge danni da fuoco pari al {cfg:unique.Berserk.flameAuraDamage|pct} di quel colpo e incendia il bersaglio per {cfg:unique.Berserk.flameAuraBurnTick|sec}. Nessun costo di attivazione né mantenimento a tempo.",
@@ -1320,8 +1338,8 @@
   "scales": "none",
   "summary": "Controlla temporaneamente le creature o sacrifica i tuoi schiavi. In questo pack le modalità di mira non colpiscono mai i giocatori; il fascino respinge anche le razze spirituali, Rampage e le altre immunità al controllo mentale. Gli EP massimi del bersaglio devono essere al massimo il {ncfg:gates.bewilderEpRatio|pct} dei tuoi. I costi qui sotto sono MP base; non c'è costo in AP.",
   "text": [
-   "Controlla solo creature con molti meno EP di te. Non funziona sui giocatori.",
-   "Target (premi): controlli la creatura che miri entro 5 blocchi per {cfg:unique.Bewilder.controlDuration|sec}. Costa {cfg:unique.Bewilder.magiculeCostTarget} magicule.",
+   "Controlli solo creature con al massimo il {ncfg:gates.bewilderEpRatio|pct} dei tuoi EP massimi. Non funziona sui giocatori.",
+   "Target (premi): controlli la creatura che miri entro 5 blocchi per {cfg:unique.Bewilder.controlDuration|sec}. Costa {cfg:unique.Bewilder.magiculeCostTarget} magicule. Accovacciati e premi per liberarla.",
    "Area (premi): controlli le creature entro {cfg:unique.Bewilder.areaRadius} blocchi per {cfg:unique.Bewilder.controlAreaDuration|sec}. Costa {cfg:unique.Bewilder.magiculeCostArea} magicule per creatura.",
    "Charm (premi): ottieni Hero of the Village per {cfg:unique.Bewilder.heroDuration|sec} e i villici ti fanno prezzi migliori.",
    "Kill (premi): i tuoi schiavi vicini perdono il {cfg:unique.Bewilder.killHPMultiplier|pct} degli HP massimi. Ricarica {cfg:unique.Bewilder.killCooldown|duration}.",
@@ -1552,7 +1570,7 @@
   "text": [
    "Attivata: gli alleati entro {cfg:unique.Commander.inspireRadius} blocchi ricevono Inspiration. Tu schivi di più, reciti più in fretta e ottieni Thought Acceleration.",
    "Communication: Movement e Communication: Targeting: dai ordini ai tuoi sottoposti, dove andare e chi attaccare.",
-   "Thought Domination: domini la mente dei più deboli come con Charm, per {cfg:intrinsic.Charm.controlDuration|sec}. Costa {cfg:intrinsic.Charm.magiculeCost} magicule.",
+   "Thought Domination (premi): mira una creatura entro 5 blocchi con meno del 25% dei tuoi EP e domini la sua mente come con Charm, per {cfg:intrinsic.Charm.controlDuration|sec}. Costa {cfg:intrinsic.Charm.magiculeCost} magicule.",
    "Con la padronanza Inspiration sale al livello II e il controllo dura {cfg:intrinsic.Charm.controlDurationMastered|sec}."
   ],
   "block": [
@@ -1823,10 +1841,10 @@
   "scales": "none",
   "summary": "Proietta un campo di paura potenziato o riveste i tuoi attacchi di Haki.",
   "text": [
-   "Magicule Release (tieni premuto): un campo di paura di {cfg:extra.Haki.hakiRadius} blocchi. Più i nemici sono deboli, più vengono spaventati, rallentati e respinti.",
-   "Costa {cfg:extra.DemonLordHaki.magiculeCost} magicule al secondo. Ti muovi più piano. Ricarica {cfg:extra.Haki.cooldown|duration}.",
-   "Magicule Coat (premi): per {cfg:extra.DemonLordHaki.coatDuration|seconds2} i tuoi colpi superano Physical Attack Resistance e feriscono i corpi spirituali. Costa {cfg:extra.DemonLordHaki.magiculeCostCoat} magicule.",
-   "Con la padronanza ti muovi meglio durante il campo, ricarica in {cfg:extra.Haki.cooldownMastered|duration} e con la rotella regoli la forza della paura."
+   "Magicule Release (tieni premuto): un campo di paura di {cfg:extra.Haki.hakiRadius} blocchi. I nemici con almeno metà dei tuoi EP resistono. Più sono deboli, più vengono spaventati, rallentati e respinti.",
+   "Costa {cfg:extra.DemonLordHaki.magiculeCost} magicule al secondo e ogni volta che si forma un nuovo campo. Ti muovi più piano. Ricarica {cfg:extra.Haki.cooldown|duration}.",
+   "Magicule Coat (premi): per {cfg:extra.DemonLordHaki.coatDuration|seconds2} i tuoi colpi superano Physical Attack Resistance e feriscono i corpi spirituali. Costa {cfg:extra.DemonLordHaki.magiculeCostCoat} magicule, senza ricarica. Premi ancora per toglierlo.",
+   "Con la padronanza ti muovi meglio durante il campo, ricarica in {cfg:extra.Haki.cooldownMastered|duration} e con la rotella regoli quanta parte dei tuoi EP il campo usa."
   ],
   "block": [
    "Proietta un campo di paura potenziato o riveste i tuoi attacchi di Haki.",
@@ -1841,8 +1859,9 @@
   "scales": "none",
   "summary": "Lega una creatura potente così che non possa muoversi, poi rendila tua tenendo premuto a lungo.",
   "text": [
-   "Blocchi una creatura potente così che non possa muoversi, poi tieni premuto a lungo per renderla tua.",
-   "Con la padronanza il controllo non scade più e puoi dominare creature più forti."
+   "Tieni premuto (circa 10 secondi di canto) mirando una creatura entro 20 blocchi: la blocchi così che non possa muoversi, poi diventa tua per dieci minuti. Costa 200.000 magicule.",
+   "Il bersaglio non deve avere più di 400.000 EP, o 200.000 se ha attiva la Spiritual Attack Resistance.",
+   "Con la padronanza il controllo non scade più e il limite sale a {cfg:aspectual.DemonMarionette.epRequirementMastered} EP, o {cfg:aspectual.DemonMarionette.resistedRequirementMastered} contro Spiritual Attack Resistance."
   ],
   "block": [
    "Lega una creatura potente così che non possa muoversi, poi rendila tua tenendo premuto a lungo.",
@@ -1884,8 +1903,9 @@
   "scales": "none",
   "summary": "Prendi il controllo di una creatura debole per dieci minuti, o per sempre con la padronanza.",
   "text": [
-   "Prendi il controllo di una creatura debole per dieci minuti.",
-   "Con la padronanza il controllo non scade più e puoi imparare Demon Dominate."
+   "Tieni premuto circa 5 secondi mirando una creatura entro 6 blocchi: prendi il controllo di una creatura debole per dieci minuti. Costa 10.000 magicule.",
+   "Il bersaglio non deve avere più di 10.000 EP, o 5.000 se ha attiva la Spiritual Attack Resistance.",
+   "Con la padronanza il controllo non scade più (i limiti di EP non cambiano) e puoi imparare Demon Dominate."
   ],
   "block": [
    "Prendi il controllo di una creatura debole per dieci minuti, o per sempre con la padronanza.",
@@ -2125,7 +2145,7 @@
   "text": [
    "Tieni premuto per recitare {cfg:spiritual.EarthStorm.castTime|seconds2}, poi continua a tenere per mantenere la tempesta fino a {cfg:spiritual.EarthStorm.stormDuration|sec}.",
    "Ogni secondo cade una pietra su ogni nemico entro {cfg:spiritual.EarthStorm.radius} blocchi: {cfg:spiritual.EarthStorm.stormDamage} danni di terra, a volte con Levitation.",
-   "Costa {cfg:spiritual.EarthStorm.magiculeCost} magicule per crearla, poi altre magicule ogni secondo. Nessuna ricarica.",
+   "Costa {cfg:spiritual.EarthStorm.magiculeCost} magicule per crearla, poi {calc:compact.times:cfg:spiritual.EarthStorm.magiculeCost~0.1|2} più {calc:compact.times:cfg:spiritual.EarthStorm.magiculeCost~0.16666666666666666|2} al secondo. Nessuna ricarica.",
    "Con la padronanza dura fino a {cfg:spiritual.EarthStorm.stormDurationMastered|sec} e il canto scende a {cfg:spiritual.EarthStorm.castTimeMastered|seconds2}."
   ],
   "block": [
@@ -2237,7 +2257,7 @@
   "scales": "none",
   "summary": "Tieni premuto per rilasciare {cfg:battlewill.ElephantStampede.bulletNumber} proiettili d'aura dopo l'intervallo di carica. Prima della padronanza ogni proiettile infligge {calc:compact.times:cfg:battlewill.ElephantStampede.baseDamage~0.9} danni base. Ogni raffica pagata avvia 4 s di recupero, e continuare a tenere premuto non lo salta. Il costo in AP segue quello configurato per la raffica.",
   "text": [
-   "Tieni premuto: lanci {cfg:battlewill.ElephantStampede.bulletNumber} sfere di Aura intorno a te, ognuna da {calc:compact.times:cfg:battlewill.ElephantStampede.baseDamage~0.9} danni. Costa Aura, ricarica 4 s.",
+   "Tieni premuto circa 1 secondo: lanci {cfg:battlewill.ElephantStampede.bulletNumber} sfere di Aura intorno a te, ognuna da {calc:compact.times:cfg:battlewill.ElephantStampede.baseDamage~0.9} danni. Costa 100 Aura, ricarica 4 s anche se continui a tenere.",
    "Con la padronanza ogni sfera fa {calc:compact.times:cfg:battlewill.ElephantStampede.baseDamage~1.8} danni."
   ],
   "block": [
@@ -2252,10 +2272,10 @@
   "summary": "Attivala per Fortuna {cfg:unique.Envy.luckLevel}, +{cfg:unique.Envy.meleeDodge} punti percentuali di schivata in mischia e +{cfg:unique.Envy.projectileDodge} di schivata dei proiettili. Rimuove e previene Debolezza e Lentezza. Attivarla non ha costo in MP, mantenimento o ricarica.",
   "text": [
    "Attivata: Luck, più schivata in mischia e contro i proiettili, immunità a Weakness e Slowness. Gratis.",
-   "Absorb (premi): prova a rubare EP in modo permanente a un nemico più forte di te entro 5 blocchi. Riesce il 30% delle volte, meno se è molto più forte. Ricarica {ncfg:gates.envyCooldown|duration}.",
-   "Strength Sap (tieni premuto): indebolisce e rallenta i nemici entro {cfg:unique.Envy.sapRadius} blocchi e gli toglie magicule e Aura. Costa {cfg:unique.Envy.magiculeCostSap} magicule al secondo.",
-   "Usando Strength Sap rischi di prendere Insanity.",
-   "Con la padronanza Absorb ricarica in {ncfg:gates.envyCooldownMastered|duration} e Strength Sap colpisce nemici più forti."
+   "Absorb (premi mirando entro 5 blocchi un nemico con almeno i tuoi EP): prova a rubarli in modo permanente. Riesce il 30% delle volte, il 20% se ha 5 volte i tuoi EP, il 10% oltre 10 volte. Ricarica {ncfg:gates.envyCooldown|duration}, anche se fallisci.",
+   "Strength Sap (tieni premuto): indebolisce e rallenta i nemici entro {cfg:unique.Envy.sapRadius} blocchi con al massimo il {cfg:unique.Envy.sapEP|pct} dei tuoi EP e gli toglie magicule e Aura. Costa {cfg:unique.Envy.magiculeCostSap} magicule al secondo.",
+   "Mentre usi Strength Sap, ogni 10 secondi hai il {cfg:unique.Envy.insanityChance}% di probabilità di prendere Insanity per {cfg:unique.Envy.insanityDuration|sec}.",
+   "Con la padronanza Absorb ricarica in {ncfg:gates.envyCooldownMastered|duration} e Strength Sap colpisce nemici fino al {cfg:unique.Envy.sapEPMastered|pct} dei tuoi EP."
   ],
   "block": [
    "Attivala per Fortuna {cfg:unique.Envy.luckLevel}, +{cfg:unique.Envy.meleeDodge} punti percentuali di schivata in mischia e +{cfg:unique.Envy.projectileDodge} di schivata dei proiettili. Rimuove e previene Debolezza e Lentezza. Attivarla non ha costo in MP, mantenimento o ricarica.",
@@ -2336,7 +2356,7 @@
   "summary": "Potenziamento d'attacco: {cfg:unique.Fighter.attackBoost}",
   "text": [
    "Nello slot: i tuoi danni fisici aumentano di {cfg:unique.Fighter.attackBoost}.",
-   "Attivata: guadagni {cfg:unique.Fighter.masteryPoint} punti padronanza in più e schivi meglio.",
+   "Attivata: impari subito le arti di Battlewill e le magie, guadagni {cfg:unique.Fighter.masteryPoint} punti padronanza in più e schivi meglio.",
    "Con la padronanza il bonus ai danni sale a {cfg:unique.Fighter.attackBoostMastered}."
   ],
   "block": [
@@ -2551,7 +2571,7 @@
   "summary": "Incanala il potere del fuoco per bruciare tutti i nemici vicini.",
   "text": [
    "Ti dà la magia degli spiriti del fuoco di livello intermedio.",
-   "Tieni premuto: fai {cfg:intrinsic.ElementalTransform.damage} danni da fuoco e incendi le creature vicine. Consuma magicule e ti rallenta mentre tieni premuto."
+   "Tieni premuto: fai {cfg:intrinsic.ElementalTransform.damage} danni da fuoco e incendi le creature entro 5 blocchi. Costa 30 magicule al secondo e ti muovi al 50% della velocità."
   ],
   "block": [
    "Incanala il potere del fuoco per bruciare tutti i nemici vicini.",
@@ -2765,9 +2785,11 @@
   "scales": "none",
   "summary": "Alleggerisci la tua gravità per ottenere velocità e caduta lenta, o lascia una sfera che fa lo stesso per gli alleati al suo interno mentre rallenta e appesantisce i nemici.",
   "text": [
+   "Premi per creare il campo: costa 50 magicule e dura 60 secondi, poi ricarica 5 s. Scegli prima la modalità.",
    "Self-radius: alleggerisci la tua gravità. Diventi più veloce e cadi lentamente.",
    "10x10 Field: crei un campo sull'area scelta. Gli alleati dentro ricevono gli stessi effetti, i nemici vengono rallentati e appesantiti.",
-   "Con la padronanza sblocchi 20x20 Field e il campo dura il doppio."
+   "Accovacciati e premi guardando un campo entro 15 blocchi per toglierlo.",
+   "Con la padronanza sblocchi 20x20 Field e il campo dura il doppio (120 secondi)."
   ],
   "block": [
    "Alleggerisci la tua gravità per ottenere velocità e caduta lenta, o lascia una sfera che fa lo stesso per gli alleati al suo interno mentre rallenta e appesantisce i nemici.",
@@ -2816,7 +2838,8 @@
   "text": [
    "Attivata: canti x{cfg:unique.GreatSage.chantSpeed} più veloce, hai Thought Acceleration e impari e padroneggi le abilità più in fretta. Non consuma magicule.",
    "Analytical Appraisal (premi): attiva la valutazione di creature e blocchi entro {cfg:unique.GreatSage.analysisRadius} blocchi. Accovacciati e premi per scegliere cosa valutare. Gratis.",
-   "Analysis (premi): copi una magia che miri o, a volte, un'abilità di una creatura. Ricarica {cfg:unique.GreatSage.copyCooldownSuccess|duration} se riesci, {cfg:unique.GreatSage.copyCooldownFail|duration} se fallisci.",
+   "Analysis (premi): una magia mirata entro {cfg:unique.GreatSage.copyRangeMagic} blocchi la impari. Su una creatura entro {cfg:unique.GreatSage.copyRange} blocchi hai il {calc:compact.chance_inclusive:unique.GreatSage.copyChance}% di copiarne un'abilità.",
+   "Analysis: ricarica {cfg:unique.GreatSage.copyCooldownSuccess|duration} se riesci, {cfg:unique.GreatSage.copyCooldownFail|duration} se fallisci.",
    "Refining (premi): ripete in automatico le ricette con gli ingredienti che hai messo dentro. Accovacciati e premi per aprire Refining. Gratis.",
    "Con la padronanza la valutazione arriva a {cfg:unique.GreatSage.analysisRadiusMastered} blocchi e la copia riesce il {calc:compact.chance_inclusive:unique.GreatSage.copyChanceMastered}% delle volte."
   ],
@@ -2868,8 +2891,8 @@
   "scales": "none",
   "summary": "Cura te stesso o un'altra creatura, o diffondi un'infezione crescente. I pagamenti qui sotto sono costi base in MP prima degli sconti; non c'è costo in AP.",
   "text": [
-   "Heal (premi): ti cura la salute che ti manca. Accovacciati e mira una creatura per curare lei. Costa {cfg:unique.Healer.magiculeCostHP} magicule per punto curato, ricarica {cfg:unique.Healer.cooldown|duration}.",
-   "Infection (premi): infetti il bersaglio per {cfg:unique.Healer.infectionDuration|sec}. Se è già infetto, lo guarisci. Costa {cfg:unique.Healer.magiculeCostInfection} magicule, ricarica {cfg:unique.Healer.cooldownInfection|duration}.",
+   "Heal (premi): ti cura la salute che manca e toglie l'infezione. Accovacciati e mira una creatura entro 5 blocchi per curare lei. {cfg:unique.Healer.magiculeCostHP} magicule per punto curato, ricarica {cfg:unique.Healer.cooldown|duration}.",
+   "Infection (mira entro 5 blocchi e premi): infetti per {cfg:unique.Healer.infectionDuration|sec}. Se è già infetta, la guarisci. Costa {cfg:unique.Healer.magiculeCostInfection} magicule, ricarica {cfg:unique.Healer.cooldownInfection|duration}.",
    "L'infezione si diffonde per contatto e peggiora col tempo. Non morti e spiriti sono immuni.",
    "Plague (con la padronanza, tieni premuto): infetti tutti i nemici entro {cfg:unique.Healer.plagueRadius} blocchi. Costa 300 magicule al secondo.",
    "Con la padronanza Heal costa meno, cura anche gli HP spirituali e ricarica in {cfg:unique.Healer.cooldownMastered|duration}."
@@ -2942,7 +2965,7 @@
   "summary": "Lancia una sfera di calore perforante o mantieni una tempesta di calore attorno a te.",
   "text": [
    "Heat Sphere (premi): una sfera attraversa le creature con {cfg:extra.HeatWave.sphereDamage} danni da calore e le incendia. Costa {cfg:extra.HeatWave.magiculeCostSphere} magicule, ricarica {cfg:extra.HeatWave.sphereCooldown|duration}.",
-   "Heat Storm (tieni premuto): una tempesta intorno a te fa {cfg:extra.HeatWave.stormDamage} danni da calore e incendia. Costa {cfg:extra.HeatWave.magiculeCostStorm} magicule all'avvio e poi di continuo. Nessuna ricarica.",
+   "Heat Storm (tieni premuto): tempesta di {cfg:extra.HeatWave.stormRadius} blocchi, {cfg:extra.HeatWave.stormDamage} danni da calore e incendia. {cfg:extra.HeatWave.magiculeCostStorm} magicule all'avvio e ogni 0,75 s. Svanisce 1,5 s dopo il rilascio.",
    "Con la padronanza Heat Sphere ricarica in {cfg:extra.HeatWave.sphereCooldownMastered|duration}."
   ],
   "block": [
@@ -2995,8 +3018,8 @@
   "summary": "Tieni premuto per proiettare un campo di paura entro {cfg:extra.Haki.hakiRadius} blocchi. I nemici con almeno metà dei tuoi EP massimi proiettati resistono; più è ampio il divario di EP, più forti sono paura, rallentamento, contraccolpo e, alla fine, fuga e danni da paura. Costa {cfg:extra.Haki.magiculeCost} MP base per ogni secondo in cui tieni premuto e quando si forma un nuovo campo. Il movimento scende al {cfg:extra.Haki.speedMultiplier|pct} del normale. Ricarica al rilascio: {cfg:extra.Haki.cooldown|duration}.",
   "text": [
    "Tieni premuto: i nemici entro {cfg:extra.Haki.hakiRadius} blocchi con meno della metà dei tuoi EP hanno paura, rallentano e vengono respinti. Più sono deboli, più l'effetto è forte.",
-   "Costa {cfg:extra.Haki.magiculeCost} magicule al secondo. Mentre tieni premuto ti muovi più piano. Ricarica {cfg:extra.Haki.cooldown|duration}.",
-   "Con la padronanza ti muovi più veloce, la ricarica scende a {cfg:extra.Haki.cooldownMastered|duration} e con la rotellina regoli quanti EP proietti.",
+   "Costa {cfg:extra.Haki.magiculeCost} magicule al secondo e altrettante quando si forma un nuovo campo. Mentre tieni premuto ti muovi al {cfg:extra.Haki.speedMultiplier|pct} della velocità normale. Dopo il rilascio ricarica {cfg:extra.Haki.cooldown|duration}.",
+   "Con la padronanza ti muovi al {cfg:extra.Haki.speedMultiplierMastered|pct}, la ricarica scende a {cfg:extra.Haki.cooldownMastered|duration} e con la rotellina regoli quanti EP proietti.",
    "Un True Hero che la padroneggia ottiene Sacred Haki."
   ],
   "block": [
@@ -3011,7 +3034,7 @@
   "scales": "ep",
   "summary": "Premi in acqua per lanciarti in avanti con una breve rotazione Riptide che travolge chiunque sia sulla tua strada con i tuoi danni d'attacco.",
   "text": [
-   "Premi in acqua: scatti in avanti ruotando come con Riptide.",
+   "Premi in acqua (solo sott'acqua): scatti in avanti ruotando come con Riptide. Costa 2 magicule.",
    "Chi è sulla tua strada subisce {calc:compact.attack:common.HydraulicPropulsion.riptideMultiplier} danni, in base ai tuoi danni d'attacco."
   ],
   "block": [
@@ -3041,9 +3064,10 @@
   "scales": "magic",
   "summary": "Salmodia per evocare una bufera, che infligge {cfg:aspectual.IceBlizzard.blizzardDamage} danni base all'inizio e {cfg:aspectual.IceBlizzard.blizzardDamageHold} a ogni applicazione ripetuta riuscita tenendo premuto. Immunità ai colpi e difese del bersaglio restano valide.",
   "text": [
-   "Tieni premuto: una bufera di ghiaccio colpisce i nemici intorno a te.",
-   "Fa {cfg:aspectual.IceBlizzard.blizzardDamage} danni all'inizio e {cfg:aspectual.IceBlizzard.blizzardDamageHold} a ogni colpo mentre tieni premuto.",
-   "Con la padronanza puoi tenerla attiva più a lungo."
+   "Tieni premuto per incantare: una bufera di ghiaccio di 17,5 blocchi colpisce i nemici intorno a te.",
+   "Costa 30.000 magicule all'inizio e 5.000 a ogni ripetizione mentre continui a tenere premuto, fino a 3 ripetizioni.",
+   "Fa {cfg:aspectual.IceBlizzard.blizzardDamage} danni all'inizio e {cfg:aspectual.IceBlizzard.blizzardDamageHold} a ogni ripetizione.",
+   "Con la padronanza puoi tenerla attiva per 5 ripetizioni."
   ],
   "block": [
    "Salmodia per evocare una bufera, che infligge {cfg:aspectual.IceBlizzard.blizzardDamage} danni base all'inizio e {cfg:aspectual.IceBlizzard.blizzardDamageHold} a ogni applicazione ripetuta riuscita tenendo premuto. Immunità ai colpi e difese del bersaglio restano valide.",
@@ -3127,7 +3151,7 @@
   "scales": "magic",
   "summary": "Canta e rilascia una raffica di ghiaccioli sopra il punto mirato. Ogni ghiacciolo infligge {cfg:aspectual.IcicleRain.magicDamage} danni magici di ghiaccio; la padronanza permette altre raffiche mentre tieni premuto.",
   "text": [
-   "Default (tieni premuto e rilascia): {cfg:aspectual.IcicleRain.lanceNumber} ghiaccioli piovono sul punto che miri. Ognuno fa {cfg:aspectual.IcicleRain.magicDamage} danni magici di ghiaccio. Costa {cfg:aspectual.IcicleRain.magiculeCost} magicule.",
+   "Default (tieni premuto per recitare, poi rilascia): {cfg:aspectual.IcicleRain.lanceNumber} ghiaccioli piovono sul punto che miri. Ognuno fa {cfg:aspectual.IcicleRain.magicDamage} danni magici di ghiaccio. Costa {cfg:aspectual.IcicleRain.magiculeCost} magicule.",
    "Repeat (con la padronanza, continua a tenere): altre due raffiche, una ogni {cfg:aspectual.IcicleRain.castTimeRepeat|sec}. Ognuna costa {cfg:aspectual.IcicleRain.magiculeCostRepeat} magicule.",
    "Con la padronanza ricarica in {cfg:aspectual.IcicleRain.cooldownMastered|duration}."
   ],
@@ -3160,10 +3184,10 @@
   "scales": "none",
   "summary": "Cura tutto, {cfg:extra.InfiniteRegeneration.magiculeCost|int} MP per HP",
   "text": [
-   "Attivata: ogni mezzo secondo curi tutta la salute che ti manca. Costa {cfg:extra.InfiniteRegeneration.magiculeCost|int} magicule per HP e {cfg:extra.InfiniteRegeneration.shpMagiculeCost|int} per HP spirituale.",
+   "Attivala e disattivala con lo stesso tasto: ogni mezzo secondo curi tutta la salute che ti manca. Costa {cfg:extra.InfiniteRegeneration.magiculeCost|int} magicule per HP e {cfg:extra.InfiniteRegeneration.shpMagiculeCost|int} per HP spirituale.",
    "Ti salva dalla morte: un colpo mortale ti lascia a un soffio di vita e la cura successiva ti rimette in piedi.",
    "Non ti salva dai colpi che ignorano l'invulnerabilità o superano le barriere più forti.",
-   "Se finisci le magicule si spegne da sola. Infinite Imprisonment ferma la cura.",
+   "Se finisci le magicule curi solo quanto riesci a pagare e si spegne da sola. Infinite Imprisonment ferma la cura.",
    "Con la padronanza costa {cfg:extra.InfiniteRegeneration.magiculeCostMastered|int} magicule per HP e {cfg:extra.InfiniteRegeneration.shpMagiculeCostMastered|int} per HP spirituale."
   ],
   "block": [
@@ -3179,9 +3203,9 @@
   "scales": "none",
   "summary": "Nello slot, blocca in automatico i danni idonei degli attaccanti viventi con EP attuali sotto il {cfg:unique.InfinityPrison.guardEP|pct} dei tuoi. Costa {cfg:unique.InfinityPrison.magiculeCostGuard} MP per punto di danno; gli MP limitano quanto puoi bloccare. Passano i colpi che aggirano l'invulnerabilità o il Distortion Field e quelli con aggiramento barriere 2 o superiore. Nessun limite fisso ai danni né ricarica. Impararla aggiunge anche {cfg:unique.InfinityPrison.waterCapacity} di capacità per l'acqua e {cfg:unique.InfinityPrison.lavaCapacity} per la lava.",
   "text": [
-   "Nello slot: blocchi da solo i danni dei nemici con meno del {cfg:unique.InfinityPrison.guardEP|pct} dei tuoi EP. Costa {cfg:unique.InfinityPrison.magiculeCostGuard} magicule per punto di danno.",
-   "Imprison (premi): una creatura entro {cfg:unique.InfinityPrison.imprisonRange} blocchi resta bloccata per {cfg:unique.InfinityPrison.imprisonDuration|seconds2}. Costa {cfg:unique.InfinityPrison.magiculeCostImprison} magicule.",
-   "Ricarica {cfg:unique.InfinityPrison.cooldownImprison|duration}. Premi di nuovo su un prigioniero per liberarlo.",
+   "Nello slot: blocchi da solo i danni dei nemici con meno del {cfg:unique.InfinityPrison.guardEP|pct} dei tuoi EP. Costa {cfg:unique.InfinityPrison.magiculeCostGuard} magicule per punto di danno: senza magicule non pari tutto.",
+   "Imprison (premi): una creatura entro {cfg:unique.InfinityPrison.imprisonRange} blocchi resta bloccata per {cfg:unique.InfinityPrison.imprisonDuration|seconds2}. Costa {cfg:unique.InfinityPrison.magiculeCostImprison} magicule più il 50% delle sue.",
+   "Ricarica {cfg:unique.InfinityPrison.cooldownImprison|duration}. Premi di nuovo su un prigioniero per liberarlo gratis.",
    "Imaginary Space (premi): apre un deposito da 90 slot. Gratis.",
    "Con la padronanza la prigione dura {cfg:unique.InfinityPrison.imprisonDurationMastered|seconds2} e ricarica in {cfg:unique.InfinityPrison.cooldownImprisonMastered|duration}."
   ],
@@ -3496,7 +3520,7 @@
   "scales": "none",
   "summary": "Premi per attivare/disattivare la vista magica. Prima della padronanza concede percezione della presenza {cfg:extra.MagicSense.presenceSensePress}, rendendo visibili le zone buie. I contorni delle entità e la vista delle creature invisibili non occultate richiedono percezione della presenza sopra 0.5.",
   "text": [
-   "Attivata: vedi al buio e percepisci le presenze intorno a te.",
+   "Premi per attivarla o spegnerla: vedi al buio e percepisci le presenze intorno a te.",
    "Costa {calc:compact.times:cfg:extra.MagicSense.magiculeCost~5|int} magicule ogni 5 s. Si spegne se finisci le magicule.",
    "Con la padronanza vedi le creature attraverso i muri e quelle invisibili non nascoste.",
    "Padroneggiarla insieme a Sense Heat Source e Sense Soundwave ti dà Universal Perception."
@@ -3636,7 +3660,7 @@
   "text": [
    "Attivata: schivi meglio, hai più probabilità di colpo critico e superi meglio le resistenze dei nemici.",
    "Impari e padroneggi le abilità più in fretta e hai Thought Acceleration.",
-   "Valuti creature e blocchi intorno a te con Analytical Appraisal, entro {cfg:unique.Mathematician.analysisRadius} blocchi.",
+   "Analytical Appraisal (premi): valuti le creature e i blocchi intorno a te, entro {cfg:unique.Mathematician.analysisRadius} blocchi.",
    "Con la padronanza la valutazione arriva a {cfg:unique.Mathematician.analysisRadiusMastered} blocchi e Thought Acceleration è più forte."
   ],
   "block": [
@@ -3783,8 +3807,8 @@
   "summary": "Attivala per diventare silenzioso. Prima della padronanza, tieni premuto per ottenere {cfg:unique.Murderer.damageBoost} danni d'attacco e Occultamento della presenza {cfg:unique.Murderer.concealmentLevel}, che ti nasconde alle percezioni più deboli. Tenere premuto costa {cfg:unique.Murderer.magiculeCost} MP base al secondo; rilascia per smettere.",
   "text": [
    "Attivata: diventi silenzioso, i suoni non ti tradiscono. Gratis.",
-   "Tieni premuto: +{cfg:unique.Murderer.damageBoost} danni d'attacco e occultamento della presenza livello {cfg:unique.Murderer.concealmentLevel}, che ti nasconde alle percezioni deboli. Costa {cfg:unique.Murderer.magiculeCost} magicule al secondo.",
-   "Con la padronanza premi per accendere o spegnere l'effetto senza tenere premuto. I danni salgono a +{cfg:unique.Murderer.damageBoostMastery}. Costa {calc:compact.times:unique.Murderer.magiculeCost~5|auto} magicule ogni 5 secondi."
+   "Tieni premuto: +{cfg:unique.Murderer.damageBoost} danni d'attacco e occultamento livello {cfg:unique.Murderer.concealmentLevel}, che ti nasconde alle percezioni deboli. Costa {cfg:unique.Murderer.magiculeCost} magicule al secondo; rilascia per fermarti.",
+   "Con la padronanza premi per accendere o spegnere l'effetto. I danni salgono a +{cfg:unique.Murderer.damageBoostMastery}. Costa {calc:compact.times:unique.Murderer.magiculeCost~5|auto} magicule ogni 5 secondi e si spegne se non puoi pagare."
   ],
   "block": [
    "Attivala per diventare silenzioso. Prima della padronanza, tieni premuto per ottenere {cfg:unique.Murderer.damageBoost} danni d'attacco e Occultamento della presenza {cfg:unique.Murderer.concealmentLevel}, che ti nasconde alle percezioni più deboli. Tenere premuto costa {cfg:unique.Murderer.magiculeCost} MP base al secondo; rilascia per smettere.",
@@ -3859,9 +3883,9 @@
   "scales": "none",
   "summary": "Costo in MP della repulsione: {cfg:unique.Oppressor.magiculeCostRepel}",
   "text": [
-   "Controlli la gravità con cinque modalità.",
-   "Repel e Attract (premi): respingi le creature fino a {cfg:unique.Oppressor.repelRange} blocchi o le attiri da {cfg:unique.Oppressor.attractRange} blocchi. Costano {cfg:unique.Oppressor.magiculeCostRepel} e {cfg:unique.Oppressor.magiculeCostAttract} magicule.",
-   "Flicker (premi): usa la stessa forza gravitazionale di Repel e Attract. Costa {cfg:unique.Oppressor.magiculeCostFlicker} magicule.",
+   "Controlli la gravità con cinque modalità. Repel, Attract e Flicker: tieni premuto e rilascia, più tieni premuto più la forza e la distanza crescono.",
+   "Repel e Attract: respingi le creature che miri fino a {cfg:unique.Oppressor.repelRange} blocchi o le attiri da {cfg:unique.Oppressor.attractRange} blocchi. Costano {cfg:unique.Oppressor.magiculeCostRepel} e {cfg:unique.Oppressor.magiculeCostAttract} magicule.",
+   "Flicker: ti lancia in avanti con la stessa forza gravitazionale. Costa {cfg:unique.Oppressor.magiculeCostFlicker} magicule.",
    "Oppress (premi): schiaccia un bersaglio entro {cfg:unique.Oppressor.oppressRange} blocchi con {cfg:unique.Oppressor.oppressDamage} danni e gli dà Oppression e Burden per {cfg:unique.Oppressor.oppressDuration|sec}.",
    "Oppress costa {cfg:unique.Oppressor.magiculeCostOppress} magicule, ricarica {cfg:unique.Oppressor.oppressCooldown} s.",
    "Bleve (premi): attacco a distanza entro {cfg:unique.Oppressor.bleveRange} blocchi, {cfg:unique.Oppressor.bleveDamage} danni. Costa {cfg:unique.Oppressor.magiculeCostBleve} magicule, ricarica {cfg:unique.Oppressor.bleveCooldown} s.",
@@ -3952,7 +3976,7 @@
   "summary": "Lascia il corpo come spirito e trasferisciti in uno indebolito.",
   "text": [
    "Premi: lasci il corpo e diventi uno spirito. Il corpo vuoto sparisce dopo 5 minuti, tranne quello originale.",
-   "Da spirito ti impossessi di una creatura indebolita: sotto il 10% della salute o della salute spirituale, o sotto il 25% dei tuoi EP. Per un giocatore servono due condizioni.",
+   "Da spirito premi mirando una creatura indebolita entro 5 blocchi: deve avere meno del 10% di salute o di salute spirituale, o meno del 25% dei tuoi EP. Per un giocatore servono due condizioni.",
    "Nel nuovo corpo prendi le sue statistiche fisiche e le sue abilità.",
    "Oggetti in mano e armatura restano sul vecchio corpo: riprendili dal suo inventario.",
    "Non funziona su chi ha Spiritual Nullification attiva."
@@ -4020,8 +4044,8 @@
   "scales": "none",
   "summary": "Piazza una barriera sferica distruttibile su ciò che guardi, in tre dimensioni, per rinchiudere o tenere fuori i nemici; resiste quanto metà della tua salute.",
   "text": [
-   "Piazzi una barriera dove guardi, per rinchiudere i nemici o tenerli fuori. Resiste quanto metà della tua salute.",
-   "Modalità: 5x5x5, 10x10x10 e 20x20x20 Barrier, in base alla grandezza dell'area.",
+   "Piazzi una barriera dove guardi, entro 30 blocchi, per rinchiudere i nemici o tenerli fuori. Resiste quanto metà della tua salute e dura 60 secondi.",
+   "Modalità: 5x5x5, 10x10x10 e 20x20x20 Barrier, in base alla grandezza dell'area. Costano 10, 25 e 50 magicule.",
    "Con la padronanza sblocchi 20x20x20 Barrier e la barriera dura il doppio. Inizi anche ad apprendere Multilayer Barrier."
   ],
   "block": [
@@ -4053,11 +4077,11 @@
   "scales": "none",
   "summary": "Moltiplicatore velocità di contrattacco: {cfg:unique.Reflector.counterSpeedMultiplier}",
   "text": [
-   "Accumuli punti eco dai danni che ricevi, fino a {cfg:unique.Reflector.maximumPoint} più un bonus legato ai tuoi EP.",
-   "Echo Reflection: rimandi i danni con un proiettile, danni x{cfg:unique.Reflector.reflectionDamageMultiplier}.",
-   "Echo Counter: contrattacchi direttamente, danni riflessi x{cfg:unique.Reflector.counterDamageMultiplier}. Mentre è attiva la velocità diventa x{cfg:unique.Reflector.counterSpeedMultiplier}.",
-   "Non costa magicule. Ricarica {cfg:unique.Reflector.counterCooldown} s.",
-   "Con la padronanza Echo Reflection fa danni x{cfg:unique.Reflector.reflectionDamageMultiplierMastered} e con Echo Counter la velocità diventa x{cfg:unique.Reflector.counterSpeedMultiplierMastered}."
+   "Va tenuta negli slot: ogni danno che subisci ti dà altrettanti punti eco, fino a {cfg:unique.Reflector.maximumPoint} più un bonus legato ai tuoi EP.",
+   "Echo Reflection (premi): spendi tutti i punti eco in un proiettile, danni x{cfg:unique.Reflector.reflectionDamageMultiplier}. Accovacciato, la rotella del mouse regola la potenza in percentuale.",
+   "Echo Counter (tieni premuto): il prossimo attacco che subisci viene annullato e rimandato a chi l'ha lanciato, danni riflessi x{cfg:unique.Reflector.counterDamageMultiplier}. Un proiettile torna indietro più veloce.",
+   "Mentre tieni premuto Echo Counter non ti muovi né attacchi, salvo con la padronanza. Non costa magicule. Ricarica {cfg:unique.Reflector.counterCooldown} s.",
+   "Con la padronanza Echo Reflection fa danni x{cfg:unique.Reflector.reflectionDamageMultiplierMastered}."
   ],
   "block": [
    "Prezzo di apprendimento dagli MP massimi: {cfg:unique.Reflector.mpAcquirement}.",
@@ -4302,7 +4326,7 @@
   "summary": "Crea una Spatial Blade temporanea, scaglia una tempesta di lame copiate o riveste i tuoi attacchi di Severance.",
   "text": [
    "Dummy Sword (premi a mano vuota): crei una Spatial Blade con Severance {cfg:unique.Severer.engravingLevel}. Costa {cfg:unique.Severer.magiculeCostDummy} magicule.",
-   "Blade Storm (premi con una Spatial Blade in mano): scagli {cfg:unique.Severer.stormNumber} copie della lama, 10 danni spaziali più gli incantamenti. Costa {cfg:unique.Severer.magiculeCostStorm} magicule, ricarica {cfg:unique.Severer.stormCooldown|duration}.",
+   "Blade Storm (premi con una Spatial Blade): dopo 1 s scagli {cfg:unique.Severer.stormNumber} copie della lama fino a 20 blocchi, danni spaziali. Costa {cfg:unique.Severer.magiculeCostStorm} magicule, ricarica {cfg:unique.Severer.stormCooldown|duration}.",
    "Severance (premi): Severance Blade {cfg:unique.Severer.severanceLevel} per {cfg:unique.Severer.severanceDuration|seconds2}. I tuoi colpi lasciano ferite che guariscono a fatica. Costa {cfg:unique.Severer.magiculeCostSeverance} magicule.",
    "Con la padronanza le lame hanno Severance {cfg:unique.Severer.engravingLevelMastered} e Blade Storm lancia {cfg:unique.Severer.stormNumberMastered} lame fino a 30 blocchi, ricarica {cfg:unique.Severer.stormCooldownMastered|duration}.",
    "Sempre con la padronanza, Severance Blade sale al livello {cfg:unique.Severer.severanceLevelMastered}."
@@ -4343,10 +4367,10 @@
   "scales": "none",
   "summary": "Muoviti tra le ombre, sfuggi agli attacchi e occulta la tua presenza. Spatial Blockade ne impedisce l'uso.",
   "text": [
-   "Default (tieni premuto, con poca luce): diventi un'ombra. Gli attacchi normali non ti colpiscono e sei nascosto, ma non puoi attaccare, volare né usare abilità.",
+   "Default (tieni premuto, dove la luce è 10 o meno): diventi un'ombra. Gli attacchi normali non ti colpiscono, sei nascosto, ma non puoi attaccare, volare né usare abilità.",
    "Costa {cfg:extra.ShadowMotion.magiculeCost} magicule al secondo. Se respiri, da ombra consumi aria e puoi soffocare. Spatial Blockade ti impedisce di usarla.",
    "Shadow Step (con la padronanza, premi): ti teletrasporti alle spalle della creatura che miri entro {cfg:extra.ShadowMotion.stepRange} blocchi e i mob vicini perdono le tue tracce. Costa {cfg:extra.ShadowMotion.magiculeCostStep} magicule.",
-   "Shadow Storage (con la padronanza, premi): riponi un sottoposto vicino in un oggetto Shadow Storage. Usa l'oggetto su un blocco per liberarlo. Gratis.",
+   "Shadow Storage (con la padronanza, premi): riponi un sottoposto entro 5 blocchi in un oggetto Shadow Storage, con salute ed EP. Usa l'oggetto su un blocco per liberarlo. Gratis. Solo mostri e razze che non respirano, non giocatori né spiriti.",
    "Con la padronanza Default funziona con qualsiasi luce."
   ],
   "block": [
@@ -4364,9 +4388,9 @@
   "summary": "Costo in MP per uccisione: {cfg:unique.ShadowStriker.magiculeCostKill}",
   "text": [
    "Attivata: schivi meglio, reciti più in fretta e ti muovi e attacchi più veloce. Le percezioni della presenza più deboli non ti trovano.",
-   "Ultra Acceleration: scatti fino a {cfg:unique.ShadowStriker.ultraDistance} blocchi verso un bersaglio con +{cfg:unique.ShadowStriker.ultraDamage} d'attacco. Costa {cfg:unique.ShadowStriker.auraCost} Aura.",
-   "Insta-kill: un colpo da {cfg:unique.ShadowStriker.killDamage} danni spirituali. Costa {cfg:unique.ShadowStriker.magiculeCostKill} magicule, ricarica {cfg:unique.ShadowStriker.killCooldown} s.",
-   "Espionage: ti nascondi con occultamento della presenza livello {cfg:unique.ShadowStriker.concealmentLevel}.",
+   "Ultra Acceleration (premi): scatti fino a {cfg:unique.ShadowStriker.ultraDistance} blocchi dove guardi, con +{cfg:unique.ShadowStriker.ultraDamage} d'attacco contro un bersaglio. Costa {cfg:unique.ShadowStriker.auraCost} Aura.",
+   "Insta-kill (va scelta come modalità): un colpo da {cfg:unique.ShadowStriker.killDamage} danni spirituali. Costa {cfg:unique.ShadowStriker.magiculeCostKill} magicule, ricarica {cfg:unique.ShadowStriker.killCooldown} s.",
+   "Espionage (tieni premuto, con la padronanza si attiva e disattiva): ti nascondi con occultamento della presenza livello {cfg:unique.ShadowStriker.concealmentLevel}.",
    "Con la padronanza: scatto di {cfg:unique.ShadowStriker.ultraDistanceMastered} blocchi con +{cfg:unique.ShadowStriker.ultraDamageMastered} d'attacco, occultamento livello {cfg:unique.ShadowStriker.concealmentLevelMastered}.",
    "Con la padronanza Insta-kill fa {cfg:unique.ShadowStriker.killDamageMastered} danni con ricarica {cfg:unique.ShadowStriker.killCooldownMastered} s."
   ],
@@ -4638,10 +4662,10 @@
   "summary": "Attivala per moltiplicare i tuoi danni spaziali per {cfg:extra.SpatialManipulation.dominationBoost|mult}. Le sue modalità deviano i proiettili, rimuovono la recisione, sparano raggi spaziali e ti proteggono con Fault Field.",
   "text": [
    "Attivata: danni spaziali x{cfg:extra.SpatialManipulation.dominationBoost|mult}. Prende il posto di Spatial Manipulation.",
-   "Warp Shot (premi): i tuoi proiettili si teletrasportano dietro la creatura che miri, entro {cfg:extra.SpatialManipulation.warpShotDistance} blocchi. Costa {cfg:extra.SpatialManipulation.magiculeCostWarpShot} magicule a colpo.",
-   "Spatial Cleanse (premi): togli la tua recisione, {cfg:extra.SpatialManipulation.magiculeCostCleanse} magicule a punto. Accovacciato, la togli a un alleato. Ricarica {cfg:extra.SpatialManipulation.cleanseCooldown|duration}.",
-   "Dimension Ray (tieni premuto): raggio di {cfg:extra.SpatialManipulation.rayRange} blocchi, {cfg:extra.SpatialManipulation.rayDamage} danni per colpo. Costa {cfg:extra.SpatialManipulation.magiculeCostRay} magicule al secondo.",
-   "Dimension Storm (premi): {cfg:extra.SpatialManipulation.stormAmount|int} raggi da {cfg:extra.SpatialManipulation.stormDamage} danni entro {cfg:extra.SpatialManipulation.stormRange} blocchi. Costa {cfg:extra.SpatialManipulation.magiculeCostStorm} magicule.",
+   "Warp Shot (premi per accenderlo/spegnerlo): i proiettili vanno dietro la creatura che miri entro {cfg:extra.SpatialManipulation.warpShotDistance} blocchi, non se sei accovacciato. {cfg:extra.SpatialManipulation.magiculeCostWarpShot} magicule a colpo.",
+   "Spatial Cleanse (premi): togli la recisione, {cfg:extra.SpatialManipulation.magiculeCostCleanse} magicule a punto. Accovacciato, a un alleato entro 5 blocchi. Ricarica {cfg:extra.SpatialManipulation.cleanseCooldown|duration}.",
+   "Dimension Ray (tieni premuto): {cfg:extra.SpatialManipulation.rayRange} blocchi, {cfg:extra.SpatialManipulation.rayDamage} danni, max {cfg:extra.SpatialManipulation.rayDuration|seconds2}. {cfg:extra.SpatialManipulation.magiculeCostRay} magicule al secondo.",
+   "Dimension Storm (premi mirando): {cfg:extra.SpatialManipulation.stormAmount|int} raggi da {cfg:extra.SpatialManipulation.stormDamage} danni entro {cfg:extra.SpatialManipulation.stormRange} blocchi. {cfg:extra.SpatialManipulation.magiculeCostStorm} magicule.",
    "Fault Field (tieni premuto): blocchi i colpi, ma ti muovi al {cfg:extra.SpatialManipulation.faultFieldSpeed|pct}. Costa {cfg:extra.SpatialManipulation.magiculeCostField} magicule al secondo, {cfg:extra.SpatialManipulation.magiculeCostFieldDamage} per danno.",
    "Fault Field non ferma danni mentali, spirituali e spaziali. Ricarica: Dimension Ray {cfg:extra.SpatialManipulation.rayCooldownMastered|duration}, Dimension Storm {cfg:extra.SpatialManipulation.stormCooldown|duration}.",
    "Con la padronanza: Ray fa {cfg:extra.SpatialManipulation.rayDamageMastered} danni, ricarica {cfg:extra.SpatialManipulation.rayCooldown|duration}. Storm lancia {cfg:extra.SpatialManipulation.stormAmountMastered|int} raggi.",

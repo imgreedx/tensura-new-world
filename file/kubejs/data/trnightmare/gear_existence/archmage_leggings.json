@@ -1,0 +1,16 @@
+{
+  "type": "trnightmare:archmage_leggings",
+  "minEP": 6000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "engravings": {
+    "trnightmare:arcane_vestment": 3
+  },
+  "evolution": "ars_elemental:air_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

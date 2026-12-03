@@ -1,0 +1,13 @@
+{
+  "type": "dwarfs_tyranny:rusty_dwarf_armor_helmet",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "dwarfs_tyranny:dwarf_armor_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dwarfs_tyranny"
+    }
+  ]
+}

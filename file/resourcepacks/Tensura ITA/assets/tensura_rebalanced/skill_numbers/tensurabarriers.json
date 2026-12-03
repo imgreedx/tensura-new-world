@@ -45,7 +45,7 @@
   "scales": "none",
   "summary": "Canta guardando un nemico idoneo per legarlo, accecarlo e impedirgli di lanciare incantesimi. La cattura dipende dal rapporto di EP tra bersaglio e chi la lancia e dalle prove di resistenza. Sciogliere il legame avvia la ricarica.",
   "text": [
-   "Canta guardando un nemico per legarlo, accecarlo e impedirgli di lanciare incantesimi.",
+   "Canta guardando un nemico entro 24 blocchi per legarlo, accecarlo e impedirgli di lanciare incantesimi.",
    "Riesce in base agli EP del bersaglio rispetto ai tuoi. Quando il legame si scioglie parte la ricarica.",
    "Costa {cfg:barriers_magic.SpatialBind.magiculeCost} magicule. Lancio in {cfg:barriers_magic.SpatialBind.castTime|sec}, con la padronanza in {cfg:barriers_magic.SpatialBind.castTimeMastered|sec}."
   ],

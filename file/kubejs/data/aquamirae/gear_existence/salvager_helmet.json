@@ -1,0 +1,13 @@
+{
+  "type": "aquamirae:salvager_helmet",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "aquaculture:neptunium_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aquamirae"
+    }
+  ]
+}

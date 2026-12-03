@@ -1,0 +1,18 @@
+{
+  "limite_abilita": {
+    "_nota": "Limite di abilità delle creature domate e dei sottoposti (non dei giocatori né dei mostri selvatici). -1 = nessun limite. Le magie, le arti e le abilità ancora in apprendimento non contano. Si tengono prima le abilità native della specie, poi quelle con più maestria, poi le più forti. intrinsic_native_restano: i non boss tengono sempre le Intrinsic native della specie secondo Tensura; intrinsic_non_boss conta solo quelle in più.",
+    "attivo": true,
+    "common": 2,
+    "extra": 1,
+    "unique": 1,
+    "unique_dal_rango": "A",
+    "intrinsic_boss": -1,
+    "intrinsic_non_boss": 0,
+    "intrinsic_native_restano": true,
+    "ultimate_boss": -1,
+    "ultimate_non_boss": 0,
+    "resistance_boss": -1,
+    "resistance_non_boss": 2,
+    "avvisa_padrone": true
+  }
+}

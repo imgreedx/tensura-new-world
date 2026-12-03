@@ -1,0 +1,13 @@
+{
+  "type": "irons_spellbooks:electromancer_helmet",
+  "minEP": 6000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "evolution": "irons_spellbooks:netherite_mage_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ]
+}

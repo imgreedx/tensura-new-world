@@ -1,0 +1,13 @@
+{
+  "type": "threateningly_mobs:bionics_armor_leggings",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "mekanismtools:lapis_lazuli_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "threateningly_mobs"
+    }
+  ]
+}

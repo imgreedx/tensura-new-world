@@ -1,0 +1,13 @@
+{
+  "type": "hazennstuff:sacred_robes_leggings",
+  "minEP": 52000,
+  "maxEP": 225000,
+  "epGain": 0.006,
+  "evolution": "hazennstuff:ascended_sacred_robes_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ]
+}

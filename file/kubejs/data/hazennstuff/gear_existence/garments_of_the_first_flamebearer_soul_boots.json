@@ -1,0 +1,13 @@
+{
+  "type": "hazennstuff:garments_of_the_first_flamebearer_soul_boots",
+  "minEP": 225000,
+  "maxEP": 750000,
+  "epGain": 0.004,
+  "evolution": "trnightmare:seraphic_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ]
+}

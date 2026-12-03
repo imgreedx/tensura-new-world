@@ -7,17 +7,17 @@ loot_changes = ["artifacts:artifact"]
 [grade1]
 	EPGain = 0.02
 	MaxRefinement = 3.0
-	StartingEp = 225000.0
+	StartingEp = 0.0
 	EffectUnlockEp = [225000.0, 1000000.0, 5000000.0]
 
 [grade2]
 	EPGain = 0.02
 	MaxRefinement = 5.0
-	StartingEp = 52000.0
+	StartingEp = 0.0
 	EffectUnlockEp = [52000.0, 225000.0]
 
 [grade3]
 	EPGain = 0.02
 	MaxRefinement = 10.0
-	StartingEp = 52000.0
+	StartingEp = 0.0
 	EffectUnlockEp = [52000.0]

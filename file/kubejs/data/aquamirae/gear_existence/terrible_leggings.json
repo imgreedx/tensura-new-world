@@ -1,107 +1,13 @@
 {
   "type": "aquamirae:terrible_leggings",
-  "epGain": 0.02,
-  "minEP": 30000,
-  "uniqueEvolutions": [
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "aquaculture:neptunium_leggings",
+  "neoforge:conditions": [
     {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 500,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.05,
-          "slot": "legs"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 2,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 1.5,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 1500,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.08,
-          "slot": "legs"
-        }
-      ]
-    },
-    {
-      "EP": 225000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 2,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 2,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 4000,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.12,
-          "slot": "legs"
-        }
-      ]
-    },
-    {
-      "EP": 750000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 3,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 3,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 10000,
-          "slot": "legs"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.2,
-          "slot": "legs"
-        }
-      ]
+      "type": "neoforge:mod_loaded",
+      "modid": "aquamirae"
     }
   ]
 }

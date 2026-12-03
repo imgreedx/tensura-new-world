@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "apotheosis",
+    "key": {
+        "A": {
+            "item": "tensura:low_magisteel_ingot"
+        },
+        "E": {
+            "item": "apotheosis:gem_fused_slate"
+        },
+        "G": {
+            "item": "apotheosis:gem_dust"
+        },
+        "U": {
+            "item": "minecraft:gunpowder"
+        }
+    },
+    "pattern": [
+        "GUG",
+        "EEE",
+        "GAG"
+    ],
+    "result": {
+        "count": 1,
+        "id": "apotheosis:sigil_of_socketing"
+    }
+}

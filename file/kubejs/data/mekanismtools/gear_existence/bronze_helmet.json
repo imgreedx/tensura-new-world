@@ -1,0 +1,13 @@
+{
+  "type": "mekanismtools:bronze_helmet",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "mekanismtools:lapis_lazuli_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanismtools"
+    }
+  ]
+}

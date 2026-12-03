@@ -48,7 +48,7 @@
 		#Number of Vex Servants that an individual player can have in total, Default: 8
 		# Default: 8
 		# Range: > 1
-		vexLimit = 8
+		vexLimit = 6
 
 	[Spells."Biting Spell && Magic Fangs"]
 		#Biting Spell Cost, Default: 8
@@ -114,7 +114,7 @@
 		#Number of Zombie Servants that can a player can have, Default: 32
 		# Default: 32
 		# Range: > 1
-		zombieLimit = 32
+		zombieLimit = 6
 
 	[Spells."Osseous Spell"]
 		#Osseous Spell Cost, Default: 8
@@ -136,7 +136,7 @@
 		#Number of Skeleton Servants that an individual player can have in total, Default: 32
 		# Default: 32
 		# Range: > 1
-		skeletonLimit = 32
+		skeletonLimit = 6
 
 	[Spells."Reaping Spell"]
 		#Reaping Spell Cost, Default: 24
@@ -158,7 +158,7 @@
 		#Number of Reaper Servants that a player can have, Default: 8
 		# Default: 8
 		# Range: > 1
-		reaperLimit = 8
+		reaperLimit = 6
 
 	[Spells."Spooky Spell"]
 		#Spooky Spell Cost, Default: 24
@@ -202,7 +202,7 @@
 		#Number of Phantom Servants that a player can have, Default: 16
 		# Default: 16
 		# Range: > 1
-		phantomLimit = 16
+		phantomLimit = 6
 
 	[Spells."Vanguard Spell"]
 		#Vanguard Spell Cost, Default: 24
@@ -224,7 +224,7 @@
 		#Number of Vanguard Servants that an individual player can have in total, Default: 16
 		# Default: 16
 		# Range: > 1
-		vanguardLimit = 16
+		vanguardLimit = 6
 
 	[Spells."Blackguard Spell"]
 		#Blackguard Spell Cost, Default: 48
@@ -246,7 +246,7 @@
 		#Number of Blackguard Servants that an individual player can have in total, Default: 16
 		# Default: 16
 		# Range: > 1
-		blackguardLimit = 16
+		blackguardLimit = 6
 
 	[Spells."Ghost Fire Spell"]
 		#Ghost Fire Spell Cost, Default: 16
@@ -292,7 +292,7 @@
 		#Killing Spell Cost, Default: 444
 		# Default: 444
 		# Range: > 0
-		killingCost = 444
+		killingCost = 3000
 		#Time to cast Killing Spell, Default: 60
 		# Default: 60
 		# Range: 0 ~ 72000
@@ -300,11 +300,11 @@
 		#Killing Spell Cooldown, Default: 200
 		# Default: 200
 		# Range: > 0
-		killingCoolDown = 200
+		killingCoolDown = 2400
 		#How much damage percentage multiplier of the target's health is applied back to caster, Default: 1.1
 		# Default: 1.1
 		# Range: 0.0 ~ 1.7976931348623157E308
-		killingFeedback = 1.1
+		killingFeedback = 0.25
 
 	[Spells."Skull Spell"]
 		#Skull Spell Cost, Default: 16
@@ -332,7 +332,7 @@
 		#Number of Haunted Skulls that can a player can have, Default: 8
 		# Default: 8
 		# Range: > 1
-		skullLimit = 8
+		skullLimit = 6
 
 	[Spells."Wither Skull Spell"]
 		#Wither Skull Spell Cost, Default: 24
@@ -374,7 +374,7 @@
 		#Number of Mini Ghasts that can exist around the player, Default: 8
 		# Default: 8
 		# Range: > 1
-		ghastLimit = 8
+		ghastLimit = 6
 
 	[Spells."Blazing Spell"]
 		#Blazing Spell Cost, Default: 16
@@ -396,7 +396,7 @@
 		#Number of Blaze Servants that can exist around the player, Default: 16
 		# Default: 16
 		# Range: > 1
-		blazeLimit = 16
+		blazeLimit = 6
 
 	[Spells."Breeze Spell"]
 		#Breeze Spell Cost, Default: 16
@@ -418,7 +418,7 @@
 		#Number of Breeze Servants that can exist around the player, Default: 16
 		# Default: 16
 		# Range: > 1
-		breezeLimit = 16
+		breezeLimit = 6
 
 	[Spells."Hogging Spell"]
 		#Hogging Spell Cost, Default: 24
@@ -1114,7 +1114,7 @@
 		#Number of Ministrosities that can exist around the player, Default: 16
 		# Default: 16
 		# Range: > 1
-		ministrousLimit = 16
+		ministrousLimit = 6
 
 	[Spells."Pulverize Spell"]
 		#Pulverize Spell Cost, Default: 16
@@ -1438,7 +1438,7 @@
 		#Number of Black Wolves that can exist around the player, Default: 16
 		# Default: 16
 		# Range: > 1
-		huntingLimit = 16
+		huntingLimit = 6
 
 	[Spells."Mauling Spell"]
 		#Mauling Spell Cost, Default: 16
@@ -1460,7 +1460,7 @@
 		#Number of Bear Servants that can exist around the player, Default: 8
 		# Default: 8
 		# Range: > 1
-		maulingLimit = 8
+		maulingLimit = 6
 
 	[Spells."Slimy Spell"]
 		#Slimy Spell Cost, Default: 16
@@ -1482,7 +1482,7 @@
 		#Number of Slime Servants and variants a player can have, Default: 16
 		# Default: 16
 		# Range: > 1
-		slimyLimit = 16
+		slimyLimit = 6
 
 	[Spells."Carrion Spell"]
 		#Carrion Spell Cost, Default: 16
@@ -1504,7 +1504,7 @@
 		#Number of Carrion Maggots and Flies a player can have, Default: 32
 		# Default: 32
 		# Range: > 1
-		carrionLimit = 32
+		carrionLimit = 6
 
 	[Spells."Overgrowth Spell"]
 		#Overgrowth Spell Cost, Default: 8
@@ -1664,7 +1664,7 @@
 		#Number of Sprites that can exist around the player, Default: 8
 		# Default: 8
 		# Range: > 1
-		spriteLimit = 8
+		spriteLimit = 6
 
 	[Spells."Monsoon Spell"]
 		#Monsoon Spell Cost, Default: 8
@@ -1844,7 +1844,7 @@
 		#Number of Guardian Servants that can exist around the player, Default: 8
 		# Default: 8
 		# Range: > 1
-		guardianLimit = 8
+		guardianLimit = 6
 		#Number of Elder Guardian Servants that an individual player can have in total, Default: 3
 		# Default: 3
 		# Range: > 1
@@ -1993,7 +1993,7 @@
 		#Blink Spell Cooldown, Default: 20
 		# Default: 20
 		# Range: > 0
-		blinkCoolDown = 20
+		blinkCoolDown = 200
 
 	[Spells."End Walker Spell"]
 		#End Walk Spell Cost, Default: 48
@@ -2107,7 +2107,7 @@
 		#Number of Watchling Servants that can a player can have, Default: 32
 		# Default: 32
 		# Range: > 1
-		watchlingLimit = 32
+		watchlingLimit = 6
 
 	[Spells."Blasting Spell"]
 		#Blasting Spell Cost, Default: 32
@@ -2129,7 +2129,7 @@
 		#Number of Blastling Servants that an individual player can have in total, Default: 32
 		# Default: 32
 		# Range: > 1
-		blastlingLimit = 32
+		blastlingLimit = 6
 
 	[Spells."Snaring Spell"]
 		#Snaring Spell Cost, Default: 24
@@ -2151,7 +2151,7 @@
 		#Number of Snareling Servants that an individual player can have in total, Default: 32
 		# Default: 32
 		# Range: > 1
-		snarelingLimit = 32
+		snarelingLimit = 6
 
 	[Spells."Crafting Spell"]
 		#Crafting Spell Cost, Default: 2
@@ -2346,7 +2346,7 @@
 	#Number of Spider Servants that an individual player can have in total, Default: 32
 	# Default: 32
 	# Range: > 1
-	spiderLimit = 32
+	spiderLimit = 6
 	#Number of Brood Mother Servants that an individual player can have in total, Default: 2
 	# Default: 2
 	# Range: > 1
@@ -2354,7 +2354,7 @@
 	#Number of Necromancer Servants that an individual player can have in total, Default: 8
 	# Default: 8
 	# Range: > 1
-	necromancerLimit = 8
+	necromancerLimit = 6
 	#Number of Drowned Necromancer Servants that an individual player can have in total, Default: 2
 	# Default: 2
 	# Range: > 1
@@ -2366,7 +2366,7 @@
 	#Number of Bound Illager Servants that an individual player can have in total, Default: 8
 	# Default: 8
 	# Range: > 1
-	boundIllagerLimit = 8
+	boundIllagerLimit = 6
 	#Number of Black Beast Servants that an individual player can have in total, Default: 2
 	# Default: 2
 	# Range: > 1
@@ -2378,7 +2378,7 @@
 	#Number of Flame Constructs that an individual player can have in total, Default: 32
 	# Default: 32
 	# Range: > 1
-	flameConstructLimit = 32
+	flameConstructLimit = 6
 	#Number of Hurricane Servants that an individual player can have in total, Default: 2
 	# Default: 2
 	# Range: > 1

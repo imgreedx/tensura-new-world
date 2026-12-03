@@ -1,8 +1,8 @@
 #Active Cultivator's multiplier on the recipient's normal non-player kill reward. With a 6% baseline, 10/3 yields 20%. Excludes predation, PvP and separate addon rewards; replaces the clamped native toggle bonus.
 # Default: 3.3333333333333335
 # Range: 1.0 ~ 100.0
-normalKillMultiplier = 3.3333333333333335
+normalKillMultiplier = 2.0
 #Mastered equivalent. With a 6% baseline, 5 yields 30%. Native diminishing returns, alignment and per-resource payout caps still apply.
 # Default: 5.0
 # Range: 1.0 ~ 100.0
-masteredKillMultiplier = 5.0
+masteredKillMultiplier = 3.0

@@ -1,0 +1,13 @@
+{
+  "type": "magistuarmory:chainmail_chestplate",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "magistuarmory:cuirassier_chestplate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmory"
+    }
+  ]
+}

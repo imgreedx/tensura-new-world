@@ -1,0 +1,16 @@
+{
+  "type": "trnightmare:samurai_leggings",
+  "minEP": 225000,
+  "maxEP": 750000,
+  "epGain": 0.004,
+  "engravings": {
+    "trnightmare:bushido": 2
+  },
+  "evolution": "tensura:hihiirokane_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

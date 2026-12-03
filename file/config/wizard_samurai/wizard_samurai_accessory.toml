@@ -104,23 +104,23 @@
 		#Omamori Protection
 		# Default: 10
 		# Range: 0 ~ 100
-		protection = 10
+		protection = 4
 		#Omamori Cooldown Reduction
 		# Default: 0.35
 		# Range: 0.0 ~ 100.0
-		cooldown_reduction = 0.35
+		cooldown_reduction = 0.15
 		#Omamori Spell Resistance
 		# Default: 0.5
 		# Range: 0.0 ~ 100.0
-		spell_resistance = 0.5
+		spell_resistance = 0.15
 		#Omamori Attack Damage
 		# Default: 0.2
 		# Range: 0.0 ~ 100.0
-		attack_damage = 0.2
+		attack_damage = 0.1
 		#Omamori Spell Power
 		# Default: 0.25
 		# Range: 0.0 ~ 100.0
-		spell_power = 0.25
+		spell_power = 0.1
 
 	[mask.wizard_samurai]
 		#Mask Wizard Samurai Armor
@@ -130,7 +130,7 @@
 		#Mask Wizard Samurai Max Health
 		# Default: 4
 		# Range: 0 ~ 100
-		max_health = 4
+		max_health = 2
 		#Mask Wizard Samurai Mana
 		# Default: 20
 		# Range: 0 ~ 1000

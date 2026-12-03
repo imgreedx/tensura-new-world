@@ -1,0 +1,13 @@
+{
+  "type": "odyssey:hoplite_boots",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "odyssey:heroic_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "odyssey"
+    }
+  ]
+}

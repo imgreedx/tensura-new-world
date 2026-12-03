@@ -31,7 +31,7 @@
 		#buffs and gamerule caps still apply normally.
 		# Default: 3.0
 		# Range: 1.0 ~ 100.0
-		epMultiplier = 3.0
+		epMultiplier = 1.5
 
 #Ultimate Awakening ritual tunables.
 [Awakening]
@@ -48,7 +48,7 @@
 	#The awakener's Max EP grows by this fraction (0.25 = +25%).
 	# Default: 0.25
 	# Range: 0.0 ~ 100.0
-	awakenerBonus = 0.25
+	awakenerBonus = 0.1
 	#Each witness (players and named mobs nearby) gains this fraction of the awakener's Max EP.
 	# Default: 0.02
 	# Range: 0.0 ~ 10.0

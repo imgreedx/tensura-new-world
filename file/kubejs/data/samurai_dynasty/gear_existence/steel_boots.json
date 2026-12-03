@@ -1,0 +1,13 @@
+{
+  "type": "samurai_dynasty:steel_boots",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "samurai_dynasty:netherite_samurai_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ]
+}

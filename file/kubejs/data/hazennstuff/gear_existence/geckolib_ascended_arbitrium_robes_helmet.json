@@ -1,0 +1,13 @@
+{
+  "type": "hazennstuff:geckolib_ascended_arbitrium_robes_helmet",
+  "minEP": 225000,
+  "maxEP": 750000,
+  "epGain": 0.004,
+  "evolution": "trnightmare:seraphic_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ]
+}

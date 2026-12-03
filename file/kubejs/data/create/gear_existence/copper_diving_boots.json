@@ -1,0 +1,13 @@
+{
+  "type": "create:copper_diving_boots",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "aquamirae:salvager_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

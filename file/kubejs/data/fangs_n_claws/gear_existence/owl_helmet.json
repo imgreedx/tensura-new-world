@@ -1,0 +1,13 @@
+{
+  "type": "fangs_n_claws:owl_helmet",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "fangs_n_claws:shrike_helmet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fangs_n_claws"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "mekanismtools:lapis_lazuli_leggings",
+  "minEP": 6000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "evolution": "mekanismtools:refined_obsidian_leggings",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanismtools"
+    }
+  ]
+}

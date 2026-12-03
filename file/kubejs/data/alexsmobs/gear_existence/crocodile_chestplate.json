@@ -1,0 +1,13 @@
+{
+  "type": "alexsmobs:crocodile_chestplate",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "tensura:monster_leather_chestplate_c",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ]
+}

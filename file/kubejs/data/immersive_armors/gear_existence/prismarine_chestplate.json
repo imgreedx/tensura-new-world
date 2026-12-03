@@ -1,107 +1,13 @@
 {
   "type": "immersive_armors:prismarine_chestplate",
-  "epGain": 0.02,
-  "minEP": 3000,
-  "uniqueEvolutions": [
+  "minEP": 6000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "evolution": "tensura:high_magisteel_chestplate",
+  "neoforge:conditions": [
     {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "chest"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 1,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 500,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.05,
-          "slot": "chest"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 2,
-          "slot": "chest"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 1.5,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 1500,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.08,
-          "slot": "chest"
-        }
-      ]
-    },
-    {
-      "EP": 225000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 2,
-          "slot": "chest"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 2,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 4000,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.12,
-          "slot": "chest"
-        }
-      ]
-    },
-    {
-      "EP": 750000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 3,
-          "slot": "chest"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 3,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:max_aura",
-          "amount": 10000,
-          "slot": "chest"
-        },
-        {
-          "type": "tensura:water_boost",
-          "amount": 0.2,
-          "slot": "chest"
-        }
-      ]
+      "type": "neoforge:mod_loaded",
+      "modid": "immersive_armors"
     }
   ]
 }

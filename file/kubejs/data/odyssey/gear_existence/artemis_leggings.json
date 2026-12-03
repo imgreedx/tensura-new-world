@@ -1,0 +1,13 @@
+{
+  "type": "odyssey:artemis_leggings",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "tensura:monster_leather_leggings_b",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "odyssey"
+    }
+  ]
+}

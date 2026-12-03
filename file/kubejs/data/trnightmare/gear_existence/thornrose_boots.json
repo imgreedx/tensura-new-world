@@ -1,0 +1,47 @@
+{
+  "type": "trnightmare:thornrose_boots",
+  "minEP": 52000,
+  "maxEP": 750000,
+  "epGain": 0.005,
+  "engravings": {
+    "trnightmare:thorned_bloom": 2
+  },
+  "uniqueEvolutions": [
+    {
+      "EP": 225000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 0.5,
+          "slot": "feet"
+        }
+      ]
+    },
+    {
+      "EP": 750000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 0.5,
+          "slot": "feet"
+        }
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

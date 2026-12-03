@@ -23,7 +23,7 @@
 	#The bonus attack damage of the Atomic Disassembler when it has at least energyUsageWeapon power stored. (Value is in number of half hearts)
 	# Default: 20
 	# Range: 1 ~ 10000
-	maxDamage = 20
+	maxDamage = 11
 	#Attack speed of the Atomic Disassembler.
 	# Default: -2.4
 	# Range: -4.0 ~ 100.0
@@ -328,7 +328,7 @@
 		#Energy usage (Joules) of MekaSuit per tick when flying via Gravitational Modulation.
 		# Default: 1000
 		# Range: 0 ~ 2305843009213693951
-		gravitationalModulation = 1000
+		gravitationalModulation = 4000
 		#Energy usage (Joules) of MekaSuit per tick of using vision enhancement.
 		# Default: 500
 		# Range: 0 ~ 9223372036854775807
@@ -355,8 +355,8 @@
 		#Percent of damage taken from magic damage that can be absorbed by MekaSuit Helmet with Purification unit when it has enough power.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.0
-		magicDamageReductionRatio = 1.0
+		magicDamageReductionRatio = 0.3
 		#Percent of damage taken from other non explicitly supported damage types that don't bypass armor when the MekaSuit has enough power and a full suit is equipped. Note: Support for specific damage types can be added by adding an entry for the damage type in the mekanism:mekasuit_absorption data map.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.0
-		unspecifiedDamageReductionRatio = 1.0
+		unspecifiedDamageReductionRatio = 0.4

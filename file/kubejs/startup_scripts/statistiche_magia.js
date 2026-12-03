@@ -6,9 +6,9 @@
 
 const ItemAttributeModifierEvent = Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent')
 const BONUS = {
-  ars_nouveau: { attributo: 'irons_spellbooks:spell_power', valore: 0.05, operazione: 'ADD_MULTIPLIED_BASE' },
-  ars_elemental: { attributo: 'irons_spellbooks:spell_power', valore: 0.05, operazione: 'ADD_MULTIPLIED_BASE' },
-  irons_spellbooks: { attributo: 'ars_nouveau:ars_nouveau.perk.spell_damage', valore: 0.5, operazione: 'ADD_VALUE' },
+  ars_nouveau: { attributo: 'irons_spellbooks:spell_power', valore: 0.025, operazione: 'ADD_MULTIPLIED_BASE' },
+  ars_elemental: { attributo: 'irons_spellbooks:spell_power', valore: 0.025, operazione: 'ADD_MULTIPLIED_BASE' },
+  irons_spellbooks: { attributo: 'ars_nouveau:ars_nouveau.perk.spell_damage', valore: 0.25, operazione: 'ADD_VALUE' },
 }
 
 let classi = null

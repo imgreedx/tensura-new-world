@@ -1,0 +1,13 @@
+{
+  "type": "mekanismtools:steel_boots",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "mekanismtools:lapis_lazuli_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanismtools"
+    }
+  ]
+}

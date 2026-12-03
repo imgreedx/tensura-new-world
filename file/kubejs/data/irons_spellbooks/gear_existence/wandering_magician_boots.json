@@ -1,0 +1,13 @@
+{
+  "type": "irons_spellbooks:wandering_magician_boots",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "irons_spellbooks:wizard_boots",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ]
+}

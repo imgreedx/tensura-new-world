@@ -29,7 +29,7 @@
 	#From 0-1, the percent of max mana a player respawns with. Default: 0.0
 	manaSpawnPercent = 0.0
 	#From 0-1, the percent chance for scrolls to be successfully recycled. Default: 0.5 (50%)
-	scrollRecycleChance = 0.5
+	scrollRecycleChance = 0.25
 	#Whether or not potions should be allowed to be brewed in the alchemist cauldron)
 	allowCauldronBrewing = true
 	#Whether or not Furled Map items should skip chunks when searching for structures (only find new structures). Can impact performance while searching. Default: true
@@ -41,7 +41,7 @@
 	#Whether or not spells such as Fireball or Fire Breath should destroy terrain or create fire. Default: false
 	spellGriefing = false
 	#Whether or not the wandering trader can have magic related trades, such as ink or scrolls. Default: true
-	additionalWanderingTraderTrades = true
+	additionalWanderingTraderTrades = false
 	#Whether casting spells should be disabled in adventure mode. Default: false
 	disableAdventureModeCasting = false
 	#Whether hoglins have the ability to pass overworld zombification immunity to their offspring. Default: true

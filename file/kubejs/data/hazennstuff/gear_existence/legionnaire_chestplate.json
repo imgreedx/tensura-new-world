@@ -1,0 +1,13 @@
+{
+  "type": "hazennstuff:legionnaire_chestplate",
+  "minEP": 52000,
+  "maxEP": 225000,
+  "epGain": 0.006,
+  "evolution": "hazennstuff:arbitrium_robes_chestplate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ]
+}

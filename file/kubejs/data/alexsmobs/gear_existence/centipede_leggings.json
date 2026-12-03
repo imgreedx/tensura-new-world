@@ -1,0 +1,13 @@
+{
+  "type": "alexsmobs:centipede_leggings",
+  "minEP": 1000,
+  "maxEP": 2500,
+  "epGain": 0.02,
+  "evolution": "tensura:monster_leather_leggings_c",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ]
+}

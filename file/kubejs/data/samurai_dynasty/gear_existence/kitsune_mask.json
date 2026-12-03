@@ -1,0 +1,13 @@
+{
+  "type": "samurai_dynasty:kitsune_mask",
+  "minEP": 2500,
+  "maxEP": 6000,
+  "epGain": 0.015,
+  "evolution": "tensura:angry_pierrot_mask",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "samurai_dynasty"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "_nota": "Falci (FalciAbilita.java). Riferimento Tensura: l'incantesimo Energy Steal toglie l'1% degli EP correnti per colpo, con ricarica di 1 secondo (data/tensura/enchantment/energy_steal.json). Le falci restano sotto: percento delle magicule CORRENTI del bersaglio, con tetto assoluto per colpo, ricarica per giocatore e un pavimento che non si supera mai (se gli EP arrivano a 0 Tensura uccide il bersaglio sul colpo: succedeva con il Warden). Il danno delle falci e' quello dell'oggetto: nessun danno a percentuale della vita.",
+ "soul_reaping": {
+  "_nota": "percento = percento_base + percento_per_grado x grado (grado 1 legno ... 5 netherite, 6-8 falci di Tensura). tetto = tetto_per_grado x grado MP per colpo.",
+  "percento_base": 0.2,
+  "percento_per_grado": 0.1,
+  "tetto_per_grado": 40,
+  "ricarica_tick": 20,
+  "pavimento_percento_max": 25,
+  "bonus_oro": 1.5,
+  "raccolto_ep_percento_per_grado": 0.2,
+  "raccolto_tetto_per_grado": 100
+ },
+ "crescent_reap": {
+  "_nota": "Costa Aura (AP) come le abilita' d'arma delle altre mod (ArmiAura). costo_aura: un valore per grado, dal 1 all'8. Danno = attacco x (moltiplicatore_base + moltiplicatore_per_grado x grado), mai piu' di un colpo normale.",
+  "costo_aura": [200, 250, 300, 400, 500, 700, 1000, 1500],
+  "ricarica_tick_base": 200,
+  "ricarica_tick_per_grado": 10,
+  "raggio_base": 3.0,
+  "raggio_per_grado": 0.25,
+  "raggio_bonus_pesante": 1.0,
+  "moltiplicatore_base": 0.6,
+  "moltiplicatore_per_grado": 0.05,
+  "bonus_pesante": 1.1
+ },
+ "sciame_prosciuga": {
+  "_nota": "Swarm Form / Swarm Transfer (SciameMaestria.prosciuga): MP assolute decise dall'abilita' (5-150), ma mai piu' di percento_max_per_colpo delle MP correnti del bersaglio e mai sotto il pavimento (percento delle MP massime), cosi' nessuno muore per drenaggio. Riferimento: Energy Steal di Tensura, 1% per colpo.",
+  "percento_max_per_colpo": 1.0,
+  "pavimento_percento_max": 25
+ }
+}

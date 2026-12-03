@@ -1,0 +1,13 @@
+{
+  "type": "hazennstuff:fireblossom_battlemage_chestplate",
+  "minEP": 52000,
+  "maxEP": 225000,
+  "epGain": 0.006,
+  "evolution": "hazennstuff:garments_of_the_first_flamebearer_chestplate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hazennstuff"
+    }
+  ]
+}

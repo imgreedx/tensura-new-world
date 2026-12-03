@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:imperium_chestplate",
+  "minEP": 6000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "evolution": "mysticalagriculture:supremium_chestplate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

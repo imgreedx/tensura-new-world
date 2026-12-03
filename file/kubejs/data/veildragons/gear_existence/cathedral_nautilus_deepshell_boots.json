@@ -1,0 +1,13 @@
+{
+  "type": "veildragons:cathedral_nautilus_deepshell_boots",
+  "minEP": 18000,
+  "maxEP": 52000,
+  "epGain": 0.008,
+  "evolution": "tensura:monster_leather_boots_special_a",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veildragons"
+    }
+  ]
+}

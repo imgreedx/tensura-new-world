@@ -1,0 +1,24 @@
+{
+  "type": "tensura:smithing_bench",
+  "input1": {
+    "item": "minecraft:iron_ingot"
+  },
+  "inputAmount1": 7,
+  "input2": {
+    "item": "tensura:pure_magisteel_ingot"
+  },
+  "inputAmount2": 7,
+  "output": {
+    "count": 1,
+    "id": "trnightmare:ironbound_leggings"
+  },
+  "schematics": [
+    "trnightmare:ironbound_gear_schematic"
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

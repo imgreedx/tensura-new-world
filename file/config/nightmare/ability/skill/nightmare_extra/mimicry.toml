@@ -2,7 +2,7 @@
 mimicryEpMaxDifference = 0.3
 #Allow Mimicry to copy Unique and Ultimate skills when enabled.
 mimicryAllowUniqueAndUltimate = false
-#Pressioni di studio per imparare un bersaglio (Tensura Modpack 03/12: 25, prima 100).
+#Number of learn points required to fully analyze a target (matches other imitator/artist configs).
 learnRequired = 25
 #Skill ids that are allowed to mimic.
 allowedSkillIds = ["tensura:predator", "tensura:gluttony", "tensura:beelzebuth"]

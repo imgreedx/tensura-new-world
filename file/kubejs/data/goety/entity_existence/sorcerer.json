@@ -1,0 +1,15 @@
+{
+  "type": "goety:sorcerer",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.12
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "odyssey:siren",
+  "min_magicule": 2200,
+  "max_magicule": 2200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 44,
+  "abilities": [
+    "tensura:sound_manipulation",
+    "tensura:charm",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hypnos": 0.2,
+    "tensura:sleep_mist": 0.15
+  }
+}

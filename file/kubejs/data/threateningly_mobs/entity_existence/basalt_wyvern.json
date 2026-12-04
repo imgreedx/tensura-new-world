@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:basalt_wyvern",
+  "min_magicule": 11000,
+  "max_magicule": 11000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 220,
+  "abilities": [
+    "tensura:scale_armor",
+    "tensura:gravity_flight",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "abilities_random": {
+    "tensura:magma_surge": 0.2,
+    "tensura:fire_ball": 0.2
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:sentient_boss_veldanava",
+  "max_aura": 49999999.5,
+  "max_magicule": 49999999.5,
+  "min_aura": 45000000,
+  "min_magicule": 45000000,
+  "spiritualHealth": 99999,
+  "abilities": [
+    "tensura:creator",
+    "tensura:dragon_skin",
+    "tensura:dragon_mode",
+    "tensura:divine_ki_release",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_nullification",
+    "tensura:spatial_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_flare": 0.5,
+    "tensura:megiddo": 0.5,
+    "tensura:fire_storm": 0.45,
+    "tensura:earth_storm": 0.45
+  }
+}

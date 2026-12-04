@@ -1,0 +1,18 @@
+{
+  "type": "goety:squall_golem",
+  "min_magicule": 4400,
+  "max_magicule": 4400,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 88,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:gravity_flight",
+    "tensura:wind_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.22,
+    "tensura:wind_cutter": 0.22
+  }
+}

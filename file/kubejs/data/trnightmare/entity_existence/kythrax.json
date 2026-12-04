@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:kythrax",
+  "min_magicule": 150000,
+  "max_magicule": 150000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 3000,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:scale_armor",
+    "tensura:water_manipulation",
+    "tensura:water_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter": 0.45,
+    "tensura:acid_rain": 0.4,
+    "tensura:water_jail": 0.4
+  }
+}

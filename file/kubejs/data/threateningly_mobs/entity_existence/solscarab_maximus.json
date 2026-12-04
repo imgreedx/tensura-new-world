@@ -1,0 +1,20 @@
+{
+  "type": "threateningly_mobs:solscarab_maximus",
+  "min_magicule": 13750,
+  "max_magicule": 13750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 275,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:heat_wave",
+    "tensura:gravity_flight",
+    "tensura:heat_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.35,
+    "tensura:fire_ball": 0.3
+  }
+}

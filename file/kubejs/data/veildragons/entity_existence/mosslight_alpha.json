@@ -1,0 +1,21 @@
+{
+  "type": "veildragons:mosslight_alpha",
+  "min_magicule": 26250,
+  "max_magicule": 26250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 525,
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:magic_sense",
+    "tensura:strengthen_body",
+    "tensura:light_attack_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:healing": 0.32,
+    "tensura:earth_lock": 0.32,
+    "tensura:light": 0.32
+  }
+}

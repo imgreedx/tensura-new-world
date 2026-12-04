@@ -1,0 +1,18 @@
+{
+  "type": "occultism:possessed_zombie_piglin",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:strength",
+    "tensura:body_armor",
+    "tensura:heat_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.2,
+    "tensura:curse": 0.2
+  }
+}

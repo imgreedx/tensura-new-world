@@ -1,0 +1,17 @@
+{
+  "type": "goety:blackguard_servant",
+  "min_magicule": 2000,
+  "max_magicule": 2000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 40,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.15,
+    "tensura:protection": 0.15
+  }
+}

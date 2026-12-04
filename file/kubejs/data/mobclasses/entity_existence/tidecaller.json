@@ -1,0 +1,15 @@
+{
+  "type": "mobclasses:tidecaller",
+  "min_magicule": 800,
+  "max_magicule": 800,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 16,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_jail": 0.08
+  }
+}

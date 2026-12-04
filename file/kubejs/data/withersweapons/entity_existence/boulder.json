@@ -1,0 +1,16 @@
+{
+  "type": "withersweapons:boulder",
+  "min_magicule": 2250,
+  "max_magicule": 2250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 45,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:earth_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.2
+  }
+}

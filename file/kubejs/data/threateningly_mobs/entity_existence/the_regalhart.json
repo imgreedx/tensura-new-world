@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:the_regalhart",
+  "min_magicule": 12500,
+  "max_magicule": 12500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 250,
+  "abilities": [
+    "tensura:majesty",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_gust": 0.25,
+    "tensura:wind_cutter": 0.3
+  }
+}

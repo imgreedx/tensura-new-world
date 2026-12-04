@@ -1,0 +1,17 @@
+{
+  "type": "goety:wither_necromancer_servant",
+  "min_magicule": 11000,
+  "max_magicule": 11000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 220,
+  "abilities": [
+    "tensura:corrosion",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.2,
+    "tensura:curse": 0.2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "goety:cerberus",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:danger_sense",
+    "tensura:flame_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.2,
+    "tensura:darkness_cannon": 0.15
+  }
+}

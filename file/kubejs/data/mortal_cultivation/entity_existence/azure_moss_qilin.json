@@ -1,0 +1,21 @@
+{
+  "type": "mortal_cultivation:azure_moss_qilin",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:scale_armor",
+    "tensura:magic_sense",
+    "tensura:self_regeneration",
+    "tensura:earth_attack_resistance",
+    "tensura:holy_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.3,
+    "tensura:healing": 0.3,
+    "tensura:mud_spears": 0.25
+  }
+}

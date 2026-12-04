@@ -1,0 +1,24 @@
+{
+  "type": "ascension:blood_elemental",
+  "abilities": [
+    "ascension:blood_blade",
+    "ascension:blood_manipulation",
+    "ascension:blood_nullification",
+    "ascension:prickly_hands",
+    "tensura:blood_mist",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance",
+    "tensura:absorb_and_dissolve",
+    "tensura:corrosion_resistance",
+    "tensura:magic_resistance",
+    "tensura:pain_resistance"
+  ],
+  "max_magicule": 180000,
+  "min_magicule": 140000,
+  "spiritualHealth": 2500,
+  "abilities_random": {
+    "tensura:curse": 0.4,
+    "tensura:acid_rain": 0.4,
+    "tensura:dark_cube": 0.35
+  }
+}

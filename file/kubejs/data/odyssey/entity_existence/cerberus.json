@@ -1,0 +1,20 @@
+{
+  "type": "odyssey:cerberus",
+  "min_magicule": 16000,
+  "max_magicule": 16000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 320,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:poisonous_breath",
+    "tensura:strengthen_body",
+    "tensura:flame_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.3,
+    "tensura:fire_bolt": 0.3
+  }
+}

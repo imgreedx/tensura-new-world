@@ -1,0 +1,32 @@
+{
+  "type": "tensura:arch_daemon",
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:possession",
+    "tensura:magic_resistance",
+    "tensura:mud_spears",
+    "tensura:stone_shot",
+    "tensura:fire_ball",
+    "tensura:ice_breaker",
+    "tensura:thunder_orb",
+    "tensura:acid_shell",
+    "tensura:water_jail",
+    "tensura:tornado_blade",
+    "tensura:reinforced_barrier",
+    "tensura:darkness_transform",
+    "tensura:mana_manipulation",
+    "tensura:darkness_attack_nullification",
+    "tensura:spiritual_attack_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "max_aura": 1000,
+  "max_magicule": 140000,
+  "min_aura": 500,
+  "min_magicule": 80000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.4,
+    "tensura:shadow_bind": 0.35,
+    "tensura:hellfire": 0.35
+  }
+}

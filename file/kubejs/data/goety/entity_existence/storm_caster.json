@@ -1,0 +1,15 @@
+{
+  "type": "goety:storm_caster",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:lightning_manipulation",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.12
+  }
+}

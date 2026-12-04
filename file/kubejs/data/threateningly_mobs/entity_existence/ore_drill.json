@@ -1,0 +1,16 @@
+{
+  "type": "threateningly_mobs:ore_drill",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:earth_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.2
+  }
+}

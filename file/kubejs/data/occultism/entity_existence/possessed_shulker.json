@@ -4,5 +4,12 @@
   "max_magicule": 6000,
   "min_aura": 1000,
   "max_aura": 2000,
-  "spiritualHealth": 150
+  "spiritualHealth": 150,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:dimension_cutter": 0.15
+  }
 }

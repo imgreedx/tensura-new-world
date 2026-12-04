@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_michael_manas",
+  "min_magicule": 125000,
+  "max_magicule": 125000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 2500,
+  "abilities": [
+    "tensura:sacred_haki",
+    "tensura:light_transform",
+    "tensura:gravity_flight",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.45,
+    "tensura:solar_wave": 0.45,
+    "tensura:solar_rain": 0.4
+  }
+}

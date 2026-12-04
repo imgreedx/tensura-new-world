@@ -1,0 +1,17 @@
+{
+  "type": "fangs_n_claws:shrike",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:sense_soundwave",
+    "tensura:pierce_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_cutter": 0.2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:lindworm",
+  "min_magicule": 11000,
+  "max_magicule": 11000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 220,
+  "abilities": [
+    "tensura:scale_armor",
+    "tensura:poisonous_breath",
+    "tensura:poison_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.2,
+    "tensura:mud_spears": 0.2
+  }
+}

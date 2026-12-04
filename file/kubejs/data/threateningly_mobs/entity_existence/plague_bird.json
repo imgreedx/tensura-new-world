@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:plague_bird",
+  "min_magicule": 4500,
+  "max_magicule": 4500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 90,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:poisonous_breath",
+    "tensura:poison_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_cutter": 0.2,
+    "tensura:sleep_mist": 0.2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tensura:pegacorn",
+  "max_aura": 3000,
+  "max_magicule": 7000,
+  "min_aura": 2500,
+  "min_magicule": 6500,
+  "spiritualHealth": 120,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:light_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:healing": 0.15
+  }
+}

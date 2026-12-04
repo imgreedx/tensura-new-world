@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_masayuuki",
+  "max_aura": 5000000,
+  "max_magicule": 5000000,
+  "min_aura": 5000000,
+  "min_magicule": 5000000,
+  "spiritualHealth": 20000,
+  "abilities": [
+    "tensura:hero_haki",
+    "tensura:strengthen_body",
+    "tensura:danger_sense",
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:protection": 0.4,
+    "tensura:reinforcement": 0.4,
+    "tensura:thunder_lance": 0.35
+  }
+}

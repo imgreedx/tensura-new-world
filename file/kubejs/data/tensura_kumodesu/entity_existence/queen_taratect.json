@@ -1,0 +1,37 @@
+{
+  "type": "tensura_kumodesu:queen_taratect",
+  "abilities": [
+    "tensura:magic_resistance",
+    "tensura:pierce_resistance",
+    "tensura:poison_nullification",
+    "tensura:physical_attack_nullification",
+    "tensura:abnormal_condition_nullification",
+    "tensura:thermal_fluctuation_nullification",
+    "tensura:spiritual_attack_resistance",
+    "tensura:infinite_regeneration",
+    "tensura:steel_strength",
+    "tensura:strengthen_body",
+    "tensura:mana_manipulation",
+    "tensura_kumodesu:deadly_poison",
+    "tensura:divine_ki_release",
+    "tensura:sticky_steel_thread",
+    "tensura:poisonous_breath",
+    "tensura:paralysing_breath",
+    "tensura:giantification",
+    "tensura:ultraspeed_regeneration",
+    "tensura:paralysis_nullification",
+    "tensura:pain_nullification",
+    "tensura:corrosion_nullification"
+  ],
+  "max_aura": 2500000,
+  "max_magicule": 1000000,
+  "min_aura": 2500000,
+  "min_magicule": 1000000,
+  "spiritualHealth": 9100,
+  "abilities_random": {
+    "tensura:curse": 0.5,
+    "tensura:shadow_bind": 0.5,
+    "tensura:dark_cube": 0.45,
+    "tensura:darkness_cannon": 0.45
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:chaos_dragon",
+  "min_magicule": 500000,
+  "max_magicule": 500000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 10000,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:dragon_eye",
+    "tensura:darkness_transform",
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_nullification",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.5,
+    "tensura:hellfire": 0.5,
+    "tensura:lightning_lance": 0.45,
+    "tensura:true_darkness": 0.4
+  }
+}

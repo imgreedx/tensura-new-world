@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:magma_abbot",
+  "min_magicule": 850000,
+  "max_magicule": 850000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 17000,
+  "abilities": [
+    "tensura:flame_transform",
+    "tensura:flame_manipulation",
+    "tensura:body_armor",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:earth_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:magma_surge": 0.55,
+    "tensura:hellfire": 0.5,
+    "tensura:fire_storm": 0.45
+  }
+}

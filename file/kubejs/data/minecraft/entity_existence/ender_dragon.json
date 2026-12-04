@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:ender_dragon",
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:dragon_skin",
+    "tensura:flame_breath",
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:spatial_attack_resistance"
+  ],
+  "max_magicule": 25000,
+  "min_magicule": 25000,
+  "spiritualHealth": 4000,
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.3,
+    "tensura:dimension_cutter": 0.3
+  }
+}

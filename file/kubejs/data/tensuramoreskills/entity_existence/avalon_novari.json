@@ -1,0 +1,24 @@
+{
+  "type": "tensuramoreskills:avalon_novari",
+  "min_magicule": 5000000,
+  "max_magicule": 5000000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100000,
+  "abilities": [
+    "tensura:majesty",
+    "tensura:hero_haki",
+    "tensura:ultraspeed_regeneration",
+    "tensura:thought_acceleration",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.5,
+    "tensura:thunder_lance": 0.5,
+    "tensura:reinforcement": 0.5,
+    "tensura:protection": 0.5
+  }
+}

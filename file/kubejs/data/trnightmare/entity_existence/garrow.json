@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:garrow",
+  "min_magicule": 750000,
+  "max_magicule": 750000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 15000,
+  "abilities": [
+    "tensura:beast_transformation",
+    "tensura:strengthen_body",
+    "tensura:danger_sense",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:summon_hound_dog": 0.55,
+    "tensura:darkness_cannon": 0.45,
+    "tensura:shadow_bind": 0.4
+  }
+}

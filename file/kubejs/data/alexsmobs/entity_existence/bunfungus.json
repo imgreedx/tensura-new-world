@@ -1,0 +1,16 @@
+{
+  "type": "alexsmobs:bunfungus",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:poison_resistance",
+    "tensura:paralysis_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.2
+  }
+}

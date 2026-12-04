@@ -1,0 +1,40 @@
+{
+  "type": "tensura_neb:carrion",
+  "abilities": [
+    "tensura:royal_beast",
+    "tensura:magic_sense",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:spatial_attack_resistance",
+    "tensura:water_attack_resistance",
+    "tensura:wind_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:cold_resistance",
+    "tensura:gravity_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:poison_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:elephant_stampede",
+    "tensura:roaring_lion_punch",
+    "tensura:aura_slash",
+    "tensura:beast_transformation",
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "max_aura": 525000,
+  "max_magicule": 125000,
+  "min_aura": 500000,
+  "min_magicule": 100000,
+  "spiritualHealth": 3000,
+  "abilities_random": {
+    "tensura:reinforcement": 0.4,
+    "tensura:strength_aspectual": 0.4,
+    "tensura:agility": 0.4
+  }
+}

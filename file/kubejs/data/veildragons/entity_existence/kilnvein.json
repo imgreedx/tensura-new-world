@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:kilnvein",
+  "min_magicule": 9500,
+  "max_magicule": 9500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 190,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:scale_armor",
+    "tensura:heat_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_wall": 0.22,
+    "tensura:magma_surge": 0.22
+  }
+}

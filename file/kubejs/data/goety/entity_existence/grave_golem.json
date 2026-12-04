@@ -1,0 +1,18 @@
+{
+  "type": "goety:grave_golem",
+  "min_magicule": 9000,
+  "max_magicule": 9000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 180,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.2,
+    "tensura:earth_spikes": 0.2
+  }
+}

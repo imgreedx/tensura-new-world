@@ -1,0 +1,18 @@
+{
+  "type": "goety:hurricane",
+  "min_magicule": 5500,
+  "max_magicule": 5500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 110,
+  "abilities": [
+    "tensura:wind_manipulation",
+    "tensura:gravity_flight",
+    "tensura:wind_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_blade": 0.25,
+    "tensura:tornado_blade": 0.25
+  }
+}

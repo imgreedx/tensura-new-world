@@ -1,0 +1,21 @@
+{
+  "type": "ascension:halo_spirit",
+  "abilities": [
+    "ascension:light_beam",
+    "tensura:holy_attack_nullification",
+    "tensura:light_attack_nullification",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:light_transform",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "max_aura": 15000,
+  "max_magicule": 25000,
+  "min_aura": 8000,
+  "min_magicule": 12000,
+  "spiritualHealth": 300,
+  "abilities_random": {
+    "tensura:solar_beam": 0.25,
+    "tensura:light": 0.2
+  }
+}

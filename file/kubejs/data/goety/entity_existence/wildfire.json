@@ -1,0 +1,16 @@
+{
+  "type": "goety:wildfire",
+  "min_magicule": 3750,
+  "max_magicule": 3750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 75,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.2
+  }
+}

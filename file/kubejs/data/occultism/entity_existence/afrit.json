@@ -1,0 +1,20 @@
+{
+  "type": "occultism:afrit",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:flame_manipulation",
+    "tensura:flame_breath",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.3,
+    "tensura:fire_bolt": 0.35,
+    "tensura:fire_wall": 0.3
+  }
+}

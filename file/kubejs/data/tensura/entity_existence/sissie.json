@@ -1,0 +1,19 @@
+{
+  "type": "tensura:sissie",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_transform",
+    "tensura:water_manipulation",
+    "tensura:water_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "max_aura": 15000,
+  "max_magicule": 35000,
+  "min_aura": 10000,
+  "min_magicule": 20000,
+  "spiritualHealth": 300,
+  "abilities_random": {
+    "tensura:water_cutter": 0.3,
+    "tensura:water_jail": 0.3
+  }
+}

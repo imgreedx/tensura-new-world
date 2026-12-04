@@ -1,0 +1,17 @@
+{
+  "type": "threateningly_mobs:guardian_statue",
+  "min_magicule": 3750,
+  "max_magicule": 3750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 75,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:protection": 0.2
+  }
+}

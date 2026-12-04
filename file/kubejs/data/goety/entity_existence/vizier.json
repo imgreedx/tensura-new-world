@@ -1,0 +1,17 @@
+{
+  "type": "goety:vizier",
+  "min_magicule": 15000,
+  "max_magicule": 15000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 300,
+  "abilities": [
+    "tensura:magic_aura",
+    "tensura:magic_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.25,
+    "tensura:shadow_bind": 0.25
+  }
+}

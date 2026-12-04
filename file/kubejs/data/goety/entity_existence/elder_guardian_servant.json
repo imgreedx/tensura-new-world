@@ -1,0 +1,17 @@
+{
+  "type": "goety:elder_guardian_servant",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:hydraulic_propulsion",
+    "tensura:water_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter": 0.15
+  }
+}

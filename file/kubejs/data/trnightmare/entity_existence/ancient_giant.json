@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:ancient_giant",
+  "evolution": "trnightmare:divine_giant",
+  "max_aura": 150000,
+  "max_magicule": 150000,
+  "min_aura": 150000,
+  "min_magicule": 150000,
+  "spiritualHealth": 700,
+  "abilities": [
+    "tensura:giantification",
+    "tensura:strengthen_body",
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:burden": 0.3,
+    "tensura:stone_shot": 0.25
+  }
+}

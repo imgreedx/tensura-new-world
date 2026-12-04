@@ -1,0 +1,15 @@
+{
+  "type": "goety:blaze_servant",
+  "min_magicule": 1000,
+  "max_magicule": 1000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 20,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.1
+  }
+}

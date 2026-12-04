@@ -1,0 +1,20 @@
+{
+  "type": "trnightmare:wild_dragon",
+  "max_aura": 60000,
+  "max_magicule": 60000,
+  "min_aura": 20000,
+  "min_magicule": 20000,
+  "spiritualHealth": 300,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:scale_armor",
+    "tensura:gravity_flight",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.3,
+    "tensura:thunder_lance": 0.3
+  }
+}

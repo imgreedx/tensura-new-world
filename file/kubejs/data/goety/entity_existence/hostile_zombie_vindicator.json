@@ -1,0 +1,15 @@
+{
+  "type": "goety:hostile_zombie_vindicator",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.1
+  }
+}

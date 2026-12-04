@@ -1,0 +1,17 @@
+{
+  "type": "occultism:djinni",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:wind_manipulation",
+    "tensura:wind_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_blade": 0.2,
+    "tensura:thunder_lance": 0.2
+  }
+}

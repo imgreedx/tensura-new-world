@@ -1,0 +1,18 @@
+{
+  "type": "trnightmare:sentient_boss_raymond",
+  "max_aura": 20000,
+  "max_magicule": 20000,
+  "min_aura": 20000,
+  "min_magicule": 20000,
+  "spiritualHealth": 400,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.25,
+    "tensura:protection": 0.25
+  }
+}

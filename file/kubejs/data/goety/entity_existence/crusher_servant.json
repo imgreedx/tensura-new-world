@@ -1,0 +1,16 @@
+{
+  "type": "goety:crusher_servant",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:strength",
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.15
+  }
+}

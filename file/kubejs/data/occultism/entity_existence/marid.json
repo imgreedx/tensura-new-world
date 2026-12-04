@@ -1,0 +1,21 @@
+{
+  "type": "occultism:marid",
+  "min_magicule": 15000,
+  "max_magicule": 15000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 300,
+  "abilities": [
+    "tensura:water_domination",
+    "tensura:water_manipulation",
+    "tensura:self_regeneration",
+    "tensura:water_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter": 0.45,
+    "tensura:blizzard": 0.4,
+    "tensura:acid_rain": 0.4
+  }
+}

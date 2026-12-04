@@ -1,0 +1,15 @@
+{
+  "type": "fangs_n_claws:silver_skeleton",
+  "min_magicule": 1000,
+  "max_magicule": 1000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 20,
+  "abilities": [
+    "tensura:corrosion",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.15
+  }
+}

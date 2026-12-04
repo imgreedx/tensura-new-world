@@ -1,0 +1,16 @@
+{
+  "type": "tensura:unicorn",
+  "max_aura": 3000,
+  "max_magicule": 6000,
+  "min_aura": 2000,
+  "min_magicule": 5000,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:healing": 0.2,
+    "tensura:antidote": 0.15
+  }
+}

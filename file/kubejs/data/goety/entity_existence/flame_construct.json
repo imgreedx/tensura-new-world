@@ -1,0 +1,15 @@
+{
+  "type": "goety:flame_construct",
+  "min_magicule": 1750,
+  "max_magicule": 1750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 35,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.12
+  }
+}

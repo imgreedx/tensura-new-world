@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:dragon_clone_veldora",
+  "min_magicule": 500000,
+  "max_magicule": 500000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 10000,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:thunder_breath",
+    "tensura:dragon_mode",
+    "tensura:electricity_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_rain": 0.55,
+    "tensura:lightning_lance": 0.55,
+    "tensura:electro_blast": 0.5,
+    "tensura:thunder_orb": 0.45
+  }
+}

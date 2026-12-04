@@ -1,0 +1,19 @@
+{
+  "type": "odyssey:poseidon",
+  "min_magicule": 22500,
+  "max_magicule": 22500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 450,
+  "abilities": [
+    "tensura:water_domination",
+    "tensura:water_manipulation",
+    "tensura:water_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter": 0.35,
+    "tensura:thunder_lance": 0.3,
+    "tensura:blizzard": 0.3
+  }
+}

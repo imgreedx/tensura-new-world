@@ -10,11 +10,16 @@
     "tensura:fire_bolt",
     "tensura:flame_manipulation",
     "tensura:flame_attack_resistance",
-    "tensura:magic_sense"
+    "tensura:magic_sense",
+    "tensura:charm"
   ],
   "min_magicule": 5500,
   "max_magicule": 7000,
   "min_aura": 1500,
   "max_aura": 2500,
-  "spiritualHealth": 350
+  "spiritualHealth": 350,
+  "abilities_random": {
+    "tensura:fire_ball": 0.15,
+    "tensura:confusion": 0.15
+  }
 }

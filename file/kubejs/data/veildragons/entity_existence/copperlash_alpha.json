@@ -1,0 +1,20 @@
+{
+  "type": "veildragons:copperlash_alpha",
+  "min_magicule": 25000,
+  "max_magicule": 25000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 500,
+  "abilities": [
+    "tensura:thunder_breath",
+    "tensura:strengthen_body",
+    "tensura:electricity_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.32,
+    "tensura:thunder_orb": 0.32,
+    "tensura:thunder_rain": 0.32
+  }
+}

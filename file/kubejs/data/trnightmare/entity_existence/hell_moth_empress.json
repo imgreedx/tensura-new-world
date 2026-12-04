@@ -1,0 +1,23 @@
+{
+  "type": "trnightmare:hell_moth_empress",
+  "min_magicule": 700000,
+  "max_magicule": 700000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 14000,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:flame_transform",
+    "tensura:paralysing_breath",
+    "tensura:body_armor",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:poison_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.5,
+    "tensura:fire_storm": 0.45,
+    "tensura:flare_circle": 0.5
+  }
+}

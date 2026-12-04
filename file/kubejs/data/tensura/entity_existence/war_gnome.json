@@ -1,0 +1,23 @@
+{
+  "type": "tensura:war_gnome",
+  "abilities": [
+    "tensura:gravity_field",
+    "tensura:earth_transform",
+    "tensura:earth_manipulation",
+    "tensura:earth_spikes",
+    "tensura:earth_jail",
+    "tensura:earth_attack_nullification",
+    "tensura:earth_domination",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance",
+    "tensura:magic_resistance"
+  ],
+  "max_magicule": 150000,
+  "min_magicule": 120000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:magma_surge": 0.4,
+    "tensura:earth_wall": 0.4,
+    "tensura:mud_spears": 0.35
+  }
+}

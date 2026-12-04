@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:bellveil_ray",
+  "min_magicule": 7500,
+  "max_magicule": 7500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 150,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:paralysis",
+    "tensura:water_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.22,
+    "tensura:water_cutter_aspectual": 0.22
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "goety:hostile_redstone_golem",
+  "min_magicule": 12000,
+  "max_magicule": 12000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 240,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.3,
+    "tensura:thunder_lance": 0.25
+  }
+}

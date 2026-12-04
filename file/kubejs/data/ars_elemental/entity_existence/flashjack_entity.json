@@ -1,0 +1,14 @@
+{
+  "type": "ars_elemental:flashjack_entity",
+  "min_magicule": 1800,
+  "max_magicule": 1800,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 36,
+  "abilities": [
+    "tensura:flame_transform"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.1
+  }
+}

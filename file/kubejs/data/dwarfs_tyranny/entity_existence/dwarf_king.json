@@ -1,0 +1,18 @@
+{
+  "type": "dwarfs_tyranny:dwarf_king",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:steel_strength",
+    "tensura:pierce_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.25,
+    "tensura:earth_wall": 0.2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "occultism:greedy_familiar",
+  "min_magicule": 1500,
+  "max_magicule": 1500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 30,
+  "abilities": [
+    "tensura:drain"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.1
+  }
+}

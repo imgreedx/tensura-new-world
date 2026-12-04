@@ -1,0 +1,22 @@
+{
+  "type": "tensura:sylphide",
+  "abilities": [
+    "tensura:wind_transform",
+    "tensura:wind_manipulation",
+    "tensura:wind_blade",
+    "tensura:aerial_blade",
+    "tensura:electro_blast",
+    "tensura:wind_attack_nullification",
+    "tensura:wind_domination",
+    "tensura:electricity_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "max_magicule": 150000,
+  "min_magicule": 120000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:lightning_lance": 0.4,
+    "tensura:tornado_blade": 0.35
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:sporeking_mycelor",
+  "min_magicule": 800000,
+  "max_magicule": 800000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 16000,
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:infinite_regeneration",
+    "tensura:paralysing_breath",
+    "tensura:poison_nullification",
+    "tensura:corrosion_resistance",
+    "tensura:paralysis_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_rain": 0.5,
+    "tensura:sleep_mist": 0.5,
+    "tensura:curse": 0.4
+  }
+}

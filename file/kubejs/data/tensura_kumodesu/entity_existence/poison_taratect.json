@@ -1,0 +1,23 @@
+{
+  "type": "tensura_kumodesu:poison_taratect",
+  "abilities": [
+    "tensura_kumodesu:deadly_spider_poison",
+    "tensura:poison_resistance",
+    "tensura:sticky_steel_thread",
+    "tensura:poisonous_breath",
+    "tensura:poison",
+    "tensura:poison_nullification",
+    "tensura:paralysis_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "max_aura": 600000,
+  "max_magicule": 150000,
+  "min_aura": 600000,
+  "min_magicule": 150000,
+  "spiritualHealth": 2800,
+  "abilities_random": {
+    "tensura:acid_rain": 0.4,
+    "tensura:curse": 0.35,
+    "tensura:shadow_bind": 0.35
+  }
+}

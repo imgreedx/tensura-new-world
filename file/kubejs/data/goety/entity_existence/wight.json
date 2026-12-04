@@ -1,0 +1,18 @@
+{
+  "type": "goety:wight",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:corrosion",
+    "tensura:body_armor",
+    "tensura:darkness_attack_resistance",
+    "tensura:cold_resistance"
+  ],
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.25,
+    "tensura:curse": 0.25
+  }
+}

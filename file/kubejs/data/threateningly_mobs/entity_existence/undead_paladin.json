@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:undead_paladin",
+  "min_magicule": 3750,
+  "max_magicule": 3750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 75,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.2,
+    "tensura:reinforcement": 0.25
+  }
+}

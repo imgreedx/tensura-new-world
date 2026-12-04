@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:gravemantle",
+  "min_magicule": 12500,
+  "max_magicule": 12500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 250,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:corrosion",
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.22,
+    "tensura:darkness_cannon": 0.22
+  }
+}

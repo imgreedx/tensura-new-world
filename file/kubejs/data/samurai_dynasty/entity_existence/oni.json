@@ -9,11 +9,15 @@
   "abilities": [
     "tensura:strength",
     "tensura:strengthen_body",
-    "tensura:physical_attack_resistance"
+    "tensura:physical_attack_resistance",
+    "tensura:ogre_berserker"
   ],
   "min_magicule": 2500,
   "max_magicule": 3500,
   "min_aura": 4000,
   "max_aura": 5500,
-  "spiritualHealth": 300
+  "spiritualHealth": 300,
+  "abilities_random": {
+    "tensura:strength_aspectual": 0.2
+  }
 }

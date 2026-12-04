@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:kaedric",
+  "min_magicule": 50000,
+  "max_magicule": 50000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 1000,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:heat_wave",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_lance": 0.4,
+    "tensura:flare_circle": 0.35,
+    "tensura:reinforcement": 0.35
+  }
+}

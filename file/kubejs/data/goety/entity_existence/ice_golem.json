@@ -1,0 +1,18 @@
+{
+  "type": "goety:ice_golem",
+  "min_magicule": 3000,
+  "max_magicule": 3000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 60,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:ice_breath",
+    "tensura:cold_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_spear": 0.2,
+    "tensura:blizzard": 0.15
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "trnightmare:cath_palug",
+  "min_magicule": 900000,
+  "max_magicule": 900000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 18000,
+  "abilities": [
+    "tensura:beast_transformation",
+    "tensura:strengthen_body",
+    "tensura:ultraspeed_regeneration",
+    "tensura:shadow_motion",
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.5,
+    "tensura:shadow_bind": 0.45,
+    "tensura:true_darkness": 0.4
+  }
+}

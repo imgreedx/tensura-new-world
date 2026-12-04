@@ -1,0 +1,23 @@
+{
+  "type": "tensuramoreskills:feldway",
+  "min_magicule": 600000,
+  "max_magicule": 600000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 12000,
+  "abilities": [
+    "tensura:majesty",
+    "tensura:demon_lord_haki",
+    "tensura:thought_acceleration",
+    "tensura:infinite_regeneration",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.5,
+    "tensura:shadow_bind": 0.45,
+    "tensura:dark_cube": 0.45
+  }
+}

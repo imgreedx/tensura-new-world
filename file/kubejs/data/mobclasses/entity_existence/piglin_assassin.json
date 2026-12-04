@@ -1,0 +1,16 @@
+{
+  "type": "mobclasses:piglin_assassin",
+  "min_magicule": 1500,
+  "max_magicule": 1500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 30,
+  "abilities": [
+    "tensura:shadow_motion",
+    "tensura:poison",
+    "tensura:heat_resistance"
+  ],
+  "abilities_random": {
+    "tensura:shadow_bind": 0.15
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "tensura:undine",
+  "abilities": [
+    "tensura:water_transform",
+    "tensura:water_manipulation",
+    "tensura:water_cutter",
+    "tensura:acid_rain",
+    "tensura:water_attack_nullification",
+    "tensura:water_domination",
+    "tensura:water_breathing",
+    "tensura:cold_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "max_magicule": 150000,
+  "min_magicule": 120000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:blizzard": 0.4,
+    "tensura:water_jail": 0.4,
+    "tensura:icicle_rain": 0.35
+  }
+}

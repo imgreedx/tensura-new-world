@@ -7,11 +7,15 @@
   ],
   "type": "samurai_dynasty:onibi",
   "abilities": [
-    "tensura:flame_attack_resistance"
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
   ],
   "min_magicule": 500,
   "max_magicule": 800,
   "min_aura": 50,
   "max_aura": 100,
-  "spiritualHealth": 30
+  "spiritualHealth": 30,
+  "abilities_random": {
+    "tensura:fire_bolt": 0.08
+  }
 }

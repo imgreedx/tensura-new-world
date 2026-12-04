@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:divine_fighter",
+  "max_aura": 1000000,
+  "max_magicule": 1000000,
+  "min_aura": 1000000,
+  "min_magicule": 1000000,
+  "spiritualHealth": 5900,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:sacred_haki",
+    "tensura:body_armor",
+    "tensura:holy_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:protection": 0.3,
+    "tensura:reinforcement": 0.3,
+    "tensura:solar_beam": 0.25
+  }
+}

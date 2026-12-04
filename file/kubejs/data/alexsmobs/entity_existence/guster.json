@@ -6,6 +6,10 @@
   "max_aura": 500,
   "spiritualHealth": 40,
   "abilities": [
-    "tensura:wind_attack_resistance"
-  ]
+    "tensura:wind_attack_resistance",
+    "tensura:wind_transform"
+  ],
+  "abilities_random": {
+    "tensura:wind_gust": 0.08
+  }
 }

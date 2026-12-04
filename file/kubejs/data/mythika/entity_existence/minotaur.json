@@ -6,6 +6,14 @@
   "max_aura": 2000,
   "spiritualHealth": 150,
   "abilities": [
-    "tensura:earth_attack_resistance"
-  ]
+    "tensura:earth_attack_resistance",
+    "tensura:strengthen_body",
+    "tensura:strength",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2,
+    "tensura:earth_wall": 0.15
+  }
 }

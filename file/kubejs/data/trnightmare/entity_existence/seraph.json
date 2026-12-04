@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:seraph",
+  "min_magicule": 50000,
+  "max_magicule": 50000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 1000,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:light_transform",
+    "tensura:sacred_haki",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.4,
+    "tensura:solar_wave": 0.4,
+    "tensura:healing_rain": 0.35
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:cinder_ferryman",
+  "min_magicule": 750000,
+  "max_magicule": 750000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 15000,
+  "abilities": [
+    "tensura:flame_transform",
+    "tensura:shadow_motion",
+    "tensura:black_flame",
+    "tensura:flame_attack_nullification",
+    "tensura:darkness_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.5,
+    "tensura:darkness_cannon": 0.45,
+    "tensura:create_greater_undead": 0.4
+  }
+}

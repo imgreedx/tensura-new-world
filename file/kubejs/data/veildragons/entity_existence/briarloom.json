@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:briarloom",
+  "min_magicule": 7750,
+  "max_magicule": 7750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 155,
+  "abilities": [
+    "tensura:poison",
+    "tensura:self_regeneration",
+    "tensura:poison_resistance",
+    "tensura:earth_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_lock": 0.22,
+    "tensura:mud_spears": 0.22
+  }
+}

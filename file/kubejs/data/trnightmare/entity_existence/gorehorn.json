@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:gorehorn",
+  "min_magicule": 35000,
+  "max_magicule": 35000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 700,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:haki",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:earth_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.4,
+    "tensura:stone_shot": 0.4,
+    "tensura:mud_spears": 0.35
+  }
+}

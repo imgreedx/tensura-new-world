@@ -1,0 +1,16 @@
+{
+  "type": "threateningly_mobs:frostbite",
+  "min_magicule": 3250,
+  "max_magicule": 3250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 65,
+  "abilities": [
+    "tensura:ice_breath",
+    "tensura:cold_resistance"
+  ],
+  "abilities_random": {
+    "tensura:freeze": 0.2,
+    "tensura:icicle_lance": 0.15
+  }
+}

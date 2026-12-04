@@ -1,0 +1,15 @@
+{
+  "type": "mobclasses:fallen_paladin",
+  "min_magicule": 1500,
+  "max_magicule": 1500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 30,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.12
+  }
+}

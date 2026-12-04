@@ -1,0 +1,17 @@
+{
+  "type": "goety:skeletal_warg",
+  "min_magicule": 2500,
+  "max_magicule": 2500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 50,
+  "abilities": [
+    "tensura:strength",
+    "tensura:danger_sense",
+    "tensura:pain_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:agility": 0.15
+  }
+}

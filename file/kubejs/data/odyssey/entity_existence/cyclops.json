@@ -1,0 +1,17 @@
+{
+  "type": "odyssey:cyclops",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:giantification",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.25,
+    "tensura:earth_spikes": 0.2
+  }
+}

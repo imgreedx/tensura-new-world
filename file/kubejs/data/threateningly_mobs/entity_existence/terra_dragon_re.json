@@ -1,0 +1,20 @@
+{
+  "type": "threateningly_mobs:terra_dragon_re",
+  "min_magicule": 23750,
+  "max_magicule": 23750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 475,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:earth_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.35,
+    "tensura:magma_surge": 0.3,
+    "tensura:mud_spears": 0.3
+  }
+}

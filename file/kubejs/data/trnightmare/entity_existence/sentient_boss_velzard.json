@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:sentient_boss_velzard",
+  "max_aura": 30000000,
+  "max_magicule": 30000000,
+  "min_aura": 15000000,
+  "min_magicule": 15000000,
+  "spiritualHealth": 25000,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:ice_breath",
+    "tensura:dragon_mode",
+    "tensura:cold_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:blizzard": 0.55,
+    "tensura:ice_blizzard": 0.55,
+    "tensura:icicle_rain": 0.5,
+    "tensura:freeze": 0.45
+  }
+}

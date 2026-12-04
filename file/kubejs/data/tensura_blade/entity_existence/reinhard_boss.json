@@ -1,0 +1,23 @@
+{
+  "type": "tensura_blade:reinhard_boss",
+  "min_magicule": 400000,
+  "max_magicule": 400000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 8000,
+  "abilities": [
+    "tensura:hero_haki",
+    "tensura:thought_acceleration",
+    "tensura:ultra_instinct",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:pain_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.5,
+    "tensura:solar_beam": 0.4,
+    "tensura:thunder_lance": 0.4
+  }
+}

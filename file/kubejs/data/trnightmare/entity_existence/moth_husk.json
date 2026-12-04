@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:moth_husk",
+  "min_magicule": 120000,
+  "max_magicule": 120000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 2400,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:paralysing_breath",
+    "tensura:gravity_flight",
+    "tensura:poison_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:paralysis_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.4,
+    "tensura:wind_cutter": 0.35,
+    "tensura:hypnos": 0.35
+  }
+}

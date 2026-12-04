@@ -1,0 +1,19 @@
+{
+  "type": "threateningly_mobs:executioner",
+  "min_magicule": 12500,
+  "max_magicule": 12500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 250,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:steel_strength",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.3,
+    "tensura:shadow_bind": 0.3
+  }
+}

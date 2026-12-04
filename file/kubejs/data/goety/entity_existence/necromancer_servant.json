@@ -1,0 +1,15 @@
+{
+  "type": "goety:necromancer_servant",
+  "min_magicule": 2500,
+  "max_magicule": 2500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 50,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.15
+  }
+}

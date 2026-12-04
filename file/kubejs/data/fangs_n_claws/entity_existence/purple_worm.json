@@ -1,0 +1,20 @@
+{
+  "type": "fangs_n_claws:purple_worm",
+  "min_magicule": 15000,
+  "max_magicule": 15000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 300,
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:body_armor",
+    "tensura:absorb_and_dissolve",
+    "tensura:poison_resistance",
+    "tensura:pierce_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.3,
+    "tensura:acid_rain": 0.25
+  }
+}

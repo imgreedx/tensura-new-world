@@ -1,0 +1,19 @@
+{
+  "type": "threateningly_mobs:steelboar",
+  "min_magicule": 13750,
+  "max_magicule": 13750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 275,
+  "abilities": [
+    "tensura:steel_strength",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_wall": 0.25,
+    "tensura:stone_shot": 0.25
+  }
+}

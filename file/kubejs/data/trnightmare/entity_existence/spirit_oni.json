@@ -1,0 +1,20 @@
+{
+  "type": "trnightmare:spirit_oni",
+  "evolution": "trnightmare:divine_oni",
+  "max_aura": 400000,
+  "max_magicule": 400000,
+  "min_aura": 400000,
+  "min_magicule": 400000,
+  "spiritualHealth": 3500,
+  "abilities": [
+    "tensura:ogre_berserker",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.3,
+    "tensura:darkness_cannon": 0.3
+  }
+}

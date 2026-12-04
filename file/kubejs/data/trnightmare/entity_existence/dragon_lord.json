@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:dragon_lord",
+  "min_magicule": 1000000,
+  "max_magicule": 1000000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 20000,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:dragon_eye",
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.45,
+    "tensura:darkness_cannon": 0.4,
+    "tensura:lightning_lance": 0.4
+  }
+}

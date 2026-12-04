@@ -1,0 +1,21 @@
+{
+  "type": "veildragons:cinderquill_alpha",
+  "min_magicule": 24375,
+  "max_magicule": 24375,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 487,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:gravity_flight",
+    "tensura:strengthen_body",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.32,
+    "tensura:fire_lance": 0.32,
+    "tensura:fire_wall": 0.32
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_primordial_daemon",
+  "max_aura": 3333333,
+  "max_magicule": 3333333,
+  "min_aura": 750000,
+  "min_magicule": 750000,
+  "spiritualHealth": 5500,
+  "abilities": [
+    "tensura:demon_lord_haki",
+    "tensura:darkness_transform",
+    "tensura:magic_aura",
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.4,
+    "tensura:dark_cube": 0.4,
+    "tensura:shadow_bind": 0.4
+  }
+}

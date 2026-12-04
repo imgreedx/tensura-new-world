@@ -1,0 +1,23 @@
+{
+  "type": "tensuramoreskills:feldway_awakened",
+  "min_magicule": 1600000,
+  "max_magicule": 1600000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 32000,
+  "abilities": [
+    "tensura:majesty",
+    "tensura:sacred_haki",
+    "tensura:thought_acceleration",
+    "tensura:infinite_regeneration",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.55,
+    "tensura:solar_beam": 0.5,
+    "tensura:dark_cube": 0.5
+  }
+}

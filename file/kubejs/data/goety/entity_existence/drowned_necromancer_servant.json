@@ -1,0 +1,18 @@
+{
+  "type": "goety:drowned_necromancer_servant",
+  "min_magicule": 11000,
+  "max_magicule": 11000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 220,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:magic_sense",
+    "tensura:water_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.2,
+    "tensura:water_cutter": 0.15
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "fangs_n_claws:owlbear",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:body_armor",
+    "tensura:pain_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2
+  }
+}

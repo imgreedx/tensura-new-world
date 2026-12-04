@@ -1,0 +1,18 @@
+{
+  "type": "goety:endersent",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:spatial_motion",
+    "tensura:strength",
+    "tensura:spatial_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:dimension_cutter": 0.2,
+    "tensura:shadow_bind": 0.2
+  }
+}

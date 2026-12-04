@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:death_oni",
+  "evolution": "trnightmare:divine_fighter",
+  "max_aura": 400000,
+  "max_magicule": 400000,
+  "min_aura": 400000,
+  "min_magicule": 400000,
+  "spiritualHealth": 3100,
+  "abilities": [
+    "tensura:ogre_berserker",
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.3,
+    "tensura:shadow_bind": 0.25
+  }
+}

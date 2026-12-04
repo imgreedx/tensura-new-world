@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:fat_albion",
+  "max_aura": 150000,
+  "max_magicule": 150000,
+  "min_aura": 60000,
+  "min_magicule": 60000,
+  "spiritualHealth": 8000,
+  "abilities": [
+    "tensura:titanification",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:burden": 0.4,
+    "tensura:earth_spikes": 0.4,
+    "tensura:explosion": 0.35
+  }
+}

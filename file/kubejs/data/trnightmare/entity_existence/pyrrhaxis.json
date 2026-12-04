@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:pyrrhaxis",
+  "min_magicule": 90000,
+  "max_magicule": 90000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 1800,
+  "abilities": [
+    "tensura:dragon_skin",
+    "tensura:flame_breath",
+    "tensura:scale_armor",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:magma_surge": 0.4,
+    "tensura:hellfire": 0.4,
+    "tensura:flare_circle": 0.35
+  }
+}

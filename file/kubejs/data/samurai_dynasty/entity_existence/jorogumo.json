@@ -9,11 +9,15 @@
   "abilities": [
     "tensura:sticky_steel_thread",
     "tensura:paralysis",
-    "tensura:poison_resistance"
+    "tensura:poison_resistance",
+    "tensura:pain_resistance"
   ],
   "min_magicule": 4000,
   "max_magicule": 5000,
   "min_aura": 2500,
   "max_aura": 3500,
-  "spiritualHealth": 300
+  "spiritualHealth": 300,
+  "abilities_random": {
+    "tensura:curse": 0.15
+  }
 }

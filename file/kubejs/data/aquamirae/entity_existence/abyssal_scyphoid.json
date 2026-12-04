@@ -6,6 +6,11 @@
   "max_aura": 2000,
   "spiritualHealth": 150,
   "abilities": [
-    "tensura:water_attack_resistance"
-  ]
+    "tensura:water_attack_resistance",
+    "tensura:water_breathing",
+    "tensura:poison"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.12
+  }
 }

@@ -1,0 +1,18 @@
+{
+  "type": "tensura:shinji_tanimura",
+  "abilities": [
+    "tensura:healer",
+    "tensura:self_regeneration",
+    "tensura:poison_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "max_aura": 60000,
+  "max_magicule": 80000,
+  "min_aura": 50000,
+  "min_magicule": 70000,
+  "spiritualHealth": 1000,
+  "abilities_random": {
+    "tensura:healing": 0.3,
+    "tensura:full_recovery": 0.25
+  }
+}

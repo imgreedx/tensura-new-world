@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:grandmaw",
+  "min_magicule": 850000,
+  "max_magicule": 850000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 17000,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:water_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_storm": 0.45,
+    "tensura:water_jail": 0.5,
+    "tensura:earth_jail": 0.45
+  }
+}

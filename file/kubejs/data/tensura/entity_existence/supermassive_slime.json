@@ -1,0 +1,19 @@
+{
+  "type": "tensura:supermassive_slime",
+  "abilities": [
+    "tensura:ultraspeed_regeneration",
+    "tensura:absorb_and_dissolve",
+    "tensura:giantification",
+    "tensura:physical_attack_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:predator"
+  ],
+  "max_aura": 10,
+  "max_magicule": 100000,
+  "min_aura": 10,
+  "min_magicule": 50000,
+  "spiritualHealth": 1000,
+  "abilities_random": {
+    "tensura:acid_shell": 0.3
+  }
+}

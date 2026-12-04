@@ -1,0 +1,21 @@
+{
+  "type": "tensura_neb:rimuru_clone",
+  "min_magicule": 25000,
+  "max_magicule": 25000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 500,
+  "abilities": [
+    "tensura:absorb_and_dissolve",
+    "tensura:self_regeneration",
+    "tensura:strengthen_body",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter_aspectual": 0.4,
+    "tensura:thunder_lance": 0.4,
+    "tensura:wind_cutter": 0.35
+  }
+}

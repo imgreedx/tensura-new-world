@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:vault_lock",
+  "min_magicule": 475000,
+  "max_magicule": 475000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 9500,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:multilayer_barrier",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance",
+    "tensura:magic_resistance",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:anti_magic_area": 0.5,
+    "tensura:reinforced_barrier": 0.5,
+    "tensura:burden": 0.4
+  }
+}

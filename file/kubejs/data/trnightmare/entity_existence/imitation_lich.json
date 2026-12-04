@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:imitation_lich",
+  "abilities": [
+    "tensura:magic_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_nullification",
+    "tensura:magic_sense",
+    "tensura:corrosion",
+    "tensura:strengthen_body",
+    "tensura:mortal_fear",
+    "tensura:pain_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "max_aura": 50000,
+  "max_magicule": 250000,
+  "min_aura": 50000,
+  "min_magicule": 250000,
+  "spiritualHealth": 3000,
+  "abilities_random": {
+    "tensura:create_greater_undead": 0.4,
+    "tensura:curse": 0.4,
+    "tensura:darkness_cannon": 0.35
+  }
+}

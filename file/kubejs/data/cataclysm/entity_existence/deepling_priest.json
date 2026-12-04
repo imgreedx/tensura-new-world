@@ -7,6 +7,11 @@
   "spiritualHealth": 150,
   "abilities": [
     "tensura:water_attack_resistance",
-    "tensura:magic_resistance"
-  ]
+    "tensura:magic_resistance",
+    "tensura:water_breathing"
+  ],
+  "abilities_random": {
+    "tensura:healing": 0.15,
+    "tensura:water_jail": 0.15
+  }
 }

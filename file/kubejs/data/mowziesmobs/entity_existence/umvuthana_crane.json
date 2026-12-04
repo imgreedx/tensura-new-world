@@ -6,6 +6,10 @@
   "max_aura": 2000,
   "spiritualHealth": 150,
   "abilities": [
-    "tensura:holy_attack_resistance"
-  ]
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.1
+  }
 }

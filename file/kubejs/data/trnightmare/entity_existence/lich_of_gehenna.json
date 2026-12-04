@@ -1,0 +1,34 @@
+{
+  "type": "trnightmare:lich_of_gehenna",
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:darkness_attack_nullification",
+    "tensura:flame_attack_nullification",
+    "tensura:spatial_attack_resistance",
+    "tensura:holy_attack_resistance",
+    "tensura:cold_resistance",
+    "tensura:heat_resistance",
+    "tensura:poison_nullification",
+    "tensura:corrosion_nullification",
+    "tensura:abnormal_condition_resistance",
+    "tensura:corrosion",
+    "tensura:mortal_fear",
+    "tensura:darkness_transform",
+    "tensura:black_flame",
+    "tensura:pain_resistance"
+  ],
+  "max_aura": 1500000,
+  "max_magicule": 4000000,
+  "min_aura": 1500000,
+  "min_magicule": 4000000,
+  "spiritualHealth": 40000,
+  "abilities_random": {
+    "tensura:create_greater_undead": 0.55,
+    "tensura:curse_bind": 0.5,
+    "tensura:true_darkness": 0.45,
+    "tensura:hellfire": 0.45
+  }
+}

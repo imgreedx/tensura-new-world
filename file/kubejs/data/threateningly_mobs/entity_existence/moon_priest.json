@@ -1,0 +1,18 @@
+{
+  "type": "threateningly_mobs:moon_priest",
+  "min_magicule": 14000,
+  "max_magicule": 14000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 280,
+  "abilities": [
+    "tensura:magic_aura",
+    "tensura:ranged_barrier",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.3,
+    "tensura:shadow_bind": 0.25
+  }
+}

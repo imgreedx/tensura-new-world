@@ -1,0 +1,17 @@
+{
+  "type": "odyssey:minotaur",
+  "min_magicule": 12500,
+  "max_magicule": 12500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 250,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:strength",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2,
+    "tensura:earth_wall": 0.15
+  }
+}

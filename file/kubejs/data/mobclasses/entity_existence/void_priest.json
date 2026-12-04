@@ -1,0 +1,14 @@
+{
+  "type": "mobclasses:void_priest",
+  "min_magicule": 2000,
+  "max_magicule": 2000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 40,
+  "abilities": [
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.08
+  }
+}

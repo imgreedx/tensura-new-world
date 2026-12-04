@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_gii_crimson",
+  "max_aura": 3333333,
+  "max_magicule": 3333333,
+  "min_aura": 1500000,
+  "min_magicule": 1500000,
+  "spiritualHealth": 5500,
+  "abilities": [
+    "tensura:demon_lord_haki",
+    "tensura:gravity_manipulation",
+    "tensura:strengthen_body",
+    "tensura:gravity_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:burden": 0.4,
+    "tensura:dimension_cutter": 0.35,
+    "tensura:darkness_cannon": 0.35
+  }
+}

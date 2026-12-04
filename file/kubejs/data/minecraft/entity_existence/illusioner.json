@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:illusioner",
+  "max_aura": 4000,
+  "max_magicule": 4000,
+  "min_aura": 4000,
+  "min_magicule": 4000,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:confusion": 0.1
+  }
+}

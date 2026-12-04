@@ -1,0 +1,15 @@
+{
+  "type": "fangs_n_claws:hell_ogre",
+  "min_magicule": 3500,
+  "max_magicule": 3500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 70,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "mobclasses:zombie_brawler",
+  "min_magicule": 1100,
+  "max_magicule": 1100,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 22,
+  "abilities": [
+    "tensura:strength",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.12
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:nightbloom",
+  "min_magicule": 5125,
+  "max_magicule": 5125,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 102,
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:darkness_transform",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.22,
+    "tensura:hypnos": 0.22
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "mobclasses:kelpguard",
+  "min_magicule": 1300,
+  "max_magicule": 1300,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 26,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter_aspectual": 0.12
+  }
+}

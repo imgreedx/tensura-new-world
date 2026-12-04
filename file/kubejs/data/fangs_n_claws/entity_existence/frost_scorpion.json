@@ -1,0 +1,15 @@
+{
+  "type": "fangs_n_claws:frost_scorpion",
+  "min_magicule": 900,
+  "max_magicule": 900,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 18,
+  "abilities": [
+    "tensura:poison",
+    "tensura:cold_resistance"
+  ],
+  "abilities_random": {
+    "tensura:freeze": 0.12
+  }
+}

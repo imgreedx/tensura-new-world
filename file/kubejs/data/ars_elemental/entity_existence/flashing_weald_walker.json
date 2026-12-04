@@ -1,0 +1,15 @@
+{
+  "type": "ars_elemental:flashing_weald_walker",
+  "min_magicule": 3000,
+  "max_magicule": 3000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 60,
+  "abilities": [
+    "tensura:wind_transform",
+    "tensura:earth_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_cutter": 0.2
+  }
+}

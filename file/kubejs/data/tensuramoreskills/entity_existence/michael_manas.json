@@ -1,0 +1,23 @@
+{
+  "type": "tensuramoreskills:michael_manas",
+  "min_magicule": 425000,
+  "max_magicule": 425000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 8500,
+  "abilities": [
+    "tensura:light_transform",
+    "tensura:sacred_haki",
+    "tensura:thought_acceleration",
+    "tensura:majesty",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_nullification",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.5,
+    "tensura:solar_wave": 0.5,
+    "tensura:solar_rain": 0.45
+  }
+}

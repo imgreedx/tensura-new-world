@@ -12,11 +12,15 @@
     "tensura:wind_manipulation",
     "tensura:wind_attack_nullification",
     "tensura:physical_attack_resistance",
-    "tensura:magic_sense"
+    "tensura:magic_sense",
+    "tensura:wind_attack_resistance"
   ],
   "min_magicule": 20000,
   "max_magicule": 25000,
   "min_aura": 10000,
   "max_aura": 13000,
-  "spiritualHealth": 1500
+  "spiritualHealth": 1500,
+  "abilities_random": {
+    "tensura:aerial_blade": 0.25
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "type": "trnightmare:drago_warden",
+  "abilities": [
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:spatial_attack_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:dragon_eye",
+    "tensura:titanification",
+    "tensura:pain_resistance"
+  ],
+  "max_aura": 12000000,
+  "max_magicule": 12000000,
+  "min_aura": 12000000,
+  "min_magicule": 12000000,
+  "spiritualHealth": 60000,
+  "abilities_random": {
+    "tensura:magma_surge": 0.5,
+    "tensura:hellfire": 0.5,
+    "tensura:darkness_cannon": 0.45
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "occultism:fairy_familiar",
+  "min_magicule": 900,
+  "max_magicule": 900,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 18,
+  "abilities": [
+    "tensura:light_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:healing": 0.2,
+    "tensura:wind_gust": 0.15
+  }
+}

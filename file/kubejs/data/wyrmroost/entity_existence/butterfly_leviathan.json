@@ -1,0 +1,18 @@
+{
+  "type": "wyrmroost:butterfly_leviathan",
+  "min_magicule": 9000,
+  "max_magicule": 9000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 180,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:thunder_breath",
+    "tensura:water_attack_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_rain": 0.25,
+    "tensura:water_jail": 0.2
+  }
+}

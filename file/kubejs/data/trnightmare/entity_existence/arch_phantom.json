@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:arch_phantom",
+  "max_aura": 150000,
+  "max_magicule": 150000,
+  "min_aura": 148000,
+  "min_magicule": 148000,
+  "spiritualHealth": 2000,
+  "abilities": [
+    "tensura:shadow_motion",
+    "tensura:darkness_transform",
+    "tensura:mortal_fear",
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.4,
+    "tensura:shadow_bind": 0.4,
+    "tensura:curse": 0.35
+  }
+}

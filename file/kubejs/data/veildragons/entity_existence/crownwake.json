@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:crownwake",
+  "min_magicule": 11250,
+  "max_magicule": 11250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 225,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_current_control",
+    "tensura:water_attack_resistance",
+    "tensura:cold_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_jail": 0.22,
+    "tensura:icicle_lance": 0.22
+  }
+}

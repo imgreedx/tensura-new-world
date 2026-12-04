@@ -1,0 +1,21 @@
+{
+  "type": "threateningly_mobs:hypocritical_saint",
+  "min_magicule": 27500,
+  "max_magicule": 27500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 550,
+  "abilities": [
+    "tensura:magic_aura",
+    "tensura:multilayer_barrier",
+    "tensura:charm",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.45,
+    "tensura:solar_wave": 0.4,
+    "tensura:curse": 0.35
+  }
+}

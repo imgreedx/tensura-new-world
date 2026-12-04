@@ -1,0 +1,19 @@
+{
+  "type": "threateningly_mobs:ice_brood_mother",
+  "min_magicule": 21000,
+  "max_magicule": 21000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 420,
+  "abilities": [
+    "tensura:sticky_steel_thread",
+    "tensura:ice_breath",
+    "tensura:cold_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_lance": 0.3,
+    "tensura:ice_blizzard": 0.25,
+    "tensura:freeze": 0.3
+  }
+}

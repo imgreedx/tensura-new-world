@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:baruja",
+  "abilities": [
+    "tensura:infinite_regeneration",
+    "tensura:physical_attack_resistance",
+    "tensura:spatial_attack_resistance",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "max_aura": 400000,
+  "max_magicule": 400000,
+  "min_aura": 250000,
+  "min_magicule": 250000,
+  "spiritualHealth": 10000,
+  "abilities_random": {
+    "tensura:explosion": 0.35,
+    "tensura:earth_spikes": 0.35
+  }
+}

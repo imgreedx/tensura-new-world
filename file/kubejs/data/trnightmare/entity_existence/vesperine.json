@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:vesperine",
+  "min_magicule": 45000,
+  "max_magicule": 45000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 900,
+  "abilities": [
+    "tensura:poison",
+    "tensura:paralysing_breath",
+    "tensura:gravity_flight",
+    "tensura:poison_resistance",
+    "tensura:paralysis_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.4,
+    "tensura:acid_shell": 0.4,
+    "tensura:mental_crush": 0.4
+  }
+}

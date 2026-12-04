@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:reefvault",
+  "min_magicule": 8750,
+  "max_magicule": 8750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 175,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:water_breathing",
+    "tensura:physical_attack_resistance",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:protection": 0.22,
+    "tensura:magic_barrier": 0.22
+  }
+}

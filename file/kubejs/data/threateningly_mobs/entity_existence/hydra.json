@@ -1,0 +1,19 @@
+{
+  "type": "threateningly_mobs:hydra",
+  "min_magicule": 12000,
+  "max_magicule": 12000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 240,
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:self_regeneration",
+    "tensura:scale_armor",
+    "tensura:poison_resistance",
+    "tensura:pain_resistance",
+    "tensura:corrosion_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.3
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "fangs_n_claws:ice_golem",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:ice_breath",
+    "tensura:cold_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_lance": 0.25,
+    "tensura:ice_wall": 0.2
+  }
+}

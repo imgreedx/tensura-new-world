@@ -1,0 +1,20 @@
+{
+  "type": "trnightmare:sleigh_wyrmling",
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:dragon_skin",
+    "tensura:gravity_flight",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "max_aura": 40000,
+  "max_magicule": 40000,
+  "min_aura": 40000,
+  "min_magicule": 40000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:fire_ball": 0.3,
+    "tensura:thunder_lance": 0.3
+  }
+}

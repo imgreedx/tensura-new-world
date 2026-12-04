@@ -1,0 +1,16 @@
+{
+  "type": "goety:brood_mother_servant",
+  "min_magicule": 4800,
+  "max_magicule": 4800,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 96,
+  "abilities": [
+    "tensura:sticky_steel_thread",
+    "tensura:poison",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.15
+  }
+}

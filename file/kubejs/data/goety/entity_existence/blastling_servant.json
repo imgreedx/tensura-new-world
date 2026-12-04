@@ -1,0 +1,15 @@
+{
+  "type": "goety:blastling_servant",
+  "min_magicule": 1600,
+  "max_magicule": 1600,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 32,
+  "abilities": [
+    "tensura:heat_wave",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:explosion": 0.1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "ars_elemental:flashjack_familiar",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:thunder_breath",
+    "tensura:electricity_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.2
+  }
+}

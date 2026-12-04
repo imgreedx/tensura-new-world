@@ -1,0 +1,18 @@
+{
+  "type": "trnightmare:enlightened_ogre",
+  "max_aura": 100000,
+  "max_magicule": 100000,
+  "min_aura": 100000,
+  "min_magicule": 100000,
+  "spiritualHealth": 400,
+  "abilities": [
+    "tensura:ogre_berserker",
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.25,
+    "tensura:protection": 0.25
+  }
+}

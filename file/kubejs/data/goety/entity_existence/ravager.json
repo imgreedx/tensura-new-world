@@ -1,0 +1,18 @@
+{
+  "type": "goety:ravager",
+  "min_magicule": 3750,
+  "max_magicule": 3750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 75,
+  "abilities": [
+    "tensura:strength",
+    "tensura:danger_sense",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2,
+    "tensura:agility": 0.2
+  }
+}

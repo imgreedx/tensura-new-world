@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:slim_albion",
+  "max_aura": 150000,
+  "max_magicule": 150000,
+  "min_aura": 60000,
+  "min_magicule": 60000,
+  "spiritualHealth": 8000,
+  "abilities": [
+    "tensura:absorb_and_dissolve",
+    "tensura:self_regeneration",
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.4,
+    "tensura:water_jail": 0.4,
+    "tensura:acid_rain": 0.35
+  }
+}

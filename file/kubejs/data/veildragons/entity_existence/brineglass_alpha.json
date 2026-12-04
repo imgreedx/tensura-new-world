@@ -1,0 +1,21 @@
+{
+  "type": "veildragons:brineglass_alpha",
+  "min_magicule": 51250,
+  "max_magicule": 51250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 1025,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:water_attack_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.32,
+    "tensura:water_jail": 0.32,
+    "tensura:freeze": 0.32
+  }
+}

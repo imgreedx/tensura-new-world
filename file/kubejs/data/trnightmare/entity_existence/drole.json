@@ -1,0 +1,25 @@
+{
+  "type": "trnightmare:drole",
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:pain_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:giantification",
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "max_aura": 700000,
+  "max_magicule": 900000,
+  "min_aura": 560000,
+  "min_magicule": 720000,
+  "spiritualHealth": 24000,
+  "abilities_random": {
+    "tensura:earth_storm": 0.45,
+    "tensura:magma_surge": 0.5,
+    "tensura:earth_spikes": 0.5
+  }
+}

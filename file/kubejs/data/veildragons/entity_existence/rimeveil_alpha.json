@@ -1,0 +1,21 @@
+{
+  "type": "veildragons:rimeveil_alpha",
+  "min_magicule": 25000,
+  "max_magicule": 25000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 500,
+  "abilities": [
+    "tensura:ice_breath",
+    "tensura:self_regeneration",
+    "tensura:strengthen_body",
+    "tensura:cold_resistance",
+    "tensura:water_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_lance": 0.32,
+    "tensura:freeze": 0.32,
+    "tensura:ice_wall": 0.32
+  }
+}

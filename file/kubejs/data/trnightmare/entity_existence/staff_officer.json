@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:staff_officer",
+  "max_aura": 192500,
+  "max_magicule": 192500,
+  "min_aura": 185000,
+  "min_magicule": 185000,
+  "spiritualHealth": 3762,
+  "abilities": [
+    "tensura:thought_acceleration",
+    "tensura:strengthen_body",
+    "tensura:danger_sense",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_lance": 0.4,
+    "tensura:reinforcement": 0.4,
+    "tensura:protection": 0.4
+  }
+}

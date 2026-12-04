@@ -1,0 +1,15 @@
+{
+  "type": "goety:minister",
+  "min_magicule": 6400,
+  "max_magicule": 6400,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 128,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.15
+  }
+}

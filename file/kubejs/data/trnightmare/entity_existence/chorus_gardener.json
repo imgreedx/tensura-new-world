@@ -1,0 +1,22 @@
+{
+  "type": "trnightmare:chorus_gardener",
+  "min_magicule": 750000,
+  "max_magicule": 750000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 15000,
+  "abilities": [
+    "tensura:ultraspeed_regeneration",
+    "tensura:earth_manipulation",
+    "tensura:magic_aura",
+    "tensura:poison_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:corrosion_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_storm": 0.45,
+    "tensura:mud_spears": 0.45,
+    "tensura:healing_rain": 0.4
+  }
+}

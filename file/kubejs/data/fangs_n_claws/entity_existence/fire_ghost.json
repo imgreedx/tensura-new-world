@@ -1,0 +1,15 @@
+{
+  "type": "fangs_n_claws:fire_ghost",
+  "min_magicule": 900,
+  "max_magicule": 900,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 18,
+  "abilities": [
+    "tensura:flame_transform",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.12
+  }
+}

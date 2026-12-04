@@ -1,0 +1,23 @@
+{
+  "type": "trnightmare:death_knight",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_nullification",
+    "tensura:abnormal_condition_resistance",
+    "tensura:body_armor",
+    "tensura:strengthen_body",
+    "tensura:corrosion",
+    "tensura:pain_resistance"
+  ],
+  "max_aura": 120000,
+  "max_magicule": 60000,
+  "min_aura": 120000,
+  "min_magicule": 60000,
+  "spiritualHealth": 2000,
+  "abilities_random": {
+    "tensura:shadow_bind": 0.4,
+    "tensura:curse": 0.4,
+    "tensura:darkness_cannon": 0.35
+  }
+}

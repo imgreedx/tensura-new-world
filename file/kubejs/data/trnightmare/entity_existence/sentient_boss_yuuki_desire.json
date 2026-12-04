@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_yuuki_desire",
+  "max_aura": 2250000,
+  "max_magicule": 2250000,
+  "min_aura": 1750000,
+  "min_magicule": 1750000,
+  "spiritualHealth": 6000,
+  "abilities": [
+    "tensura:thought_acceleration",
+    "tensura:magic_aura",
+    "tensura:analytical_appraisal",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:mental_crush": 0.4,
+    "tensura:darkness_cannon": 0.4,
+    "tensura:thunder_lance": 0.35
+  }
+}

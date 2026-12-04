@@ -1,0 +1,17 @@
+{
+  "type": "threateningly_mobs:flower_of_dragon",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:poisonous_breath",
+    "tensura:poison_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.25
+  }
+}

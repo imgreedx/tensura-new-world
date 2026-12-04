@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:anchorjaw_isopod",
+  "min_magicule": 7000,
+  "max_magicule": 7000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 140,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:water_breathing",
+    "tensura:physical_attack_resistance",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:acid_shell": 0.22,
+    "tensura:water_jail": 0.22
+  }
+}

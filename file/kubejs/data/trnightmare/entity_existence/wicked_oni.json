@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:wicked_oni",
+  "evolution": "trnightmare:death_oni",
+  "max_aura": 100000,
+  "max_magicule": 100000,
+  "min_aura": 40000,
+  "min_magicule": 40000,
+  "spiritualHealth": 520,
+  "abilities": [
+    "tensura:ogre_berserker",
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.2,
+    "tensura:curse": 0.2
+  }
+}

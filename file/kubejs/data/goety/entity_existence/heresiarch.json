@@ -1,0 +1,15 @@
+{
+  "type": "goety:heresiarch",
+  "min_magicule": 6500,
+  "max_magicule": 6500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 130,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.13
+  }
+}

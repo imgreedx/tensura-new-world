@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:wither",
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:corrosion",
+    "tensura:self_regeneration",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "max_magicule": 15000,
+  "min_magicule": 15000,
+  "spiritualHealth": 4000,
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.15,
+    "tensura:curse": 0.15
+  }
+}

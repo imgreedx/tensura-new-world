@@ -1,0 +1,18 @@
+{
+  "type": "goety:armored_ravager",
+  "min_magicule": 5000,
+  "max_magicule": 5000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 100,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:strength",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2,
+    "tensura:protection": 0.2
+  }
+}

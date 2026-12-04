@@ -1,0 +1,23 @@
+{
+  "type": "tensuramoreskills:beretta",
+  "min_magicule": 2400000,
+  "max_magicule": 2400000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 48000,
+  "abilities": [
+    "tensura:demon_lord_haki",
+    "tensura:darkness_transform",
+    "tensura:mana_manipulation",
+    "tensura:darkness_attack_nullification",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.5,
+    "tensura:shadow_bind": 0.5,
+    "tensura:hellfire": 0.45,
+    "tensura:dark_cube": 0.45
+  }
+}

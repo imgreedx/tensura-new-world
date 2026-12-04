@@ -10,11 +10,16 @@
     "tensura:fire_ball",
     "tensura:fire_bolt",
     "tensura:flame_attack_resistance",
-    "tensura:magic_sense"
+    "tensura:magic_sense",
+    "tensura:flame_breath",
+    "tensura:heat_resistance"
   ],
   "min_magicule": 5000,
   "max_magicule": 7000,
   "min_aura": 1000,
   "max_aura": 2500,
-  "spiritualHealth": 500
+  "spiritualHealth": 500,
+  "abilities_random": {
+    "tensura:fire_lance": 0.2
+  }
 }

@@ -1,0 +1,17 @@
+{
+  "type": "occultism:beholder_familiar",
+  "min_magicule": 1500,
+  "max_magicule": 1500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 30,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:snake_eye",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.2,
+    "tensura:darkness_cannon": 0.15
+  }
+}

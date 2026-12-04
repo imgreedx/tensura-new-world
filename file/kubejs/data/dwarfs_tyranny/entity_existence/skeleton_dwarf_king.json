@@ -1,0 +1,15 @@
+{
+  "type": "dwarfs_tyranny:skeleton_dwarf_king",
+  "min_magicule": 3200,
+  "max_magicule": 3200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 64,
+  "abilities": [
+    "tensura:corrosion",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.15
+  }
+}

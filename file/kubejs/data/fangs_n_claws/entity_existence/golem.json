@@ -1,0 +1,17 @@
+{
+  "type": "fangs_n_claws:golem",
+  "min_magicule": 4000,
+  "max_magicule": 4000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 80,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_wall": 0.2,
+    "tensura:stone_shot": 0.2
+  }
+}

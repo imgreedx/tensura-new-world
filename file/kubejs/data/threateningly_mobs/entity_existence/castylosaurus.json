@@ -1,0 +1,17 @@
+{
+  "type": "threateningly_mobs:castylosaurus",
+  "min_magicule": 4750,
+  "max_magicule": 4750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 95,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:strength",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.2
+  }
+}

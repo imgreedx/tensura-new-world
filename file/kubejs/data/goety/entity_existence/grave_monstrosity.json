@@ -1,0 +1,19 @@
+{
+  "type": "goety:grave_monstrosity",
+  "min_magicule": 24000,
+  "max_magicule": 24000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 480,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.3,
+    "tensura:curse": 0.25
+  }
+}

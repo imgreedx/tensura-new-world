@@ -1,0 +1,20 @@
+{
+  "type": "tensuramoreskills:feldway_angel",
+  "min_magicule": 40000,
+  "max_magicule": 40000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 800,
+  "abilities": [
+    "tensura:light_transform",
+    "tensura:sacred_haki",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.45,
+    "tensura:solar_wave": 0.4,
+    "tensura:solar_rain": 0.35
+  }
+}

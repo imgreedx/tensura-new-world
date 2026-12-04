@@ -1,0 +1,18 @@
+{
+  "type": "veildragons:dawnglass",
+  "min_magicule": 5500,
+  "max_magicule": 5500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 110,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:light_transform",
+    "tensura:light_attack_resistance",
+    "tensura:holy_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.22,
+    "tensura:light": 0.22
+  }
+}

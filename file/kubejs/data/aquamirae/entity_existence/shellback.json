@@ -6,6 +6,10 @@
   "max_aura": 500,
   "spiritualHealth": 40,
   "abilities": [
-    "tensura:water_attack_resistance"
-  ]
+    "tensura:water_attack_resistance",
+    "tensura:body_armor"
+  ],
+  "abilities_random": {
+    "tensura:ice_wall": 0.12
+  }
 }

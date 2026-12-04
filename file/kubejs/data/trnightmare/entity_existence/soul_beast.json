@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:soul_beast",
+  "evolution": "trnightmare:divine_fox",
+  "max_aura": 650000,
+  "max_magicule": 1250000,
+  "min_aura": 360000,
+  "min_magicule": 700000,
+  "spiritualHealth": 4260,
+  "abilities": [
+    "tensura:beast_transformation",
+    "tensura:magic_sense",
+    "tensura:spiritual_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:shadow_bind": 0.3,
+    "tensura:darkness_cannon": 0.3
+  }
+}

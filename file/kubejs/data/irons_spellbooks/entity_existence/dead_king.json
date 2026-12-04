@@ -1,0 +1,28 @@
+{
+  "type": "irons_spellbooks:dead_king",
+  "abilities": [
+    "tensura:darkness",
+    "tensura:true_darkness",
+    "tensura:acid_shell",
+    "tensura:poison_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_sense",
+    "tensura:sage",
+    "tensura:blood_mist",
+    "tensura:self_regeneration",
+    "tensura:self_regeneration",
+    "tensura:pain_resistance"
+  ],
+  "max_aura": 40000,
+  "max_magicule": 120000,
+  "min_aura": 20000,
+  "min_magicule": 80000,
+  "spiritualHealth": 5000,
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.4,
+    "tensura:curse": 0.4,
+    "tensura:darkness_cannon": 0.35
+  }
+}

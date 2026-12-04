@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:galand",
+  "abilities": [
+    "tensura:self_regeneration",
+    "tensura:pain_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:body_armor",
+    "tensura:demon_lord_haki",
+    "tensura:mana_manipulation",
+    "tensura:magic_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "max_aura": 600000,
+  "max_magicule": 400000,
+  "min_aura": 480000,
+  "min_magicule": 320000,
+  "spiritualHealth": 16000,
+  "abilities_random": {
+    "tensura:mirage": 0.5,
+    "tensura:confusion": 0.5,
+    "tensura:hypnos": 0.45
+  }
+}

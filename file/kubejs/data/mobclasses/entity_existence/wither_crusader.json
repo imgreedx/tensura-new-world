@@ -1,0 +1,18 @@
+{
+  "type": "mobclasses:wither_crusader",
+  "min_magicule": 2300,
+  "max_magicule": 2300,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 46,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:corrosion",
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.25,
+    "tensura:darkness_cannon": 0.2
+  }
+}

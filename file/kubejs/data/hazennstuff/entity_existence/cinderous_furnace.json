@@ -11,11 +11,16 @@
     "tensura:body_armor",
     "tensura:flame_attack_resistance",
     "tensura:heat_resistance",
-    "tensura:physical_attack_resistance"
+    "tensura:physical_attack_resistance",
+    "tensura:flame_breath"
   ],
   "min_magicule": 14000,
   "max_magicule": 20000,
   "min_aura": 6000,
   "max_aura": 10000,
-  "spiritualHealth": 900
+  "spiritualHealth": 900,
+  "abilities_random": {
+    "tensura:fire_wall": 0.25,
+    "tensura:magma_surge": 0.2
+  }
 }

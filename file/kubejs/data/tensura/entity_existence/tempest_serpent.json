@@ -1,0 +1,20 @@
+{
+  "type": "tensura:tempest_serpent",
+  "abilities": [
+    "tensura:poisonous_breath",
+    "tensura:sense_heat_source",
+    "tensura:scale_armor",
+    "tensura:snake_eye",
+    "tensura:poison_resistance",
+    "tensura:electricity_resistance"
+  ],
+  "max_aura": 1500,
+  "max_magicule": 8500,
+  "min_aura": 1000,
+  "min_magicule": 8000,
+  "spiritualHealth": 160,
+  "abilities_random": {
+    "tensura:thunder_lance": 0.2,
+    "tensura:wind_cutter": 0.2
+  }
+}

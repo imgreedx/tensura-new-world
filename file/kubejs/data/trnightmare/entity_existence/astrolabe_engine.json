@@ -1,0 +1,23 @@
+{
+  "type": "trnightmare:astrolabe_engine",
+  "min_magicule": 800000,
+  "max_magicule": 800000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 16000,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:multilayer_barrier",
+    "tensura:gravity_manipulation",
+    "tensura:physical_attack_resistance",
+    "tensura:spatial_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:gravity_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:dimension_cutter": 0.5,
+    "tensura:burden": 0.45,
+    "tensura:explosion": 0.45
+  }
+}

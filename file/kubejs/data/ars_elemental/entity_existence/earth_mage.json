@@ -7,6 +7,10 @@
   "spiritualHealth": 150,
   "abilities": [
     "tensura:earth_attack_resistance",
-    "tensura:magic_resistance"
-  ]
+    "tensura:magic_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.12
+  }
 }

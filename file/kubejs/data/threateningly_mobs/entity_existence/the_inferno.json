@@ -1,0 +1,21 @@
+{
+  "type": "threateningly_mobs:the_inferno",
+  "min_magicule": 28000,
+  "max_magicule": 28000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 560,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:flame_transform",
+    "tensura:heat_wave",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:abnormal_condition_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.45,
+    "tensura:fire_bolt": 0.4,
+    "tensura:flare_circle": 0.35
+  }
+}

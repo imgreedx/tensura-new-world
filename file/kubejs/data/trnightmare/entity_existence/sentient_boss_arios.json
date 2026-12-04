@@ -1,0 +1,18 @@
+{
+  "type": "trnightmare:sentient_boss_arios",
+  "max_aura": 225000,
+  "max_magicule": 225000,
+  "min_aura": 225000,
+  "min_magicule": 225000,
+  "spiritualHealth": 1400,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:body_armor",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.3,
+    "tensura:protection": 0.3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:divine_oni",
+  "max_aura": 1000000,
+  "max_magicule": 1000000,
+  "min_aura": 1000000,
+  "min_magicule": 1000000,
+  "spiritualHealth": 6200,
+  "abilities": [
+    "tensura:ogre_berserker",
+    "tensura:sacred_haki",
+    "tensura:strengthen_body",
+    "tensura:holy_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.3,
+    "tensura:reinforcement": 0.3
+  }
+}

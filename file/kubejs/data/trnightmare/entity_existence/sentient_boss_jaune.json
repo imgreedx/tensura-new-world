@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_jaune",
+  "min_magicule": 42500,
+  "max_magicule": 42500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 850,
+  "abilities": [
+    "tensura:demon_lord_haki",
+    "tensura:lightning_manipulation",
+    "tensura:magic_aura",
+    "tensura:electricity_nullification",
+    "tensura:wind_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:lightning_lance": 0.45,
+    "tensura:electro_blast": 0.45,
+    "tensura:thunder_rain": 0.4
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "irons_spellbooks:pyromancer",
+  "abilities": [
+    "tensura:flame_attack_resistance",
+    "tensura:fire_aspectual",
+    "tensura:fire_ball",
+    "tensura:fire_storm",
+    "tensura:flame_breath",
+    "tensura:heat_resistance"
+  ],
+  "max_aura": 4000,
+  "max_magicule": 12000,
+  "min_aura": 2000,
+  "min_magicule": 8000,
+  "spiritualHealth": 400,
+  "abilities_random": {
+    "tensura:fire_bolt": 0.2
+  }
+}

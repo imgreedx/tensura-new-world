@@ -1,0 +1,21 @@
+{
+  "type": "threateningly_mobs:abyss_fang",
+  "min_magicule": 32000,
+  "max_magicule": 32000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 640,
+  "abilities": [
+    "tensura:darkness_transform",
+    "tensura:strengthen_body",
+    "tensura:shadow_motion",
+    "tensura:darkness_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:water_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.4,
+    "tensura:shadow_bind": 0.4,
+    "tensura:dark_cube": 0.35
+  }
+}

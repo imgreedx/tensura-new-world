@@ -7,6 +7,11 @@
   "spiritualHealth": 150,
   "abilities": [
     "tensura:flame_attack_resistance",
-    "tensura:heat_resistance"
-  ]
+    "tensura:heat_resistance",
+    "tensura:flame_breath"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.2,
+    "tensura:fire_bolt": 0.15
+  }
 }

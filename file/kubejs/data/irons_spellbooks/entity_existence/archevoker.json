@@ -1,0 +1,18 @@
+{
+  "type": "irons_spellbooks:archevoker",
+  "abilities": [
+    "tensura:sage",
+    "tensura:invisible",
+    "tensura:magic_wall",
+    "tensura:fire_aspectual",
+    "tensura:magic_resistance"
+  ],
+  "max_aura": 2000,
+  "max_magicule": 10000,
+  "min_aura": 1000,
+  "min_magicule": 9000,
+  "spiritualHealth": 500,
+  "abilities_random": {
+    "tensura:fire_ball": 0.2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:divine_giant",
+  "max_aura": 1000000,
+  "max_magicule": 1000000,
+  "min_aura": 1000000,
+  "min_magicule": 1000000,
+  "spiritualHealth": 7000,
+  "abilities": [
+    "tensura:giantification",
+    "tensura:sacred_haki",
+    "tensura:body_armor",
+    "tensura:holy_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.4,
+    "tensura:solar_wave": 0.4,
+    "tensura:burden": 0.35
+  }
+}

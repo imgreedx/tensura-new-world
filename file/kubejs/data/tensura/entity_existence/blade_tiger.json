@@ -1,0 +1,18 @@
+{
+  "type": "tensura:blade_tiger",
+  "abilities": [
+    "tensura:voice_cannon",
+    "tensura:steel_strength",
+    "tensura:pierce_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "max_aura": 2000,
+  "max_magicule": 11000,
+  "min_aura": 1000,
+  "min_magicule": 8000,
+  "spiritualHealth": 300,
+  "abilities_random": {
+    "tensura:wind_cutter": 0.2,
+    "tensura:tornado_blade": 0.2
+  }
+}

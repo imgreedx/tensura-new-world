@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:greater_fallen",
+  "evolution": "trnightmare:arch_fallen",
+  "max_aura": 50000,
+  "max_magicule": 50000,
+  "min_aura": 48000,
+  "min_magicule": 48000,
+  "spiritualHealth": 400,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:darkness_transform",
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:darkness_cannon": 0.3,
+    "tensura:shadow_bind": 0.3
+  }
+}

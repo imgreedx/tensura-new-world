@@ -1,0 +1,17 @@
+{
+  "type": "wyrmroost:overworld_drake",
+  "min_magicule": 3500,
+  "max_magicule": 3500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 70,
+  "abilities": [
+    "tensura:scale_armor",
+    "tensura:gravity_flight",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.2,
+    "tensura:wind_cutter": 0.15
+  }
+}

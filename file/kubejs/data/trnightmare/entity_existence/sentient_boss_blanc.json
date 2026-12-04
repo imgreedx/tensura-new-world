@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:sentient_boss_blanc",
+  "min_magicule": 42500,
+  "max_magicule": 42500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 850,
+  "abilities": [
+    "tensura:demon_lord_haki",
+    "tensura:light_transform",
+    "tensura:magic_aura",
+    "tensura:light_attack_nullification",
+    "tensura:holy_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.45,
+    "tensura:solar_wave": 0.45,
+    "tensura:solar_rain": 0.4
+  }
+}

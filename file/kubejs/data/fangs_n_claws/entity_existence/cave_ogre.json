@@ -1,0 +1,15 @@
+{
+  "type": "fangs_n_claws:cave_ogre",
+  "min_magicule": 3000,
+  "max_magicule": 3000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 60,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:stone_shot": 0.15
+  }
+}

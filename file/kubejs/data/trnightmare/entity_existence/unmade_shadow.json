@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:unmade_shadow",
+  "min_magicule": 25000,
+  "max_magicule": 25000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 500,
+  "abilities": [
+    "tensura:shadow_motion",
+    "tensura:darkness_transform",
+    "tensura:drain",
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:shadow_bind": 0.4,
+    "tensura:dark_cube": 0.4,
+    "tensura:darkness_cannon": 0.4
+  }
+}

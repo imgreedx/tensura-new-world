@@ -11,11 +11,16 @@
     "tensura:thunder_orb",
     "tensura:electricity_nullification",
     "tensura:physical_attack_resistance",
-    "tensura:magic_sense"
+    "tensura:magic_sense",
+    "tensura:lightning_manipulation"
   ],
   "min_magicule": 20000,
   "max_magicule": 25000,
   "min_aura": 10000,
   "max_aura": 13000,
-  "spiritualHealth": 1500
+  "spiritualHealth": 1500,
+  "abilities_random": {
+    "tensura:thunder_rain": 0.25,
+    "tensura:lightning_lance": 0.25
+  }
 }

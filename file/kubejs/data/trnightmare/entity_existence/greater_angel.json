@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:greater_angel",
+  "evolution": "trnightmare:arch_angel",
+  "max_aura": 50000,
+  "max_magicule": 50000,
+  "min_aura": 48000,
+  "min_magicule": 48000,
+  "spiritualHealth": 400,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:sacred_haki",
+    "tensura:holy_attack_resistance",
+    "tensura:light_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:solar_beam": 0.3,
+    "tensura:solar_wave": 0.3
+  }
+}

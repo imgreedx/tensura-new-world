@@ -1,0 +1,17 @@
+{
+  "type": "goety:skull_lord",
+  "min_magicule": 7500,
+  "max_magicule": 7500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 150,
+  "abilities": [
+    "tensura:magic_sense",
+    "tensura:darkness_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:create_lesser_undead": 0.2,
+    "tensura:darkness_cannon": 0.15
+  }
+}

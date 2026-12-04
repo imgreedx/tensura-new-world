@@ -1,0 +1,18 @@
+{
+  "type": "cataclysm:coral_golem",
+  "min_magicule": 5500,
+  "max_magicule": 5500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 110,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_jail": 0.2,
+    "tensura:earth_wall": 0.25
+  }
+}

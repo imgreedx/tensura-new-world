@@ -1,0 +1,21 @@
+{
+  "type": "goety:hostile_redstone_monstrosity",
+  "min_magicule": 30000,
+  "max_magicule": 30000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 600,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:strength",
+    "tensura:physical_attack_resistance",
+    "tensura:pierce_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.4,
+    "tensura:magma_surge": 0.4,
+    "tensura:thunder_orb": 0.35
+  }
+}

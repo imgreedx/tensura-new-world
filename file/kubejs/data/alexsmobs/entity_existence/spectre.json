@@ -1,0 +1,15 @@
+{
+  "type": "alexsmobs:spectre",
+  "min_magicule": 2500,
+  "max_magicule": 2500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 50,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.12
+  }
+}

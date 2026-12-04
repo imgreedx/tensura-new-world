@@ -1,0 +1,17 @@
+{
+  "type": "trnightmare:harpy_queen",
+  "evolution": "trnightmare:spirit_bird",
+  "max_aura": 150000,
+  "max_magicule": 150000,
+  "min_aura": 150000,
+  "min_magicule": 150000,
+  "spiritualHealth": 350,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:charm",
+    "tensura:wind_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_cutter": 0.2
+  }
+}

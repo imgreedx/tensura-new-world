@@ -1,0 +1,19 @@
+{
+  "type": "threateningly_mobs:armor_desert",
+  "min_magicule": 12250,
+  "max_magicule": 12250,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 245,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:steel_strength",
+    "tensura:physical_attack_resistance",
+    "tensura:heat_resistance",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:earth_spikes": 0.3,
+    "tensura:earth_wall": 0.3
+  }
+}

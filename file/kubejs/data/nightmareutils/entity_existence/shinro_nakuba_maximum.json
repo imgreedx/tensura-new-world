@@ -1,0 +1,23 @@
+{
+  "type": "nightmareutils:shinro_nakuba_maximum",
+  "min_magicule": 500000,
+  "max_magicule": 500000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 10000,
+  "abilities": [
+    "tensura:thought_acceleration",
+    "tensura:ultra_instinct",
+    "tensura:strengthen_body",
+    "tensura:magic_jamming",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.5,
+    "tensura:magic_barrier": 0.5,
+    "tensura:thunder_lance": 0.4
+  }
+}

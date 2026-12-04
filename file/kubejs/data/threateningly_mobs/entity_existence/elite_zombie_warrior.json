@@ -1,0 +1,16 @@
+{
+  "type": "threateningly_mobs:elite_zombie_warrior",
+  "min_magicule": 2000,
+  "max_magicule": 2000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 40,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:pain_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.15
+  }
+}

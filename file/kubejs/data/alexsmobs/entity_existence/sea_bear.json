@@ -1,0 +1,18 @@
+{
+  "type": "alexsmobs:sea_bear",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:strength",
+    "tensura:cold_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_lance": 0.2,
+    "tensura:water_jail": 0.15
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "goety:wind_caller_servant",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:wind_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_blade": 0.1
+  }
+}

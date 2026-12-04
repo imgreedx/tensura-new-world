@@ -1,0 +1,15 @@
+{
+  "type": "trnightmare:spore_clone",
+  "min_magicule": 15000,
+  "max_magicule": 15000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 300,
+  "abilities": [
+    "tensura:poison",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:sleep_mist": 0.15
+  }
+}

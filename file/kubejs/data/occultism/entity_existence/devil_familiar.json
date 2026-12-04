@@ -1,0 +1,16 @@
+{
+  "type": "occultism:devil_familiar",
+  "min_magicule": 1500,
+  "max_magicule": 1500,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 30,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:flame_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.15
+  }
+}

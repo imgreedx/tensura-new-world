@@ -1,0 +1,24 @@
+{
+  "type": "trnightmare:ignatia",
+  "min_magicule": 1200000,
+  "max_magicule": 1200000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24000,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:flame_transform",
+    "tensura:dragon_skin",
+    "tensura:scale_armor",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:hellfire": 0.55,
+    "tensura:magma_surge": 0.55,
+    "tensura:fire_storm": 0.5,
+    "tensura:flare_circle": 0.5
+  }
+}

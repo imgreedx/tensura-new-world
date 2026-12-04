@@ -1,0 +1,18 @@
+{
+  "type": "mobclasses:void_warden",
+  "min_magicule": 3000,
+  "max_magicule": 3000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 60,
+  "abilities": [
+    "tensura:ultrasonic_waves",
+    "tensura:body_armor",
+    "tensura:darkness_attack_resistance",
+    "tensura:spatial_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:dark_cube": 0.25,
+    "tensura:shadow_bind": 0.2
+  }
+}

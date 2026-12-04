@@ -1,0 +1,21 @@
+{
+  "type": "veildragons:rainveil_alpha",
+  "min_magicule": 25000,
+  "max_magicule": 25000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 500,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_current_control",
+    "tensura:strengthen_body",
+    "tensura:water_attack_resistance",
+    "tensura:electricity_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:thunder_rain": 0.32,
+    "tensura:water_cutter_aspectual": 0.32,
+    "tensura:water_jail": 0.32
+  }
+}

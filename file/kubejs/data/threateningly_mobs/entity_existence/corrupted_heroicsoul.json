@@ -1,0 +1,21 @@
+{
+  "type": "threateningly_mobs:corrupted_heroicsoul",
+  "min_magicule": 48750,
+  "max_magicule": 48750,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 975,
+  "abilities": [
+    "tensura:darkness_transform",
+    "tensura:strengthen_body",
+    "tensura:thought_acceleration",
+    "tensura:darkness_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.4,
+    "tensura:shadow_bind": 0.4,
+    "tensura:darkness_cannon": 0.4
+  }
+}

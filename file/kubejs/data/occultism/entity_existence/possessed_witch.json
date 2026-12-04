@@ -6,6 +6,10 @@
   "max_aura": 500,
   "spiritualHealth": 40,
   "abilities": [
-    "tensura:magic_resistance"
-  ]
+    "tensura:magic_resistance",
+    "tensura:poison_resistance"
+  ],
+  "abilities_random": {
+    "tensura:curse": 0.1
+  }
 }

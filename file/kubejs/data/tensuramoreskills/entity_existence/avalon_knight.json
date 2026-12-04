@@ -1,0 +1,21 @@
+{
+  "type": "tensuramoreskills:avalon_knight",
+  "min_magicule": 30000,
+  "max_magicule": 30000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 600,
+  "abilities": [
+    "tensura:strengthen_body",
+    "tensura:steel_strength",
+    "tensura:thought_acceleration",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:reinforcement": 0.4,
+    "tensura:protection": 0.4,
+    "tensura:thunder_lance": 0.35
+  }
+}

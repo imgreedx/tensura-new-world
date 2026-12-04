@@ -1,0 +1,19 @@
+{
+  "type": "trnightmare:spirit_bird",
+  "evolution": "trnightmare:divine_bird",
+  "max_aura": 400000,
+  "max_magicule": 400000,
+  "min_aura": 400000,
+  "min_magicule": 400000,
+  "spiritualHealth": 4600,
+  "abilities": [
+    "tensura:gravity_flight",
+    "tensura:wind_transform",
+    "tensura:wind_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:wind_blade": 0.3,
+    "tensura:aerial_blade": 0.3
+  }
+}

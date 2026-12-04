@@ -1,0 +1,18 @@
+{
+  "type": "wyrmroost:royal_red",
+  "min_magicule": 6000,
+  "max_magicule": 6000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 120,
+  "abilities": [
+    "tensura:flame_breath",
+    "tensura:dragon_skin",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.25,
+    "tensura:fire_wall": 0.2
+  }
+}

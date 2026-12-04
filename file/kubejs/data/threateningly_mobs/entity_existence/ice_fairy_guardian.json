@@ -1,0 +1,15 @@
+{
+  "type": "threateningly_mobs:ice_fairy_guardian",
+  "min_magicule": 1800,
+  "max_magicule": 1800,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 36,
+  "abilities": [
+    "tensura:ice_breath",
+    "tensura:cold_resistance"
+  ],
+  "abilities_random": {
+    "tensura:icicle_lance": 0.2
+  }
+}

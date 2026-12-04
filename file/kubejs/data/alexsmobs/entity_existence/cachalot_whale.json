@@ -6,6 +6,13 @@
   "max_aura": 2000,
   "spiritualHealth": 150,
   "abilities": [
-    "tensura:water_attack_resistance"
-  ]
+    "tensura:water_attack_resistance",
+    "tensura:water_breathing",
+    "tensura:ultrasonic_waves",
+    "tensura:pierce_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_cutter_aspectual": 0.2,
+    "tensura:icicle_lance": 0.2
+  }
 }

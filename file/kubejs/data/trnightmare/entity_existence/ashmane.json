@@ -1,0 +1,21 @@
+{
+  "type": "trnightmare:ashmane",
+  "min_magicule": 35000,
+  "max_magicule": 35000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 700,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:flame_breath",
+    "tensura:haki",
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_bolt": 0.4,
+    "tensura:magma_surge": 0.35,
+    "tensura:flare_circle": 0.35
+  }
+}

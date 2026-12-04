@@ -1,0 +1,20 @@
+{
+  "type": "veildragons:cathedral_nautilus_alpha",
+  "min_magicule": 40625,
+  "max_magicule": 40625,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 812,
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:ranged_barrier",
+    "tensura:strengthen_body",
+    "tensura:water_attack_resistance",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:water_jail": 0.32,
+    "tensura:magic_barrier": 0.32,
+    "tensura:water_cutter_aspectual": 0.32
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "threateningly_mobs:scorch_golem",
+  "min_magicule": 14000,
+  "max_magicule": 14000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 280,
+  "abilities": [
+    "tensura:body_armor",
+    "tensura:flame_breath",
+    "tensura:steel_strength",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.4,
+    "tensura:magma_surge": 0.35,
+    "tensura:fire_wall": 0.35
+  }
+}

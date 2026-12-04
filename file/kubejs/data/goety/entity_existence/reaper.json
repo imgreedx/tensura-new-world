@@ -1,0 +1,15 @@
+{
+  "type": "goety:reaper",
+  "min_magicule": 1200,
+  "max_magicule": 1200,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 24,
+  "abilities": [
+    "tensura:shadow_motion",
+    "tensura:darkness_attack_resistance"
+  ],
+  "abilities_random": {
+    "tensura:confusion": 0.1
+  }
+}

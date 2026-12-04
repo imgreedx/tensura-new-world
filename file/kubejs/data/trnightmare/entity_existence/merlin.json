@@ -1,0 +1,16 @@
+{
+  "type": "trnightmare:merlin",
+  "min_magicule": 10000,
+  "max_magicule": 10000,
+  "min_aura": 50,
+  "max_aura": 50,
+  "spiritualHealth": 200,
+  "abilities": [
+    "tensura:magic_aura",
+    "tensura:magic_resistance"
+  ],
+  "abilities_random": {
+    "tensura:fire_ball": 0.2,
+    "tensura:wind_cutter": 0.2
+  }
+}

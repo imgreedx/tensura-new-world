@@ -1,5 +1,5 @@
 {
-  "_nota": "Mentori: personaggi di Tensura che danno missioni secondarie legate alle mod, spiegando come funzionano. tipo: consegna (oggetto o #tag) o uccidi (creatura, oppure 'esemplare' per gli esemplari unici). Gobta (iniziale) compare vicino al giocatore la prima volta; gli altri, uno per villaggio. Ricompense: oggetti, ep (EP massimi), xp. entita: il modello del personaggio (se la mod manca diventa un contadino). solo_villaggio_goblin: il mentore vive solo nei villaggi goblin (Rigurd). struttura: tag di strutture in cui il mentore vive sempre; arriva_atto: atto da cui raggiunge il giocatore; indica: luoghi indicati in un atto ({distanza}, {direzione}).",
+  "_nota": "Mentori: personaggi di Tensura che danno missioni secondarie legate alle mod, spiegando come funzionano. tipo: consegna (oggetto o #tag) o uccidi (creatura, oppure 'esemplare' per gli esemplari unici). Gobta (iniziale) compare vicino al giocatore la prima volta. tipologie: elenco di tag di strutture (villaggi/città, in data/tensura_voci/tags/worldgen/structure) in cui il mentore può vivere: la prima volta che un giocatore entra in una struttura di quel tipo, il mentore (se non ha ancora una casa) si trasferisce lì e la sua casa resta salvata nel mondo (_case in tensura_voci_mentori.json). Un villaggio ospita un solo mentore. Chi non ha né tipologie né arriva_atto non compare mai da solo. Ricompense: oggetti, ep (EP massimi), xp. entita: il modello del personaggio (se la mod manca diventa un contadino). struttura: vecchio nome di tipologie (una sola). arriva_atto: atto da cui raggiunge il giocatore; indica: luoghi indicati in un atto ({distanza}, {direzione}).",
   "mentori": {
     "gobta": {
       "nome": "Gobta",
@@ -18,9 +18,14 @@
             "oggetti": [
               {
                 "id": "minecraft:bread",
-                "quanti": 8
+                "quanti": 16
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 2
               }
             ],
+            "ep": 100,
             "xp": 5
           }
         },
@@ -33,10 +38,14 @@
             "oggetti": [
               {
                 "id": "tensura:low_quality_magic_crystal",
-                "quanti": 2
+                "quanti": 3
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 3
               }
             ],
-            "ep": 300,
+            "ep": 400,
             "xp": 10
           }
         },
@@ -49,10 +58,14 @@
             "oggetti": [
               {
                 "id": "tensura:medium_quality_magic_crystal",
-                "quanti": 1
+                "quanti": 2
+              },
+              {
+                "id": "tensura:bronze_coin",
+                "quanti": 8
               }
             ],
-            "ep": 500,
+            "ep": 700,
             "xp": 10
           }
         },
@@ -65,14 +78,18 @@
             "oggetti": [
               {
                 "id": "tensura:high_quality_magic_crystal",
-                "quanti": 1
+                "quanti": 2
               },
               {
                 "id": "minecraft:emerald",
                 "quanti": 8
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 4
               }
             ],
-            "ep": 2000,
+            "ep": 2500,
             "xp": 20
           }
         }
@@ -92,10 +109,19 @@
           "ricompensa": {
             "oggetti": [
               {
-                "id": "minecraft:emerald",
+                "id": "create:shaft",
+                "quanti": 8
+              },
+              {
+                "id": "create:cogwheel",
                 "quanti": 4
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
               }
             ],
+            "ep": 150,
             "xp": 10
           }
         },
@@ -103,32 +129,63 @@
           "tipo": "consegna",
           "oggetto": "create:water_wheel",
           "quanti": 1,
-          "testo": "Ora serve la forza. Una Water Wheel in un corso d'acqua dà rotazione a tutto quello che colleghi con alberi e ruote dentate. Costruiscine una.",
+          "testo": "Ora serve la forza. Una Water Wheel in un corso d'acqua dà rotazione a tutto quello che colleghi con alberi e ruote dentate. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "create:andesite_casing",
+                "quanti": 4
+              },
+              {
+                "id": "create:shaft",
+                "quanti": 4
+              },
+              {
+                "id": "minecraft:iron_ingot",
+                "quanti": 16
+              },
               {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
               }
             ],
+            "ep": 400,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "create:mechanical_press",
           "quanti": 1,
-          "testo": "La Mechanical Press schiaccia i lingotti in lamiere: sotto c'è un nastro o un piano, sopra la pressa che gira. Fammene vedere una.",
+          "testo": "La Mechanical Press schiaccia i lingotti in lamiere: sotto c'è un nastro o un piano, sopra la pressa che gira. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "create:mechanical_mixer",
+                "quanti": 1
+              },
+              {
+                "id": "create:basin",
+                "quanti": 2
+              },
+              {
+                "id": "create:blaze_burner",
+                "quanti": 1
+              },
+              {
+                "id": "create:iron_sheet",
+                "quanti": 8
+              },
               {
                 "id": "minecraft:emerald",
                 "quanti": 8
               }
             ],
-            "ep": 500,
+            "ep": 900,
             "xp": 15
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
@@ -139,15 +196,29 @@
             "oggetti": [
               {
                 "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 3
+              },
+              {
+                "id": "create:precision_mechanism",
                 "quanti": 2
+              },
+              {
+                "id": "create:brass_casing",
+                "quanti": 8
+              },
+              {
+                "id": "create:goggles",
+                "quanti": 1
               }
             ],
-            "ep": 1500,
+            "ep": 2000,
             "xp": 25
           }
         }
       ],
-      "struttura": "tensura_voci:villaggi_nani"
+      "tipologie": [
+        "tensura_voci:villaggi_nani"
+      ]
     },
     "vesta": {
       "nome": "Vesta",
@@ -163,10 +234,19 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "minecraft:iron_ingot",
+                "quanti": 16
+              },
+              {
+                "id": "minecraft:redstone",
+                "quanti": 32
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 4
               }
             ],
+            "ep": 150,
             "xp": 10
           }
         },
@@ -174,32 +254,55 @@
           "tipo": "consegna",
           "oggetto": "mekanism:metallurgic_infuser",
           "quanti": 1,
-          "testo": "Il Metallurgic Infuser unisce materiali: ferro e carbone diventano acciaio, e da lì nascono i circuiti. Costruiscine uno.",
+          "testo": "Il Metallurgic Infuser unisce materiali: ferro e carbone diventano acciaio, e da lì nascono i circuiti. Costruiscine uno. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "mekanism:alloy_infused",
+                "quanti": 8
+              },
+              {
+                "id": "minecraft:iron_ingot",
+                "quanti": 16
+              },
               {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
               }
             ],
+            "ep": 400,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "mekanism:enrichment_chamber",
           "quanti": 1,
-          "testo": "Con la Enrichment Chamber ogni minerale rende il doppio, anche il mythril dei nani e la giada di Goety. Fammene vedere una.",
+          "testo": "Con la Enrichment Chamber ogni minerale rende il doppio, anche il mythril dei nani e la giada di Goety. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "mekanism:basic_control_circuit",
+                "quanti": 4
+              },
+              {
+                "id": "mekanism:upgrade_speed",
+                "quanti": 2
+              },
+              {
+                "id": "mekanism:energy_tablet",
+                "quanti": 2
+              },
               {
                 "id": "minecraft:emerald",
                 "quanti": 8
               }
             ],
-            "ep": 500,
+            "ep": 900,
             "xp": 15
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
@@ -210,13 +313,28 @@
             "oggetti": [
               {
                 "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 3
+              },
+              {
+                "id": "mekanism:advanced_control_circuit",
+                "quanti": 4
+              },
+              {
+                "id": "mekanism:upgrade_energy",
                 "quanti": 2
+              },
+              {
+                "id": "mekanism:basic_energy_cube",
+                "quanti": 1
               }
             ],
-            "ep": 1500,
+            "ep": 2000,
             "xp": 25
           }
         }
+      ],
+      "tipologie": [
+        "tensura_voci:citta_grandi"
       ]
     },
     "shuna": {
@@ -233,10 +351,19 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "ars_nouveau:archwood_planks",
+                "quanti": 16
+              },
+              {
+                "id": "ars_nouveau:sourcestone",
+                "quanti": 8
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 4
               }
             ],
+            "ep": 150,
             "xp": 10
           }
         },
@@ -244,30 +371,48 @@
           "tipo": "consegna",
           "oggetto": "ars_nouveau:imbuement_chamber",
           "quanti": 1,
-          "testo": "Ti serve una Imbuement Chamber tutta tua: è il cuore del laboratorio, intorno ci metti i piedistalli. Costruiscine una.",
+          "testo": "Ti serve una Imbuement Chamber tutta tua: è il cuore del laboratorio, intorno ci metti i piedistalli. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "ars_nouveau:novice_spell_book",
+                "quanti": 1
+              },
+              {
+                "id": "ars_nouveau:blank_parchment",
+                "quanti": 8
+              },
               {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
               }
             ],
+            "ep": 500,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "ars_nouveau:magebloom_fiber",
           "quanti": 8,
-          "testo": "Il Magebloom cresce dai suoi semi e dà fibre per le vesti da mago, che aumentano il mana. Portami otto fibre.",
+          "testo": "Il Magebloom cresce dai suoi semi e dà fibre per le vesti da mago, che aumentano i Magicule. Portami otto fibre.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "ars_nouveau:amulet_of_mana_boost",
+                "quanti": 1
+              },
+              {
+                "id": "ars_nouveau:source_gem",
+                "quanti": 16
+              },
               {
                 "id": "minecraft:emerald",
                 "quanti": 8
               }
             ],
-            "ep": 600,
+            "ep": 1000,
             "xp": 15
           }
         }
@@ -297,10 +442,14 @@
             "oggetti": [
               {
                 "id": "minecraft:arrow",
-                "quanti": 32
+                "quanti": 64
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 2
               }
             ],
-            "ep": 300,
+            "ep": 400,
             "xp": 10
           }
         },
@@ -313,10 +462,14 @@
             "oggetti": [
               {
                 "id": "tensura:low_quality_magic_crystal",
-                "quanti": 4
+                "quanti": 5
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 3
               }
             ],
-            "ep": 500,
+            "ep": 700,
             "xp": 10
           }
         },
@@ -328,11 +481,19 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "tensura:monster_leather_gear_schematic",
+                "quanti": 1
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 8
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
               }
             ],
-            "ep": 800,
+            "ep": 1100,
             "xp": 15
           }
         },
@@ -345,10 +506,14 @@
             "oggetti": [
               {
                 "id": "tensura:high_quality_magic_crystal",
-                "quanti": 1
+                "quanti": 2
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 5
               }
             ],
-            "ep": 3000,
+            "ep": 3500,
             "xp": 30
           }
         }
@@ -377,10 +542,19 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "farmersdelight:cabbage_seeds",
+                "quanti": 8
+              },
+              {
+                "id": "farmersdelight:iron_knife",
+                "quanti": 1
+              },
+              {
                 "id": "minecraft:emerald",
-                "quanti": 3
+                "quanti": 4
               }
             ],
+            "ep": 100,
             "xp": 5
           }
         },
@@ -388,16 +562,30 @@
           "tipo": "consegna",
           "oggetto": "farmersdelight:cooking_pot",
           "quanti": 1,
-          "testo": "La Cooking Pot va messa sopra un fuoco o un fornello: lì cucini zuppe e piatti che saziano a lungo. Costruiscine una.",
+          "testo": "La Cooking Pot va messa sopra un fuoco o un fornello: lì cucini zuppe e piatti che saziano a lungo. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
               {
+                "id": "farmersdelight:skillet",
+                "quanti": 1
+              },
+              {
+                "id": "farmersdelight:cutting_board",
+                "quanti": 1
+              },
+              {
+                "id": "farmersdelight:rice",
+                "quanti": 8
+              },
+              {
                 "id": "tensura:low_quality_magic_crystal",
-                "quanti": 2
+                "quanti": 3
               }
             ],
+            "ep": 300,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
@@ -407,16 +595,27 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "farmersdelight:stove",
+                "quanti": 1
+              },
+              {
+                "id": "farmersdelight:roast_chicken",
+                "quanti": 2
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 8
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
               }
             ],
-            "ep": 400,
+            "ep": 600,
             "xp": 10
           }
         }
       ],
-      "struttura": "tensura_voci:villaggi_goblin",
       "indica": [
         {
           "atto": 2,
@@ -424,6 +623,9 @@
           "luogo": "Città dei nani",
           "frase": "I nani vivono tra le montagne, a circa {distanza} blocchi verso {direzione}. Cerca Kaijin, il fabbro. Ecco dove:"
         }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_goblin"
       ]
     },
     "kurobe": {
@@ -440,10 +642,15 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "tensura:magic_ore_shard",
+                "quanti": 8
+              },
+              {
                 "id": "minecraft:emerald",
-                "quanti": 4
+                "quanti": 6
               }
             ],
+            "ep": 300,
             "xp": 10
           }
         },
@@ -455,11 +662,19 @@
           "ricompensa": {
             "oggetti": [
               {
-                "id": "tensura:medium_quality_magic_crystal",
+                "id": "tensura:low_magisteel_gear_schematic",
                 "quanti": 1
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:bronze_coin",
+                "quanti": 10
               }
             ],
-            "ep": 800,
+            "ep": 1100,
             "xp": 15
           }
         },
@@ -471,14 +686,25 @@
           "ricompensa": {
             "oggetti": [
               {
-                "id": "tensura:high_quality_magic_crystal",
+                "id": "tensura:mithril_gear_schematic",
                 "quanti": 1
+              },
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 6
               }
             ],
-            "ep": 1500,
+            "ep": 2500,
             "xp": 25
           }
         }
+      ],
+      "tipologie": [
+        "tensura_voci:citta_montagna"
       ]
     },
     "souei": {
@@ -491,48 +717,84 @@
           "tipo": "consegna",
           "oggetto": "naturescompass:naturescompass",
           "quanti": 1,
-          "testo": "La Nature's Compass ti porta al bioma che cerchi: utile per le creature che vivono solo lì. Procuratene una.",
+          "testo": "La Nature's Compass ti porta al bioma che cerchi: utile per le creature che vivono solo lì. Procuratene una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
               {
-                "id": "minecraft:emerald",
+                "id": "minecraft:ender_pearl",
                 "quanti": 4
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              },
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 2
               }
             ],
+            "ep": 250,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "explorerscompass:explorerscompass",
           "quanti": 1,
-          "testo": "La Explorer's Compass trova le strutture: fortezze, templi, città dei nani. Fammene vedere una.",
+          "testo": "La Explorer's Compass trova le strutture: fortezze, templi, città dei nani. Procuratene una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "waystones:warp_stone",
+                "quanti": 2
+              },
+              {
+                "id": "minecraft:ender_pearl",
+                "quanti": 4
+              },
               {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
               }
             ],
+            "ep": 500,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "waystones:waystone",
           "quanti": 1,
-          "testo": "Ultima lezione: la Waystone. Mettine una a casa e una in ogni villaggio, e ti sposterai in un attimo. Costruiscine una.",
+          "testo": "Ultima lezione: la Waystone. Mettine una a casa e una in ogni villaggio, e ti sposterai in un attimo. Costruiscine una. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
               {
+                "id": "waystones:warp_scroll",
+                "quanti": 4
+              },
+              {
+                "id": "waystones:warp_stone",
+                "quanti": 2
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 10
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
               }
             ],
-            "ep": 800,
+            "ep": 1300,
             "xp": 15
-          }
+          },
+          "tieni": true
         }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_neve"
       ]
     },
     "elmesia": {
@@ -549,10 +811,19 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "irons_spellbooks:common_ink",
+                "quanti": 8
+              },
+              {
+                "id": "irons_spellbooks:uncommon_ink",
+                "quanti": 4
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 4
               }
             ],
+            "ep": 150,
             "xp": 10
           }
         },
@@ -560,33 +831,58 @@
           "tipo": "consegna",
           "oggetto": "irons_spellbooks:inscription_table",
           "quanti": 1,
-          "testo": "Sull'Inscription Table metti il libro e le pergamene: così l'incantesimo entra nel libro. Costruiscine uno.",
+          "testo": "Sull'Inscription Table metti il libro e le pergamene: così l'incantesimo entra nel libro. Costruiscine uno. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
+              {
+                "id": "irons_spellbooks:copper_spell_book",
+                "quanti": 1
+              },
+              {
+                "id": "irons_spellbooks:uncommon_ink",
+                "quanti": 8
+              },
               {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
               }
             ],
+            "ep": 500,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
           "oggetto": "irons_spellbooks:magic_cloth",
           "quanti": 4,
-          "testo": "La Magic Cloth serve per le vesti da mago, che aumentano il mana. Portami quattro stoffe.",
+          "testo": "La Magic Cloth serve per le vesti da mago, che aumentano i Magicule. Portami quattro stoffe.",
           "ricompensa": {
             "oggetti": [
               {
+                "id": "irons_spellbooks:iron_spell_book",
+                "quanti": 1
+              },
+              {
+                "id": "irons_spellbooks:rare_ink",
+                "quanti": 4
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 8
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
               }
             ],
-            "ep": 600,
+            "ep": 1000,
             "xp": 15
           }
         }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_deserto"
       ]
     },
     "ultima": {
@@ -603,10 +899,15 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "minecraft:gold_ingot",
+                "quanti": 8
+              },
+              {
                 "id": "minecraft:emerald",
                 "quanti": 4
               }
             ],
+            "ep": 150,
             "xp": 10
           }
         },
@@ -614,16 +915,26 @@
           "tipo": "consegna",
           "oggetto": "goety:empty_focus",
           "quanti": 1,
-          "testo": "Ogni incantesimo di Goety vive in un focus, che inserisci nella bacchetta. Portami un Empty Focus.",
+          "testo": "Ogni incantesimo di Goety vive in un focus, che inserisci nella bacchetta. Procurati un Empty Focus. Non te lo tolgo: mi basta vederlo (in tasca, o piazzato da te), resta tuo.",
           "ricompensa": {
             "oggetti": [
               {
+                "id": "goety:dark_wand",
+                "quanti": 1
+              },
+              {
                 "id": "tensura:low_quality_magic_crystal",
                 "quanti": 3
+              },
+              {
+                "id": "minecraft:soul_sand",
+                "quanti": 16
               }
             ],
+            "ep": 500,
             "xp": 10
-          }
+          },
+          "tieni": true
         },
         {
           "tipo": "consegna",
@@ -633,14 +944,25 @@
           "ricompensa": {
             "oggetti": [
               {
+                "id": "goety:dark_robe",
+                "quanti": 1
+              },
+              {
+                "id": "goety:witch_hat",
+                "quanti": 1
+              },
+              {
                 "id": "tensura:medium_quality_magic_crystal",
-                "quanti": 2
+                "quanti": 3
               }
             ],
-            "ep": 1000,
+            "ep": 1600,
             "xp": 20
           }
         }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_scuri"
       ]
     }
   }

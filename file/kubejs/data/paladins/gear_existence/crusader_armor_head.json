@@ -1,0 +1,13 @@
+{
+  "type": "paladins:crusader_armor_head",
+  "minEP": 7000,
+  "maxEP": 13500,
+  "epGain": 0.01,
+  "evolution": "paladins:netherite_crusader_armor_head",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

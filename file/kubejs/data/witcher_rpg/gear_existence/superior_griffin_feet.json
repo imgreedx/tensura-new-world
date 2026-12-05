@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:superior_griffin_feet",
+  "minEP": 10000,
+  "maxEP": 18000,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:mastercrafted_griffin_feet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

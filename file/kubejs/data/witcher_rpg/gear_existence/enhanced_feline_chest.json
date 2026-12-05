@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:enhanced_feline_chest",
+  "minEP": 6000,
+  "maxEP": 10000,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:superior_feline_chest",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

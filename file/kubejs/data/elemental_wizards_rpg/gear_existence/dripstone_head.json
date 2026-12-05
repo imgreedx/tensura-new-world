@@ -1,0 +1,13 @@
+{
+  "type": "elemental_wizards_rpg:dripstone_head",
+  "minEP": 3000,
+  "maxEP": 9000,
+  "epGain": 0.01,
+  "evolution": "elemental_wizards_rpg:netherite_dripstone_head",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elemental_wizards_rpg"
+    }
+  ]
+}

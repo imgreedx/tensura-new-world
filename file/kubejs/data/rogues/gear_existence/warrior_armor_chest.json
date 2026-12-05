@@ -1,0 +1,13 @@
+{
+  "type": "rogues:warrior_armor_chest",
+  "minEP": 2000,
+  "maxEP": 7000,
+  "epGain": 0.01,
+  "evolution": "rogues:berserker_armor_chest",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rogues"
+    }
+  ]
+}

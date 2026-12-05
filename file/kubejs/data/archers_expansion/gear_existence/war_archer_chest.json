@@ -1,0 +1,13 @@
+{
+  "type": "archers_expansion:war_archer_chest",
+  "minEP": 5000,
+  "maxEP": 11000,
+  "epGain": 0.01,
+  "evolution": "archers_expansion:netherite_war_archer_chest",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "archers_expansion"
+    }
+  ]
+}

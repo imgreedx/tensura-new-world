@@ -1,0 +1,13 @@
+{
+  "type": "forcemaster_rpg:iron_knuckle",
+  "minEP": 2000,
+  "maxEP": 7000,
+  "epGain": 0.01,
+  "evolution": "forcemaster_rpg:diamond_knuckle",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forcemaster_rpg"
+    }
+  ]
+}

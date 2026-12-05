@@ -1,0 +1,13 @@
+{
+  "type": "paladins:stone_great_hammer",
+  "minEP": 0,
+  "maxEP": 2000,
+  "epGain": 0.01,
+  "evolution": "paladins:iron_great_hammer",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

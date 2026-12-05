@@ -1,0 +1,33 @@
+{
+  "type": "elemental_wizards_rpg:wand_netherite_terra",
+  "minEP": 7000,
+  "epGain": 0.01,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.attack_damage",
+          "amount": 2,
+          "slot": "mainhand"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.attack_damage",
+          "amount": 4,
+          "slot": "mainhand"
+        }
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elemental_wizards_rpg"
+    }
+  ]
+}

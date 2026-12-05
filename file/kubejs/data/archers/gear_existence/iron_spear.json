@@ -1,0 +1,13 @@
+{
+  "type": "archers:iron_spear",
+  "minEP": 2000,
+  "maxEP": 7000,
+  "epGain": 0.01,
+  "evolution": "archers:diamond_spear",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "archers"
+    }
+  ]
+}

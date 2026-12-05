@@ -1,0 +1,13 @@
+{
+  "type": "paladins:prior_robe_legs",
+  "minEP": 3000,
+  "maxEP": 9000,
+  "epGain": 0.01,
+  "evolution": "paladins:netherite_prior_robe_legs",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

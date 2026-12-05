@@ -1,0 +1,13 @@
+{
+  "type": "forcemaster_rpg:wooden_knuckle",
+  "minEP": 0,
+  "maxEP": 500,
+  "epGain": 0.01,
+  "evolution": "forcemaster_rpg:stone_knuckle",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forcemaster_rpg"
+    }
+  ]
+}

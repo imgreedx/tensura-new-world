@@ -1,0 +1,13 @@
+{
+  "type": "rogues:diamond_dagger",
+  "minEP": 7000,
+  "maxEP": 13500,
+  "epGain": 0.01,
+  "evolution": "rogues:netherite_dagger",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rogues"
+    }
+  ]
+}

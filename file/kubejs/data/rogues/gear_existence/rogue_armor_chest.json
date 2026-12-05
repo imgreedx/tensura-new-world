@@ -1,0 +1,13 @@
+{
+  "type": "rogues:rogue_armor_chest",
+  "minEP": 1500,
+  "maxEP": 6000,
+  "epGain": 0.01,
+  "evolution": "rogues:assassin_armor_chest",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rogues"
+    }
+  ]
+}

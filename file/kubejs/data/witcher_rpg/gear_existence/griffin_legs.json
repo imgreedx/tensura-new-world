@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:griffin_legs",
+  "minEP": 3000,
+  "maxEP": 6000,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:enhanced_griffin_legs",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

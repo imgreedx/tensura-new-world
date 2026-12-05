@@ -1,0 +1,13 @@
+{
+  "type": "paladins:diamond_claymore",
+  "minEP": 7000,
+  "maxEP": 13500,
+  "epGain": 0.01,
+  "evolution": "paladins:netherite_claymore",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

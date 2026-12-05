@@ -1,0 +1,13 @@
+{
+  "type": "archers_expansion:deadeye_feet",
+  "minEP": 3000,
+  "maxEP": 9000,
+  "epGain": 0.01,
+  "evolution": "archers_expansion:netherite_deadeye_feet",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "archers_expansion"
+    }
+  ]
+}

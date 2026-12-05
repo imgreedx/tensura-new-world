@@ -1,0 +1,13 @@
+{
+  "type": "archers:mechanic_shortbow",
+  "minEP": 2000,
+  "maxEP": 7000,
+  "epGain": 0.01,
+  "evolution": "archers:netherite_shortbow",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "archers"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "wizards:wand_novice",
+  "minEP": 0,
+  "maxEP": 1500,
+  "epGain": 0.01,
+  "evolution": "wizards:wand_arcane",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wizards"
+    }
+  ]
+}

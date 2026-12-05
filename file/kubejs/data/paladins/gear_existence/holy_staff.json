@@ -1,0 +1,13 @@
+{
+  "type": "paladins:holy_staff",
+  "minEP": 2000,
+  "maxEP": 7000,
+  "epGain": 0.01,
+  "evolution": "paladins:diamond_holy_staff",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "witcher_rpg:witcher_chest",
+  "minEP": 3000,
+  "epGain": 0.01,
+  "uniqueEvolutions": [
+    {
+      "EP": 18000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 0.5,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "EP": 52000,
+      "attributes": [
+        {
+          "type": "minecraft:generic.armor",
+          "amount": 1,
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:generic.armor_toughness",
+          "amount": 0.5,
+          "slot": "chest"
+        }
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

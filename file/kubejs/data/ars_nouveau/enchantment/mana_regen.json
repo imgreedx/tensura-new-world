@@ -9,13 +9,13 @@
         "amount": {
           "type": "minecraft:lookup",
           "values": [
-            0.02,
-            0.03,
-            0.05
+            0.04,
+            0.08,
+            0.12
           ],
           "fallback": {
             "type": "minecraft:linear",
-            "base": 0.05,
+            "base": 0.12,
             "per_level_above_first": 0
           }
         },

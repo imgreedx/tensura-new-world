@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:mastercrafted_griffin_head",
+  "minEP": 18000,
+  "maxEP": 30000,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:grandmaster_griffin_head",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "paladins:stone_claymore",
+  "minEP": 0,
+  "maxEP": 2000,
+  "epGain": 0.01,
+  "evolution": "paladins:iron_claymore",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

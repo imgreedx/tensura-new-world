@@ -1,0 +1,13 @@
+{
+  "type": "rogues:golden_sickle",
+  "minEP": 0,
+  "maxEP": 2600,
+  "epGain": 0.01,
+  "evolution": "rogues:diamond_sickle",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rogues"
+    }
+  ]
+}

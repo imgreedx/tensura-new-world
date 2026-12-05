@@ -1,0 +1,13 @@
+{
+  "type": "berserker_rpg:flint_berserker_axe",
+  "minEP": 0,
+  "maxEP": 1000,
+  "epGain": 0.01,
+  "evolution": "berserker_rpg:stone_berserker_axe",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "berserker_rpg"
+    }
+  ]
+}

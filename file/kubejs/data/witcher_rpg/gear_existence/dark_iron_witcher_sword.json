@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:dark_iron_witcher_sword",
+  "minEP": 9000,
+  "maxEP": 13500,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:dark_steel_witcher_sword",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

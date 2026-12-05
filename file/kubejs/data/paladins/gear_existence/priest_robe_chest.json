@@ -1,0 +1,13 @@
+{
+  "type": "paladins:priest_robe_chest",
+  "minEP": 500,
+  "maxEP": 3000,
+  "epGain": 0.01,
+  "evolution": "paladins:prior_robe_chest",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "paladins"
+    }
+  ]
+}

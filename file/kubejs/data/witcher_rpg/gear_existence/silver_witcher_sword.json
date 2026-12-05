@@ -1,0 +1,13 @@
+{
+  "type": "witcher_rpg:silver_witcher_sword",
+  "minEP": 5000,
+  "maxEP": 11000,
+  "epGain": 0.01,
+  "evolution": "witcher_rpg:meteorite_silver_witcher_sword",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

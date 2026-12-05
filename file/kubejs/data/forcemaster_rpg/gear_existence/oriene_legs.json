@@ -1,0 +1,13 @@
+{
+  "type": "forcemaster_rpg:oriene_legs",
+  "minEP": 1500,
+  "maxEP": 6000,
+  "epGain": 0.01,
+  "evolution": "forcemaster_rpg:phasleb_legs",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forcemaster_rpg"
+    }
+  ]
+}

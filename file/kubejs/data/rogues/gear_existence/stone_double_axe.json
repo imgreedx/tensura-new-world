@@ -1,0 +1,13 @@
+{
+  "type": "rogues:stone_double_axe",
+  "minEP": 0,
+  "maxEP": 2000,
+  "epGain": 0.01,
+  "evolution": "rogues:iron_double_axe",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rogues"
+    }
+  ]
+}

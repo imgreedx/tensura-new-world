@@ -1,0 +1,42 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.ars_nouveau.mana_regen"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:lookup",
+          "values": [
+            0.02,
+            0.03,
+            0.05
+          ],
+          "fallback": {
+            "type": "minecraft:linear",
+            "base": 0.05,
+            "per_level_above_first": 0
+          }
+        },
+        "attribute": "tensura:magicule_regeneration_multiplier",
+        "id": "ars_nouveau:enchantment.mana_regen",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 12,
+    "per_level_above_first": 11
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 11
+  },
+  "slots": [
+    "armor"
+  ],
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 5
+}

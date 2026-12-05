@@ -1,6 +1,6 @@
 {
-"versione": 15,
-"data": "04/12/2026 22:43",
+"versione": 16,
+"data": "05/12/2026 03:37",
 "file": [
 {
 "p": "mods/AI-Improvements-1.21-0.5.3.jar",
@@ -1609,7 +1609,7 @@
 },
 {
 "p": "mods/tensura_voci-1.0.0.jar",
-"s": "c336cd8ed22dda38c8a5b96765fd29b8050d6500",
+"s": "9a448b3ebcfea636d08ecde546f3bdc760a4c35a",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/mods/tensura_voci-1.0.0.jar"
 },
 {
@@ -2389,7 +2389,7 @@
 },
 {
 "p": "config/ftbchunks-client.snbt",
-"s": "9a6ae9f3514562adfbb6437c0573bdc03e56d4f4",
+"s": "98772260207bbccb1be272de1753d34510a164cd",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ftbchunks-client.snbt"
 },
 {
@@ -2509,7 +2509,7 @@
 },
 {
 "p": "config/iris.properties",
-"s": "0aef2a706f845fe624a5b1b5749369291e97b2b7",
+"s": "13f31e8184186354ef234762845b5a3d46fabd84",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/iris.properties"
 },
 {
@@ -5049,7 +5049,7 @@
 },
 {
 "p": "config/fabric/indigo-renderer.properties",
-"s": "cf79d3122e2255989eefb97d36de357e2a037fdf",
+"s": "a0205a55cfe7f7f923a5b3f8f9ea8cb561df4853",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/fabric/indigo-renderer.properties"
 },
 {
@@ -5219,7 +5219,7 @@
 },
 {
 "p": "config/foxablazeaqzl_wiki/item_wiki_unlocked_5363b0a6-9e21-3708-bf5f-965085961f32.json",
-"s": "49c559c42141f2318d268a066f172869e3667818",
+"s": "36aff82ba34bb4f923baf638c71d8a4cbc4a7dd7",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/foxablazeaqzl_wiki/item_wiki_unlocked_5363b0a6-9e21-3708-bf5f-965085961f32.json"
 },
 {
@@ -6004,12 +6004,12 @@
 },
 {
 "p": "config/jei/world/server/Server Tensura (swi-54657_dg_vg 22285)/bookmarks.json",
-"s": "6a045325e81255324aa02ebd23f2c0e1d12965eb",
+"s": "1ca506ce007365209f4aedcb8219354404e01a7e",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/jei/world/server/Server%20Tensura%20%28swi-54657_dg_vg%2022285%29/bookmarks.json"
 },
 {
 "p": "config/jei/world/server/Server Tensura (swi-54657_dg_vg 22285)/lookupHistory.json",
-"s": "df9723c8e2f84acb93c6d5ae115d6a2a763d6192",
+"s": "26209a88c73a3b4d936fb0d3472c32434f398554",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/jei/world/server/Server%20Tensura%20%28swi-54657_dg_vg%2022285%29/lookupHistory.json"
 },
 {
@@ -14618,6 +14618,16 @@
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/ars_elemental/gear_existence/fire_tunic.json"
 },
 {
+"p": "kubejs/data/ars_nouveau/enchantment/mana_boost.json",
+"s": "1c5fd046ae2b039ae943ccf136da9770e12b6b51",
+"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/ars_nouveau/enchantment/mana_boost.json"
+},
+{
+"p": "kubejs/data/ars_nouveau/enchantment/mana_regen.json",
+"s": "e140a49a89ab773d4c4ade5ff59d97a7d7cf702b",
+"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/ars_nouveau/enchantment/mana_regen.json"
+},
+{
 "p": "kubejs/data/ars_nouveau/entity_existence/alakarkinos.json",
 "s": "deaf8ef2f130023fe0d30997cda816e1e1dba649",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/ars_nouveau/entity_existence/alakarkinos.json"
@@ -17166,6 +17176,11 @@
 "p": "kubejs/data/guardvillagers/entity_existence/guard.json",
 "s": "195938bd7828a59b0e4c6cd704dcf4fa523bfb8c",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/guardvillagers/entity_existence/guard.json"
+},
+{
+"p": "kubejs/data/hazennstuff/enchantment/arcane_affinity.json",
+"s": "f597cc2cd78a2d252691c0c501a21b5ab0817139",
+"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/hazennstuff/enchantment/arcane_affinity.json"
 },
 {
 "p": "kubejs/data/hazennstuff/entity_existence/aegis.json",
@@ -22726,6 +22741,11 @@
 "p": "kubejs/data/scythes_vanilla/gear_existence/wooden_scythe.json",
 "s": "f844c636e4209a4be16b6fe95416ffb31cd5c060",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/scythes_vanilla/gear_existence/wooden_scythe.json"
+},
+{
+"p": "kubejs/data/scythes_vanilla/tags/item/enchantable/scythe.json",
+"s": "29646b1f82a42622080f713a3b12f3f5d986ed79",
+"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/kubejs/data/scythes_vanilla/tags/item/enchantable/scythe.json"
 },
 {
 "p": "kubejs/data/scythes_vanilla/weapon_attributes/diamond_scythe.json",

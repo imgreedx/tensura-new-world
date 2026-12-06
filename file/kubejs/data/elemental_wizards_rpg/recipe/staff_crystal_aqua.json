@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "B": {
+      "item": "tensura:water_elemental_shard"
+    },
+    "C": {
+      "item": "tensura:mithril_ingot"
+    }
+  },
+  "pattern": [
+    " BA",
+    " CB",
+    "C  "
+  ],
+  "result": {
+    "id": "elemental_wizards_rpg:staff_crystal_aqua"
+  }
+}

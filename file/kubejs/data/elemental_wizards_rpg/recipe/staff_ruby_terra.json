@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+      "item": "tensura:orichalcum_ingot"
+    },
+    "B": {
+      "item": "minecraft:obsidian"
+    },
+    "C": {
+      "item": "minecraft:gilded_blackstone"
+    }
+  },
+  "pattern": [
+    " BA",
+    " CB",
+    "C  "
+  ],
+  "result": {
+    "id": "elemental_wizards_rpg:staff_ruby_terra"
+  }
+}

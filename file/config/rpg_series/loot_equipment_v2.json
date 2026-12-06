@@ -490,7 +490,7 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_4_weapons",
           "filters": [
             "#rpg_series:archetype/melee_damage_weapon"
           ],
@@ -502,7 +502,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_4_weapons",
           "filters": [
             "#rpg_series:archetype/ranged_damage_weapon"
           ],
@@ -514,7 +514,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_4_weapons",
           "filters": [
             "#rpg_series:archetype/magic_damage_weapon"
           ],
@@ -526,7 +526,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_4_weapons",
           "filters": [
             "#rpg_series:archetype/defense_weapon"
           ],
@@ -538,7 +538,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_4_weapons",
           "filters": [
             "#rpg_series:archetype/healing_weapon"
           ],
@@ -550,7 +550,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_4_armors",
           "weight": 2
         }
       ]
@@ -680,7 +680,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 2,
           "enchant": {
             "min_power": 1.0,
@@ -689,11 +689,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 2
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -703,7 +703,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 2,
           "enchant": {
             "min_power": 1.0,
@@ -712,11 +712,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 2
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -861,15 +861,7 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         }
       ]
@@ -879,15 +871,11 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/melee_damage_weapon"
           ],
@@ -899,7 +887,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/ranged_damage_weapon"
           ],
@@ -911,7 +899,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/magic_damage_weapon"
           ],
@@ -923,7 +911,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/defense_weapon"
           ],
@@ -935,7 +923,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/healing_weapon"
           ],
@@ -947,7 +935,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -957,7 +945,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1,
           "enchant": {
             "min_power": 1.0,
@@ -966,7 +954,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 1,
           "enchant": {
             "min_power": 1.0,
@@ -975,29 +963,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
-          "weight": 1,
-          "enchant": {
-            "min_power": 1.0,
-            "max_power": 30.0,
-            "allow_treasure": true
-          }
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
-          "weight": 1,
-          "enchant": {
-            "min_power": 1.0,
-            "max_power": 30.0,
-            "allow_treasure": true
-          }
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 2
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -1033,11 +1003,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -1073,11 +1043,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -1105,11 +1075,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         },
         {
@@ -1127,7 +1097,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -1136,7 +1106,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -1145,15 +1115,15 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 2
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_relics",
+          "id": "#rpg_series:loot_tier/tier_3_relics",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/melee_damage_weapon"
           ],
@@ -1165,7 +1135,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/ranged_damage_weapon"
           ],
@@ -1177,7 +1147,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/magic_damage_weapon"
           ],
@@ -1189,7 +1159,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/defense_weapon"
           ],
@@ -1201,7 +1171,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "filters": [
             "#rpg_series:archetype/healing_weapon"
           ],
@@ -1213,7 +1183,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -1240,11 +1210,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -1276,11 +1246,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -1505,7 +1475,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -2457,7 +2427,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 3,
           "enchant": {
             "min_power": 1.0,
@@ -2466,7 +2436,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 3,
           "enchant": {
             "min_power": 1.0,
@@ -2475,11 +2445,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -2719,7 +2689,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -2728,7 +2698,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -2737,7 +2707,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1,
           "enchant": {
             "min_power": 1.0,
@@ -2746,7 +2716,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 1,
           "enchant": {
             "min_power": 1.0,
@@ -2755,7 +2725,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
         }
       ]
@@ -4195,11 +4165,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
@@ -4217,11 +4183,11 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         },
         {
@@ -4405,7 +4371,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1,
           "enchant": {
             "min_power": 1.0,
@@ -4414,7 +4380,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         },
         {
@@ -4610,10 +4576,6 @@
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
-          "weight": 1
         }
       ]
     },
@@ -4664,7 +4626,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
         }
       ]
@@ -4692,15 +4654,15 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
         }
       ]
@@ -4849,27 +4811,15 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_4_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 1
         }
       ]
@@ -5119,7 +5069,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 1
         },
         {
@@ -5132,20 +5082,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
-          "weight": 1,
-          "enchant": {
-            "min_power": 1.0,
-            "max_power": 30.0,
-            "allow_treasure": true
-          }
-        },
-        {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5223,15 +5160,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5347,15 +5280,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5425,15 +5354,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5526,15 +5451,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 1
         },
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5544,7 +5465,7 @@
       "bonus_rolls": 0.2,
       "entries": [
         {
-          "id": "#rpg_series:loot_tier/tier_3_weapons",
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -5553,7 +5474,7 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_armors",
+          "id": "#rpg_series:loot_tier/tier_2_armors",
           "weight": 4,
           "enchant": {
             "min_power": 1.0,
@@ -5562,11 +5483,11 @@
           }
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_accessories",
+          "id": "#rpg_series:loot_tier/tier_2_accessories",
           "weight": 4
         },
         {
-          "id": "#rpg_series:loot_tier/tier_3_relics",
+          "id": "#rpg_series:loot_tier/tier_2_relics",
           "weight": 1
         }
       ]
@@ -5581,10 +5502,6 @@
         },
         {
           "id": "#rpg_series:loot_tier/tier_2_accessories",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_3_accessories",
           "weight": 1
         }
       ]
@@ -5906,15 +5823,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_4_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
-          "weight": 1
-        },
-        {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         }
       ]
@@ -6101,11 +6014,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -6137,11 +6050,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -6238,11 +6151,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]
@@ -6278,11 +6191,11 @@
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_weapons",
+          "id": "#rpg_series:loot_tier/tier_3_weapons",
           "weight": 1
         },
         {
-          "id": "#rpg_series:loot_tier/tier_5_armors",
+          "id": "#rpg_series:loot_tier/tier_3_armors",
           "weight": 1
         }
       ]

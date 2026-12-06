@@ -1,0 +1,36 @@
+{
+  "_spiegazione": [
+    "Magie di Spell Engine (classi RPG) pagate in Magicule. Solo i giocatori pagano; i mob e la creativa no.",
+    "Formula: Magicule = (base + per_livello x livello) x (1 + ricarica_secondi / ricarica_per_raddoppio) x (1 + lancio_secondi / lancio_per_raddoppio) x moltiplicatore della scuola x conversione, arrotondato a 50, mai sotto 'minimo'.",
+    "Il livello e' il tier della magia (0-4). Il costo e' poi moltiplicato per il moltiplicatore dei costi di Tensura (Mana Manipulation lo abbassa).",
+    "Con 'conversione' 200 un punto vale come un punto di Iron's (manaConversionMultiplier di tensura_iron_spells).",
+    "'costi_fissi' sostituisce la formula per quella magia (id come 'wizards:fireball'). 'gratis' sono le magie figlie (esplosioni, nuvole) che non devono costare.",
+    "'togli_rune': le magie non chiedono piu' le rune (pietre) ma solo Magicule; le frecce di arcieri restano necessarie. Ricette e altare usano ancora le rune.",
+    "Esempi con i valori predefiniti (Magicule): wizards:fireball 2100, wizards:frostbolt 3400, wizards:arcane_missile 7700, wizards:fire_meteor 8300, wizards:frost_blizzard 25500, wizards:arcane_blink 8950, paladins:heal 2200, paladins:flash_heal 5300, paladins:holy_beam 10650, paladins:barrier 16450, archers:magic_arrow 5850, archers:rain_of_arrows 6350, archers_expansion:pin_down 9650, rogues:vanish 7700, rogues:shadow_step 4350, berserker_rpg:northerners_guillotine 8300, forcemaster_rpg:sonic_hand 7400, forcemaster_rpg:nen_sphere 13500, elemental_wizards_rpg:wind_gust 1900, elemental_wizards_rpg:terra_earthquake 19400, elemental_wizards_rpg:aqua_hydro_beam 18050"
+  ],
+  "attiva": true,
+  "conversione": 200,
+  "base": 8,
+  "per_livello": 6,
+  "ricarica_per_raddoppio": 30,
+  "lancio_per_raddoppio": 5,
+  "minimo": 1000,
+  "togli_rune": true,
+  "moltiplicatori_scuola": {
+    "physical_melee": 0.6,
+    "physical_melee_dual": 0.6,
+    "physical_ranged": 0.6,
+    "rage_melee": 0.6,
+    "frost_ranged": 0.6,
+    "fire_ranged": 0.6,
+    "health": 0.6
+  },
+  "gratis": [
+    "archers_expansion:alter_ego_explosion",
+    "archers_expansion:explosive_barrel_explosion",
+    "archers_expansion:venom_cask_cloud",
+    "paladins:lightwell_heal",
+    "elemental_wizards_rpg:terra_earth_golem_spike_line"
+  ],
+  "costi_fissi": {}
+}

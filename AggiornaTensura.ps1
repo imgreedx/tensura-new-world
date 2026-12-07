@@ -196,6 +196,32 @@ try {
         }
     }
 
+    # Cartella mods pulita: ogni .jar che non fa parte del modpack (mod aggiunte a mano, versioni aggiornate da
+    # CurseForge, mod rimaste da vecchie versioni) va in backup, altrimenti il server rifiuta l'ingresso.
+    # Se l'elenco scaricato sembra incompleto (meno di 100 mod) non si tocca niente.
+    $modDelPack = New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
+    foreach ($f in $elenco.file) {
+        $p = [string]$f.p
+        if ($p.StartsWith('mods/') -and $p.IndexOf('/', 5) -lt 0) { [void]$modDelPack.Add($p.Substring(5)) }
+    }
+    $modTolte = @()
+    if ($modDelPack.Count -ge 100) {
+        foreach ($jar in [IO.Directory]::GetFiles([IO.Path]::Combine($istanza, 'mods'), '*.jar')) {
+            $nome = [IO.Path]::GetFileName($jar)
+            if (-not $nome.EndsWith('.jar', [StringComparison]::OrdinalIgnoreCase) -or $modDelPack.Contains($nome)) { continue }
+            Metti-Da-Parte $jar ('mods-non-del-pack/' + $nome) $cartellaBackup
+            $stato.Remove('mods/' + $nome)
+            $modTolte += $nome
+            $tolti++
+        }
+        if ($modTolte.Count -gt 0) {
+            Scrivi ("Ho tolto " + $modTolte.Count + " mod che non fanno parte del modpack (copia in " + $cartellaBackup + "\mods-non-del-pack):") Yellow
+            foreach ($nome in $modTolte) { Scrivi ("  - " + $nome) DarkGray }
+        }
+    } else {
+        Scrivi "L'elenco delle mod scaricato sembra incompleto: la cartella mods non è stata pulita." Yellow
+    }
+
     Salva-Json @{ istanza = $istanza; file = $stato } $FileStato
 
     Scrivi ''

@@ -1,0 +1,158 @@
+{
+ "_nota": "Abilita' per tipo di arma (rework armi, fase 4). File copiato in config/tensura_voci/armi_abilita.json al primo avvio: cambia i numeri li'. Le falci (Soul Reaping, Crescent Reap) restano in falci.json. Ogni abilita' ha un interruttore 'attiva' (1 = accesa, 0 = spenta). Forza = grado + (livello-1)/3 dell'arma (Gradi.stato: G2 livello III vale 2.67). Un valore 'X' cresce con la forza cosi': X + X_per_forza x forza, poi si applicano X_min e X_max se ci sono. Ricarica e attese sono in tick (20 tick = 1 secondo). Il costo e' costo_aura_per_grado[grado] x costo_molt dell'abilita', in Aura (AP). Le armi che hanno gia' un'abilita' attiva sul clic destro (Simply Swords uniche, katane di Krafted, Cataclysm...) non prendono quelle attive di questo file (vedi 'esclusi_attivi').",
+
+ "costo_aura_per_grado": [50, 80, 120, 180, 260, 380, 560, 800, 1100, 1500, 2100, 3000],
+
+ "esclusi_attivi": {
+  "_nota": "Abilita' ATTIVE (Maiusc + clic destro) non danno niente a queste armi: hanno gia' la loro sul clic destro. 'namespace' = tutta la mod; 'id' = oggetto singolo; 'prefissi_ammessi' = per una mod, solo gli oggetti il cui nome inizia cosi' sono ammessi (le armi base di Simply Swords); 'classi_prefisso' = oggetti la cui classe sta in quel pacchetto (armi speciali di Tensura). Le abilita' passive (colpo) restano valide anche su queste armi.",
+  "namespace": ["krafted_katanas", "cataclysm", "trnightmare", "fangs_n_claws"],
+  "id": ["tensura:vortex_spear", "tensura:tempest_scale_sword", "tensura:tempest_scale_knife"],
+  "prefissi_ammessi": {"simplyswords": ["wooden_", "stone_", "iron_", "gold_", "golden_", "diamond_", "netherite_", "copper_"]},
+  "classi_prefisso": ["io.github.manasmods.tensura.item.weapon.custom."]
+ },
+
+ "tipi_manuali": {
+  "_nota": "Mappa scritta a mano: 'id oggetto': 'tipo'. Vince su tutto il resto. Tipi: falce, spada, katana, spadone, pugnale, lancia, ascia, martello, alabarda, stocco, falcetto, artigli, arco, balestra, bastone, scudo. 'nessuno' toglie l'oggetto dal sistema."
+ },
+
+ "categorie_bc": {
+  "_nota": "Categoria di Better Combat -> tipo. Le categorie che iniziano per 'bow' e 'crossbow' sono archi e balestre.",
+  "sword": "spada", "cutlass": "spada", "witcher_sword": "spada", "twin_blade": "spada", "dual_wield": "spada",
+  "coral_blade": "spada", "spellbreaker": "spada", "truthseeker": "spada",
+  "katana": "katana",
+  "claymore": "spadone",
+  "dagger": "pugnale", "soul_knife": "pugnale",
+  "spear": "lancia", "trident": "lancia", "lance": "lancia",
+  "axe": "ascia", "greataxe": "ascia", "heavy_axe": "ascia", "double_axe": "ascia", "berserker_axe": "ascia",
+  "hammer": "martello", "greathammer": "martello", "mace": "martello", "anchor": "martello",
+  "halberd": "alabarda", "glaive": "alabarda", "warglaive": "alabarda", "polearm": "alabarda",
+  "rapier": "stocco",
+  "sickle": "falcetto",
+  "scythe": "falce",
+  "claw": "artigli", "fist": "artigli", "knuckle": "artigli", "chakram": "artigli",
+  "staff": "bastone", "battlestaff": "bastone", "wand": "bastone",
+  "pickaxe": "nessuno"
+ },
+
+ "parole": {
+  "_nota": "Parole nel nome dell'oggetto (a parola intera, divise da _). L'ordine conta: si prova dall'alto e vince la prima. Usate solo se Better Combat non conosce l'arma.",
+  "scudo": ["shield", "buckler", "pavise", "tower_shield"],
+  "balestra": ["crossbow", "arbalest"],
+  "arco": ["bow", "longbow", "shortbow", "warbow"],
+  "falce": ["scythe"],
+  "falcetto": ["sickle"],
+  "stocco": ["rapier", "estoc", "foil"],
+  "katana": ["katana", "tachi", "kodachi", "wakizashi", "nodachi"],
+  "spadone": ["claymore", "greatsword", "great_sword", "odachi", "zweihander", "flamberge", "executioner"],
+  "pugnale": ["dagger", "knife", "dirk", "kris", "stiletto", "kunai"],
+  "alabarda": ["halberd", "glaive", "naginata", "poleaxe", "warglaive", "voulge"],
+  "lancia": ["spear", "trident", "lance", "javelin", "pike"],
+  "martello": ["hammer", "warhammer", "greathammer", "mace", "maul", "flail", "club"],
+  "ascia": ["axe", "battleaxe", "greataxe", "hatchet", "tomahawk", "cleaver"],
+  "artigli": ["claw", "claws", "fist", "fists", "knuckle", "knuckles", "gauntlet"],
+  "bastone": ["staff", "wand", "scepter", "sceptre"],
+  "spada": ["sword", "longsword", "shortsword", "broadsword", "saber", "sabre", "scimitar", "cutlass", "blade", "falchion"]
+ },
+
+ "abilita": {
+  "spada": {
+   "attiva": 1, "costo_molt": 1.0,
+   "ricarica_tick": 100, "ricarica_tick_per_forza": -4, "ricarica_tick_min": 40,
+   "lunghezza": 4.0, "lunghezza_per_forza": 0.3, "lunghezza_max": 9.0,
+   "larghezza": 1.6,
+   "molt_danno": 0.7, "molt_danno_per_forza": 0.05, "molt_danno_max": 2.0
+  },
+  "katana": {
+   "attiva": 1, "costo_molt": 0.6,
+   "attesa_tick": 40, "attesa_tick_per_forza": -1, "attesa_tick_min": 20,
+   "molt_critico": 1.5, "molt_critico_per_forza": 0.05, "molt_critico_max": 3.0
+  },
+  "spadone": {
+   "attiva": 1, "costo_molt": 0.6,
+   "ricarica_tick": 80, "ricarica_tick_per_forza": -3, "ricarica_tick_min": 30,
+   "ignora_armatura": 0.3, "ignora_armatura_per_forza": 0.03, "ignora_armatura_max": 0.9,
+   "scudo_bloccato_tick": 60, "scudo_bloccato_tick_per_forza": 10, "scudo_bloccato_tick_max": 200
+  },
+  "pugnale": {
+   "attiva": 1, "costo_molt": 0.3,
+   "ricarica_tick": 20,
+   "molt_dietro": 2.0, "molt_dietro_per_forza": 0.05, "molt_dietro_max": 4.0,
+   "coseno_dietro": -0.5
+  },
+  "lancia": {
+   "attiva": 1, "costo_molt": 1.0,
+   "ricarica_tick": 140, "ricarica_tick_per_forza": -5, "ricarica_tick_min": 60,
+   "distanza": 5.0, "distanza_per_forza": 0.4, "distanza_max": 14.0,
+   "larghezza": 1.4,
+   "molt_danno": 0.8, "molt_danno_per_forza": 0.06, "molt_danno_max": 2.5
+  },
+  "ascia": {
+   "attiva": 1, "costo_molt": 0.6,
+   "ricarica_tick": 100, "ricarica_tick_per_forza": -3, "ricarica_tick_min": 40,
+   "meno_armatura": 0.25, "meno_armatura_per_forza": 0.02, "meno_armatura_max": 0.8,
+   "durata_tick": 100, "durata_tick_per_forza": 10, "durata_tick_max": 400
+  },
+  "martello": {
+   "attiva": 1, "costo_molt": 1.4,
+   "ricarica_tick": 200, "ricarica_tick_per_forza": -6, "ricarica_tick_min": 80,
+   "raggio": 3.5, "raggio_per_forza": 0.25, "raggio_max": 9.0,
+   "molt_danno": 0.9, "molt_danno_per_forza": 0.06, "molt_danno_max": 2.5,
+   "rallenta_tick": 60, "rallenta_tick_per_forza": 5, "rallenta_tick_max": 200
+  },
+  "alabarda": {
+   "attiva": 1, "costo_molt": 1.4,
+   "ricarica_tick": 160, "ricarica_tick_per_forza": -5, "ricarica_tick_min": 60,
+   "raggio": 4.0, "raggio_per_forza": 0.3, "raggio_max": 10.0,
+   "molt_danno": 0.8, "molt_danno_per_forza": 0.06, "molt_danno_max": 2.2
+  },
+  "stocco": {
+   "attiva": 1, "costo_molt": 0.5,
+   "finestra_tick": 30,
+   "colpi_max": 5,
+   "velocita_per_colpo": 0.08, "velocita_per_colpo_per_forza": 0.004, "velocita_per_colpo_max": 0.2
+  },
+  "falcetto": {
+   "attiva": 1, "costo_molt": 1.2,
+   "ricarica_tick": 180, "ricarica_tick_per_forza": -6, "ricarica_tick_min": 80,
+   "raggio": 3.0, "raggio_per_forza": 0.25, "raggio_max": 8.0,
+   "molt_danno": 0.6, "molt_danno_per_forza": 0.05, "molt_danno_max": 1.8,
+   "sangue_secondi": 5, "sangue_secondi_per_forza": 0.5, "sangue_secondi_max": 15,
+   "sangue_molt": 0.12, "sangue_molt_per_forza": 0.01, "sangue_molt_max": 0.5
+  },
+  "artigli": {
+   "attiva": 1, "costo_molt": 0.15,
+   "finestra_tick": 20,
+   "ruba_percento": 8, "ruba_percento_per_forza": 0.5, "ruba_percento_max": 40,
+   "ruba_tetto_cuori": 6
+  },
+  "arco": {
+   "attiva": 1, "costo_molt": 1.0,
+   "ricarica_tick": 80, "ricarica_tick_per_forza": -3, "ricarica_tick_min": 30,
+   "velocita_minima": 2.6,
+   "perfora": 2, "perfora_per_forza": 0.34, "perfora_max": 6,
+   "molt_danno": 1.4, "molt_danno_per_forza": 0.05, "molt_danno_max": 3.0
+  },
+  "balestra": {
+   "attiva": 1, "costo_molt": 1.0,
+   "ricarica_tick": 80, "ricarica_tick_per_forza": -3, "ricarica_tick_min": 30,
+   "ignora_armatura": 0.4, "ignora_armatura_per_forza": 0.03, "ignora_armatura_max": 0.9,
+   "perfora": 1, "perfora_per_forza": 0.2, "perfora_max": 4,
+   "molt_danno": 1.2, "molt_danno_per_forza": 0.04, "molt_danno_max": 2.5
+  },
+  "bastone": {
+   "attiva": 1, "costo_molt": 0,
+   "meno_costo": 0.10, "meno_costo_per_forza": 0.01, "meno_costo_max": 0.5,
+   "piu_potenza": 0.10, "piu_potenza_per_forza": 0.01, "piu_potenza_max": 1.0
+  },
+  "scudo": {
+   "attiva": 1, "costo_molt": 0.8,
+   "ricarica_tick": 100, "ricarica_tick_per_forza": -3, "ricarica_tick_min": 40,
+   "finestra_tick": 8,
+   "assorbi_percento": 50, "assorbi_percento_per_forza": 2, "assorbi_percento_max": 100,
+   "assorbi_tetto_cuori": 2, "assorbi_tetto_cuori_per_forza": 0.4, "assorbi_tetto_cuori_max": 10,
+   "spinta": 0.6
+  }
+ },
+
+ "bastone_attributi_potenza": ["irons_spellbooks:spell_power", "spell_power:generic"]
+}

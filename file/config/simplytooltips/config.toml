@@ -4,15 +4,15 @@ enableTooltipRendering = true
 
 [general]
 scrollableTooltip = true
-tooltipTabs = true
+tooltipTabs = false
 applyTooltipsToVanillaItems = false
 applyTooltipsToModItems = false
 
 [layout]
 padding = 10
 lineSpacing = 1
-maxTextWidth = 160
-maxBodyHeight = 160
+maxTextWidth = 300
+maxBodyHeight = 400
 
 [animation]
 animationResetDelayMs = 180

@@ -7,52 +7,5 @@
   ],
   "type": "hazennstuff:muramasa",
   "minEP": 18000,
-  "epGain": 0.02,
-  "uniqueEvolutions": [
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.attack_damage",
-          "amount": 2,
-          "slot": "mainhand"
-        },
-        {
-          "type": "tensura:max_magicule",
-          "amount": 2000,
-          "slot": "mainhand"
-        }
-      ]
-    },
-    {
-      "EP": 225000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.attack_damage",
-          "amount": 4,
-          "slot": "mainhand"
-        },
-        {
-          "type": "tensura:max_magicule",
-          "amount": 6000,
-          "slot": "mainhand"
-        }
-      ]
-    },
-    {
-      "EP": 750000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.attack_damage",
-          "amount": 7,
-          "slot": "mainhand"
-        },
-        {
-          "type": "tensura:max_magicule",
-          "amount": 15000,
-          "slot": "mainhand"
-        }
-      ]
-    }
-  ]
+  "epGain": 0.02
 }

@@ -2,37 +2,5 @@
   "type": "tensura:monster_leather_leggings_special_a",
   "minEP": 52000,
   "maxEP": 750000,
-  "epGain": 0.005,
-  "uniqueEvolutions": [
-    {
-      "EP": 225000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "legs"
-        }
-      ]
-    },
-    {
-      "EP": 750000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "legs"
-        }
-      ]
-    }
-  ]
+  "epGain": 0.005
 }

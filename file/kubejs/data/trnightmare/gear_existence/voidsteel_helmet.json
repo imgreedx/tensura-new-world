@@ -6,38 +6,6 @@
   "engravings": {
     "trnightmare:abyssal_coat": 3
   },
-  "uniqueEvolutions": [
-    {
-      "EP": 1375000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "head"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "head"
-        }
-      ]
-    },
-    {
-      "EP": 1500000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "head"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "head"
-        }
-      ]
-    }
-  ],
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

@@ -2,28 +2,6 @@
   "type": "witcher_rpg:dark_steel_witcher_sword",
   "minEP": 13500,
   "epGain": 0.01,
-  "uniqueEvolutions": [
-    {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.attack_damage",
-          "amount": 2,
-          "slot": "mainhand"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.attack_damage",
-          "amount": 4,
-          "slot": "mainhand"
-        }
-      ]
-    }
-  ],
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

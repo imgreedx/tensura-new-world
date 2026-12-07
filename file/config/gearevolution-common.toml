@@ -11,7 +11,7 @@
 	#When true, bundled gear gets small attribute bonuses at ~25%, ~50%, and ~75% of current tier max EP.
 	#Tensura still applies its own EP and evolution rules; this only adds milestone modifiers from addon data.
 	#Default is false for safer public balance; existing config files keep their saved value.
-	enableStatScaling = true
+	enableStatScaling = false
 	#Multiplies attack_damage from those milestones (bundled chains). 1.0 = designed defaults.
 	#Changing this updates the addon's owned milestone modifiers when tracked gear is reconciled (re-equip it, mine once, or rejoin).
 	#Very high damage on weapons usually stacks with Tensura base stats, traits, and other mods—lower this to tame milestone contribution.

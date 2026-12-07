@@ -2,38 +2,6 @@
   "type": "elemental_wizards_rpg:netherite_kelp_legs",
   "minEP": 9000,
   "epGain": 0.01,
-  "uniqueEvolutions": [
-    {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "legs"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "legs"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "legs"
-        }
-      ]
-    }
-  ],
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

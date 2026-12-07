@@ -2,38 +2,6 @@
   "type": "paladins:netherite_prior_robe_feet",
   "minEP": 9000,
   "epGain": 0.01,
-  "uniqueEvolutions": [
-    {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "feet"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "feet"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "feet"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "feet"
-        }
-      ]
-    }
-  ],
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

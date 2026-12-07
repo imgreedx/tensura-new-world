@@ -2,38 +2,6 @@
   "type": "forcemaster_rpg:aken_head",
   "minEP": 13500,
   "epGain": 0.01,
-  "uniqueEvolutions": [
-    {
-      "EP": 18000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "head"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "head"
-        }
-      ]
-    },
-    {
-      "EP": 52000,
-      "attributes": [
-        {
-          "type": "minecraft:generic.armor",
-          "amount": 1,
-          "slot": "head"
-        },
-        {
-          "type": "minecraft:generic.armor_toughness",
-          "amount": 0.5,
-          "slot": "head"
-        }
-      ]
-    }
-  ],
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

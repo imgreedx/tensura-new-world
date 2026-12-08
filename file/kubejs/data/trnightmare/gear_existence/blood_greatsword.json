@@ -1,0 +1,12 @@
+{
+  "type": "trnightmare:blood_greatsword",
+  "minEP": 0,
+  "maxEP": 2000000,
+  "epGain": 0.01,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

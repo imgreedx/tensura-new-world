@@ -1,0 +1,12 @@
+{
+  "type": "tensuramoreskills:caedros_ashen_halberd",
+  "minEP": 0,
+  "maxEP": 5000000,
+  "epGain": 0.01,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tensuramoreskills"
+    }
+  ]
+}

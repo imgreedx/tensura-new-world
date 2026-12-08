@@ -1,0 +1,12 @@
+{
+  "type": "witcher_rpg:reach_of_the_damned_sword",
+  "minEP": 0,
+  "maxEP": 225000,
+  "epGain": 0.01,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witcher_rpg"
+    }
+  ]
+}

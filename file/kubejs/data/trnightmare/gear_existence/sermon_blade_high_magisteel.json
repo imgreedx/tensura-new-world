@@ -1,0 +1,12 @@
+{
+  "type": "trnightmare:sermon_blade_high_magisteel",
+  "minEP": 0,
+  "maxEP": 225000,
+  "epGain": 0.01,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

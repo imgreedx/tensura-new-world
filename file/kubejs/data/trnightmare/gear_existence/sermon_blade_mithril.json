@@ -1,0 +1,12 @@
+{
+  "type": "trnightmare:sermon_blade_mithril",
+  "minEP": 0,
+  "maxEP": 750000,
+  "epGain": 0.01,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trnightmare"
+    }
+  ]
+}

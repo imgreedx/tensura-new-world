@@ -510,7 +510,36 @@
     "aquaculture:stone_fillet_knife",
     "aquaculture:wooden_fillet_knife",
     "twilightforest:stale_bread",
-    "occultism:soul_shattered"
+    "occultism:soul_shattered",
+    "alexsmobs:fedora",
+    "alexsmobs:sombrero",
+    "alexsmobs:tarantula_hawk_elytra",
+    "create:cardboard_helmet",
+    "create:cardboard_chestplate",
+    "create:cardboard_leggings",
+    "create:cardboard_boots",
+    "create:potato_cannon",
+    "magistuarmory:ecranche_decoration",
+    "magistuarmory:hood_decoration",
+    "magistuarmory:rondel_decoration",
+    "magistuarmory:crown_decoration",
+    "magistuarmory:flowercrown_decoration",
+    "magistuarmory:minicrown_decoration",
+    "magistuarmory:pantyhose",
+    "mekanism:hazmat_mask",
+    "mekanism:hazmat_gown",
+    "mekanism:hazmat_pants",
+    "mekanism:hazmat_boots",
+    "mekanism:hdpe_elytra",
+    "minecraft:elytra",
+    "twilightforest:travellers_wings",
+    "farmersdelight:flint_knife",
+    "farmersdelight:iron_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:netherite_knife",
+    "flavored:knife",
+    "aquaculturedelight:neptunium_knife"
   ],
   "boss_indossato": {
     "_nota": "Boss che lasciano solo materiali: alla morte per mano di un giocatore, con questa probabilita', lasciano UN pezzo che indossano davvero (arma o armatura del sistema), al grado scritto qui (dal rango: F-E 1, D 2, C 3, B 4, A 5, S 7, S+ 8) e con la cornice Unica.",
@@ -18080,6 +18109,640 @@
     "tensura:severer_blade": {
       "grado": 5,
       "scala": "armi",
+      "successore": ""
+    },
+    "ae2:certus_quartz_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "ae2:certus_quartz_axe": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "ae2:nether_quartz_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "ae2:nether_quartz_axe": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "ae2:fluix_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "ae2:fluix_axe": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "alexsmobs:spiked_turtle_shell": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "alexsmobs:moose_headgear": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "aquamirae:maze_rose": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "molt": 0.929,
+      "grado_max": 11,
+      "unica": true
+    },
+    "aquamirae:salvager_suit": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "aquamirae:salvager_waders": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "aquamirae:abyssal_heaume": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "tensura:charybdis_scalemail_helmet"
+    },
+    "aquamirae:abyssal_tiara": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "tensura:charybdis_scalemail_helmet"
+    },
+    "archers_expansion:bounty_hunter_head": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:bounty_hunter_chest": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:bounty_hunter_legs": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:bounty_hunter_feet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:polar_stalker_head": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:polar_stalker_chest": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:polar_stalker_legs": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:polar_stalker_feet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:sentinel_archer_head": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:sentinel_archer_chest": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:sentinel_archer_legs": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "archers_expansion:sentinel_archer_feet": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "berserker_rpg:warlord_head": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "berserker_rpg:warlord_chest": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "berserker_rpg:warlord_legs": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "berserker_rpg:warlord_feet": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "forcemaster_rpg:billporon_head": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "forcemaster_rpg:billporon_chest": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "forcemaster_rpg:billporon_legs": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "forcemaster_rpg:billporon_feet": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:hurricane_robe_head": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:hurricane_robe_chest": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:hurricane_robe_legs": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:hurricane_robe_feet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:mountain_robe_head": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:mountain_robe_chest": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:mountain_robe_legs": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:mountain_robe_feet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:ocean_robe_head": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:ocean_robe_chest": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:ocean_robe_legs": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:ocean_robe_feet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "cataclysm:bulwark_of_the_flame": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.527,
+      "grado_max": 11,
+      "unica": true
+    },
+    "cataclysm:athame": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "create:copper_backtank": {
+      "grado": 0,
+      "scala": "armature",
+      "successore": ""
+    },
+    "create:netherite_backtank": {
+      "grado": 3,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:grimoire_staff": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_blazeborne_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_blazeborne_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_blazeborne_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_blazeborne_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:chlorophyte_headgear": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:shadowwalker_enderman_blindfold": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:shadowwalker_enderman_masked": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "magistuarmory:club": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:pitchfork": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:rusted_bastardsword": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:rusted_heavymace": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:barbedclub": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:blacksmith_hammer": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:messer_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:noble_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "magistuarmory:coif": {
+      "grado": 0,
+      "scala": "armature",
+      "successore": ""
+    },
+    "magistuarmory:grand_bascinet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mekanism:electric_bow": {
+      "grado": 3,
+      "scala": "archi",
+      "successore": ""
+    },
+    "mekanism:mekasuit_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mekanism:mekasuit_bodyarmor": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mekanism:mekasuit_pants": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mekanism:mekasuit_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:dm_helmet": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "projecte:rm_helmet"
+    },
+    "projecte:dm_chestplate": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "projecte:rm_chestplate"
+    },
+    "projecte:dm_leggings": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "projecte:rm_leggings"
+    },
+    "projecte:dm_boots": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": "projecte:rm_boots"
+    },
+    "projecte:rm_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:rm_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:rm_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:rm_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:gem_helmet": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:gem_chestplate": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:gem_leggings": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:gem_boots": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "projecte:dm_sword": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "projecte:rm_sword"
+    },
+    "projecte:dm_axe": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "projecte:rm_axe"
+    },
+    "projecte:rm_sword": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "projecte:rm_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "samurai_dynasty:yumi": {
+      "grado": 1,
+      "scala": "archi",
+      "successore": ""
+    },
+    "simplyswords:magic_estoc": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.354,
+      "grado_max": 11,
+      "unica": true
+    },
+    "simplyswords:twilight": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.354,
+      "grado_max": 11,
+      "unica": true
+    },
+    "tensura:kunai": {
+      "grado": 1,
+      "scala": "archi",
+      "successore": ""
+    },
+    "tensura:walther_p99": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": ""
+    },
+    "trnightmare:caliburn": {
+      "grado": 10,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.0,
+      "grado_max": 11,
+      "unica": true
+    },
+    "trnightmare:excalibur": {
+      "grado": 10,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.0,
+      "grado_max": 11,
+      "unica": true
+    },
+    "trnightmare:lostvayne": {
+      "grado": 8,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.0,
+      "grado_max": 11,
+      "unica": true
+    },
+    "trnightmare:dragon_seal": {
+      "grado": 7,
+      "scala": "armi",
+      "successore": "",
+      "molt": 1.0,
+      "grado_max": 11,
+      "unica": true
+    },
+    "mysticalagriculture:inferium_sword": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": "mysticalagriculture:prudentium_sword"
+    },
+    "mysticalagriculture:inferium_axe": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": "mysticalagriculture:prudentium_axe"
+    },
+    "mysticalagriculture:inferium_bow": {
+      "grado": 1,
+      "scala": "archi",
+      "successore": "mysticalagriculture:prudentium_bow"
+    },
+    "mysticalagriculture:prudentium_sword": {
+      "grado": 2,
+      "scala": "armi",
+      "successore": "mysticalagriculture:tertium_sword"
+    },
+    "mysticalagriculture:prudentium_axe": {
+      "grado": 2,
+      "scala": "armi",
+      "successore": "mysticalagriculture:tertium_axe"
+    },
+    "mysticalagriculture:prudentium_bow": {
+      "grado": 2,
+      "scala": "archi",
+      "successore": "mysticalagriculture:tertium_bow"
+    },
+    "mysticalagriculture:tertium_sword": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": "mysticalagriculture:imperium_sword"
+    },
+    "mysticalagriculture:tertium_axe": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": "mysticalagriculture:imperium_axe"
+    },
+    "mysticalagriculture:tertium_bow": {
+      "grado": 3,
+      "scala": "archi",
+      "successore": "mysticalagriculture:imperium_bow"
+    },
+    "mysticalagriculture:imperium_sword": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "mysticalagriculture:supremium_sword"
+    },
+    "mysticalagriculture:imperium_axe": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "mysticalagriculture:supremium_axe"
+    },
+    "mysticalagriculture:imperium_bow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": "mysticalagriculture:supremium_bow"
+    },
+    "mysticalagriculture:supremium_sword": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": "mysticalagriculture:awakened_supremium_sword"
+    },
+    "mysticalagriculture:supremium_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": "mysticalagriculture:awakened_supremium_axe"
+    },
+    "mysticalagriculture:supremium_bow": {
+      "grado": 5,
+      "scala": "archi",
+      "successore": "mysticalagriculture:awakened_supremium_bow"
+    },
+    "mysticalagriculture:awakened_supremium_sword": {
+      "grado": 6,
+      "scala": "armi",
+      "successore": ""
+    },
+    "mysticalagriculture:awakened_supremium_axe": {
+      "grado": 6,
+      "scala": "armi",
+      "successore": ""
+    },
+    "mysticalagriculture:awakened_supremium_bow": {
+      "grado": 6,
+      "scala": "archi",
+      "successore": ""
+    },
+    "mysticalagriculture:soulium_dagger": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "mysticalagriculture:inferium_crossbow": {
+      "grado": 1,
+      "scala": "archi",
+      "successore": "mysticalagriculture:prudentium_crossbow"
+    },
+    "mysticalagriculture:prudentium_crossbow": {
+      "grado": 2,
+      "scala": "archi",
+      "successore": "mysticalagriculture:tertium_crossbow"
+    },
+    "mysticalagriculture:tertium_crossbow": {
+      "grado": 3,
+      "scala": "archi",
+      "successore": "mysticalagriculture:imperium_crossbow"
+    },
+    "mysticalagriculture:imperium_crossbow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": "mysticalagriculture:supremium_crossbow"
+    },
+    "mysticalagriculture:supremium_crossbow": {
+      "grado": 5,
+      "scala": "archi",
+      "successore": "mysticalagriculture:awakened_supremium_crossbow"
+    },
+    "mysticalagriculture:awakened_supremium_crossbow": {
+      "grado": 6,
+      "scala": "archi",
       "successore": ""
     }
   }

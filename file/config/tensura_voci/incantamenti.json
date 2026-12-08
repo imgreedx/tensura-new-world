@@ -1,0 +1,459 @@
+{
+  "_spiegazione": [
+    "Incantamenti coerenti con tutte le mod (utente, 08/12/2026: 'tutti gli incantamenti devono valere per tutte le mod').",
+    "infinito: l'incantamento Spell Infinity (spell_engine:spell_infinity) azzera il costo in Magicule delle magie di Spell Engine (spell_engine = 1.0, come nella mod d'origine che toglie le rune). Su Tensura, Iron's e Ars toglie solo la parte indicata in 'altre' (0.5 = meta' costo): un infinito vero su tutto e' troppo forte per Tensura.",
+    "ponte: per ogni incantamento indosso o in mano (come nella mod d'origine) si leggono i suoi effetti sugli attributi; se l'attributo d'origine e' in questa tabella, lo stesso valore (per fattore) va agli attributi di destinazione. 'op': base (+% sul valore base), valore (+ fisso), totale (+% finale). Gli attributi di una mod assente si saltano da soli.",
+    "speciali: incantamenti che non usano attributi (protezioni) tradotti in un attributo, per livello.",
+    "ricarica: attributi d'origine che riducono la ricarica delle abilita' di Tensura (ricarica / (1 + somma)).",
+    "curios: conta anche gli incantamenti su oggetti negli slot Curios (solo quelli con slot 'any', come i libri di magia).",
+    "Magic Protection di Spell Power vale gia' contro i danni magici di Tensura perche' i tipi di danno magico di Tensura sono nel tag c:is_magic (data/c/tags/damage_type/is_magic.json); qui resta solo il ponte verso la resistenza agli incantesimi di Iron's."
+  ],
+  "attiva": true,
+  "infinito": {
+    "spell_engine": 1.0,
+    "altre": 0.5
+  },
+  "curios": true,
+  "ricarica": [
+    "spell_power:haste",
+    "irons_spellbooks:cooldown_reduction"
+  ],
+  "speciali": [
+    {
+      "incantamento": "spell_power:magic_protection",
+      "attributo": "irons_spellbooks:spell_resist",
+      "per_livello": 0.08,
+      "op": "base"
+    }
+  ],
+  "ponte": {
+    "spell_power:generic": [
+      {
+        "attributo": "tensura:earth_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:flame_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:light_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:wind_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:gravity_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:lightning_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "witcher_rpg:sign_intensity": [
+      {
+        "attributo": "tensura:earth_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:flame_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:light_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:wind_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:gravity_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "tensura:lightning_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:spell_power",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:generic",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:fire": [
+      {
+        "attributo": "tensura:flame_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:fire_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:frost": [
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:ice_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:arcane": [
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:ender_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:lightning": [
+      {
+        "attributo": "tensura:lightning_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:lightning_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:soul": [
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:blood_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:healing": [
+      {
+        "attributo": "tensura:light_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:holy_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:earth": [
+      {
+        "attributo": "tensura:earth_boost",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:air": [
+      {
+        "attributo": "tensura:wind_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:evocation_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:water": [
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:nature": [
+      {
+        "attributo": "irons_spellbooks:nature_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "spell_power:haste": [
+      {
+        "attributo": "irons_spellbooks:cooldown_reduction",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:cast_time_reduction",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:fire_spell_power": [
+      {
+        "attributo": "tensura:flame_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:fire",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:ice_spell_power": [
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:frost",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:lightning_spell_power": [
+      {
+        "attributo": "tensura:lightning_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:lightning",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:holy_spell_power": [
+      {
+        "attributo": "tensura:light_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:healing",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:ender_spell_power": [
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:arcane",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:blood_spell_power": [
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:soul",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:evocation_spell_power": [
+      {
+        "attributo": "tensura:wind_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:air",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:nature_spell_power": [
+      {
+        "attributo": "tensura:earth_boost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:nature",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:earth",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:eldritch_spell_power": [
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      }
+    ],
+    "hazentouvelib:cosmic_spell_power": [
+      {
+        "attributo": "tensura:space_boost",
+        "fattore": 1.0
+      }
+    ],
+    "hazentouvelib:shadow_spell_power": [
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      }
+    ],
+    "hazentouvelib:radiance_spell_power": [
+      {
+        "attributo": "tensura:light_boost",
+        "fattore": 1.0
+      }
+    ],
+    "aces_spell_utils:hydro_spell_power": [
+      {
+        "attributo": "tensura:water_boost",
+        "fattore": 1.0
+      }
+    ],
+    "aces_spell_utils:ritual_spell_power": [
+      {
+        "attributo": "tensura:darkness_boost",
+        "fattore": 1.0
+      }
+    ],
+    "aces_spell_utils:technomancy_spell_power": [
+      {
+        "attributo": "tensura:lightning_boost",
+        "fattore": 1.0
+      }
+    ],
+    "irons_spellbooks:max_mana": [
+      {
+        "attributo": "tensura:max_magicule",
+        "fattore": 200.0,
+        "op": "valore"
+      }
+    ],
+    "irons_spellbooks:mana_regen": [
+      {
+        "attributo": "tensura:magicule_regeneration_multiplier",
+        "fattore": 1.0
+      }
+    ],
+    "ars_nouveau:ars_nouveau.perk.max_mana": [
+      {
+        "attributo": "tensura:max_magicule",
+        "fattore": 200.0,
+        "op": "valore"
+      }
+    ],
+    "ars_nouveau:ars_nouveau.perk.mana_regen": [
+      {
+        "attributo": "tensura:magicule_regeneration_multiplier",
+        "fattore": 0.05
+      }
+    ],
+    "tensura:flame_boost": [
+      {
+        "attributo": "spell_power:fire",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:fire_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:water_boost": [
+      {
+        "attributo": "spell_power:frost",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "spell_power:water",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:ice_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:lightning_boost": [
+      {
+        "attributo": "spell_power:lightning",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:lightning_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:light_boost": [
+      {
+        "attributo": "spell_power:healing",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:holy_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:darkness_boost": [
+      {
+        "attributo": "spell_power:soul",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:blood_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:space_boost": [
+      {
+        "attributo": "spell_power:arcane",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:ender_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:earth_boost": [
+      {
+        "attributo": "spell_power:earth",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:nature_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:wind_boost": [
+      {
+        "attributo": "spell_power:air",
+        "fattore": 1.0
+      },
+      {
+        "attributo": "irons_spellbooks:evocation_spell_power",
+        "fattore": 1.0
+      }
+    ],
+    "tensura:magic_resistance": [
+      {
+        "attributo": "irons_spellbooks:spell_resist",
+        "fattore": 1.0
+      }
+    ]
+  }
+}

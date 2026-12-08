@@ -1,6 +1,6 @@
 {
-"versione": 26,
-"data": "08/12/2026 05:06",
+"versione": 27,
+"data": "08/12/2026 13:54",
 "file": [
 {
 "p": "mods/AI-Improvements-1.21-0.5.3.jar",
@@ -1488,9 +1488,9 @@
 "u": "https://edge.forgecdn.net/files/9260/652/skin-wardrobe-neoforge-1.21.1-1.0.jar"
 },
 {
-"p": "mods/skindeep-0.5.1-1.21.1-neoforge.jar",
-"s": "3a8b1824d66e90c5b7b6cb82b59f229d56818e02",
-"u": "https://edge.forgecdn.net/files/10022/418/skindeep-0.5.1-1.21.1-neoforge.jar"
+"p": "mods/skindeep-0.7.0-1.21.1-neoforge.jar",
+"s": "7e667bcc5716abcb4234e629407171f58b9b96fd",
+"u": "https://edge.forgecdn.net/files/10117/428/skindeep-0.7.0-1.21.1-neoforge.jar"
 },
 {
 "p": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
@@ -1669,7 +1669,7 @@
 },
 {
 "p": "mods/tensura_voci-1.0.0.jar",
-"s": "330884d7c46833a5ff9a2edb1496052f24b8dc3e",
+"s": "e7d4a2b6fc65076458f165ef32bc7ade2b61d950",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/mods/tensura_voci-1.0.0.jar"
 },
 {
@@ -2459,7 +2459,7 @@
 },
 {
 "p": "config/ftbchunks-client.snbt",
-"s": "6f2ee38e7319f12a22b1b334d92a442937dc90eb",
+"s": "3198275f4245abff344c398d2d7a5b13697a149c",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/ftbchunks-client.snbt"
 },
 {
@@ -2579,7 +2579,7 @@
 },
 {
 "p": "config/iris.properties",
-"s": "7dad2aacd8fb86adbd60e9adc0070e5c81334fd0",
+"s": "da9a085a06c9ede5c9a7e735b97a41a0dee8eee3",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/iris.properties"
 },
 {
@@ -5209,7 +5209,7 @@
 },
 {
 "p": "config/fabric/indigo-renderer.properties",
-"s": "75913820a90200b5e002fc3b225ba48660827d68",
+"s": "c575673b62362ddf060204d74d8d5c0542568039",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/fabric/indigo-renderer.properties"
 },
 {
@@ -6179,12 +6179,12 @@
 },
 {
 "p": "config/jei/world/server/Server Tensura (swi-54657_dg_vg 22285)/bookmarks.json",
-"s": "b65f7ac9c1be234cd0ed79b92e28216e07a96ee7",
+"s": "e810964f88f6b5671e809c37c1968640d26ca74f",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/jei/world/server/Server%20Tensura%20%28swi-54657_dg_vg%2022285%29/bookmarks.json"
 },
 {
 "p": "config/jei/world/server/Server Tensura (swi-54657_dg_vg 22285)/lookupHistory.json",
-"s": "4ad5ede5f1c94baa0b83ac92457a5be43a7fe398",
+"s": "78d071c1f3b146c4de0bc6d3e944931a04fe0f7f",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/jei/world/server/Server%20Tensura%20%28swi-54657_dg_vg%2022285%29/lookupHistory.json"
 },
 {
@@ -12174,7 +12174,7 @@
 },
 {
 "p": "config/tensura_voci/armi_abilita.json",
-"s": "ba75033791fc5ddcd736c6011df9a485603cee7e",
+"s": "05e53363b8a5249d3ff37960b1c645042ddbda5a",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/tensura_voci/armi_abilita.json"
 },
 {
@@ -12204,13 +12204,18 @@
 },
 {
 "p": "config/tensura_voci/gradi.json",
-"s": "c66cdb39a01dbc3381339c69522483a675672080",
+"s": "2471e9fe0a3e36159be14f95ca3f18845f01ab0f",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/tensura_voci/gradi.json"
 },
 {
 "p": "config/tensura_voci/hud.json",
 "s": "1b7ebde7bbf10dfb7e944fcda5fdc17d4b20bcf7",
 "u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/tensura_voci/hud.json"
+},
+{
+"p": "config/tensura_voci/incantamenti.json",
+"s": "7fab03d52bb5c5c685b8c88ffc64e76388ec42bb",
+"u": "https://raw.githubusercontent.com/imgreedx/tensura-new-world/main/file/config/tensura_voci/incantamenti.json"
 },
 {
 "p": "config/tensura_voci/mentori.json",
@@ -43808,6 +43813,7 @@
 "mods/potion_combiner-1.21.1-Neoforge-1.0.0.jar",
 "mods/punchy-moves-1.0.9b-neoforge-1.21.1.jar",
 "mods/samurai_dynasty-0.1.4-1.21.1.jar",
-"mods/skindeep-0.2.0-1.21.1-neoforge.jar"
+"mods/skindeep-0.2.0-1.21.1-neoforge.jar",
+"mods/skindeep-0.5.1-1.21.1-neoforge.jar"
 ]
 }

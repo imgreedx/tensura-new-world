@@ -495,27 +495,27 @@
  },
  "mysticism:engineer": {
   "overview": [
-   "Costruisci Sentry o Dispenser permanenti e piazza una barriera temporanea. Il numero di macchine segue i limiti del server. Nessun mantenimento."
+   "Costruisci Sentinelle e Distributori permanenti e crei una bolla protettiva. Puoi avere al massimo 2 macchine per tipo: se ne costruisci una terza, la più vecchia sparisce. Apprenderla costa {cfg:mysticism_unique.Engineer.mpAcquirement} Magicule."
   ],
   "mastery": [
-   "Cambia i prezzi delle macchine, la ricarica di costruzione e la durata/ricarica dello scudo come indicato sotto."
+   "Con la padronanza la costruzione si ricarica prima e la bolla dura di più. I costi non cambiano."
   ],
   "modes": {
    "build": {
     "text": [
-     "Tieni premuto per 5 secondi per costruire la macchina selezionata su un terreno adatto entro 3 blocchi. La Sentry costa {cfg:mysticism_unique.Engineer.buildSentryCost} MP; il Dispenser costa {cfg:mysticism_unique.Engineer.buildDispenserCost} MP. Il pack addebita il costo solo a costruzione valida. Ricarica: {cfg:mysticism_unique.Engineer.buildCooldown} secondi."
+     "Tieni premuto 5 secondi per costruire la macchina scelta con la rotella, su un blocco solido entro 3 blocchi. La Sentinella costa {cfg:mysticism_unique.Engineer.buildSentryCost} Magicule, il Distributore {cfg:mysticism_unique.Engineer.buildDispenserCost}. Se non ti bastano, il Grande Saggio ti avvisa e non costruisci niente. Ricarica: {cfg:mysticism_unique.Engineer.buildCooldown} secondi."
     ],
     "mastery": [
-     "Il prezzo di Sentry diventa {cfg:mysticism_unique.Engineer.buildSentryCostMastered} MP e quello di Dispenser {cfg:mysticism_unique.Engineer.buildDispenserCostMastered} MP; in questo pack entrambi i prezzi restano invariati. La ricarica scende a {cfg:mysticism_unique.Engineer.buildCooldownMastered} secondi."
+     "La ricarica scende a {cfg:mysticism_unique.Engineer.buildCooldownMastered} secondi. I costi restano uguali."
     ]
    },
    "bubble shield": {
     "text": [
-     "Piazza ai tuoi piedi, su terreno solido, una bolla di {cfg:mysticism_unique.Engineer.bubbleShieldSize} blocchi che dura {cfg:mysticism_unique.Engineer.bubbleShieldLifespan|sec}. Tu e i tuoi alleati potete attraversarla; gli altri vengono bloccati. La barriera ha 100 HP e respinge i danni che arrivano da fuori.",
-     "In questa versione dell'addon non costa MP/AP. Ricarica: {cfg:mysticism_unique.Engineer.bubbleShieldCooldown} secondi."
+     "Crea ai tuoi piedi, su terreno solido, una bolla di {cfg:mysticism_unique.Engineer.bubbleShieldSize} blocchi che dura {cfg:mysticism_unique.Engineer.bubbleShieldLifespan|sec}. Tu e i tuoi alleati la attraversate, gli altri restano fuori. Non si può rompere: sparisce solo quando finisce il tempo.",
+     "Costa {cfg:mysticism_unique.Engineer.bubbleShieldCost} Magicule. Ricarica: {cfg:mysticism_unique.Engineer.bubbleShieldCooldown} secondi."
     ],
     "mastery": [
-     "Estende la durata a {cfg:mysticism_unique.Engineer.bubbleShieldLifespanMastered|sec} e riduce la ricarica a {cfg:mysticism_unique.Engineer.bubbleShieldCooldownMastered} secondi. Dimensione, HP della barriera e costo gratuito restano invariati."
+     "La bolla dura {cfg:mysticism_unique.Engineer.bubbleShieldLifespanMastered|sec} e la ricarica scende a {cfg:mysticism_unique.Engineer.bubbleShieldCooldownMastered} secondi. Dimensione e costo restano uguali."
     ]
    }
   }

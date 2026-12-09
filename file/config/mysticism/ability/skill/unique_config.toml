@@ -328,7 +328,7 @@
 	#The magicule cost of the Bubble Shield mode when the skill is mastered.
 	bubbleShieldCostMastered = 1000.0
 	#Should the Bubble Shield be able to be destroyed from within? ("true" = yes/"false" = no)
-	bubbleShieldShouldHurt = false
+	bubbleShieldShouldHurt = true
 	#The size of the Bubble Shield in radius. Decimal values will crash your game.
 	bubbleShieldSize = 7.0
 	#The cooldown in seconds of the Bubble Shield mode.

@@ -1,0 +1,45 @@
+{
+  "race_id": "tennogamenolife:hartyleif",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un drago che porta il tuono nel respiro. Ogni battaglia deve essere una tempesta.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Dragon Mode",
+      "creator": "master",
+      "type": "tensura:dragon_mode"
+    },
+    {
+      "name": "Padroneggia Thunder Breath",
+      "creator": "master",
+      "type": "tensura:thunder_breath"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Sconfiggi The Harbinger",
+      "creator": "kill",
+      "type": "cataclysm:the_harbinger",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

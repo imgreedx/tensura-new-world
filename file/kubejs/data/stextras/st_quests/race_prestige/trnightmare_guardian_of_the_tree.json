@@ -1,0 +1,43 @@
+{
+  "race_id": "trnightmare:guardian_of_the_tree",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il guardiano dell'albero sacro delle fate. Proteggi la foresta e i suoi segreti.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Earth Domination",
+      "creator": "master",
+      "type": "tensura:earth_domination"
+    },
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    },
+    {
+      "name": "Padroneggia Healing",
+      "creator": "master",
+      "type": "tensura:healing"
+    },
+    {
+      "name": "Sconfiggi Elemental Colossus",
+      "creator": "kill",
+      "type": "tensura:elemental_colossus",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

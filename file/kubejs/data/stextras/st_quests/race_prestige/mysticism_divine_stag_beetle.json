@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_stag_beetle",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un cervo volante dalle corna d'acciaio. Chi ti affronta di petto finisce a terra.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 150 Pinch Beetle",
+      "creator": "kill",
+      "type": "twilightforest:pinch_beetle",
+      "amount": 150
+    },
+    {
+      "name": "Padroneggia Steel Strength",
+      "creator": "master",
+      "type": "tensura:steel_strength"
+    },
+    {
+      "name": "Padroneggia Giantification",
+      "creator": "master",
+      "type": "tensura:giantification"
+    },
+    {
+      "name": "Sconfiggi Orc Disaster",
+      "creator": "kill",
+      "type": "tensura:orc_disaster",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

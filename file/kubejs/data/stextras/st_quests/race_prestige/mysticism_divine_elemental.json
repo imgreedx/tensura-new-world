@@ -1,0 +1,41 @@
+{
+  "race_id": "mysticism:divine_elemental",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Sei uno spirito elementale arrivato al culmine. Tutti gli elementi si piegano alla tua volontà.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Earth Domination",
+      "creator": "master",
+      "type": "tensura:earth_domination"
+    },
+    {
+      "name": "Padroneggia Flame Domination",
+      "creator": "master",
+      "type": "tensura:flame_domination"
+    },
+    {
+      "name": "Padroneggia Water Domination",
+      "creator": "master",
+      "type": "tensura:water_domination"
+    },
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    }
+  ]
+}

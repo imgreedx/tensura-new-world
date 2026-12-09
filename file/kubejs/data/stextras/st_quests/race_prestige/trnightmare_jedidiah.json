@@ -1,0 +1,45 @@
+{
+  "race_id": "trnightmare:jedidiah",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il saggio che ha trovato la verità dell'oscurità. Scrivi il tuo nome tra gli studiosi che contano.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Thought Acceleration",
+      "creator": "master",
+      "type": "tensura:thought_acceleration"
+    },
+    {
+      "name": "Padroneggia 10 abilità Extra",
+      "creator": "master_type",
+      "type": "tensura:extra",
+      "amount": 10
+    },
+    {
+      "name": "Uccidi 100 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 100
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

@@ -81,8 +81,6 @@
 			shape: "circle"
 			size: 1.0d
 			tasks: [{
-				advancement: "naturesaura:get_book"
-				criterion: ""
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -94,14 +92,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				icon: {
-					components: {
-						"patchouli:book": "naturesaura:book"
-					}
-					id: "patchouli:guide_book"
-				}
 				id: "0CB2000000000002"
-				type: "advancement"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d

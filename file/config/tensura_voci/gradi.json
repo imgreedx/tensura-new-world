@@ -539,7 +539,26 @@
     "farmersdelight:diamond_knife",
     "farmersdelight:netherite_knife",
     "flavored:knife",
-    "aquaculturedelight:neptunium_knife"
+    "aquaculturedelight:neptunium_knife",
+    "minecraft:shulker_shell",
+    "supplementaries:wrench",
+    "supplementaries:bubble_blower",
+    "supplementaries:quiver",
+    "supplementaries:enderman_head",
+    "supplementaries:spider_head",
+    "species:wicked_mask",
+    "species:bewereager_head",
+    "species:ghoul_head",
+    "species:quake_head",
+    "species:harpoon",
+    "crittersandcompanions:grappling_hook",
+    "crittersandcompanions:iron_dragonfly_armor",
+    "crittersandcompanions:gold_dragonfly_armor",
+    "crittersandcompanions:diamond_dragonfly_armor",
+    "crittersandcompanions:netherite_dragonfly_armor",
+    "crittersandcompanions:pearl_necklace_1",
+    "crittersandcompanions:pearl_necklace_2",
+    "crittersandcompanions:pearl_necklace_3"
   ],
   "boss_indossato": {
     "_nota": "Boss che lasciano solo materiali: alla morte per mano di un giocatore, con questa probabilita', lasciano UN pezzo che indossano davvero (arma o armatura del sistema), al grado scritto qui (dal rango: F-E 1, D 2, C 3, B 4, A 5, S 7, S+ 8) e con la cornice Unica.",
@@ -18744,6 +18763,142 @@
       "grado": 6,
       "scala": "archi",
       "successore": ""
+    },
+    "species:spectralibur": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.444,
+      "unica": true
+    },
+    "species:crankbow": {
+      "grado": 2,
+      "scala": "archi",
+      "successore": ""
+    },
+    "species:ricoshield": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mutantmonsters:hulk_hammer": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.806,
+      "unica": true
+    },
+    "mutantmonsters:endersoul_hand": {
+      "grado": 1,
+      "scala": "armi",
+      "successore": ""
+    },
+    "mutantmonsters:creeper_shard": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "mutantmonsters:mutant_skeleton_skull": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mutantmonsters:mutant_skeleton_chestplate": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mutantmonsters:mutant_skeleton_leggings": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "mutantmonsters:mutant_skeleton_boots": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "graveyard:bone_dagger": {
+      "grado": 0,
+      "scala": "armi",
+      "successore": ""
+    },
+    "luminous_beasts:executioner_cowl_helmet": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "luminous_beasts:mummy_wraps_helmet": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "luminous_beasts:shellmet_helmet": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "luminous_beasts:pumpkin_helmet_helmet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "crittersandcompanions:acorn_hat": {
+      "grado": 0,
+      "scala": "armature",
+      "successore": ""
+    },
+    "supplementaries:slingshot": {
+      "grado": 0,
+      "scala": "archi",
+      "successore": ""
+    },
+    "graveyard:white_bone_staff": {
+      "grado": 7,
+      "scala": "magia",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.2,
+      "unica": true,
+      "livello": 2
+    },
+    "graveyard:black_bone_staff": {
+      "grado": 7,
+      "scala": "magia",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.2,
+      "unica": true,
+      "livello": 2
+    },
+    "graveyard:red_bone_staff": {
+      "grado": 7,
+      "scala": "magia",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.2,
+      "unica": true,
+      "livello": 2
+    },
+    "graveyard:cyan_bone_staff": {
+      "grado": 7,
+      "scala": "magia",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.2,
+      "unica": true,
+      "livello": 2
+    },
+    "graveyard:purple_bone_staff": {
+      "grado": 7,
+      "scala": "magia",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.2,
+      "unica": true,
+      "livello": 2
     }
   }
 }

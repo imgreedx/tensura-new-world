@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_drone_beetle",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno scarabeo fuco che accumula energia in ogni cellula. La scarica è la tua prima arma.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 150 Hell Caterpillar",
+      "creator": "kill",
+      "type": "tensura:hell_caterpillar",
+      "amount": 150
+    },
+    {
+      "name": "Padroneggia Lightning Domination",
+      "creator": "master",
+      "type": "tensura:lightning_domination"
+    },
+    {
+      "name": "Padroneggia Strengthen Body",
+      "creator": "master",
+      "type": "tensura:strengthen_body"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

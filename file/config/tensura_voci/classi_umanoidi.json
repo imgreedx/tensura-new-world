@@ -1,0 +1,471 @@
+{
+  "_nota": "Classi di Mob Classes per gli umanoidi di Tensura e delle altre mod (ClassiUmanoidi.java). Quando nasce un umanoide ostile o neutrale (natura, strutture, spawner; mai uova, evocati, creature col padrone, con nome, mentori, boss) ha una probabilita di ricevere UNA classe: armi e armature della classe e, per i maghi, una magia lanciata con Spell Engine. Il livello dell'equipaggiamento (0, 1, 2) dipende dal rango di spawn della creatura (progressione.rango_spawn in spawn.json): F-E = 0, D-C = 1, B = 2. Se una mod di classe manca, quella classe non esce. Le chiavi che iniziano con _ sono note.",
+  "attivo": true,
+  "probabilita": 0.2,
+  "_nota_rango": "Rango massimo (F E D C B A S) che puo ricevere una classe: le creature piu forti sono gia pericolose da sole.",
+  "rango_massimo": "B",
+  "vita_massima": 120,
+  "caduta_oggetti": 0.05,
+  "_nota_creature": "Creature che possono ricevere una classe: id esatti, oppure #tag di entita. Gli umanoidi di Tensura tengono l'equipaggiamento nel loro inventario (e da selvatici non lo lasciano cadere).",
+  "creature": [
+    "tensura:goblin",
+    "tensura:orc",
+    "tensura:lizardman",
+    "tensura:dwarf",
+    "tensura:falmuth_knight",
+    "tensura:skeleton",
+    "tensura:zombie",
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:bogged",
+    "minecraft:wither_skeleton",
+    "minecraft:vindicator",
+    "minecraft:pillager",
+    "minecraft:piglin",
+    "minecraft:piglin_brute"
+  ],
+  "_nota_mod": "Le altre mod: ogni mostro umanoide (ostile, forma in piedi) di questi spazi dei nomi puo ricevere una classe.",
+  "mod": [
+    "goety",
+    "cataclysm",
+    "samurai_dynasty",
+    "twilightforest",
+    "threateningly_mobs",
+    "magistuarmory",
+    "odyssey",
+    "mowziesmobs",
+    "wyrmroost",
+    "alexsmobs"
+  ],
+  "escluse": [
+    "minecraft:evoker",
+    "minecraft:illusioner",
+    "minecraft:witch",
+    "minecraft:vex",
+    "minecraft:zombie_villager",
+    "minecraft:drowned",
+    "#c:bosses"
+  ],
+  "_nota_armature": "Chi puo indossare le armature di classe: id, #tag o intere mod. Le armature di classe hanno modelli 3D per il corpo umano vanilla: su orchi, goblin e modelli diversi escono nere e viola. Le altre creature ricevono solo armi e magia.",
+  "armature_su": [
+    "minecraft"
+  ],
+  "_nota_classi": "Per ogni classe: peso (frequenza), mod richieste, arco (solo creature che sanno usare arco o balestra: scheletri, saccheggiatori, piglin), kit = 3 livelli di equipaggiamento (testa, petto, gambe, piedi, mano, seconda; mano_balestra per chi non usa l'arco), magia (id Spell Engine, potenza per livello, ricarica e tempo di lancio in tick, portata minima e massima).",
+  "classi": {
+    "paladino": {
+      "peso": 3,
+      "mod": [
+        "paladins"
+      ],
+      "kit": [
+        {
+          "testa": "paladins:paladin_armor_head",
+          "petto": "paladins:paladin_armor_chest",
+          "gambe": "paladins:paladin_armor_legs",
+          "piedi": "paladins:paladin_armor_feet",
+          "mano": "paladins:iron_mace",
+          "seconda": "paladins:iron_kite_shield"
+        },
+        {
+          "testa": "paladins:crusader_armor_head",
+          "petto": "paladins:crusader_armor_chest",
+          "gambe": "paladins:crusader_armor_legs",
+          "piedi": "paladins:crusader_armor_feet",
+          "mano": "paladins:diamond_mace",
+          "seconda": "paladins:diamond_kite_shield"
+        },
+        {
+          "testa": "paladins:netherite_crusader_armor_head",
+          "petto": "paladins:netherite_crusader_armor_chest",
+          "gambe": "paladins:netherite_crusader_armor_legs",
+          "piedi": "paladins:netherite_crusader_armor_feet",
+          "mano": "paladins:netherite_mace",
+          "seconda": "paladins:netherite_kite_shield"
+        }
+      ]
+    },
+    "ladro": {
+      "peso": 3,
+      "mod": [
+        "rogues"
+      ],
+      "kit": [
+        {
+          "testa": "rogues:rogue_armor_head",
+          "petto": "rogues:rogue_armor_chest",
+          "gambe": "rogues:rogue_armor_legs",
+          "piedi": "rogues:rogue_armor_feet",
+          "mano": "rogues:iron_dagger",
+          "seconda": "rogues:iron_dagger"
+        },
+        {
+          "testa": "rogues:assassin_armor_head",
+          "petto": "rogues:assassin_armor_chest",
+          "gambe": "rogues:assassin_armor_legs",
+          "piedi": "rogues:assassin_armor_feet",
+          "mano": "rogues:diamond_dagger",
+          "seconda": "rogues:diamond_dagger"
+        },
+        {
+          "testa": "rogues:netherite_assassin_armor_head",
+          "petto": "rogues:netherite_assassin_armor_chest",
+          "gambe": "rogues:netherite_assassin_armor_legs",
+          "piedi": "rogues:netherite_assassin_armor_feet",
+          "mano": "rogues:netherite_dagger",
+          "seconda": "rogues:netherite_dagger"
+        }
+      ]
+    },
+    "guerriero": {
+      "peso": 2,
+      "mod": [
+        "rogues"
+      ],
+      "kit": [
+        {
+          "testa": "rogues:warrior_armor_head",
+          "petto": "rogues:warrior_armor_chest",
+          "gambe": "rogues:warrior_armor_legs",
+          "piedi": "rogues:warrior_armor_feet",
+          "mano": "rogues:iron_double_axe"
+        },
+        {
+          "testa": "rogues:berserker_armor_head",
+          "petto": "rogues:berserker_armor_chest",
+          "gambe": "rogues:berserker_armor_legs",
+          "piedi": "rogues:berserker_armor_feet",
+          "mano": "rogues:diamond_double_axe"
+        },
+        {
+          "testa": "rogues:netherite_berserker_armor_head",
+          "petto": "rogues:netherite_berserker_armor_chest",
+          "gambe": "rogues:netherite_berserker_armor_legs",
+          "piedi": "rogues:netherite_berserker_armor_feet",
+          "mano": "rogues:netherite_double_axe"
+        }
+      ]
+    },
+    "arciere": {
+      "peso": 3,
+      "mod": [
+        "archers"
+      ],
+      "arco": true,
+      "kit": [
+        {
+          "testa": "archers:archer_armor_head",
+          "petto": "archers:archer_armor_chest",
+          "gambe": "archers:archer_armor_legs",
+          "piedi": "archers:archer_armor_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:rapid_crossbow"
+        },
+        {
+          "testa": "archers:ranger_armor_head",
+          "petto": "archers:ranger_armor_chest",
+          "gambe": "archers:ranger_armor_legs",
+          "piedi": "archers:ranger_armor_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:heavy_crossbow"
+        },
+        {
+          "testa": "archers:netherite_ranger_armor_head",
+          "petto": "archers:netherite_ranger_armor_chest",
+          "gambe": "archers:netherite_ranger_armor_legs",
+          "piedi": "archers:netherite_ranger_armor_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:netherite_heavy_crossbow"
+        }
+      ]
+    },
+    "cacciatore_del_nord": {
+      "peso": 1,
+      "mod": [
+        "archers_expansion"
+      ],
+      "arco": true,
+      "kit": [
+        {
+          "testa": "archers_expansion:tundra_hunter_head",
+          "petto": "archers_expansion:tundra_hunter_chest",
+          "gambe": "archers_expansion:tundra_hunter_legs",
+          "piedi": "archers_expansion:tundra_hunter_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:rapid_crossbow"
+        },
+        {
+          "testa": "archers_expansion:polar_stalker_head",
+          "petto": "archers_expansion:polar_stalker_chest",
+          "gambe": "archers_expansion:polar_stalker_legs",
+          "piedi": "archers_expansion:polar_stalker_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:heavy_crossbow"
+        },
+        {
+          "testa": "archers_expansion:netherite_war_archer_head",
+          "petto": "archers_expansion:netherite_war_archer_chest",
+          "gambe": "archers_expansion:netherite_war_archer_legs",
+          "piedi": "archers_expansion:netherite_war_archer_feet",
+          "mano": "minecraft:bow",
+          "mano_balestra": "archers:netherite_heavy_crossbow"
+        }
+      ]
+    },
+    "mago_del_fuoco": {
+      "peso": 2,
+      "mod": [
+        "wizards"
+      ],
+      "kit": [
+        {
+          "testa": "wizards:fire_robe_head",
+          "petto": "wizards:fire_robe_chest",
+          "gambe": "wizards:fire_robe_legs",
+          "piedi": "wizards:fire_robe_feet",
+          "mano": "wizards:staff_fire"
+        },
+        {
+          "testa": "wizards:fire_robe_head",
+          "petto": "wizards:fire_robe_chest",
+          "gambe": "wizards:fire_robe_legs",
+          "piedi": "wizards:fire_robe_feet",
+          "mano": "wizards:staff_ruby_fire"
+        },
+        {
+          "testa": "wizards:netherite_fire_robe_head",
+          "petto": "wizards:netherite_fire_robe_chest",
+          "gambe": "wizards:netherite_fire_robe_legs",
+          "piedi": "wizards:netherite_fire_robe_feet",
+          "mano": "wizards:staff_netherite_fire"
+        }
+      ],
+      "magia": {
+        "id": "wizards:fireball",
+        "potenza": [
+          3.0,
+          5.0,
+          7.0
+        ],
+        "ricarica": 100,
+        "lancio": 30,
+        "min": 4.0,
+        "max": 22.0
+      }
+    },
+    "mago_del_gelo": {
+      "peso": 2,
+      "mod": [
+        "wizards"
+      ],
+      "kit": [
+        {
+          "testa": "wizards:frost_robe_head",
+          "petto": "wizards:frost_robe_chest",
+          "gambe": "wizards:frost_robe_legs",
+          "piedi": "wizards:frost_robe_feet",
+          "mano": "wizards:staff_frost"
+        },
+        {
+          "testa": "wizards:frost_robe_head",
+          "petto": "wizards:frost_robe_chest",
+          "gambe": "wizards:frost_robe_legs",
+          "piedi": "wizards:frost_robe_feet",
+          "mano": "wizards:staff_smaragdant_frost"
+        },
+        {
+          "testa": "wizards:netherite_frost_robe_head",
+          "petto": "wizards:netherite_frost_robe_chest",
+          "gambe": "wizards:netherite_frost_robe_legs",
+          "piedi": "wizards:netherite_frost_robe_feet",
+          "mano": "wizards:staff_netherite_frost"
+        }
+      ],
+      "magia": {
+        "id": "wizards:frostbolt",
+        "potenza": [
+          3.0,
+          5.0,
+          7.0
+        ],
+        "ricarica": 90,
+        "lancio": 24,
+        "min": 4.0,
+        "max": 22.0
+      }
+    },
+    "mago_arcano": {
+      "peso": 2,
+      "mod": [
+        "wizards"
+      ],
+      "kit": [
+        {
+          "testa": "wizards:arcane_robe_head",
+          "petto": "wizards:arcane_robe_chest",
+          "gambe": "wizards:arcane_robe_legs",
+          "piedi": "wizards:arcane_robe_feet",
+          "mano": "wizards:staff_arcane"
+        },
+        {
+          "testa": "wizards:arcane_robe_head",
+          "petto": "wizards:arcane_robe_chest",
+          "gambe": "wizards:arcane_robe_legs",
+          "piedi": "wizards:arcane_robe_feet",
+          "mano": "wizards:staff_crystal_arcane"
+        },
+        {
+          "testa": "wizards:netherite_arcane_robe_head",
+          "petto": "wizards:netherite_arcane_robe_chest",
+          "gambe": "wizards:netherite_arcane_robe_legs",
+          "piedi": "wizards:netherite_arcane_robe_feet",
+          "mano": "wizards:staff_netherite_arcane"
+        }
+      ],
+      "magia": {
+        "id": "wizards:arcane_missile",
+        "potenza": [
+          1.5,
+          2.5,
+          3.5
+        ],
+        "ricarica": 110,
+        "lancio": 30,
+        "min": 4.0,
+        "max": 22.0
+      }
+    },
+    "mago_dell_acqua": {
+      "peso": 1,
+      "mod": [
+        "elemental_wizards_rpg"
+      ],
+      "kit": [
+        {
+          "testa": "elemental_wizards_rpg:kelp_head",
+          "petto": "elemental_wizards_rpg:kelp_chest",
+          "gambe": "elemental_wizards_rpg:kelp_legs",
+          "piedi": "elemental_wizards_rpg:kelp_feet",
+          "mano": "elemental_wizards_rpg:staff_aqua"
+        },
+        {
+          "testa": "elemental_wizards_rpg:ocean_robe_head",
+          "petto": "elemental_wizards_rpg:ocean_robe_chest",
+          "gambe": "elemental_wizards_rpg:ocean_robe_legs",
+          "piedi": "elemental_wizards_rpg:ocean_robe_feet",
+          "mano": "elemental_wizards_rpg:staff_crystal_aqua"
+        },
+        {
+          "testa": "elemental_wizards_rpg:netherite_kelp_head",
+          "petto": "elemental_wizards_rpg:netherite_kelp_chest",
+          "gambe": "elemental_wizards_rpg:netherite_kelp_legs",
+          "piedi": "elemental_wizards_rpg:netherite_kelp_feet",
+          "mano": "elemental_wizards_rpg:staff_netherite_aqua"
+        }
+      ],
+      "magia": {
+        "id": "elemental_wizards_rpg:aqua_waterball",
+        "potenza": [
+          1.5,
+          2.25,
+          3.0
+        ],
+        "ricarica": 80,
+        "lancio": 14,
+        "min": 3.0,
+        "max": 20.0
+      }
+    },
+    "berserker": {
+      "peso": 2,
+      "mod": [
+        "berserker_rpg"
+      ],
+      "kit": [
+        {
+          "testa": "berserker_rpg:wildling_head",
+          "petto": "berserker_rpg:wildling_chest",
+          "gambe": "berserker_rpg:wildling_legs",
+          "piedi": "berserker_rpg:wildling_feet",
+          "mano": "berserker_rpg:iron_berserker_axe"
+        },
+        {
+          "testa": "berserker_rpg:northling_head",
+          "petto": "berserker_rpg:northling_chest",
+          "gambe": "berserker_rpg:northling_legs",
+          "piedi": "berserker_rpg:northling_feet",
+          "mano": "berserker_rpg:diamond_berserker_axe"
+        },
+        {
+          "testa": "berserker_rpg:netherite_northling_head",
+          "petto": "berserker_rpg:netherite_northling_chest",
+          "gambe": "berserker_rpg:netherite_northling_legs",
+          "piedi": "berserker_rpg:netherite_northling_feet",
+          "mano": "berserker_rpg:netherite_berserker_axe"
+        }
+      ]
+    },
+    "forcemaster": {
+      "peso": 2,
+      "mod": [
+        "forcemaster_rpg"
+      ],
+      "kit": [
+        {
+          "testa": "forcemaster_rpg:aken_head",
+          "petto": "forcemaster_rpg:aken_chest",
+          "gambe": "forcemaster_rpg:aken_legs",
+          "piedi": "forcemaster_rpg:aken_feet",
+          "mano": "forcemaster_rpg:iron_knuckle",
+          "seconda": "forcemaster_rpg:iron_knuckle"
+        },
+        {
+          "testa": "forcemaster_rpg:oriene_head",
+          "petto": "forcemaster_rpg:oriene_chest",
+          "gambe": "forcemaster_rpg:oriene_legs",
+          "piedi": "forcemaster_rpg:oriene_feet",
+          "mano": "forcemaster_rpg:diamond_knuckle",
+          "seconda": "forcemaster_rpg:diamond_knuckle"
+        },
+        {
+          "testa": "forcemaster_rpg:phasleb_head",
+          "petto": "forcemaster_rpg:phasleb_chest",
+          "gambe": "forcemaster_rpg:phasleb_legs",
+          "piedi": "forcemaster_rpg:phasleb_feet",
+          "mano": "forcemaster_rpg:netherite_knuckle",
+          "seconda": "forcemaster_rpg:netherite_knuckle"
+        }
+      ]
+    },
+    "witcher": {
+      "peso": 2,
+      "mod": [
+        "witcher_rpg"
+      ],
+      "kit": [
+        {
+          "testa": "witcher_rpg:wolven_head",
+          "petto": "witcher_rpg:wolven_chest",
+          "gambe": "witcher_rpg:wolven_legs",
+          "piedi": "witcher_rpg:wolven_feet",
+          "mano": "witcher_rpg:iron_witcher_sword"
+        },
+        {
+          "testa": "witcher_rpg:enhanced_wolven_head",
+          "petto": "witcher_rpg:enhanced_wolven_chest",
+          "gambe": "witcher_rpg:enhanced_wolven_legs",
+          "piedi": "witcher_rpg:enhanced_wolven_feet",
+          "mano": "witcher_rpg:diamond_witcher_sword"
+        },
+        {
+          "testa": "witcher_rpg:mastercrafted_wolven_head",
+          "petto": "witcher_rpg:mastercrafted_wolven_chest",
+          "gambe": "witcher_rpg:mastercrafted_wolven_legs",
+          "piedi": "witcher_rpg:mastercrafted_wolven_feet",
+          "mano": "witcher_rpg:netherite_witcher_sword"
+        }
+      ]
+    }
+  }
+}

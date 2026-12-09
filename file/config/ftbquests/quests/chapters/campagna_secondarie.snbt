@@ -3,1824 +3,1058 @@
 	default_quest_shape: ""
 	filename: "campagna_secondarie"
 	group: "5A7F000000000003"
-	icon: {
-		id: "minecraft:bow"
-	}
+	icon: { id: "minecraft:bow" }
 	id: "5A71FF0000000000"
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			can_repeat: true
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:wild_wolf_spawn_egg"
-			}
+			icon: { id: "fangs_n_claws:wild_wolf_spawn_egg" }
 			id: "5A71010100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71010300000100"
-					type: "xp"
-					xp: 4
-				}
-				{
-					count: 2
-					id: "5A71010300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71010300000100", type: "xp", xp: 4 }, { id: "5A71010300000101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "fangs_n_claws:wild_wolf"
-				entityTypeTag: "tensura_voci:cacce/lupi_selvaggi"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000100"
-				type: "kill"
-				value: 4L
-			}]
-			x: 0.0d
-			y: 0.0d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:wild_wolf", entityTypeTag: "tensura_voci:cacce/lupi_selvaggi", id: "5A71010200000100", type: "kill", value: 4L }]
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "village_taverns:barrel"
-			}
+			icon: { id: "village_taverns:barrel" }
 			id: "5A71010100000002"
+			rewards: [{ id: "5A71010300000200", type: "xp", xp: 4 }, { id: "5A71010300000201", item: { count: 4, id: "minecraft:bread" }, type: "item" }]
 			optional: true
-			rewards: [
-				{
-					id: "5A71010300000200"
-					type: "xp"
-					xp: 4
-				}
-				{
-					count: 4
-					id: "5A71010300000201"
-					item: {
-						count: 1
-						id: "minecraft:bread"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000200"
-				item: { count: 1, id: "village_taverns:barrel" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000200", item: { count: 1, id: "village_taverns:barrel" }, type: "item" }]
+			x: 1.50d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "vanilla_claws:iron_claws"
-			}
+			icon: { id: "vanilla_claws:iron_claws" }
 			id: "5A71010100000003"
+			rewards: [{ id: "5A71010300000300", type: "xp", xp: 4 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000300"
-				type: "xp"
-				xp: 4
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000300"
-				item: { count: 1, id: "vanilla_claws:iron_claws" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000300", item: { count: 1, id: "vanilla_claws:iron_claws" }, type: "item" }]
+			x: 3.00d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "krafted_katanas:iron_katana"
-			}
+			icon: { id: "krafted_katanas:iron_katana" }
 			id: "5A71010100000004"
+			rewards: [{ id: "5A71010300000400", type: "xp", xp: 4 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000400"
-				type: "xp"
-				xp: 4
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000400"
-				item: { count: 1, id: "krafted_katanas:iron_katana" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000400", item: { count: 1, id: "krafted_katanas:iron_katana" }, type: "item" }]
+			x: 4.50d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A71010100000004"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "krafted_katanas:tamahagane_ingot"
-			}
+			icon: { id: "krafted_katanas:tamahagane_ingot" }
 			id: "5A71010100000005"
+			rewards: [{ id: "5A71010300000500", type: "xp", xp: 5 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000500"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000500"
-				item: { count: 1, id: "krafted_katanas:tamahagane_ingot" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000500", item: { count: 1, id: "krafted_katanas:tamahagane_ingot" }, type: "item" }]
+			x: 6.00d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:fur"
-			}
+			icon: { id: "fangs_n_claws:fur" }
 			id: "5A71010100000006"
+			rewards: [{ id: "5A71010300000600", type: "xp", xp: 4 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000600"
-				type: "xp"
-				xp: 4
-			}]
-			tasks: [{
-				count: 4L
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000600"
-				item: { count: 1, id: "fangs_n_claws:fur" }
-				type: "item"
-			}]
-			x: 7.5d
-			y: 0.0d
+			tasks: [{ count: 4L, id: "5A71010200000600", item: { count: 1, id: "fangs_n_claws:fur" }, type: "item" }]
+			x: 7.50d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A71010100000006"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:fur_chestplate"
-			}
+			icon: { id: "fangs_n_claws:fur_chestplate" }
 			id: "5A71010100000007"
+			rewards: [{ id: "5A71010300000700", type: "xp", xp: 4 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000700"
-				type: "xp"
-				xp: 4
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000700"
-				item: { count: 1, id: "fangs_n_claws:fur_chestplate" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000700", item: { count: 1, id: "fangs_n_claws:fur_chestplate" }, type: "item" }]
+			x: 9.00d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "alexsmobs:animal_dictionary"
-			}
+			icon: { id: "alexsmobs:animal_dictionary" }
 			id: "5A71010100000008"
+			rewards: [{ id: "5A71010300000800", type: "xp", xp: 3 }]
 			optional: true
-			rewards: [{
-				id: "5A71010300000800"
-				type: "xp"
-				xp: 3
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000800"
-				item: { count: 1, id: "alexsmobs:animal_dictionary" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000800", type: "checkmark" }]
+			x: 10.50d
+			y: 0.00d
 		}
 		{
 			dependencies: ["5A70010100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "aquaculture:iron_fishing_rod"
-			}
+			icon: { id: "aquaculture:iron_fishing_rod" }
 			id: "5A71010100000009"
+			rewards: [{ id: "5A71010300000900", type: "xp", xp: 4 }, { id: "5A71010300000901", item: { count: 4, id: "minecraft:cooked_cod" }, type: "item" }]
 			optional: true
-			rewards: [
-				{
-					id: "5A71010300000900"
-					type: "xp"
-					xp: 4
-				}
-				{
-					count: 4
-					id: "5A71010300000901"
-					item: {
-						count: 1
-						id: "minecraft:cooked_cod"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71010200000900"
-				item: { count: 1, id: "aquaculture:iron_fishing_rod" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 0.0d
+			tasks: [{ id: "5A71010200000900", item: { count: 1, id: "aquaculture:iron_fishing_rod" }, type: "item" }]
+			x: 12.00d
+			y: 0.00d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:scorpion_spawn_egg"
-			}
+			icon: { id: "fangs_n_claws:scorpion_spawn_egg" }
 			id: "5A71020100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71020300000100"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 2
-					id: "5A71020300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71020300000100", type: "xp", xp: 5 }, { id: "5A71020300000101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "fangs_n_claws:scorpion"
-				entityTypeTag: "tensura_voci:cacce/scorpioni"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000100"
-				type: "kill"
-				value: 4L
-			}]
-			x: 0.0d
-			y: 2.75d
-		}
-		{
+			optional: true
 			can_repeat: true
-			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:werewolf_spawn_egg"
-			}
-			id: "5A71020100000002"
-			optional: true
 			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71020300000200"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 2
-					id: "5A71020300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				entity: "fangs_n_claws:werewolf"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000200"
-				type: "kill"
-				value: 2L
-			}]
-			x: 1.5d
+			tasks: [{ entity: "fangs_n_claws:scorpion", entityTypeTag: "tensura_voci:cacce/scorpioni", id: "5A71020200000100", type: "kill", value: 4L }]
+			x: 0.00d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "samurai_dynasty:steel_ingot"
-			}
-			id: "5A71020100000003"
+			icon: { id: "fangs_n_claws:werewolf_spawn_egg" }
+			id: "5A71020100000002"
+			rewards: [{ id: "5A71020300000200", type: "xp", xp: 5 }, { id: "5A71020300000201", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
 			optional: true
-			rewards: [{
-				id: "5A71020300000300"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000300"
-				item: { count: 1, id: "samurai_dynasty:steel_ingot" }
-				type: "item"
-			}]
-			x: 3.0d
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:werewolf", id: "5A71020200000200", type: "kill", value: 2L }]
+			x: 1.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "samurai_dynasty:steel_ingot" }
+			id: "5A71020100000003"
+			rewards: [{ id: "5A71020300000300", type: "xp", xp: 5 }]
+			optional: true
+			tasks: [{ id: "5A71020200000300", item: { count: 1, id: "samurai_dynasty:steel_ingot" }, type: "item" }]
+			x: 3.00d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A71020100000003"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "samurai_dynasty:katana"
-			}
+			icon: { id: "samurai_dynasty:katana" }
 			id: "5A71020100000004"
+			rewards: [{ id: "5A71020300000400", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000400"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000400"
-				item: { count: 1, id: "samurai_dynasty:katana" }
-				type: "item"
-			}]
-			x: 4.5d
+			tasks: [{ id: "5A71020200000400", item: { count: 1, id: "samurai_dynasty:katana" }, type: "item" }]
+			x: 4.50d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A71020100000004"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "samurai_dynasty:light_samurai_chestplate"
-			}
+			icon: { id: "samurai_dynasty:light_samurai_chestplate" }
 			id: "5A71020100000005"
+			rewards: [{ id: "5A71020300000500", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000500"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000500"
-				item: { count: 1, id: "samurai_dynasty:light_samurai_chestplate" }
-				type: "item"
-			}]
-			x: 6.0d
+			tasks: [{ id: "5A71020200000500", item: { count: 1, id: "samurai_dynasty:light_samurai_chestplate" }, type: "item" }]
+			x: 6.00d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "wizard_samurai:wizard_samurai_crafting_table"
-			}
+			icon: { id: "wizard_samurai:wizard_samurai_crafting_table" }
 			id: "5A71020100000006"
+			rewards: [{ id: "5A71020300000600", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000600"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000600"
-				item: { count: 1, id: "wizard_samurai:wizard_samurai_crafting_table" }
-				type: "item"
-			}]
-			x: 7.5d
+			tasks: [{ id: "5A71020200000600", item: { count: 1, id: "wizard_samurai:wizard_samurai_crafting_table" }, type: "item" }]
+			x: 7.50d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A71020100000006"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "wizard_samurai:omamori_empty"
-			}
+			icon: { id: "wizard_samurai:omamori_empty" }
 			id: "5A71020100000007"
+			rewards: [{ id: "5A71020300000700", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000700"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000700"
-				item: { count: 1, id: "wizard_samurai:omamori_empty" }
-				type: "item"
-			}]
-			x: 9.0d
+			tasks: [{ id: "5A71020200000700", item: { count: 1, id: "wizard_samurai:omamori_empty" }, type: "item" }]
+			x: 9.00d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "hazennstuff:chlorophyte_ingot"
-			}
+			icon: { id: "hazennstuff:chlorophyte_ingot" }
 			id: "5A71020100000008"
+			rewards: [{ id: "5A71020300000800", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000800"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000800"
-				item: { count: 1, id: "hazennstuff:chlorophyte_ingot" }
-				type: "item"
-			}]
-			x: 10.5d
+			tasks: [{ id: "5A71020200000800", item: { count: 1, id: "hazennstuff:chlorophyte_ingot" }, type: "item" }]
+			x: 10.50d
 			y: 2.75d
 		}
 		{
 			dependencies: ["5A70020100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "ars_elemental:lesser_fire_focus"
-			}
+			icon: { id: "ars_elemental:lesser_fire_focus" }
 			id: "5A71020100000009"
+			rewards: [{ id: "5A71020300000900", type: "xp", xp: 6 }]
 			optional: true
-			rewards: [{
-				id: "5A71020300000900"
-				type: "xp"
-				xp: 6
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71020200000900"
-				item: { count: 1, id: "ars_elemental:lesser_fire_focus" }
-				type: "item"
-			}]
-			x: 12.0d
+			tasks: [{ id: "5A71020200000900", item: { count: 1, id: "ars_elemental:lesser_fire_focus" }, type: "item" }]
+			x: 12.00d
 			y: 2.75d
 		}
 		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "graveyard:wraith_spawn_egg" }
+			id: "5A7102010000000A"
+			rewards: [{ id: "5A71020300000A00", type: "xp", xp: 5 }, { id: "5A71020300000A01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
 			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "graveyard:revenant", entityTypeTag: "tensura_voci:cacce/cimiteri_morti", id: "5A71020200000A00", type: "kill", value: 4L }]
+			x: 13.50d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "goetyhostility:vanguard_spawn_egg" }
+			id: "5A7102010000000B"
+			rewards: [{ id: "5A71020300000B00", type: "xp", xp: 5 }, { id: "5A71020300000B01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "goetyhostility:vanguard", entityTypeTag: "tensura_voci:cacce/illager_goety", id: "5A71020200000B00", type: "kill", value: 3L }]
+			x: 15.00d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "5A7102010000000C"
+			rewards: [{ id: "5A71020300000C00", type: "xp", xp: 5 }, { id: "5A71020300000C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_hakurou", criterion: "", icon: { id: "minecraft:iron_sword" }, id: "5A71020200000C00", type: "advancement" }]
+			x: 0.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A7102010000000C"]
+			icon: { id: "graveyard:gravestone" }
+			id: "5A7102010000000D"
+			rewards: [{ id: "5A71020300000D00", type: "xp", xp: 7 }, { id: "5A71020300000D01", item: { count: 2, id: "tensura:silver_ingot" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "graveyard:gravestone" }, id: "5A71020200000D00", structure: "#tensura_voci:cimiteri", type: "structure" }]
+			x: 1.50d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A7102010000000D"]
+			icon: { id: "graveyard:corruption" }
+			id: "5A7102010000000E"
+			rewards: [{ id: "5A71020300000E00", type: "xp", xp: 5 }]
+			optional: true
+			tasks: [{ id: "5A71020200000E00", item: { count: 1, id: "graveyard:corruption" }, type: "item" }]
+			x: 3.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A7102010000000E"]
+			icon: { id: "graveyard:dark_iron_ingot" }
+			id: "5A7102010000000F"
+			rewards: [{ id: "5A71020300000F00", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200000F00", item: { count: 1, id: "graveyard:dark_iron_ingot" }, type: "item" }]
+			x: 4.50d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A7102010000000F"]
+			icon: { id: "graveyard:oak_coffin" }
+			id: "5A71020100000010"
+			rewards: [{ id: "5A71020300001000", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200001000", item: { count: 1, id: "graveyard:oak_coffin" }, type: "item" }]
+			x: 6.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A71020100000010"]
+			icon: { id: "graveyard:ossuary" }
+			id: "5A71020100000011"
+			rewards: [{ id: "5A71020300001100", type: "xp", xp: 7 }, { id: "5A71020300001101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_graveyard_ossuary", criterion: "", icon: { id: "graveyard:ossuary" }, id: "5A71020200001100", type: "advancement" }]
+			x: 7.50d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "goetyhostility:mountaineer_spawn_egg" }
+			id: "5A71020100000012"
+			rewards: [{ id: "5A71020300001200", type: "xp", xp: 6 }, { id: "5A71020300001201", item: { id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "goetyhostility:mountaineer", id: "5A71020200001200", type: "kill", value: 2L }]
+			x: 9.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "minecraft:emerald" }
+			id: "5A71020100000013"
+			rewards: [{ id: "5A71020300001300", type: "xp", xp: 5 }, { id: "5A71020300001301", item: { count: 4, id: "minecraft:bread" }, type: "item" }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71020200001300", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
+			x: 10.50d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "stoneworks:andesite_bricks" }
+			id: "5A71020100000014"
+			rewards: [{ id: "5A71020300001400", type: "xp", xp: 5 }, { id: "5A71020300001401", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_gazel", criterion: "", icon: { id: "stoneworks:andesite_bricks" }, id: "5A71020200001400", type: "advancement" }]
+			x: 12.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A71020100000014"]
+			icon: { id: "minecraft:iron_pickaxe" }
+			id: "5A71020100000015"
+			rewards: [{ id: "5A71020300001500", type: "xp", xp: 7 }, { id: "5A71020300001501", item: { count: 2, id: "tensura:silver_ingot" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:iron_pickaxe" }, id: "5A71020200001500", structure: "underground_villages:underground_village", type: "structure" }]
+			x: 13.50d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A71020100000015"]
+			icon: { id: "stoneworks:andesite_bricks" }
+			id: "5A71020100000016"
+			rewards: [{ id: "5A71020300001600", type: "xp", xp: 5 }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71020200001600", item: { count: 1, id: "stoneworks:andesite_bricks" }, type: "item" }]
+			x: 15.00d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5A71020100000016"]
+			icon: { id: "stoneworks:andesite_pavers" }
+			id: "5A71020100000017"
+			rewards: [{ id: "5A71020300001700", type: "xp", xp: 6 }, { id: "5A71020300001701", item: { id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71020200001700", item: { count: 1, id: "stoneworks:andesite_pavers" }, type: "item" }]
+			x: 0.00d
+			y: 5.75d
+		}
+		{
 			dependencies: ["5A70030100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:ogre_spawn_egg"
-			}
+			icon: { id: "fangs_n_claws:ogre_spawn_egg" }
 			id: "5A71030100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71030300000100"
-					type: "xp"
-					xp: 8
-				}
-				{
-					count: 3
-					id: "5A71030300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71030300000100", type: "xp", xp: 8 }, { id: "5A71030300000101", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "fangs_n_claws:ogre"
-				entityTypeTag: "tensura_voci:cacce/ogre"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71030200000100"
-				type: "kill"
-				value: 3L
-			}]
-			x: 0.0d
-			y: 5.5d
-		}
-		{
+			optional: true
 			can_repeat: true
-			dependencies: ["5A70030100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "wyrmroost:overworld_drake_spawn_egg"
-			}
-			id: "5A71030100000002"
-			optional: true
 			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71030300000200"
-					type: "xp"
-					xp: 8
-				}
-				{
-					count: 3
-					id: "5A71030300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			tasks: [{
-				entity: "wyrmroost:overworld_drake"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71030200000200"
-				type: "kill"
-				value: 1L
-			}]
-			x: 1.5d
-			y: 5.5d
+			tasks: [{ entity: "fangs_n_claws:ogre", entityTypeTag: "tensura_voci:cacce/ogre", id: "5A71030200000100", type: "kill", value: 3L }]
+			x: 0.00d
+			y: 8.50d
 		}
 		{
 			dependencies: ["5A70030100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "irons_alchemy:arcane_smithing_table"
-			}
-			id: "5A71030100000003"
+			icon: { id: "wyrmroost:overworld_drake_spawn_egg" }
+			id: "5A71030100000002"
+			rewards: [{ id: "5A71030300000200", type: "xp", xp: 8 }, { id: "5A71030300000201", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
 			optional: true
-			rewards: [{
-				id: "5A71030300000300"
-				type: "xp"
-				xp: 8
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71030200000300"
-				item: { count: 1, id: "irons_alchemy:arcane_smithing_table" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 5.5d
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "wyrmroost:overworld_drake", id: "5A71030200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "irons_alchemy:arcane_smithing_table" }
+			id: "5A71030100000003"
+			rewards: [{ id: "5A71030300000300", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71030200000300", item: { count: 1, id: "irons_alchemy:arcane_smithing_table" }, type: "item" }]
+			x: 3.00d
+			y: 8.50d
 		}
 		{
 			dependencies: ["5A71030100000003"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "irons_alchemy:alchemical_tablet"
-			}
+			icon: { id: "irons_alchemy:alchemical_tablet" }
 			id: "5A71030100000004"
+			rewards: [{ id: "5A71030300000400", type: "xp", xp: 8 }]
 			optional: true
-			rewards: [{
-				id: "5A71030300000400"
-				type: "xp"
-				xp: 8
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71030200000400"
-				item: { count: 1, id: "irons_alchemy:alchemical_tablet" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 5.5d
+			tasks: [{ id: "5A71030200000400", item: { count: 1, id: "irons_alchemy:alchemical_tablet" }, type: "item" }]
+			x: 4.50d
+			y: 8.50d
 		}
 		{
 			dependencies: ["5A70030100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "apotheosis:gem"
-			}
+			icon: { id: "apotheosis:gem" }
 			id: "5A71030100000005"
+			rewards: [{ id: "5A71030300000500", type: "xp", xp: 8 }]
 			optional: true
-			rewards: [{
-				id: "5A71030300000500"
-				type: "xp"
-				xp: 8
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71030200000500"
-				item: { count: 1, id: "apotheosis:gem" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 5.5d
+			tasks: [{ id: "5A71030200000500", item: { count: 1, id: "apotheosis:gem" }, type: "item" }]
+			x: 6.00d
+			y: 8.50d
 		}
 		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "mutantmonsters:mutant_creeper_spawn_egg" }
+			id: "5A71030100000006"
+			rewards: [{ id: "5A71030300000600", type: "xp", xp: 8 }, { id: "5A71030300000601", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
 			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "mutantmonsters:mutant_creeper", entityTypeTag: "tensura_voci:cacce/mutanti", id: "5A71030200000600", type: "kill", value: 2L }]
+			x: 7.50d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "goetyhostility:blackguard_spawn_egg" }
+			id: "5A71030100000007"
+			rewards: [{ id: "5A71030300000700", type: "xp", xp: 8 }, { id: "5A71030300000701", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "goetyhostility:blackguard", entityTypeTag: "tensura_voci:cacce/guardie_goety", id: "5A71030200000700", type: "kill", value: 3L }]
+			x: 9.00d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "supplementaries:rope" }
+			id: "5A71030100000008"
+			rewards: [{ id: "5A71030300000800", type: "xp", xp: 8 }, { id: "5A71030300000801", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_sylphide", criterion: "", icon: { id: "supplementaries:rope" }, id: "5A71030200000800", type: "advancement" }]
+			x: 10.50d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A71030100000008"]
+			icon: { id: "minecraft:feather" }
+			id: "5A71030100000009"
+			rewards: [{ id: "5A71030300000900", type: "xp", xp: 10 }, { id: "5A71030300000901", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:feather" }, id: "5A71030200000900", structure: "#tensura_voci:villaggi_cielo", type: "structure" }]
+			x: 12.00d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A71030100000009"]
+			icon: { id: "supplementaries:flax" }
+			id: "5A7103010000000A"
+			rewards: [{ id: "5A71030300000A00", type: "xp", xp: 7 }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71030200000A00", item: { count: 1, id: "supplementaries:flax" }, type: "item" }]
+			x: 13.50d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A7103010000000A"]
+			icon: { id: "supplementaries:rope" }
+			id: "5A7103010000000B"
+			rewards: [{ id: "5A71030300000B00", type: "xp", xp: 7 }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71030200000B00", item: { count: 1, id: "supplementaries:rope" }, type: "item" }]
+			x: 15.00d
+			y: 8.50d
+		}
+		{
+			dependencies: ["5A7103010000000B"]
+			icon: { id: "supplementaries:wind_vane" }
+			id: "5A7103010000000C"
+			rewards: [{ id: "5A71030300000C00", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_supplementaries_wind_vane", criterion: "", icon: { id: "supplementaries:wind_vane" }, id: "5A71030200000C00", type: "advancement" }]
+			x: 0.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A7103010000000C"]
+			icon: { id: "supplementaries:sack" }
+			id: "5A7103010000000D"
+			rewards: [{ id: "5A71030300000D00", type: "xp", xp: 8 }, { id: "5A71030300000D01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200000D00", item: { count: 1, id: "supplementaries:sack" }, type: "item" }]
+			x: 1.50d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A7103010000000D"]
+			icon: { id: "supplementaries:altimeter" }
+			id: "5A7103010000000E"
+			rewards: [{ id: "5A71030300000E00", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ id: "5A71030200000E00", item: { count: 1, id: "supplementaries:altimeter" }, type: "item" }]
+			x: 3.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A7103010000000E"]
+			icon: { id: "minecraft:lantern" }
+			id: "5A7103010000000F"
+			rewards: [{ id: "5A71030300000F00", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_amendments_wall_lantern", criterion: "", icon: { id: "amendments:wall_lantern" }, id: "5A71030200000F00", type: "advancement" }]
+			x: 4.50d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A7103010000000F"]
+			icon: { id: "suppsquared:sack_red" }
+			id: "5A71030100000010"
+			rewards: [{ id: "5A71030300001000", type: "xp", xp: 9 }, { id: "5A71030300001001", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200001000", item: { count: 1, id: "suppsquared:sack_red" }, type: "item" }]
+			x: 6.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "5A71030100000011"
+			rewards: [{ id: "5A71030300001100", type: "xp", xp: 8 }, { id: "5A71030300001101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_benimaru", criterion: "", icon: { id: "minecraft:iron_sword" }, id: "5A71030200001100", type: "advancement" }]
+			x: 7.50d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A71030100000011"]
+			icon: { id: "minecraft:spyglass" }
+			id: "5A71030100000012"
+			rewards: [{ id: "5A71030300001200", type: "xp", xp: 9 }, { id: "5A71030300001201", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:spyglass" }, id: "5A71030200001200", structure: "#tensura_voci:torri_structory", type: "structure" }]
+			x: 9.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A71030100000012"]
+			icon: { id: "minecraft:oak_boat" }
+			id: "5A71030100000013"
+			rewards: [{ id: "5A71030300001300", type: "xp", xp: 10 }, { id: "5A71030300001301", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:oak_boat" }, id: "5A71030200001300", structure: "#tensura_voci:navi_illager", type: "structure" }]
+			x: 10.50d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A71030100000013"]
+			icon: { id: "supplementaries:cannon" }
+			id: "5A71030100000014"
+			rewards: [{ id: "5A71030300001400", type: "xp", xp: 9 }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_supplementaries_cannon", criterion: "", icon: { id: "supplementaries:cannon" }, id: "5A71030200001400", type: "advancement" }]
+			x: 12.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A71030100000014"]
+			icon: { id: "minecraft:nether_bricks" }
+			id: "5A71030100000015"
+			rewards: [{ id: "5A71030300001500", type: "xp", xp: 10 }, { id: "5A71030300001501", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:nether_bricks" }, id: "5A71030200001500", structure: "#tensura_voci:fortezze_nether", type: "structure" }]
+			x: 13.50d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "minecraft:chest" }
+			id: "5A71030100000016"
+			rewards: [{ id: "5A71030300001600", type: "xp", xp: 9 }, { id: "5A71030300001601", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:chest" }, id: "5A71030200001600", structure: "#tensura_voci:dungeons_taverne", type: "structure" }]
+			x: 15.00d
+			y: 10.00d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "mutantmonsters:mutant_skeleton_spawn_egg" }
+			id: "5A71030100000017"
+			rewards: [{ id: "5A71030300001700", type: "xp", xp: 10 }, { id: "5A71030300001701", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "mutantmonsters:mutant_skeleton", id: "5A71030200001700", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 11.50d
+		}
+		{
 			dependencies: ["5A70040100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "veildragons:gravemantle_spawn_egg"
-			}
+			icon: { id: "veildragons:gravemantle_spawn_egg" }
 			id: "5A71040100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71040300000100"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 4
-					id: "5A71040300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71040300000100", type: "xp", xp: 10 }, { id: "5A71040300000101", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "veildragons:anchorjaw_isopod"
-				entityTypeTag: "tensura_voci:cacce/draghi_velo"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71040200000100"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 8.25d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "veildragons:anchorjaw_isopod", entityTypeTag: "tensura_voci:cacce/draghi_velo", id: "5A71040200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 14.25d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70040100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "wyrmroost:royal_red_spawn_egg"
-			}
+			icon: { id: "wyrmroost:royal_red_spawn_egg" }
 			id: "5A71040100000002"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71040300000200"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 4
-					id: "5A71040300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71040300000200", type: "xp", xp: 10 }, { id: "5A71040300000201", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "wyrmroost:royal_red"
-				entityTypeTag: "tensura_voci:cacce/wyrm"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71040200000200"
-				type: "kill"
-				value: 1L
-			}]
-			x: 1.5d
-			y: 8.25d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "wyrmroost:royal_red", entityTypeTag: "tensura_voci:cacce/wyrm", id: "5A71040200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 14.25d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70040100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "threateningly_mobs:basalt_wyvern_spawn_egg"
-			}
+			icon: { id: "threateningly_mobs:basalt_wyvern_spawn_egg" }
 			id: "5A71040100000003"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71040300000300"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 4
-					id: "5A71040300000301"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71040300000300", type: "xp", xp: 10 }, { id: "5A71040300000301", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "threateningly_mobs:basalt_wyvern"
-				entityTypeTag: "tensura_voci:cacce/viverne"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71040200000300"
-				type: "kill"
-				value: 1L
-			}]
-			x: 3.0d
-			y: 8.25d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "threateningly_mobs:basalt_wyvern", entityTypeTag: "tensura_voci:cacce/viverne", id: "5A71040200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 14.25d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70040100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "fangs_n_claws:owlbear_spawn_egg"
-			}
+			icon: { id: "fangs_n_claws:owlbear_spawn_egg" }
 			id: "5A71040100000004"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71040300000400"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 4
-					id: "5A71040300000401"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71040300000400", type: "xp", xp: 10 }, { id: "5A71040300000401", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "fangs_n_claws:owlbear"
-				entityTypeTag: "tensura_voci:cacce/orsogufi"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71040200000400"
-				type: "kill"
-				value: 2L
-			}]
-			x: 4.5d
-			y: 8.25d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "fangs_n_claws:owlbear", entityTypeTag: "tensura_voci:cacce/orsogufi", id: "5A71040200000400", type: "kill", value: 2L }]
+			x: 4.50d
+			y: 14.25d
 		}
 		{
 			dependencies: ["5A70040100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "withersweapons:brimwrought_ingot"
-			}
+			icon: { id: "withersweapons:brimwrought_ingot" }
 			id: "5A71040100000005"
+			rewards: [{ id: "5A71040300000500", type: "xp", xp: 10 }]
 			optional: true
-			rewards: [{
-				id: "5A71040300000500"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71040200000500"
-				item: { count: 1, id: "withersweapons:brimwrought_ingot" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 8.25d
+			tasks: [{ id: "5A71040200000500", item: { count: 1, id: "withersweapons:brimwrought_ingot" }, type: "item" }]
+			x: 6.00d
+			y: 14.25d
 		}
 		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "luminous_beasts:tree_ent_spawn_egg" }
+			id: "5A71040100000006"
+			rewards: [{ id: "5A71040300000600", type: "xp", xp: 10 }, { id: "5A71040300000601", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
 			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:tree_ent", entityTypeTag: "tensura_voci:cacce/ent", id: "5A71040200000600", type: "kill", value: 2L }]
+			x: 7.50d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "luminous_beasts:crimson_mushlin_king_spawn_egg" }
+			id: "5A71040100000007"
+			rewards: [{ id: "5A71040300000700", type: "xp", xp: 10 }, { id: "5A71040300000701", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:crimson_mushlin_king", entityTypeTag: "tensura_voci:cacce/re_funghi", id: "5A71040200000700", type: "kill", value: 1L }]
+			x: 9.00d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "mutantmonsters:mutant_zombie_spawn_egg" }
+			id: "5A71040100000008"
+			rewards: [{ id: "5A71040300000800", type: "xp", xp: 10 }, { id: "5A71040300000801", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "mutantmonsters:mutant_zombie", id: "5A71040200000800", type: "kill", value: 1L }]
+			x: 10.50d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "goetyhostility:squall_golem_spawn_egg" }
+			id: "5A71040100000009"
+			rewards: [{ id: "5A71040300000900", type: "xp", xp: 10 }, { id: "5A71040300000901", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "goetyhostility:hostile_squall_golem", id: "5A71040200000900", type: "kill", value: 1L }]
+			x: 12.00d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "crittersandcompanions:clam" }
+			id: "5A7104010000000A"
+			rewards: [{ id: "5A71040300000A00", type: "xp", xp: 10 }, { id: "5A71040300000A01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_undine", criterion: "", icon: { id: "crittersandcompanions:clam" }, id: "5A71040200000A00", type: "advancement" }]
+			x: 13.50d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A7104010000000A"]
+			icon: { id: "minecraft:oak_boat" }
+			id: "5A7104010000000B"
+			rewards: [{ id: "5A71040300000B00", type: "xp", xp: 10 }, { id: "5A71040300000B01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:oak_boat" }, id: "5A71040200000B00", structure: "#tensura_voci:villaggi_mare", type: "structure" }]
+			x: 15.00d
+			y: 14.25d
+		}
+		{
+			dependencies: ["5A7104010000000B"]
+			icon: { id: "crittersandcompanions:clam" }
+			id: "5A7104010000000C"
+			rewards: [{ id: "5A71040300000C00", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ count: 4L, id: "5A71040200000C00", item: { count: 1, id: "crittersandcompanions:clam" }, type: "item" }]
+			x: 0.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A7104010000000C"]
+			icon: { id: "crittersandcompanions:silk" }
+			id: "5A7104010000000D"
+			rewards: [{ id: "5A71040300000D00", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ count: 4L, id: "5A71040200000D00", item: { count: 1, id: "crittersandcompanions:silk" }, type: "item" }]
+			x: 1.50d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A7104010000000D"]
+			icon: { id: "crittersandcompanions:grappling_hook" }
+			id: "5A7104010000000E"
+			rewards: [{ id: "5A71040300000E00", type: "xp", xp: 10 }, { id: "5A71040300000E01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200000E00", item: { count: 1, id: "crittersandcompanions:grappling_hook" }, type: "item" }]
+			x: 3.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "ribbits:swamp_daisy" }
+			id: "5A7104010000000F"
+			rewards: [{ id: "5A71040300000F00", type: "xp", xp: 10 }, { id: "5A71040300000F01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_kerosuke", criterion: "", icon: { id: "ribbits:swamp_daisy" }, id: "5A71040200000F00", type: "advancement" }]
+			x: 4.50d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A7104010000000F"]
+			icon: { id: "ribbits:swamp_lantern" }
+			id: "5A71040100000010"
+			rewards: [{ id: "5A71040300001000", type: "xp", xp: 10 }, { id: "5A71040300001001", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "ribbits:swamp_lantern" }, id: "5A71040200001000", structure: "#tensura_voci:villaggi_rane", type: "structure" }]
+			x: 6.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A71040100000010"]
+			icon: { id: "ribbits:swamp_daisy" }
+			id: "5A71040100000011"
+			rewards: [{ id: "5A71040300001100", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ count: 4L, id: "5A71040200001100", item: { count: 1, id: "ribbits:swamp_daisy" }, type: "item" }]
+			x: 7.50d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A71040100000011"]
+			icon: { id: "ribbits:mossy_oak_planks" }
+			id: "5A71040100000012"
+			rewards: [{ id: "5A71040300001200", type: "xp", xp: 8 }]
+			optional: true
+			tasks: [{ count: 8L, id: "5A71040200001200", item: { count: 1, id: "ribbits:mossy_oak_planks" }, type: "item" }]
+			x: 9.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A71040100000012"]
+			icon: { id: "minecraft:mossy_cobblestone" }
+			id: "5A71040100000013"
+			rewards: [{ id: "5A71040300001300", type: "xp", xp: 10 }, { id: "5A71040300001301", item: { count: 2, id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:mossy_cobblestone" }, id: "5A71040200001300", structure: "#tensura_voci:rovine_structory", type: "structure" }]
+			x: 10.50d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "species:fossil_stand" }
+			id: "5A71040100000014"
+			rewards: [{ id: "5A71040300001400", type: "xp", xp: 10 }, { id: "5A71040300001401", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "species:fossil_stand" }, id: "5A71040200001400", structure: "#tensura_voci:strutture_species", type: "structure" }]
+			x: 12.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A71040100000014"]
+			icon: { id: "species:fossil_stand" }
+			id: "5A71040100000015"
+			rewards: [{ id: "5A71040300001500", type: "xp", xp: 10 }, { id: "5A71040300001501", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001500", item: { count: 1, id: "species:fossil_stand" }, type: "item" }]
+			x: 13.50d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "luminous_beasts:beast_pit" }
+			id: "5A71040100000016"
+			rewards: [{ id: "5A71040300001600", type: "xp", xp: 10 }, { id: "5A71040300001601", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_luminous_beasts_beast_pit", criterion: "", icon: { id: "luminous_beasts:beast_pit" }, id: "5A71040200001600", type: "advancement" }]
+			x: 15.00d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5A71040100000016"]
+			icon: { id: "luminous_beasts:tree_ent_root" }
+			id: "5A71040100000017"
+			rewards: [{ id: "5A71040300001700", type: "xp", xp: 10 }, { id: "5A71040300001701", item: { count: 2, id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "luminous_beasts:tree_ent", id: "5A71040200001700", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 17.25d
+		}
+		{
 			dependencies: ["5A70050100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "veildragons:gravemantle_alpha_spawn_egg"
-			}
+			icon: { id: "veildragons:gravemantle_alpha_spawn_egg" }
 			id: "5A71050100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71050300000100"
-					type: "xp"
-					xp: 15
-				}
-				{
-					count: 6
-					id: "5A71050300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71050300000100", type: "xp", xp: 15 }, { id: "5A71050300000101", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "veildragons:anchorjaw_isopod_alpha"
-				entityTypeTag: "tensura_voci:cacce/draghi_velo_alfa"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71050200000100"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 11.0d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "veildragons:anchorjaw_isopod_alpha", entityTypeTag: "tensura_voci:cacce/draghi_velo_alfa", id: "5A71050200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 20.00d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70050100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "trnightmare:wild_dragon_spawn_egg"
-			}
+			icon: { id: "trnightmare:wild_dragon_spawn_egg" }
 			id: "5A71050100000002"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71050300000200"
-					type: "xp"
-					xp: 15
-				}
-				{
-					count: 6
-					id: "5A71050300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71050300000200", type: "xp", xp: 15 }, { id: "5A71050300000201", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "trnightmare:wild_dragon"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71050200000200"
-				type: "kill"
-				value: 1L
-			}]
-			x: 1.5d
-			y: 11.0d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:wild_dragon", id: "5A71050200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 20.00d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70050100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "threateningly_mobs:terra_dragon_re_spawn_egg"
-			}
+			icon: { id: "threateningly_mobs:terra_dragon_re_spawn_egg" }
 			id: "5A71050100000003"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71050300000300"
-					type: "xp"
-					xp: 15
-				}
-				{
-					count: 6
-					id: "5A71050300000301"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71050300000300", type: "xp", xp: 15 }, { id: "5A71050300000301", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "block_factorys_bosses:infernal_dragon"
-				entityTypeTag: "tensura_voci:cacce/draghi_fuoco_terra"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71050200000300"
-				type: "kill"
-				value: 1L
-			}]
-			x: 3.0d
-			y: 11.0d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "block_factorys_bosses:infernal_dragon", entityTypeTag: "tensura_voci:cacce/draghi_fuoco_terra", id: "5A71050200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 20.00d
 		}
 		{
 			dependencies: ["5A70050100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "irons_alchemy:ice_key"
-			}
+			icon: { id: "irons_alchemy:ice_key" }
 			id: "5A71050100000004"
+			rewards: [{ id: "5A71050300000400", type: "xp", xp: 15 }]
 			optional: true
-			rewards: [{
-				id: "5A71050300000400"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71050200000400"
-				item: { count: 1, id: "irons_alchemy:ice_key" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 11.0d
+			tasks: [{ id: "5A71050200000400", item: { count: 1, id: "irons_alchemy:ice_key" }, type: "item" }]
+			x: 4.50d
+			y: 20.00d
 		}
 		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "luminous_beasts:the_furnace_spawn_egg" }
+			id: "5A71050100000005"
+			rewards: [{ id: "5A71050300000500", type: "xp", xp: 15 }, { id: "5A71050300000501", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
 			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:the_furnace", entityTypeTag: "tensura_voci:cacce/forni", id: "5A71050200000500", type: "kill", value: 1L }]
+			x: 6.00d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "luminous_beasts:horseless_headsman_spawn_egg" }
+			id: "5A71050100000006"
+			rewards: [{ id: "5A71050300000600", type: "xp", xp: 15 }, { id: "5A71050300000601", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:horseless_headsman", entityTypeTag: "tensura_voci:cacce/boia", id: "5A71050200000600", type: "kill", value: 1L }]
+			x: 7.50d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "luminous_beasts:phoenix_spawn_egg" }
+			id: "5A71050100000007"
+			rewards: [{ id: "5A71050300000700", type: "xp", xp: 15 }, { id: "5A71050300000701", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:phoenix", entityTypeTag: "tensura_voci:cacce/fenici", id: "5A71050200000700", type: "kill", value: 1L }]
+			x: 9.00d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "luminous_beasts:yeti_spawn_egg" }
+			id: "5A71050100000008"
+			rewards: [{ id: "5A71050300000800", type: "xp", xp: 15 }, { id: "5A71050300000801", item: { count: 6, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "luminous_beasts:yeti", entityTypeTag: "tensura_voci:cacce/yeti_mummie", id: "5A71050200000800", type: "kill", value: 1L }]
+			x: 10.50d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			id: "5A71050100000009"
+			rewards: [{ id: "5A71050300000900", type: "xp", xp: 15 }, { id: "5A71050300000901", item: { count: 2, id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_voci:campagna/parla_diablo", criterion: "", icon: { id: "minecraft:wither_skeleton_skull" }, id: "5A71050200000900", type: "advancement" }]
+			x: 12.00d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A71050100000009"]
+			icon: { id: "luminous_beasts:phoenix_feather" }
+			id: "5A7105010000000A"
+			rewards: [{ id: "5A71050300000A00", type: "xp", xp: 15 }, { id: "5A71050300000A01", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "luminous_beasts:phoenix", id: "5A71050200000A00", type: "kill", value: 1L }]
+			x: 13.50d
+			y: 20.00d
+		}
+		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "minecraft:end_stone" }
+			id: "5A7105010000000B"
+			rewards: [{ id: "5A71050300000B00", type: "xp", xp: 15 }, { id: "5A71050300000B01", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:end_stone" }, id: "5A71050200000B00", structure: "#tensura_voci:torri_end", type: "structure" }]
+			x: 15.00d
+			y: 20.00d
+		}
+		{
 			dependencies: ["5A70060100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "minecraft:dragon_head"
-			}
+			icon: { id: "minecraft:dragon_head" }
 			id: "5A71060100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71060300000100"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 8
-					id: "5A71060300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71060300000100", type: "xp", xp: 10 }, { id: "5A71060300000101", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "trnightmare:dragon_lord"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71060200000100"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 13.75d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:dragon_lord", id: "5A71060200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 22.75d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70060100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "trnightmare:death_knight_spawn_egg"
-			}
+			icon: { id: "trnightmare:death_knight_spawn_egg" }
 			id: "5A71060100000002"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71060300000200"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 8
-					id: "5A71060300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71060300000200", type: "xp", xp: 10 }, { id: "5A71060300000201", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "trnightmare:death_knight"
-				entityTypeTag: "tensura_voci:cacce/cavalieri_morte"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71060200000200"
-				type: "kill"
-				value: 1L
-			}]
-			x: 1.5d
-			y: 13.75d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:death_knight", entityTypeTag: "tensura_voci:cacce/cavalieri_morte", id: "5A71060200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 22.75d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70060100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "threateningly_mobs:abyss_fang_spawn_egg"
-			}
+			icon: { id: "threateningly_mobs:abyss_fang_spawn_egg" }
 			id: "5A71060100000003"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71060300000300"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 8
-					id: "5A71060300000301"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71060300000300", type: "xp", xp: 10 }, { id: "5A71060300000301", item: { count: 8, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "threateningly_mobs:abyss_fang"
-				entityTypeTag: "tensura_voci:cacce/abisso"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71060200000300"
-				type: "kill"
-				value: 1L
-			}]
-			x: 3.0d
-			y: 13.75d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "threateningly_mobs:abyss_fang", entityTypeTag: "tensura_voci:cacce/abisso", id: "5A71060200000300", type: "kill", value: 1L }]
+			x: 3.00d
+			y: 22.75d
 		}
 		{
 			dependencies: ["5A70060100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "irons_alchemy:profaned_soulcaller"
-			}
+			icon: { id: "irons_alchemy:profaned_soulcaller" }
 			id: "5A71060100000004"
+			rewards: [{ id: "5A71060300000400", type: "xp", xp: 8 }]
 			optional: true
-			rewards: [{
-				id: "5A71060300000400"
-				type: "xp"
-				xp: 8
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71060200000400"
-				item: { count: 1, id: "irons_alchemy:profaned_soulcaller" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 13.75d
+			tasks: [{ id: "5A71060200000400", item: { count: 1, id: "irons_alchemy:profaned_soulcaller" }, type: "item" }]
+			x: 4.50d
+			y: 22.75d
 		}
 		{
-			can_repeat: true
+			dependencies: ["5A70060100000001"]
+			icon: { id: "graveyard:altar" }
+			id: "5A71060100000005"
+			rewards: [{ id: "5A71060300000500", type: "xp", xp: 10 }, { id: "5A71060300000501", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "graveyard:altar" }, id: "5A71060200000500", structure: "graveyard:lich_prison", type: "structure" }]
+			x: 6.00d
+			y: 22.75d
+		}
+		{
 			dependencies: ["5A70070100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "trnightmare:chaos_dragon_spawn_egg"
-			}
+			icon: { id: "trnightmare:chaos_dragon_spawn_egg" }
 			id: "5A71070100000001"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71070300000100"
-					type: "xp"
-					xp: 6
-				}
-				{
-					count: 10
-					id: "5A71070300000101"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71070300000100", type: "xp", xp: 6 }, { id: "5A71070300000101", item: { count: 10, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "trnightmare:dragon_clone_veldora"
-				entityTypeTag: "tensura_voci:cacce/cloni_draghi"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71070200000100"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 16.5d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:dragon_clone_veldora", entityTypeTag: "tensura_voci:cacce/cloni_draghi", id: "5A71070200000100", type: "kill", value: 1L }]
+			x: 0.00d
+			y: 25.50d
 		}
 		{
-			can_repeat: true
 			dependencies: ["5A70070100000001"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			icon: {
-				id: "trnightmare:void_serpent_spawn_egg"
-			}
+			icon: { id: "trnightmare:void_serpent_spawn_egg" }
 			id: "5A71070100000002"
-			optional: true
-			repeat_cooldown: 1200
-			rewards: [
-				{
-					id: "5A71070300000200"
-					type: "xp"
-					xp: 6
-				}
-				{
-					count: 10
-					id: "5A71070300000201"
-					item: {
-						count: 1
-						id: "tensura:low_quality_magic_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{ id: "5A71070300000200", type: "xp", xp: 6 }, { id: "5A71070300000201", item: { count: 10, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			shape: "diamond"
-			tasks: [{
-				entity: "trnightmare:void_serpent"
-				entityTypeTag: "tensura_voci:cacce/serpenti_vuoto"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5A71070200000200"
-				type: "kill"
-				value: 1L
-			}]
-			x: 1.5d
-			y: 16.5d
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "trnightmare:void_serpent", entityTypeTag: "tensura_voci:cacce/serpenti_vuoto", id: "5A71070200000200", type: "kill", value: 1L }]
+			x: 1.50d
+			y: 25.50d
 		}
 	]
 }

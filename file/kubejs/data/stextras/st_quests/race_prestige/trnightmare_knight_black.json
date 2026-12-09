@@ -1,0 +1,43 @@
+{
+  "race_id": "trnightmare:knight_black",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un cavaliere nero al servizio del clan dei demoni. La spada è l'unica promessa che mantieni.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 40 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 40
+    },
+    {
+      "name": "Uccidi 30 Falmuth Knight",
+      "creator": "kill",
+      "type": "tensura:falmuth_knight",
+      "amount": 30
+    },
+    {
+      "name": "Padroneggia Aura Sword",
+      "creator": "master",
+      "type": "tensura:aura_sword"
+    },
+    {
+      "name": "Padroneggia Darkness Transform",
+      "creator": "master",
+      "type": "tensura:darkness_transform"
+    }
+  ]
+}

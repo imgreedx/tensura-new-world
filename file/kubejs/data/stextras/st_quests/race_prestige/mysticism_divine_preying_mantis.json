@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_preying_mantis",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una mantide paziente che aspetta il colpo giusto. Quando agisci, la lama è già passata.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 150 Knight Spider",
+      "creator": "kill",
+      "type": "tensura:knight_spider",
+      "amount": 150
+    },
+    {
+      "name": "Padroneggia Aura Sword",
+      "creator": "master",
+      "type": "tensura:aura_sword"
+    },
+    {
+      "name": "Padroneggia Dimension Cutter",
+      "creator": "master",
+      "type": "tensura:dimension_cutter"
+    },
+    {
+      "name": "Sconfiggi Hinata Sakaguchi",
+      "creator": "kill",
+      "type": "tensura:hinata_sakaguchi",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

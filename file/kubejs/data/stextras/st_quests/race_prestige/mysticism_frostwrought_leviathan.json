@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:frostwrought_leviathan",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un leviatano di ghiaccio e di mare profondo. Il freddo segue ogni tuo passo.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Ice Breath",
+      "creator": "master",
+      "type": "tensura:ice_breath"
+    },
+    {
+      "name": "Padroneggia Water Domination",
+      "creator": "master",
+      "type": "tensura:water_domination"
+    },
+    {
+      "name": "Sconfiggi The Leviathan",
+      "creator": "kill",
+      "type": "cataclysm:the_leviathan",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Uccidi 20 Megalodon",
+      "creator": "kill",
+      "type": "tensura:megalodon",
+      "amount": 20
+    }
+  ]
+}

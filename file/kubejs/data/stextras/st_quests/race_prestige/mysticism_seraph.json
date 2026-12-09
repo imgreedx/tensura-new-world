@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:seraph",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Sei un serafino, vicino alla luce del cielo. Le prove ti aspettano nella stessa luce.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Light Transform",
+      "creator": "master",
+      "type": "tensura:light_transform"
+    },
+    {
+      "name": "Padroneggia Solar Beam",
+      "creator": "master",
+      "type": "tensura:solar_beam"
+    },
+    {
+      "name": "Uccidi 50 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 50
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

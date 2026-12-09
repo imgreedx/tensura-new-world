@@ -1,0 +1,43 @@
+{
+  "race_id": "ascension:divine_kitsune",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Nove code e una fiamma sacra. Gli spiriti ti riconoscono come loro guida.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Charm",
+      "creator": "master",
+      "type": "tensura:charm"
+    },
+    {
+      "name": "Padroneggia Mirage",
+      "creator": "master",
+      "type": "tensura:mirage"
+    },
+    {
+      "name": "Padroneggia Flame Domination",
+      "creator": "master",
+      "type": "tensura:flame_domination"
+    },
+    {
+      "name": "Sconfiggi Elemental Colossus",
+      "creator": "kill",
+      "type": "tensura:elemental_colossus",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

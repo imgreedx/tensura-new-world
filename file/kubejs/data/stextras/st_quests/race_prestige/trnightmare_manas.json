@@ -1,0 +1,44 @@
+{
+  "race_id": "trnightmare:manas",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Manas è la saggezza divina fatta persona. Ora devi metterla alla prova in battaglia.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Thought Acceleration",
+      "creator": "master",
+      "type": "tensura:thought_acceleration"
+    },
+    {
+      "name": "Padroneggia Magic Sense",
+      "creator": "master",
+      "type": "tensura:magic_sense"
+    },
+    {
+      "name": "Padroneggia 10 abilità Extra",
+      "creator": "master_type",
+      "type": "tensura:extra",
+      "amount": 10
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

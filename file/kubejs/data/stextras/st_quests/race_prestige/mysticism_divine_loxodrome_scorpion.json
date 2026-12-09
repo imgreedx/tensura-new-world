@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_loxodrome_scorpion",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno scorpione che trova sempre la strada più breve. Il pungiglione non sbaglia mai bersaglio.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 100 Desert Scorpion",
+      "creator": "kill",
+      "type": "fangs_n_claws:desert_scorpion",
+      "amount": 100
+    },
+    {
+      "name": "Padroneggia Poisonous Breath",
+      "creator": "master",
+      "type": "tensura:poisonous_breath"
+    },
+    {
+      "name": "Padroneggia Body Armor",
+      "creator": "master",
+      "type": "tensura:body_armor"
+    },
+    {
+      "name": "Sconfiggi Elemental Colossus",
+      "creator": "kill",
+      "type": "tensura:elemental_colossus",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

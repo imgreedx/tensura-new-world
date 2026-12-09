@@ -1,0 +1,43 @@
+{
+  "race_id": "tensuramoreskills:crimson_progenitor",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il primo dei Bloodfiend, signore del sangue. Ogni goccia ti appartiene.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Sconfiggi Luminous Valentine",
+      "creator": "kill",
+      "type": "tensura_neb:luminous_valentine",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Blood Mist",
+      "creator": "master",
+      "type": "tensura:blood_mist"
+    },
+    {
+      "name": "Padroneggia Blood Arts",
+      "creator": "master",
+      "type": "tensuramoreskills:blood_arts"
+    },
+    {
+      "name": "Padroneggia Black Communion",
+      "creator": "master",
+      "type": "tensuramoreskills:black_communion"
+    }
+  ]
+}

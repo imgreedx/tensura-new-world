@@ -1,0 +1,43 @@
+{
+  "race_id": "mysticism:divine_hardshell_ant",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il tuo guscio è una fortezza. Nessun colpo ti ha mai fatto cedere.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 300 Giant Ant",
+      "creator": "kill",
+      "type": "tensura:giant_ant",
+      "amount": 300
+    },
+    {
+      "name": "Padroneggia Steel Strength",
+      "creator": "master",
+      "type": "tensura:steel_strength"
+    },
+    {
+      "name": "Padroneggia Earth Domination",
+      "creator": "master",
+      "type": "tensura:earth_domination"
+    },
+    {
+      "name": "Uccidi 50 Armorsaurus",
+      "creator": "kill",
+      "type": "tensura:armorsaurus",
+      "amount": 50
+    }
+  ]
+}

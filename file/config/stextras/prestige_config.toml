@@ -23,11 +23,11 @@ questPriority = true
 #If true, race prestige quests are applied as soon as the player reaches max evolution
 ImmediateRaceQuests = false
 #If true, use the configured soul grade thresholds below instead of auto-splitting the total race prestige soul grade into 6 levels.
-overrideSoulGradeLevels = false
+overrideSoulGradeLevels = true
 #Additional soul grade added to the auto-calculated total when overrideSoulGradeLevels is false.
 additionalSoulGradeForAutoLevels = 0
 #Soul grade needed for levels 1 through 6 when overrideSoulGradeLevels is true.
-soulGradeLevelThresholds = [20, 40, 60, 80, 100, 120]
+soulGradeLevelThresholds = [11, 22, 33, 44, 55, 66]
 #Race ids to disable from race prestige entirely. Disabled races are excluded from race prestige quests, race lists, and auto-calculated soul grade totals. Example: stextras:divine_fox
 disabledRacePrestigeRaces = []
 #Which quest schedules reroll when a player prestiges. Valid values: BOTH, WEEKLY, DAILY, NONE.

@@ -1,0 +1,44 @@
+{
+  "race_id": "trnightmare:axolotl_water_dragon",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un axolotl diventato drago d'acqua. Dietro la pelle rosa c'è un cuore antico.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Water Domination",
+      "creator": "master",
+      "type": "tensura:water_domination"
+    },
+    {
+      "name": "Padroneggia Dragon Mode",
+      "creator": "master",
+      "type": "tensura:dragon_mode"
+    },
+    {
+      "name": "Uccidi 20 Megalodon",
+      "creator": "kill",
+      "type": "tensura:megalodon",
+      "amount": 20
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

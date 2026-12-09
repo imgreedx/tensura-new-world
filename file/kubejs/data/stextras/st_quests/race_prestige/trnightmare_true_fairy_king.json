@@ -1,0 +1,41 @@
+{
+  "race_id": "trnightmare:true_fairy_king",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il re delle fate regna su vento, terra e acqua. La corona pesa più di un regno.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    },
+    {
+      "name": "Padroneggia Earth Domination",
+      "creator": "master",
+      "type": "tensura:earth_domination"
+    },
+    {
+      "name": "Padroneggia Water Domination",
+      "creator": "master",
+      "type": "tensura:water_domination"
+    },
+    {
+      "name": "Padroneggia Flame Domination",
+      "creator": "master",
+      "type": "tensura:flame_domination"
+    }
+  ]
+}

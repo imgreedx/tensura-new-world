@@ -1,0 +1,43 @@
+{
+  "race_id": "tensura_kumodesu:orthocadinaht",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un ragno di tempo e di spazio, quasi un dio. Il tuo corpo è la sala di un altro mondo.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Spatial Domination",
+      "creator": "master",
+      "type": "tensura:spatial_domination"
+    },
+    {
+      "name": "Padroneggia Space Transform",
+      "creator": "master",
+      "type": "tensura:space_transform"
+    },
+    {
+      "name": "Uccidi 5 Great Taratect",
+      "creator": "kill",
+      "type": "tensura_kumodesu:great_taratect",
+      "amount": 5
+    },
+    {
+      "name": "Uccidi 100 Zoa Ele",
+      "creator": "kill",
+      "type": "tensura_kumodesu:zoa_ele",
+      "amount": 100
+    }
+  ]
+}

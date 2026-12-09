@@ -1,0 +1,45 @@
+{
+  "race_id": "mysticism:divine_excelsius",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Chi era dimenticato ora sale in alto. Il tuo nome tornerà sulle labbra di tutti.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Sconfiggi Supermassive Slime",
+      "creator": "kill",
+      "type": "tensura:supermassive_slime",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Light Transform",
+      "creator": "master",
+      "type": "tensura:light_transform"
+    },
+    {
+      "name": "Padroneggia Healing",
+      "creator": "master",
+      "type": "tensura:healing"
+    },
+    {
+      "name": "Sconfiggi Wither",
+      "creator": "kill",
+      "type": "minecraft:wither",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

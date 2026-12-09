@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:reaper_aberration",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Sei il mietitore delle profondità di sculk. Ogni anima che raccogli ti rende più silenzioso.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Sconfiggi Warden",
+      "creator": "kill",
+      "type": "minecraft:warden",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Reaper",
+      "creator": "master",
+      "type": "tensura:reaper"
+    },
+    {
+      "name": "Padroneggia Shadow Motion",
+      "creator": "master",
+      "type": "tensura:shadow_motion"
+    },
+    {
+      "name": "Uccidi 300 Skeleton",
+      "creator": "kill",
+      "type": "tensura:skeleton",
+      "amount": 300
+    }
+  ]
+}

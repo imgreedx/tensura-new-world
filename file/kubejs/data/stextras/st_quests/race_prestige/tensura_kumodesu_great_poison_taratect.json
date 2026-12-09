@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_kumodesu:great_poison_taratect",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il ragno del veleno più forte. Sopravvive solo chi regge il veleno che hai nei denti.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Uccidi 20 Poison Taratect",
+      "creator": "kill",
+      "type": "tensura_kumodesu:poison_taratect",
+      "amount": 20
+    },
+    {
+      "name": "Padroneggia Fatal Spider Poison",
+      "creator": "master",
+      "type": "tensura_kumodesu:fatal_spider_poison"
+    },
+    {
+      "name": "Padroneggia Deadly Poison",
+      "creator": "master",
+      "type": "tensura_kumodesu:deadly_poison"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

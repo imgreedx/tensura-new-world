@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:rimeblight_hydra",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un'idra di brina e di veleno, con molte teste e un solo appetito.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Ice Blizzard",
+      "creator": "master",
+      "type": "tensura:ice_blizzard"
+    },
+    {
+      "name": "Padroneggia Poisonous Breath",
+      "creator": "master",
+      "type": "tensura:poisonous_breath"
+    },
+    {
+      "name": "Sconfiggi Hydra",
+      "creator": "kill",
+      "type": "twilightforest:hydra",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Uccidi 30 Basilisk",
+      "creator": "kill",
+      "type": "tensura:basilisk",
+      "amount": 30
+    }
+  ]
+}

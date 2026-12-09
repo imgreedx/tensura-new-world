@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_lixivant_mantis",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una mantide che scioglie quello che tocca. Le tue lame lasciano solo ruggine.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 150 Black Spider",
+      "creator": "kill",
+      "type": "tensura:black_spider",
+      "amount": 150
+    },
+    {
+      "name": "Padroneggia Acid Shell",
+      "creator": "master",
+      "type": "tensura:acid_shell"
+    },
+    {
+      "name": "Padroneggia Corrosion",
+      "creator": "master",
+      "type": "tensura:corrosion"
+    },
+    {
+      "name": "Sconfiggi Shizu",
+      "creator": "kill",
+      "type": "tensura:shizu",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

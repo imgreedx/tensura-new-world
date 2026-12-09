@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:chaos_metalloid",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una bambola di metallo risvegliata dal caos. Ora devi dimostrare di avere un'anima.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 30 Ender Golem",
+      "creator": "kill",
+      "type": "cataclysm:ender_golem",
+      "amount": 30
+    },
+    {
+      "name": "Padroneggia Body Armor",
+      "creator": "master",
+      "type": "tensura:body_armor"
+    },
+    {
+      "name": "Padroneggia Chain Explosion",
+      "creator": "master",
+      "type": "tensura:chain_explosion"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

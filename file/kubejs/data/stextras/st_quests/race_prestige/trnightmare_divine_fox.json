@@ -1,0 +1,43 @@
+{
+  "race_id": "trnightmare:divine_fox",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una volpe divina nata dal soffio di mille fiamme. Le tue code brillano di luce propria.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Charm",
+      "creator": "master",
+      "type": "tensura:charm"
+    },
+    {
+      "name": "Padroneggia Mirage",
+      "creator": "master",
+      "type": "tensura:mirage"
+    },
+    {
+      "name": "Padroneggia Body Double",
+      "creator": "master",
+      "type": "tensura:body_double"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

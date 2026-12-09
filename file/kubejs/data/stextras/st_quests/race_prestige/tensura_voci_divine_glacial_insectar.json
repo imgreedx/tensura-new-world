@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_voci:divine_glacial_insectar",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Cocytus ha trovato la sua forma più alta. Il ghiaccio è il suo regno e il suo dovere.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Sconfiggi Frostmaw",
+      "creator": "kill",
+      "type": "mowziesmobs:frostmaw",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Ice Breath",
+      "creator": "master",
+      "type": "tensura:ice_breath"
+    },
+    {
+      "name": "Padroneggia Ice Blizzard",
+      "creator": "master",
+      "type": "tensura:ice_blizzard"
+    },
+    {
+      "name": "Uccidi 300 Stray",
+      "creator": "kill",
+      "type": "minecraft:stray",
+      "amount": 300
+    }
+  ]
+}

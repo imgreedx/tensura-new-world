@@ -1,0 +1,45 @@
+{
+  "race_id": "mortal_cultivation:demonic_void_return_race",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4La via demoniaca ti ha riportato al vuoto. Ogni anima che prendi alimenta il tuo regno oscuro.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Hundred Ghosts Surge",
+      "creator": "master",
+      "type": "mortal_cultivation:hundred_ghosts_surge"
+    },
+    {
+      "name": "Uccidi 100 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 100
+    },
+    {
+      "name": "Uccidi 100 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 100
+    },
+    {
+      "name": "Sconfiggi Wither",
+      "creator": "kill",
+      "type": "minecraft:wither",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

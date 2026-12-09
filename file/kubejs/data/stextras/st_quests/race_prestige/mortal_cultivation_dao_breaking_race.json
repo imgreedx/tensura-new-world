@@ -1,0 +1,43 @@
+{
+  "race_id": "mortal_cultivation:dao_breaking_race",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai spezzato i limiti del Dao. Sopra di te non c'è più nessun gradino da salire.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Cultivating the Mystic Dao",
+      "creator": "master",
+      "type": "mortal_cultivation:cultivating_the_mystic_dao"
+    },
+    {
+      "name": "Padroneggia Qi Flight",
+      "creator": "master",
+      "type": "mortal_cultivation:qi_flight"
+    },
+    {
+      "name": "Padroneggia Myriad Swords Return",
+      "creator": "master",
+      "type": "mortal_cultivation:myriad_swords_return"
+    },
+    {
+      "name": "Sconfiggi Wither",
+      "creator": "kill",
+      "type": "minecraft:wither",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

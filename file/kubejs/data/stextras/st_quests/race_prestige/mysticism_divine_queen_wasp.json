@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_queen_wasp",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il tuo alveare ha una sola regina. Ordina e lo sciame ubbidisce.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 400 Army Wasp",
+      "creator": "kill",
+      "type": "tensura:army_wasp",
+      "amount": 400
+    },
+    {
+      "name": "Padroneggia Thought Communication",
+      "creator": "master",
+      "type": "tensura:thought_communication"
+    },
+    {
+      "name": "Padroneggia Lightning Domination",
+      "creator": "master",
+      "type": "tensura:lightning_domination"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

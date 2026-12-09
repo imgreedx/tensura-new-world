@@ -1,0 +1,44 @@
+{
+  "race_id": "trnightmare:daughter_of_light",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Figlia della luce, voluta dalla dea. La tua forza è un suo dono.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Light Transform",
+      "creator": "master",
+      "type": "tensura:light_transform"
+    },
+    {
+      "name": "Padroneggia Solar Beam",
+      "creator": "master",
+      "type": "tensura:solar_beam"
+    },
+    {
+      "name": "Uccidi 25 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 25
+    },
+    {
+      "name": "Sconfiggi Supermassive Slime",
+      "creator": "kill",
+      "type": "tensura:supermassive_slime",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

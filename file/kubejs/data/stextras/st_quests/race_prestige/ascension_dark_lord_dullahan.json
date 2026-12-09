@@ -1,0 +1,44 @@
+{
+  "race_id": "ascension:dark_lord_dullahan",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un cavaliere senza testa che comanda la notte. L'armatura è pronta, mancano le prove.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 60 Haunted Armor",
+      "creator": "kill",
+      "type": "goety:haunted_armor",
+      "amount": 60
+    },
+    {
+      "name": "Uccidi 50 Falmuth Knight",
+      "creator": "kill",
+      "type": "tensura:falmuth_knight",
+      "amount": 50
+    },
+    {
+      "name": "Padroneggia Berserker",
+      "creator": "master",
+      "type": "tensura:berserker"
+    },
+    {
+      "name": "Uccidi 200 Wither Skeleton",
+      "creator": "kill",
+      "type": "minecraft:wither_skeleton",
+      "amount": 200
+    }
+  ]
+}

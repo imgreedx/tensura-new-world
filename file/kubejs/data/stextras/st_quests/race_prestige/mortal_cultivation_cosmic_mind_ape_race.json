@@ -1,0 +1,44 @@
+{
+  "race_id": "mortal_cultivation:cosmic_mind_ape_race",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4La mente della scimmia si è aperta al cosmo. Corpo e spirito devono crescere insieme.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Heaven and Earth Manifestation",
+      "creator": "master",
+      "type": "mortal_cultivation:size_transformation"
+    },
+    {
+      "name": "Padroneggia Giantification",
+      "creator": "master",
+      "type": "tensura:giantification"
+    },
+    {
+      "name": "Uccidi 100 Gorilla",
+      "creator": "kill",
+      "type": "alexsmobs:gorilla",
+      "amount": 100
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

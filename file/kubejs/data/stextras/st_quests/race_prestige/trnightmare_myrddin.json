@@ -1,0 +1,45 @@
+{
+  "race_id": "trnightmare:myrddin",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il mago dei libri antichi, che conosce ogni incantesimo. Ora deve dimostrare di saperli usare.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia 15 magie spirituali",
+      "creator": "master_type_magic",
+      "type": "tensura:spiritual",
+      "amount": 15
+    },
+    {
+      "name": "Padroneggia Magic Aura",
+      "creator": "master",
+      "type": "tensura:magic_aura"
+    },
+    {
+      "name": "Sconfiggi Apostle",
+      "creator": "kill",
+      "type": "goety:apostle",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Uccidi 100 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 100
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "race_id": "traddon:diamond_sovereign",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un sovrano di diamante che spezza la luce in raggi. Il tuo cuore è un cristallo perfetto.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Scava 150 Diamond Ore",
+      "creator": "mine",
+      "type": [
+        "minecraft:diamond_ore",
+        "minecraft:deepslate_diamond_ore"
+      ],
+      "amount": 150
+    },
+    {
+      "name": "Padroneggia Photon Blade",
+      "creator": "master",
+      "type": "traddon:photon_blade"
+    },
+    {
+      "name": "Padroneggia Refractive Shell",
+      "creator": "master",
+      "type": "traddon:refractive_shell"
+    },
+    {
+      "name": "Sconfiggi Elemental Colossus",
+      "creator": "kill",
+      "type": "tensura:elemental_colossus",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

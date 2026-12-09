@@ -9,7 +9,7 @@ const CONSIGLI = {
   // oggetti (per mod o per oggetto)
   create: ['Risposta', "Create funziona a rotazione: una ruota la produce, alberi e ingranaggi la portano, le macchine la usano. Troppo stress e si fermano. F10 apre il menu degli strumenti."],
   mekanism: ['Risposta', "Mekanism usa l'elettricità. Parti dal Metallurgic Infuser e dalla Enrichment Chamber, che raddoppia i minerali, anche quelli di Tensura."],
-  ars: ['Risposta', "Ars Nouveau: componi gli incantesimi con forma ed effetti. Libro con Ctrl+B, scelta con Ctrl+V. Il mana sono le tue Magicule (1 mana = 50 Magicule): non c'è una barra a parte, guarda le Magicule di Tensura."],
+  ars: ['Risposta', "Ars Nouveau: componi gli incantesimi con forma ed effetti. Libro con Ctrl+B, scelta con Ctrl+V. Ars usa le tue Magicule (1 punto di costo = 50 Magicule): non c'è una barra a parte, guarda le Magicule di Tensura."],
   irons: ['Risposta', "Iron's Spells: il libro va nello slot accessori (I). Lanci con il tasto laterale 5, cambi incantesimo con Y. Anche qui consumi Magicule."],
   occultism: ['Risposta', "Occultism: cerchio di gesso, ciotola d'oro al centro, ciotole con gli ingredienti intorno. Gli spiriti evocati lavorano per te."],
   cucina: ['Suggerimento', "Cucina: tagliere per tagliare, pentola sul fuoco per i piatti completi, forno di Flavored per pizza e pasta. Cibi diversi danno effetti diversi."],

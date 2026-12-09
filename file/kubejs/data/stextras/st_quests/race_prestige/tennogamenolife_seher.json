@@ -1,0 +1,43 @@
+{
+  "race_id": "tennogamenolife:seher",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un osservatore che vede ogni mossa prima che accada. Sai già cosa chiederà la prova.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Heavenly Eye",
+      "creator": "master",
+      "type": "tensura:heavenly_eye"
+    },
+    {
+      "name": "Padroneggia Magic Sense",
+      "creator": "master",
+      "type": "tensura:magic_sense"
+    },
+    {
+      "name": "Uccidi 50 One-eyed Owl",
+      "creator": "kill",
+      "type": "tensura:one_eyed_owl",
+      "amount": 50
+    },
+    {
+      "name": "Uccidi 20 Ender Golem",
+      "creator": "kill",
+      "type": "cataclysm:ender_golem",
+      "amount": 20
+    }
+  ]
+}

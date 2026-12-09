@@ -1,0 +1,45 @@
+{
+  "race_id": "mortal_cultivation:sun_wukong_victorious_buddha_race",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Sei il Re Scimmia che ha raggiunto l'illuminazione. Bastone e nuvole sono tuoi, ma il Cielo chiede ancora prove.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Heaven and Earth Manifestation",
+      "creator": "master",
+      "type": "mortal_cultivation:size_transformation"
+    },
+    {
+      "name": "Padroneggia Body Double",
+      "creator": "master",
+      "type": "tensura:body_double"
+    },
+    {
+      "name": "Sconfiggi Ender Dragon",
+      "creator": "kill",
+      "type": "minecraft:ender_dragon",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Sconfiggi Wither",
+      "creator": "kill",
+      "type": "minecraft:wither",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

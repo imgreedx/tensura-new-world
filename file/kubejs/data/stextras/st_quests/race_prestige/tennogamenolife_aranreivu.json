@@ -1,0 +1,44 @@
+{
+  "race_id": "tennogamenolife:aranreivu",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un drago antico dal sangue divino. Il cielo ti riconosce tra i suoi signori.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Dragon Mode",
+      "creator": "master",
+      "type": "tensura:dragon_mode"
+    },
+    {
+      "name": "Padroneggia Flame Breath",
+      "creator": "master",
+      "type": "tensura:flame_breath"
+    },
+    {
+      "name": "Uccidi 40 Feathered Serpent",
+      "creator": "kill",
+      "type": "tensura:feathered_serpent",
+      "amount": 40
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

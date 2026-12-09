@@ -1,0 +1,43 @@
+{
+  "race_id": "trnightmare:demon_prince",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un principe del clan dei demoni, erede di un trono di fuoco nero. Il rango si guadagna con le vittorie.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 25 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 25
+    },
+    {
+      "name": "Uccidi 50 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 50
+    },
+    {
+      "name": "Padroneggia Black Flame",
+      "creator": "master",
+      "type": "tensura:black_flame"
+    },
+    {
+      "name": "Padroneggia Darkness Transform",
+      "creator": "master",
+      "type": "tensura:darkness_transform"
+    }
+  ]
+}

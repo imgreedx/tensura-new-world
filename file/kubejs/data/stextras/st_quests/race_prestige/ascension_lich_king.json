@@ -1,0 +1,46 @@
+{
+  "race_id": "ascension:lich_king",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai superato la morte con la magia e con la volontà. Ora il tuo regno di non morti va messo alla prova.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Sconfiggi Twilight Lich",
+      "creator": "kill",
+      "type": "twilightforest:lich",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Sconfiggi The Dead King",
+      "creator": "kill",
+      "type": "irons_spellbooks:dead_king",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Create Greater Undead",
+      "creator": "master",
+      "type": "tensura:create_greater_undead"
+    },
+    {
+      "name": "Uccidi 200 Wither Skeleton",
+      "creator": "kill",
+      "type": "minecraft:wither_skeleton",
+      "amount": 200
+    }
+  ]
+}

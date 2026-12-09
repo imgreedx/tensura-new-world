@@ -1,0 +1,42 @@
+{
+  "race_id": "mysticism:divine_majin_elemental",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno spirito che ha scelto la strada più cupa. Fulmine, gravità e spazio sono diventati il tuo linguaggio.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Lightning Domination",
+      "creator": "master",
+      "type": "tensura:lightning_domination"
+    },
+    {
+      "name": "Padroneggia Gravity Domination",
+      "creator": "master",
+      "type": "tensura:gravity_domination"
+    },
+    {
+      "name": "Padroneggia Spatial Domination",
+      "creator": "master",
+      "type": "tensura:spatial_domination"
+    },
+    {
+      "name": "Uccidi 25 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 25
+    }
+  ]
+}

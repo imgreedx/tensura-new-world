@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_wolf",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il branco ti segue fin dove il lupo non arriva. La luna conosce il tuo nome.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 80 Werewolf",
+      "creator": "kill",
+      "type": "fangs_n_claws:werewolf",
+      "amount": 80
+    },
+    {
+      "name": "Padroneggia Beast Transformation",
+      "creator": "master",
+      "type": "tensura:beast_transformation"
+    },
+    {
+      "name": "Padroneggia Danger Sense",
+      "creator": "master",
+      "type": "tensura:danger_sense"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

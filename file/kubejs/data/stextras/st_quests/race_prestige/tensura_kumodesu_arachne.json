@@ -1,0 +1,42 @@
+{
+  "race_id": "tensura_kumodesu:arachne",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Metà donna e metà ragno, regina dei fili. La tua tela cattura qualsiasi preda.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Uccidi 5 Great Taratect",
+      "creator": "kill",
+      "type": "tensura_kumodesu:great_taratect",
+      "amount": 5
+    },
+    {
+      "name": "Padroneggia Fatal Spider Poison",
+      "creator": "master",
+      "type": "tensura_kumodesu:fatal_spider_poison"
+    },
+    {
+      "name": "Padroneggia Stick Steel Thread",
+      "creator": "master",
+      "type": "tensura:sticky_steel_thread"
+    },
+    {
+      "name": "Padroneggia Ultraspeed Regeneration",
+      "creator": "master",
+      "type": "tensura:ultraspeed_regeneration"
+    }
+  ]
+}

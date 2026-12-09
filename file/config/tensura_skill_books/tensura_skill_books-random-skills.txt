@@ -11,11 +11,11 @@
 # Example blacklist: tensura:debug_skill@0
 # Edit this file, then run /skillbooks refresh. See tensura_skill_books-formulas.txt for formulas.
 
-# Discovered total=1750 | active=1733 | blacklisted=17
+# Discovered total=1787 | active=1761 | blacklisted=26
 
 # Category: ALL | total=0 | active=0 | blacklisted=0
 
-# Category: EXTRA | total=256 | active=254 | blacklisted=2
+# Category: EXTRA | total=259 | active=257 | blacklisted=2
 ascension:angel_wings@1
 ascension:blockade@1
 ascension:blood_blade@1
@@ -149,15 +149,18 @@ tensura_voci:greater_skill_theft@0
 tensura_voci:identification_eyes@1
 tensura_voci:iron_skin@1
 tensura_voci:magic_power_eyes@1
+tensura_voci:pack_howl@1
 tensura_voci:skill_theft@0
 tensura_voci:spatial_repulsion@1
 tensura_voci:spatial_walk@1
 tensura_voci:stone_guard@1
 tensura_voci:stone_wings@1
+tensura_voci:stunning_roar@1
 tensura_voci:tracking_eye@1
 tensura_voci:true_eye@1
 tensura_voci:undead_domination@1
 tensura_voci:undead_strengthening@1
+tensura_voci:waystone_warp@1
 tensura_voci:xray_eyes@1
 tensurabarriers:admin_barrier@1
 tensurabarriers:barrier_arts@1
@@ -555,7 +558,7 @@ trnightmare:witches_greed@1
 trnightmare:woe@1
 trnightmare:zinthos@1
 
-# Category: ULTIMATE | total=163 | active=157 | blacklisted=6
+# Category: ULTIMATE | total=164 | active=158 | blacklisted=6
 ascension:all_seeing_truth@1
 ascension:apocalypse_bird@1
 ascension:blood_sovereign@1
@@ -592,6 +595,7 @@ tensura_voci:indra@0
 tensura_voci:mephisto@0
 tensura_voci:multiple_weapons@0
 tensura_voci:prithvi@0
+tensura_voci:thousand_faces@1
 tensura_voci:tsukuyomi@0
 tensura_voci:vayu@0
 tensuramoreskills:abhoth_lord_of_pestilence@1
@@ -797,7 +801,7 @@ tensura_voci:night_vision@1
 tensura_voci:water_step@1
 trnightmare:inner_world@1
 
-# Category: RESISTANCE | total=50 | active=50 | blacklisted=0
+# Category: RESISTANCE | total=64 | active=64 | blacklisted=0
 ascension:blood_nullification@1
 ascension:blood_resistance@1
 tensura:abnormal_condition_nullification@1
@@ -844,12 +848,26 @@ tensura:water_attack_nullification@1
 tensura:water_attack_resistance@1
 tensura:wind_attack_nullification@1
 tensura:wind_attack_resistance@1
+tensura_voci:cold_weakness@1
+tensura_voci:corrosion_weakness@1
+tensura_voci:darkness_weakness@1
+tensura_voci:earth_weakness@1
+tensura_voci:electricity_weakness@1
+tensura_voci:fire_weakness@1
+tensura_voci:gravity_weakness@1
+tensura_voci:holy_weakness@1
+tensura_voci:light_weakness@1
 tensura_voci:mental_attack_resistance@1
 tensura_voci:natural_effects_nullification@1
+tensura_voci:poison_weakness@1
+tensura_voci:spatial_weakness@1
+tensura_voci:spiritual_weakness@1
+tensura_voci:water_weakness@1
+tensura_voci:wind_weakness@1
 trnightmare:nuclear_resistance@1
 trnightmare:void_resistance@1
 
-# Category: INTRINSIC | total=134 | active=130 | blacklisted=4
+# Category: INTRINSIC | total=153 | active=140 | blacklisted=13
 ascension:sharpened_claws@1
 mortal_cultivation:alchemist_fire@1
 mortal_cultivation:early_cultivation@1
@@ -911,35 +929,45 @@ tensura_kumodesu:fatal_spider_poison@1
 tensura_kumodesu:humanification@1
 tensura_kumodesu:spider_movement@1
 tensura_kumodesu:taboo@1
+tensura_voci:acid_spit@1
 tensura_voci:archdemons_wrist@1
 tensura_voci:blood_raise@1
 tensura_voci:breath_of_fly@1
+tensura_voci:charge@1
 tensura_voci:cockroach_summoning@1
 tensura_voci:demonic_essence@1
 tensura_voci:despair_aura@1
 tensura_voci:eight_limb_of_speed@1
+tensura_voci:feral_bite@1
+tensura_voci:gel_body@0
+tensura_voci:gel_form@0
+tensura_voci:ground_slam@1
 tensura_voci:hellfire_mantle@1
 tensura_voci:iron_natural_weapon@1
+tensura_voci:leaping_assault@1
 tensura_voci:meteor_dive@0
 tensura_voci:negative_energy_touch@1
+tensura_voci:ooze_leap@0
 tensura_voci:paralyze@1
 tensura_voci:perfect_memory@1
 tensura_voci:plant_whisper@1
 tensura_voci:razor_sharp_claw@1
+tensura_voci:slime_crawl@0
+tensura_voci:slime_engulf@0
+tensura_voci:slime_mimicry@0
+tensura_voci:swarm_carry@0
+tensura_voci:swarm_climb@0
 tensura_voci:swarm_form@0
 tensura_voci:swarm_mimicry@0
 tensura_voci:swarm_transfer@0
-tensura_voci:swarm_climb@0
-tensura_voci:swarm_carry@0
 tensura_voci:swarm_veil@0
-tensura_voci:gel_form@0
-tensura_voci:ooze_leap@0
-tensura_voci:slime_mimicry@0
-tensura_voci:slime_crawl@0
-tensura_voci:slime_engulf@0
-tensura_voci:gel_body@0
+tensura_voci:swarm_wings@1
+tensura_voci:tail_sweep@1
 tensura_voci:third_eye@1
 tensura_voci:ultra_smell@1
+tensura_voci:water_breath@1
+tensura_voci:wind_breath@1
+tensura_voci:wing_gust@1
 tensuramoreskills:anti_symbiote@1
 tensuramoreskills:black_communion@1
 tensuramoreskills:blood_arts@1

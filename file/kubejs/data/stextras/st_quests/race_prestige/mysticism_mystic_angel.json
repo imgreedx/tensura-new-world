@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:mystic_angel",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un angelo mistico nato dalla disciplina e dal comando. Il tuo esercito aspetta ordini.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Thought Communication",
+      "creator": "master",
+      "type": "tensura:thought_communication"
+    },
+    {
+      "name": "Padroneggia Magic Aura",
+      "creator": "master",
+      "type": "tensura:magic_aura"
+    },
+    {
+      "name": "Uccidi 100 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 100
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

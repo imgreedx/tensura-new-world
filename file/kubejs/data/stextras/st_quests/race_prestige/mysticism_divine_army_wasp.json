@@ -1,0 +1,43 @@
+{
+  "race_id": "mysticism:divine_army_wasp",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il tuo sciame punge come un solo corpo. Mostra a tutti quanto è fitto.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 400 Army Wasp",
+      "creator": "kill",
+      "type": "tensura:army_wasp",
+      "amount": 400
+    },
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    },
+    {
+      "name": "Padroneggia Paralysing Breath",
+      "creator": "master",
+      "type": "tensura:paralysing_breath"
+    },
+    {
+      "name": "Uccidi 40 Hell Moth",
+      "creator": "kill",
+      "type": "tensura:hell_moth",
+      "amount": 40
+    }
+  ]
+}

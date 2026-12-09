@@ -1,0 +1,44 @@
+{
+  "race_id": "trnightmare:brother_of_chaos",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un fratello del caos, ultimo anello della stirpe della dea. La luce non ti ha mai chiamato.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 80 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 80
+    },
+    {
+      "name": "Padroneggia Darkness Transform",
+      "creator": "master",
+      "type": "tensura:darkness_transform"
+    },
+    {
+      "name": "Padroneggia Darkness Cannon",
+      "creator": "master",
+      "type": "tensura:darkness_cannon"
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

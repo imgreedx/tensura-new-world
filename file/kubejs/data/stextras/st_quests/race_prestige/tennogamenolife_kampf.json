@@ -1,0 +1,43 @@
+{
+  "race_id": "tennogamenolife:kampf",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una macchina da combattimento che calcola ogni colpo. Il tuo codice cerca nuovi avversari.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 20 Ender Golem",
+      "creator": "kill",
+      "type": "cataclysm:ender_golem",
+      "amount": 20
+    },
+    {
+      "name": "Padroneggia Thought Acceleration",
+      "creator": "master",
+      "type": "tensura:thought_acceleration"
+    },
+    {
+      "name": "Padroneggia Body Armor",
+      "creator": "master",
+      "type": "tensura:body_armor"
+    },
+    {
+      "name": "Uccidi 150 Bone Golem",
+      "creator": "kill",
+      "type": "tensura:bone_golem",
+      "amount": 150
+    }
+  ]
+}

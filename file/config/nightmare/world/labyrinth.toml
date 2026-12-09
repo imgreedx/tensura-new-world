@@ -65,7 +65,7 @@ arenaEmptyResetSeconds = 30
 #Whether players get a Labyrinth Sigil on entering a labyrinth without one.
 sigilAutoGive = true
 #Whether players get the Labyrinth Journal (needs Patchouli) the first time they enter a labyrinth.
-journalAutoGive = true
+journalAutoGive = false
 #How close (in blocks) a player must be to a labyrinth to use its Sigil.
 sigilRange = 512
 #Seconds the Sigil channels before teleporting. Taking damage cancels it.

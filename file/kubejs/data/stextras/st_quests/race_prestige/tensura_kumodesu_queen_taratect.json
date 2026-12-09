@@ -1,0 +1,43 @@
+{
+  "race_id": "tensura_kumodesu:queen_taratect",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Regina dei taratect e madre di innumerevoli figli. Le tue uova decidono il futuro.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Uccidi 300 Taratect",
+      "creator": "kill",
+      "type": "tensura_kumodesu:taratect",
+      "amount": 300
+    },
+    {
+      "name": "Padroneggia Egg Laying",
+      "creator": "master",
+      "type": "tensura_kumodesu:egg_laying"
+    },
+    {
+      "name": "Padroneggia Ultraspeed Regeneration",
+      "creator": "master",
+      "type": "tensura:ultraspeed_regeneration"
+    },
+    {
+      "name": "Uccidi 2 Arch Taratect",
+      "creator": "kill",
+      "type": "tensura_kumodesu:arch_taratect",
+      "amount": 2
+    }
+  ]
+}

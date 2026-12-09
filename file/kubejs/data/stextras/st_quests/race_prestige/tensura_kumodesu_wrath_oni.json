@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_kumodesu:wrath_oni",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un oni che ha fatto dell'ira un'arma. Forgia e combatti fino all'ultimo.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia Wrath",
+      "creator": "master",
+      "type": "tensura:wrath"
+    },
+    {
+      "name": "Padroneggia Berserker",
+      "creator": "master",
+      "type": "tensura:berserker"
+    },
+    {
+      "name": "Uccidi 60 Cave Ogre",
+      "creator": "kill",
+      "type": "fangs_n_claws:cave_ogre",
+      "amount": 60
+    },
+    {
+      "name": "Sconfiggi Orc Disaster",
+      "creator": "kill",
+      "type": "tensura:orc_disaster",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

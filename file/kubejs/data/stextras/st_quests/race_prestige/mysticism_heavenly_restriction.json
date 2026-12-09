@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:heavenly_restriction",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai rinunciato alla magia in cambio di un corpo perfetto. Conta solo la forza fisica.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Padroneggia 15 tecniche Battlewill",
+      "creator": "master_type",
+      "type": "tensura:battlewill",
+      "amount": 15
+    },
+    {
+      "name": "Padroneggia Strengthen Body",
+      "creator": "master",
+      "type": "tensura:strengthen_body"
+    },
+    {
+      "name": "Padroneggia Steel Strength",
+      "creator": "master",
+      "type": "tensura:steel_strength"
+    },
+    {
+      "name": "Sconfiggi Orc Disaster",
+      "creator": "kill",
+      "type": "tensura:orc_disaster",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

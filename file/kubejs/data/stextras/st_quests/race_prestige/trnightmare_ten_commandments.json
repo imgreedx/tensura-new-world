@@ -1,0 +1,43 @@
+{
+  "race_id": "trnightmare:ten_commandments",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno dei Dieci Comandamenti, custode di una legge severa. Fai rispettare la tua a chiunque.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 50 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 50
+    },
+    {
+      "name": "Padroneggia Demon Lord Haki",
+      "creator": "master",
+      "type": "tensura:demon_lord_haki"
+    },
+    {
+      "name": "Padroneggia Hellfire",
+      "creator": "master",
+      "type": "tensura:hellfire"
+    },
+    {
+      "name": "Uccidi 100 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 100
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "race_id": "ascension:demon_dragon_god",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il drago corrotto è diventato un dio demoniaco. La fiamma nera e il fulmine viola rispondono solo a te.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 5,
+  "quests": [
+    {
+      "name": "Uccidi 50 Arch Daemon",
+      "creator": "kill",
+      "type": "tensura:arch_daemon",
+      "amount": 50
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Black Flame",
+      "creator": "master",
+      "type": "tensura:black_flame"
+    },
+    {
+      "name": "Padroneggia Purple Lightning",
+      "creator": "master",
+      "type": "ascension:purple_lightning"
+    }
+  ]
+}

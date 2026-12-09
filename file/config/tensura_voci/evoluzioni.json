@@ -1740,6 +1740,421 @@
           "tensura:magic_sense"
         ]
       }
+    },
+    "fenice_luminosa": {
+      "da": [
+        "luminous_beasts:baby_phoenix"
+      ],
+      "forme": [
+        "luminous_beasts:phoenix"
+      ],
+      "finale": {
+        "titolo": "Fenice Immortale",
+        "abilita": [
+          "tensura:flame_breath",
+          "tensura:heat_nullification",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "fenice_tempesta": {
+      "da": [
+        "luminous_beasts:baby_wind_phoenix"
+      ],
+      "forme": [
+        "luminous_beasts:wind_phoenix"
+      ],
+      "finale": {
+        "titolo": "Fenice delle Tempeste",
+        "abilita": [
+          "tensura:wind_manipulation",
+          "tensura:magic_sense",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "mummie_sabbia": {
+      "da": [
+        "luminous_beasts:mummy"
+      ],
+      "forme": [
+        "luminous_beasts:red_mummy"
+      ],
+      "finale": {
+        "titolo": "Faraone dei Sudari",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:darkness_attack_resistance",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "ent_antichi": {
+      "da": [
+        "luminous_beasts:tree_ent"
+      ],
+      "forme": [
+        "luminous_beasts:gilded_ent",
+        "luminous_beasts:cherry_tree_ent"
+      ],
+      "finale": {
+        "titolo": "Spirito Antico del Bosco",
+        "abilita": [
+          "tensura:self_regeneration",
+          "tensura:magic_sense",
+          "tensura:physical_attack_resistance"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "alligatori_gelo": {
+      "da": [
+        "luminous_beasts:vile_gator"
+      ],
+      "forme": [
+        "luminous_beasts:frigid_gator"
+      ],
+      "finale": {
+        "titolo": "Sovrano delle Paludi Gelide",
+        "abilita": [
+          "tensura:cold_resistance",
+          "tensura:water_breathing",
+          "tensura:body_armor"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "vipere_marine": {
+      "da": [
+        "luminous_beasts:coral_sea_viper"
+      ],
+      "forme": [
+        "luminous_beasts:sea_viper"
+      ],
+      "finale": {
+        "titolo": "Serpente Marino Imperiale",
+        "abilita": [
+          "tensura:poison",
+          "tensura:water_breathing",
+          "tensura:water_manipulation"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "eremiti": {
+      "da": [
+        "luminous_beasts:sand_crab"
+      ],
+      "forme": [
+        "luminous_beasts:hermit_king",
+        "luminous_beasts:golden_hermit_king"
+      ],
+      "finale": {
+        "titolo": "Re Eremita d'Oro",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:physical_attack_resistance",
+          "tensura:strength"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "ombre_fedeli": {
+      "da": [
+        "luminous_beasts:shadow"
+      ],
+      "forme": [
+        "luminous_beasts:tamed_shadow"
+      ],
+      "finale": {
+        "titolo": "Ombra Fedele",
+        "abilita": [
+          "tensura:darkness_attack_resistance",
+          "tensura:magic_sense"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "cimitero_spettri": {
+      "da": [
+        "graveyard:revenant",
+        "graveyard:skeleton_creeper",
+        "graveyard:tormented_villager",
+        "graveyard:reaper"
+      ],
+      "forme": [
+        "graveyard:wraith",
+        "graveyard:nightmare"
+      ],
+      "finale": {
+        "titolo": "Incubo del Cimitero",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:darkness_attack_resistance"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "ghoul_cimitero": {
+      "da": [
+        "graveyard:ghoul"
+      ],
+      "forme": [
+        "graveyard:ghouling"
+      ],
+      "finale": {
+        "titolo": "Divoratore di Cadaveri",
+        "abilita": [
+          "tensura:strength",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "corrotti": {
+      "da": [
+        "graveyard:corrupted_pillager",
+        "graveyard:acolyte"
+      ],
+      "forme": [
+        "graveyard:corrupted_vindicator",
+        "graveyard:corrupted_evoker"
+      ],
+      "finale": {
+        "titolo": "Araldo Corrotto",
+        "abilita": [
+          "tensura:darkness_attack_resistance",
+          "tensura:strength"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "zombi_clima": {
+      "da": [
+        "goetyhostility:frozen_zombie",
+        "goetyhostility:jungle_zombie"
+      ],
+      "forme": [
+        "mobclasses:zombie_warrior",
+        "threateningly_mobs:elite_zombie_warrior",
+        "threateningly_mobs:undead_paladin"
+      ],
+      "finale": {
+        "titolo": "Campione dei Morti Viventi",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:strength"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "scheletri_goety": {
+      "da": [
+        "goetyhostility:mossy_skeleton",
+        "goetyhostility:sunken_skeleton"
+      ],
+      "forme": [
+        "mobclasses:skeleton_ranger",
+        "block_factorys_bosses:soul_knight_wither_skeleton",
+        "threateningly_mobs:skeleton_predator"
+      ],
+      "finale": {
+        "titolo": "Spettro delle Rovine",
+        "abilita": [
+          "tensura:pain_nullification",
+          "tensura:magic_sense",
+          "tensura:haki"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "illager_goety": {
+      "da": [
+        "goetyhostility:vindicator_chef",
+        "goetyhostility:mountaineer",
+        "goetyhostility:vanguard"
+      ],
+      "forme": [
+        "goetyhostility:blackguard",
+        "mobclasses:vindicator_berserker"
+      ],
+      "finale": {
+        "titolo": "Capitano della Guardia Nera",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor",
+          "tensura:unyielding"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "maghi_goety": {
+      "da": [
+        "goetyhostility:iceologer",
+        "goetyhostility:geomancer",
+        "goetyhostility:wind_caller"
+      ],
+      "forme": [
+        "goety:sorcerer",
+        "goety:necromancer"
+      ],
+      "finale": {
+        "titolo": "Stregone degli Elementi",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:multilayer_barrier"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "sussurri_ostili": {
+      "da": [
+        "goetyhostility:hostile_whisperer"
+      ],
+      "forme": [
+        "goetyhostility:hostile_wavewhisperer",
+        "goetyhostility:hostile_leapleaf"
+      ],
+      "finale": {
+        "titolo": "Voce della Radura",
+        "abilita": [
+          "tensura:magic_sense",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "slime_tropicale": {
+      "da": [
+        "goetyhostility:tropical_slime"
+      ],
+      "forme": [
+        "tensura:metal_slime"
+      ],
+      "finale": {
+        "titolo": "Slime dei Tropici",
+        "abilita": [
+          "tensura:body_armor",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "piglin_putrefatto": {
+      "da": [
+        "goetyhostility:zombified_piglin_brute"
+      ],
+      "forme": [
+        "mobclasses:piglin_juggernaut"
+      ],
+      "finale": {
+        "titolo": "Colosso Piglin Putrefatto",
+        "abilita": [
+          "tensura:strength",
+          "tensura:body_armor",
+          "tensura:pain_nullification"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "impiccatori": {
+      "da": [
+        "species:leaf_hanger"
+      ],
+      "forme": [
+        "species:cliff_hanger"
+      ],
+      "finale": {
+        "titolo": "Impiccatore Millenario",
+        "abilita": [
+          "tensura:self_regeneration",
+          "tensura:strength"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "droul_ghoul": {
+      "da": [
+        "species:droul"
+      ],
+      "forme": [
+        "species:ghoul"
+      ],
+      "finale": {
+        "titolo": "Ghoul delle Sabbie",
+        "abilita": [
+          "tensura:strength",
+          "tensura:self_regeneration"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "mutante_vuoto": {
+      "da": [
+        "mutantmonsters:endersoul_clone"
+      ],
+      "forme": [
+        "mutantmonsters:mutant_enderman"
+      ],
+      "finale": {
+        "titolo": "Mutante del Vuoto",
+        "abilita": [
+          "tensura:spatial_motion",
+          "tensura:magic_sense"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "corsari": {
+      "da": [
+        "supplementaries:plunderer"
+      ],
+      "forme": [
+        "mobclasses:vindicator_berserker"
+      ],
+      "finale": {
+        "titolo": "Capitano Corsaro",
+        "abilita": [
+          "tensura:strength",
+          "tensura:unyielding"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "ragno_saltatore": {
+      "da": [
+        "crittersandcompanions:jumping_spider"
+      ],
+      "forme": [
+        "tensura:black_spider"
+      ],
+      "finale": {
+        "titolo": "Ragno Saltatore Reale",
+        "abilita": [
+          "tensura:sticky_steel_thread",
+          "tensura:magic_sense"
+        ]
+      },
+      "moltiplicatore": 5
+    },
+    "ribbit_anziani": {
+      "da": [
+        "ribbits:ribbit"
+      ],
+      "forme": [
+        "tensura:aqua_frog"
+      ],
+      "finale": {
+        "titolo": "Ribbit Anziano",
+        "abilita": [
+          "tensura:water_breathing",
+          "tensura:magic_sense"
+        ]
+      },
+      "moltiplicatore": 5
     }
   }
 }

@@ -1,0 +1,45 @@
+{
+  "race_id": "trnightmare:divine_chimera",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una chimera divina fatta di molte creature. Ogni parte di te ha una volontà.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Beast Transformation",
+      "creator": "master",
+      "type": "tensura:beast_transformation"
+    },
+    {
+      "name": "Padroneggia 8 abilità Extra",
+      "creator": "master_type",
+      "type": "tensura:extra",
+      "amount": 8
+    },
+    {
+      "name": "Uccidi 50 Blade Tiger",
+      "creator": "kill",
+      "type": "tensura:blade_tiger",
+      "amount": 50
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

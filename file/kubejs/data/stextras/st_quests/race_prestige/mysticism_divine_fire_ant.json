@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_fire_ant",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Sei una formica del fuoco arrivata in cima al formicaio. Il calore del nido è la tua forza.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 300 Giant Ant",
+      "creator": "kill",
+      "type": "tensura:giant_ant",
+      "amount": 300
+    },
+    {
+      "name": "Padroneggia Flame Domination",
+      "creator": "master",
+      "type": "tensura:flame_domination"
+    },
+    {
+      "name": "Padroneggia Flame Breath",
+      "creator": "master",
+      "type": "tensura:flame_breath"
+    },
+    {
+      "name": "Sconfiggi Ignis",
+      "creator": "kill",
+      "type": "cataclysm:ignis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

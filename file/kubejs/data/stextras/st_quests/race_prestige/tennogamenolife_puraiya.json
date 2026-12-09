@@ -1,0 +1,44 @@
+{
+  "race_id": "tennogamenolife:puraiya",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Una macchina divina che sa sempre cosa fare. La tua logica non ha pause.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Thought Acceleration",
+      "creator": "master",
+      "type": "tensura:thought_acceleration"
+    },
+    {
+      "name": "Padroneggia Heavenly Eye",
+      "creator": "master",
+      "type": "tensura:heavenly_eye"
+    },
+    {
+      "name": "Sconfiggi Netherite Monstrosity",
+      "creator": "kill",
+      "type": "cataclysm:netherite_monstrosity",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Uccidi 30 Ender Golem",
+      "creator": "kill",
+      "type": "cataclysm:ender_golem",
+      "amount": 30
+    }
+  ]
+}

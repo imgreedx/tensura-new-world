@@ -4,10 +4,7 @@
 	filename: "percorso_goety"
 	group: "5A6F0000000000FF"
 	icon: {
-		components: {
-			"ftbquests:missing_item": "goety:black_book"
-		}
-		id: "ftbquests:missing_item"
+		id: "goety:totem_of_souls"
 	}
 	id: "5A6F0D0000000000"
 	images: [ ]
@@ -44,8 +41,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "5A6F0D0000000002"
-				item: { components: { "ftbquests:missing_item": "goety:black_book" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
@@ -80,7 +76,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "5A6F0D0000000005"
-				item: { components: { "ftbquests:missing_item": "goety:empty_totem" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "goety:totem_of_souls" }
 				type: "item"
 			}]
 			x: 1.75d

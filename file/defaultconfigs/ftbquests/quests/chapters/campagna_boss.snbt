@@ -46,7 +46,7 @@
 			y: 0.00d
 		}
 		{
-			dependencies: ["5A70030100000012", "5A70030100000013", "5A70030100000014", "5A70030100000015", "5A70030100000016", "5A70030100000017", "5A70030100000018", "5A70030100000019", "5A7003010000001A"]
+			dependencies: ["5A70030100000012", "5A70030100000013", "5A70030100000014", "5A70030100000015", "5A70030100000016", "5A70030100000017", "5A70030100000018", "5A70030100000019", "5A7003010000001A", "5A7003010000001B"]
 			icon: { id: "minecraft:target" }
 			id: "5A70030100000011"
 			rewards: [{ id: "5A70030300001100", type: "xp", xp: 25 }, { id: "5A70030300001101", item: { count: 2, id: "tensura:low_potion" }, type: "item" }]
@@ -167,7 +167,19 @@
 			y: 2.75d
 		}
 		{
-			dependencies: ["5A7004010000000C", "5A7004010000000D", "5A7004010000000E", "5A7004010000000F", "5A70040100000010", "5A70040100000011", "5A70040100000012", "5A70040100000013", "5A70040100000014", "5A70040100000015", "5A70040100000016", "5A70040100000017", "5A70040100000018", "5A70040100000019", "5A7004010000001A", "5A7004010000001B"]
+			dependencies: ["5A70030100000001"]
+			icon: { id: "goetyhostility:wildfire_spawn_egg" }
+			id: "5A7003010000001B"
+			rewards: [{ id: "5A70030300001B00", type: "xp", xp: 45 }, { id: "5A70030300001B01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }, { id: "5A70030300001B02", item: { count: 2, id: "tensura:low_magisteel_ingot" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.25d
+			optional: true
+			tasks: [{ entity: "goetyhostility:wildfire", id: "5A70030200001B00", type: "kill", value: 1L }]
+			x: 15.75d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5A7004010000000C", "5A7004010000000D", "5A7004010000000E", "5A7004010000000F", "5A70040100000010", "5A70040100000011", "5A70040100000012", "5A70040100000013", "5A70040100000014", "5A70040100000015", "5A70040100000016", "5A70040100000017", "5A70040100000018", "5A70040100000019", "5A7004010000001A", "5A7004010000001B", "5A7004010000001C"]
 			icon: { id: "minecraft:target" }
 			id: "5A7004010000000B"
 			rewards: [{ id: "5A70040300000B00", type: "xp", xp: 25 }, { id: "5A70040300000B01", item: { count: 2, id: "tensura:low_potion" }, type: "item" }]
@@ -369,6 +381,18 @@
 			optional: true
 			tasks: [{ entity: "alexsmobs:void_worm", id: "5A70040200001B00", type: "kill", value: 1L }]
 			x: 8.25d
+			y: 7.00d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "species:cruncher_spawn_egg" }
+			id: "5A7004010000001C"
+			rewards: [{ id: "5A70040300001C00", type: "xp", xp: 55 }, { id: "5A70040300001C01", item: { count: 2, id: "tensura:medium_quality_magic_crystal" }, type: "item" }, { id: "5A70040300001C02", item: { id: "tensura:high_magisteel_ingot" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.25d
+			optional: true
+			tasks: [{ entity: "species:cruncher", id: "5A70040200001C00", type: "kill", value: 1L }]
+			x: 9.75d
 			y: 7.00d
 		}
 		{
@@ -649,7 +673,7 @@
 			y: 11.25d
 		}
 		{
-			dependencies: ["5A70060100000011", "5A70060100000012", "5A70060100000013", "5A70060100000014", "5A70060100000015", "5A70060100000016", "5A70060100000017", "5A70060100000018", "5A70060100000019", "5A7006010000001A", "5A7006010000001B", "5A7006010000001C", "5A7006010000001D", "5A7006010000001E", "5A7006010000001F", "5A70060100000020", "5A70060100000021", "5A70060100000022", "5A70060100000023"]
+			dependencies: ["5A70060100000011", "5A70060100000012", "5A70060100000013", "5A70060100000014", "5A70060100000015", "5A70060100000016", "5A70060100000017", "5A70060100000018", "5A70060100000019", "5A7006010000001A", "5A7006010000001B", "5A7006010000001C", "5A7006010000001D", "5A7006010000001E", "5A7006010000001F", "5A70060100000020", "5A70060100000021", "5A70060100000022", "5A70060100000023", "5A70060100000024"]
 			icon: { id: "minecraft:target" }
 			id: "5A70060100000010"
 			rewards: [{ id: "5A70060300001000", type: "xp", xp: 15 }, { id: "5A70060300001001", item: { count: 2, id: "tensura:low_potion" }, type: "item" }]
@@ -887,6 +911,18 @@
 			optional: true
 			tasks: [{ entity: "threateningly_mobs:hypocritical_saint", id: "5A70060200002300", type: "kill", value: 1L }]
 			x: 12.75d
+			y: 15.50d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "graveyard:lich_spawn_egg" }
+			id: "5A70060100000024"
+			rewards: [{ id: "5A70060300002400", type: "xp", xp: 60 }, { id: "5A70060300002401", item: { count: 2, id: "tensura:high_quality_magic_crystal" }, type: "item" }, { id: "5A70060300002402", item: { count: 2, id: "tensura:mithril_ingot" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.25d
+			optional: true
+			tasks: [{ entity: "graveyard:lich", id: "5A70060200002400", type: "kill", value: 1L }]
+			x: 14.25d
 			y: 15.50d
 		}
 		{

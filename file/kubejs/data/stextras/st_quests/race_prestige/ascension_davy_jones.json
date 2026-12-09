@@ -1,0 +1,46 @@
+{
+  "race_id": "ascension:davy_jones",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il mare ti ha fatto signore dei naufraghi. La tua nave chiede nuove anime.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 20 Megalodon",
+      "creator": "kill",
+      "type": "tensura:megalodon",
+      "amount": 20
+    },
+    {
+      "name": "Sconfiggi Ghost of Captain Cornelia",
+      "creator": "kill",
+      "type": "aquamirae:captain_cornelia",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Water Domination",
+      "creator": "master",
+      "type": "tensura:water_domination"
+    },
+    {
+      "name": "Sconfiggi The Leviathan",
+      "creator": "kill",
+      "type": "cataclysm:the_leviathan",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

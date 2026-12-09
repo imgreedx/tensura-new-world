@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_yellow_centipede",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un centopiedi giallo carico di scariche. Il fulmine corre lungo tutte le tue zampe.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 100 Evil Centipede",
+      "creator": "kill",
+      "type": "tensura:evil_centipede",
+      "amount": 100
+    },
+    {
+      "name": "Padroneggia Lightning Domination",
+      "creator": "master",
+      "type": "tensura:lightning_domination"
+    },
+    {
+      "name": "Padroneggia Paralysing Breath",
+      "creator": "master",
+      "type": "tensura:paralysing_breath"
+    },
+    {
+      "name": "Sconfiggi Elemental Colossus",
+      "creator": "kill",
+      "type": "tensura:elemental_colossus",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

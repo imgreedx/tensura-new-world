@@ -1,0 +1,44 @@
+{
+  "race_id": "mysticism:divine_singularity_scorpion",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno scorpione nato attorno a un punto di gravità. Tutto ciò che ti sta vicino cade verso di te.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Uccidi 100 Nether Scorpion",
+      "creator": "kill",
+      "type": "fangs_n_claws:nether_scorpion",
+      "amount": 100
+    },
+    {
+      "name": "Padroneggia Gravity Domination",
+      "creator": "master",
+      "type": "tensura:gravity_domination"
+    },
+    {
+      "name": "Padroneggia Spatial Motion",
+      "creator": "master",
+      "type": "tensura:spatial_motion"
+    },
+    {
+      "name": "Sconfiggi Carrion",
+      "creator": "kill",
+      "type": "tensura_neb:carrion",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

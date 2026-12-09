@@ -1,0 +1,44 @@
+{
+  "race_id": "trnightmare:serpent_zinnia_slime",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Uno slime che ha preso la forma di un serpente. Il veleno e la pelle sono tuoi.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Uccidi 500 Slime",
+      "creator": "kill",
+      "type": "tensura:slime",
+      "amount": 500
+    },
+    {
+      "name": "Padroneggia Absorb & Dissolve",
+      "creator": "master",
+      "type": "tensura:absorb_and_dissolve"
+    },
+    {
+      "name": "Padroneggia Infinite Regeneration",
+      "creator": "master",
+      "type": "tensura:infinite_regeneration"
+    },
+    {
+      "name": "Sconfiggi Supermassive Slime",
+      "creator": "kill",
+      "type": "tensura:supermassive_slime",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

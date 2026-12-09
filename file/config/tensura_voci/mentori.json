@@ -964,6 +964,739 @@
       "tipologie": [
         "tensura_voci:villaggi_scuri"
       ]
+    },
+    "kerosuke": {
+      "nome": "Kerosuke",
+      "titolo": "Vecchio dei ribbit",
+      "entita": "ribbits:ribbit",
+      "saluto": "Ribbit... scusa, è l'abitudine. Sono Kerosuke, il più vecchio di questo stagno. Qui le cose si fanno con calma e con i piedi nell'acqua. Fermati un po': ti mostro cosa cresce nelle nostre paludi.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "ribbits:swamp_daisy",
+          "quanti": 8,
+          "testo": "La margherita di palude cresce a macchie vicino all'acqua ferma. Con quelle facciamo le lanterne delle nostre feste. Portamene otto.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "ribbits:swamp_lantern",
+                "quanti": 2
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "ep": 100,
+            "xp": 5
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "ribbits:red_toadstool",
+          "quanti": 6,
+          "testo": "I funghi rossi nascono dove è umido e buio. Non si mangiano crudi, ma servono a tante cose. Portamene sei.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:mushroom_stew",
+                "quanti": 4
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 2
+              }
+            ],
+            "ep": 250,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "ribbits:mossy_oak_planks",
+          "quanti": 16,
+          "testo": "Le nostre case sono di quercia muschiosa. Si ottiene unendo assi di quercia e muschio, oppure assi e liane. Fabbricane sedici.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "ribbits:mossy_oak_door",
+                "quanti": 3
+              },
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              }
+            ],
+            "ep": 600,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "ribbits:umbrella_leaf",
+          "quanti": 4,
+          "testo": "L'ombrello di foglia ripara dalla pioggia e, dicono, porta fortuna. Cercane quattro nelle pozze più fonde della palude.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "ribbits:giant_lilypad",
+                "quanti": 4
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1100,
+            "xp": 15
+          }
+        }
+      ],
+      "indica": [
+        {
+          "atto": 4,
+          "struttura": "tensura_voci:rovine_structory",
+          "luogo": "Rovine nascoste",
+          "frase": "Nei boschi ci sono rovine che nessuno ricorda più, a circa {distanza} blocchi verso {direzione}. Vacci preparato. Ecco dove:"
+        }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_rane"
+      ]
+    },
+    "sylphide": {
+      "nome": "Sylphide",
+      "titolo": "Spirito del vento dei villaggi nel cielo",
+      "entita": "tensura:sylphide",
+      "saluto": "Benvenuto lassù, viaggiatore. Qui il vento porta le voci e le corde reggono i ponti. Io sono Sylphide. Ti insegno come si vive su un'isola: prima di tutto serve una buona corda.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "supplementaries:rope",
+          "quanti": 16,
+          "testo": "La corda di Supplementaries regge ponti, calate e carrucole. Si intreccia dal lino. Portamene sedici pezzi.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "supplementaries:rope_arrow",
+                "quanti": 8
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "ep": 150,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "supplementaries:wind_vane",
+          "quanti": 1,
+          "testo": "La banderuola dice da dove viene il vento. Costruiscine una e mostramela: non te la prendo, resta tua.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "supplementaries:flag_white",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              }
+            ],
+            "ep": 500,
+            "xp": 10
+          },
+          "tieni": true
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "supplementaries:sack",
+          "quanti": 2,
+          "testo": "Il sacco tiene dentro tanta roba e non pesa troppo. Servono due sacchi per le provviste del villaggio.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "supplementaries:quiver",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1000,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "supplementaries:altimeter",
+          "quanti": 1,
+          "testo": "Per volare tra le isole serve sapere a che quota sei. Costruisci un altimetro e fammelo vedere: resta tuo.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "supplementaries:lunch_basket",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1600,
+            "xp": 20
+          },
+          "tieni": true
+        }
+      ],
+      "indica": [
+        {
+          "atto": 4,
+          "struttura": "tensura_voci:villaggi_mare",
+          "luogo": "Villaggio sul mare",
+          "frase": "Il mio cugino d'acqua vive in un villaggio sul mare, a circa {distanza} blocchi verso {direzione}. Chiedi di Undine. Ecco dove:"
+        }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_cielo"
+      ]
+    },
+    "undine": {
+      "nome": "Undine",
+      "titolo": "Spirito dell'acqua dei villaggi sul mare",
+      "entita": "tensura:undine",
+      "saluto": "Le onde mi hanno detto che arrivavi. Sono Undine. Il mare è pieno di creature piccole e preziose: se impari a conoscerle, loro ti aiutano.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "crittersandcompanions:clam",
+          "quanti": 8,
+          "testo": "Le vongole si trovano pescando o dai relitti e dagli annegati. Dentro nascondono perle. Portamene otto.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "minecraft:prismarine_shard",
+                "quanti": 8
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 4
+              }
+            ],
+            "ep": 150,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "crittersandcompanions:koi_fish",
+          "quanti": 4,
+          "testo": "I pesci koi si pescano nelle acque calme. Portamene quattro: li metto nello stagno del villaggio.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "crittersandcompanions:koi_fish_bucket",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 3
+              }
+            ],
+            "ep": 400,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "crittersandcompanions:pearl_necklace_1",
+          "quanti": 1,
+          "testo": "Quattro perle ben messe fanno una collana. Intrecciane una e mostramela: te la lascio.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              },
+              {
+                "id": "crittersandcompanions:pearl",
+                "quanti": 4
+              }
+            ],
+            "ep": 900,
+            "xp": 15
+          },
+          "tieni": true
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "crittersandcompanions:grappling_hook",
+          "quanti": 1,
+          "testo": "Il rampino si fa con filo di seta e ferro. La seta la lasciano i ragni saltatori. Costruiscilo e fammelo vedere.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "crittersandcompanions:silk_lead",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1500,
+            "xp": 20
+          },
+          "tieni": true
+        }
+      ],
+      "indica": [
+        {
+          "atto": 4,
+          "struttura": "tensura_voci:villaggi_rane",
+          "luogo": "Villaggio di palude",
+          "frase": "Nelle paludi vive una gente che adora la pioggia, a circa {distanza} blocchi verso {direzione}. Chiedi di Kerosuke. Ecco dove:"
+        }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_mare"
+      ]
+    },
+    "gazel": {
+      "nome": "Gazel",
+      "titolo": "Maestro scalpellino dei nani",
+      "entita": "tensura:gazel_dwargo",
+      "saluto": "Straniero. Sono Gazel, e qui sotto non buttiamo mai una pietra. Se vuoi costruire qualcosa che resista, impara a lavorarla: mattoni, selciati e lastre.",
+      "missioni": [
+        {
+          "tipo": "consegna",
+          "oggetto": "stoneworks:andesite_bricks",
+          "quanti": 16,
+          "testo": "Metti l'andesite nel tagliapietre e ne escono mattoni. Sedici, e vedo come lavori.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "stoneworks:andesite_pavers",
+                "quanti": 16
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              }
+            ],
+            "ep": 150,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "stoneworks:deepslate_pavers",
+          "quanti": 16,
+          "testo": "L'ardesia profonda dà i selciati più duri. Tagliane sedici lastre per le gallerie.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "stoneworks:deepslate_pillar",
+                "quanti": 8
+              },
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              }
+            ],
+            "ep": 400,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "stoneworks:basalt_plates",
+          "quanti": 16,
+          "testo": "Il basalto si trova nel Nether. Con il tagliapietre fai lastre sottili e regolari. Sedici.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "stoneworks:chiseled_basalt",
+                "quanti": 8
+              },
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 900,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "consegna",
+          "oggetto": "stoneworks:mossy_cobbled_deepslate",
+          "quanti": 16,
+          "testo": "Per finire, un lavoro di pazienza: ardesia ammuffita, la pietra delle gallerie vecchie. Sedici blocchi.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 4
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1800,
+            "xp": 20
+          }
+        }
+      ],
+      "indica": [
+        {
+          "atto": 3,
+          "struttura": "tensura_voci:villaggi_cielo",
+          "luogo": "Villaggio nel cielo",
+          "frase": "Se alzi gli occhi, sulle nuvole c'è un villaggio a circa {distanza} blocchi verso {direzione}. Ci vive Sylphide, una che di corde se ne intende. Ecco dove:"
+        }
+      ],
+      "tipologie": [
+        "tensura_voci:villaggi_nani"
+      ]
+    },
+    "hakurou": {
+      "nome": "Hakurou",
+      "titolo": "Maestro di spada dei kijin",
+      "entita": "trnightmare:kijin",
+      "saluto": "Sono Hakurou. Ti ho visto combattere: hai forza, ti manca il metodo. In questo mondo girano creature nuove, nei cimiteri e nelle foreste. Impara a conoscerle una alla volta.",
+      "missioni": [
+        {
+          "tipo": "uccidi",
+          "creatura": "graveyard:revenant",
+          "quanti": 8,
+          "testo": "Il Revenant esce di notte dalle tombe. Sconfiggine otto, senza farti circondare.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_potion",
+                "quanti": 3
+              },
+              {
+                "id": "minecraft:arrow",
+                "quanti": 32
+              }
+            ],
+            "ep": 300,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "goetyhostility:vanguard",
+          "quanti": 5,
+          "testo": "Gli illager hanno soldati nuovi. L'Avanguardia arriva per prima e non arretra. Cinque, e studia come si muove.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:low_quality_magic_crystal",
+                "quanti": 3
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 6
+              }
+            ],
+            "ep": 600,
+            "xp": 10
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "species:wraptor",
+          "quanti": 4,
+          "testo": "I Wraptor sono creature di rango D: abbastanza forti da farti male, ancora alla tua portata. Quattro.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:bronze_coin",
+                "quanti": 10
+              }
+            ],
+            "ep": 900,
+            "xp": 15
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "graveyard:wraith",
+          "quanti": 4,
+          "testo": "Lo Spettro del cimitero non si lascia colpire a caso: serve un'arma buona e sangue freddo. Quattro, poi hai finito.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:low_potion",
+                "quanti": 3
+              }
+            ],
+            "ep": 1500,
+            "xp": 20
+          }
+        }
+      ],
+      "arriva_atto": 2,
+      "indica": [
+        {
+          "atto": 2,
+          "struttura": "tensura_voci:cimiteri",
+          "luogo": "Cimitero",
+          "frase": "I morti riposano male in questo mondo. Il cimitero più vicino è a circa {distanza} blocchi verso {direzione}. Vacci con prudenza, soprattutto di notte. Ecco dove:"
+        }
+      ]
+    },
+    "benimaru": {
+      "nome": "Benimaru",
+      "titolo": "Generale dei kijin",
+      "entita": "trnightmare:kijin",
+      "saluto": "Benimaru, generale dei kijin. Hai superato i primi guai, quindi ti parlo da pari. Le creature di rango C non perdonano: studia lo schema di ognuna prima di attaccare.",
+      "missioni": [
+        {
+          "tipo": "uccidi",
+          "creatura": "goetyhostility:blackguard",
+          "quanti": 4,
+          "testo": "La Guardia nera è un illager corazzato che incassa e restituisce. Quattro, e arrivaci con l'equipaggiamento giusto.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 2
+              }
+            ],
+            "ep": 1500,
+            "xp": 20
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "species:cliff_hanger",
+          "quanti": 4,
+          "testo": "I Cliff Hanger sono creature di rango C dei dirupi. Quattro: attento a dove metti i piedi.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "minecraft:emerald",
+                "quanti": 8
+              }
+            ],
+            "ep": 1800,
+            "xp": 20
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "mutantmonsters:mutant_creeper",
+          "quanti": 2,
+          "testo": "Il Mutant Creeper è un creeper cresciuto troppo. Due, e tieni le distanze: non ti serve fare l'eroe.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 3
+              }
+            ],
+            "ep": 2500,
+            "xp": 25
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "graveyard:nightmare",
+          "quanti": 3,
+          "testo": "L'Incubo cammina solo di notte nelle zone dei morti. Tre, e poi riposati: te lo sei guadagnato.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 4
+              }
+            ],
+            "ep": 3000,
+            "xp": 30
+          }
+        }
+      ],
+      "arriva_atto": 3,
+      "indica": [
+        {
+          "atto": 3,
+          "struttura": "tensura_voci:torri_structory",
+          "luogo": "Torri e avamposti",
+          "frase": "Nelle terre selvagge ci sono torri e avamposti con tesori e guardiani, a circa {distanza} blocchi verso {direzione}. Ecco dove:"
+        },
+        {
+          "atto": 3,
+          "struttura": "tensura_voci:navi_illager",
+          "luogo": "Nave da guerra",
+          "frase": "Una nave da guerra illager è ferma da qualche parte, a circa {distanza} blocchi verso {direzione}. Porta cannoni e uomini. Ecco dove:"
+        }
+      ]
+    },
+    "diablo": {
+      "nome": "Diablo",
+      "titolo": "Cacciatore di bestie leggendarie",
+      "entita": "tno_tensura_extras:diablo",
+      "saluto": "Kufufu. Sono Diablo. So dove stanno i guai grossi. Le bestie luminose del mondo nuovo sono di rango B e A: non si affrontano a mani vuote, quindi preparati.",
+      "missioni": [
+        {
+          "tipo": "uccidi",
+          "creatura": "luminous_beasts:mummy",
+          "quanti": 3,
+          "testo": "La Mummia è di rango B. Tre, e non prenderla alla leggera.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:medium_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 3
+              }
+            ],
+            "ep": 3000,
+            "xp": 25
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "mutantmonsters:mutant_zombie",
+          "quanti": 2,
+          "testo": "Il Mutant Zombie è un colosso di rango B. Due. Non farti prendere da vicino.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 4
+              }
+            ],
+            "ep": 4000,
+            "xp": 30
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "luminous_beasts:tree_ent",
+          "quanti": 2,
+          "testo": "L'Ent è un albero che cammina e non perdona. Due, e non sottovalutare la sua portata.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 1
+              },
+              {
+                "id": "tensura:silver_coin",
+                "quanti": 5
+              }
+            ],
+            "ep": 5000,
+            "xp": 35
+          }
+        },
+        {
+          "tipo": "uccidi",
+          "creatura": "luminous_beasts:yeti",
+          "quanti": 1,
+          "testo": "Lo Yeti è di rango A, il livello delle bestie che i comuni mortali evitano. Uno solo, ma fatti aiutare dalle tue abilità.",
+          "ricompensa": {
+            "oggetti": [
+              {
+                "id": "tensura:high_quality_magic_crystal",
+                "quanti": 2
+              },
+              {
+                "id": "tensura:gold_coin",
+                "quanti": 1
+              }
+            ],
+            "ep": 7000,
+            "xp": 40
+          }
+        }
+      ],
+      "arriva_atto": 5,
+      "indica": [
+        {
+          "atto": 5,
+          "struttura": "tensura_voci:strutture_species",
+          "luogo": "Luoghi dimenticati",
+          "frase": "Ci sono luoghi dimenticati con creature strane, a circa {distanza} blocchi verso {direzione}. Ecco dove:"
+        }
+      ]
     }
   }
 }

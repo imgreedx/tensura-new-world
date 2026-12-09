@@ -1,0 +1,43 @@
+{
+  "race_id": "mysticism:dissonance_deity",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il tuo urlo scuote la terra e le anime. Dai voce al silenzio del Profondo.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Sconfiggi Warden",
+      "creator": "kill",
+      "type": "minecraft:warden",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Padroneggia Sound Domination",
+      "creator": "master",
+      "type": "tensura:sound_domination"
+    },
+    {
+      "name": "Padroneggia Ultrasonic Waves",
+      "creator": "master",
+      "type": "tensura:ultrasonic_waves"
+    },
+    {
+      "name": "Padroneggia Lightning Domination",
+      "creator": "master",
+      "type": "tensura:lightning_domination"
+    }
+  ]
+}

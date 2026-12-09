@@ -1,0 +1,45 @@
+{
+  "race_id": "tennogamenolife:arutoshu",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il dio della guerra, ultimo dei Flugel. Il vento e la lancia ti ubbidiscono.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 4,
+  "quests": [
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    },
+    {
+      "name": "Padroneggia Wind Manipulation",
+      "creator": "master",
+      "type": "tensura:wind_manipulation"
+    },
+    {
+      "name": "Sconfiggi Hinata Sakaguchi",
+      "creator": "kill",
+      "type": "tensura:hinata_sakaguchi",
+      "amount": 1,
+      "stat_first": true
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

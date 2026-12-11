@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_voci:parasite_6",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Un parassita che ha preso mille corpi e non ne ha più bisogno. Ora serve un ospite che lo metta alla prova.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Symbiosis",
+      "creator": "master",
+      "type": "tensura_voci:symbiosis"
+    },
+    {
+      "name": "Padroneggia Infinite Regeneration",
+      "creator": "master",
+      "type": "tensura:infinite_regeneration"
+    },
+    {
+      "name": "Uccidi 60 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 60
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

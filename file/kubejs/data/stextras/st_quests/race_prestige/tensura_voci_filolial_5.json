@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_voci:filolial_5",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il più veloce degli uccelli corridori, con ali di vento. Nessuna pianura è abbastanza lunga.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Wind Domination",
+      "creator": "master",
+      "type": "tensura:wind_domination"
+    },
+    {
+      "name": "Padroneggia Charge",
+      "creator": "master",
+      "type": "tensura_voci:charge"
+    },
+    {
+      "name": "Uccidi 60 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 60
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

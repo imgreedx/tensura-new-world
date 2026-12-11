@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_voci:superd_5",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Lo sguardo che non sbaglia e la lancia che arriva sempre. Resta da mostrare a chi sono dovuti.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Haki",
+      "creator": "master",
+      "type": "tensura:haki"
+    },
+    {
+      "name": "Padroneggia Identification Eyes",
+      "creator": "master",
+      "type": "tensura_voci:identification_eyes"
+    },
+    {
+      "name": "Uccidi 60 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 60
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "race_id": "tensura_voci:homunculus_6",
+  "lore_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Il corpo perfetto, finito da te con l'alchimia. Ogni ferita si chiude da sola, ma la pietra ha ancora fame.\n§r"
+  },
+  "start_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai iniziato il prestigio di razza per %race%\n§r"
+  },
+  "completed_message": {
+    "title": "",
+    "subtitle": "",
+    "chat": "§r\n§5§lPrestigio di razza\n§4Hai completato le missioni del prestigio di razza!\n§r"
+  },
+  "soul_grade": 3,
+  "quests": [
+    {
+      "name": "Padroneggia Infinite Regeneration",
+      "creator": "master",
+      "type": "tensura:infinite_regeneration"
+    },
+    {
+      "name": "Padroneggia Molecular Manipulation",
+      "creator": "master",
+      "type": "tensura:molecular_manipulation"
+    },
+    {
+      "name": "Uccidi 60 Greater Daemon",
+      "creator": "kill",
+      "type": "tensura:greater_daemon",
+      "amount": 60
+    },
+    {
+      "name": "Sconfiggi Charybdis",
+      "creator": "kill",
+      "type": "tensura:charybdis",
+      "amount": 1,
+      "stat_first": true
+    }
+  ]
+}

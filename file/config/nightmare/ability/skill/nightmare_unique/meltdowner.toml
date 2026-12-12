@@ -45,7 +45,7 @@ beamMagiculeCost = 1200.0
 #Meltdowner Beam: cooldown in seconds.
 beamCooldownSeconds = 1
 #Meltdowner Beam: melt soft blocks in the beam's path (still respects mobGriefing and claims).
-meltBlocks = true
+meltBlocks = false
 #Meltdowner Beam: hardest block (destroy time) a beam melts instead of passing through.
 meltMaxHardness = 1.5
 #Continuous Beam (mastered): ticks you hold before the beam turns continuous.

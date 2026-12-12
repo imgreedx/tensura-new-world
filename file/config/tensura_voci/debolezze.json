@@ -1,6 +1,6 @@
 {
- "_nota": "Debolezze elementali (08/12/2026, W4). Moltiplicatore sul danno di quell'elemento. Una resistenza o nullificazione di Tensura dello stesso elemento annulla la debolezza. Le regole per nome sono espressioni regolari sul percorso dell'id (underscore = spazio); 'speciali' e 'specialiRazze' sostituiscono le regole. Elementi: fire water wind earth cold electricity holy light darkness spiritual spatial poison corrosion gravity. Versione 2 (08/12/2026, patch Beyond A3): aggiunte le voci 'speciali' delle creature di luminous_beasts, goetyhostility, graveyard, species, mutantmonsters, crittersandcompanions, ribbits, supplementaries (lavori/patch_beyond/genera_a3.py).",
- "versione": 2,
+ "_nota": "Debolezze elementali (08/12/2026, W4). Moltiplicatore sul danno di quell'elemento. Una resistenza o nullificazione di Tensura dello stesso elemento annulla la debolezza. Le regole per nome sono espressioni regolari sul percorso dell'id (underscore = spazio); 'speciali' e 'specialiRazze' sostituiscono le regole. Elementi: fire water wind earth cold electricity holy light darkness spiritual spatial poison corrosion gravity. Versione 2 (08/12/2026, patch Beyond A3): aggiunte le voci 'speciali' delle creature di luminous_beasts, goetyhostility, graveyard, species, mutantmonsters, crittersandcompanions, ribbits, supplementaries (lavori/patch_beyond/genera_a3.py). Versione 3 (09/12/2026): species:bewereager debole a sacro e luce.",
+ "versione": 3,
  "attivo": true,
  "avvisoColpo": true,
  "massimo": 2.5,
@@ -3117,6 +3117,12 @@
    "resiste": [
     "water"
    ]
+  },
+  "species:bewereager": {
+    "debole": {
+      "holy": 1.5,
+      "light": 1.25
+    }
   },
   "species:birt": {
    "debole": {

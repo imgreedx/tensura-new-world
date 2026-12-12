@@ -119,7 +119,7 @@ throwImpactRadius = 2.0
 #Vector Throw: hardest block (destroy time) you can tear out.
 throwMaxHardness = 5.0
 #Vector Throw: tear blocks out of the ground (still respects mobGriefing and claims).
-throwBlocks = true
+throwBlocks = false
 #Vector Throw: Magicules per throw.
 throwMagiculeCost = 800.0
 #Vector Throw: seconds of Calculation Limit per throw.
@@ -223,7 +223,7 @@ plasmaSpeed = 0.9
 #Plasma: longest flight in seconds.
 plasmaLifeSeconds = 4.0
 #Plasma: melt blocks where it lands (still respects mobGriefing and claims).
-plasmaMeltsBlocks = true
+plasmaMeltsBlocks = false
 #Plasma: hardest block (destroy time) it melts.
 plasmaMeltHardness = 25.0
 #Plasma: most blocks melted per impact.
@@ -319,7 +319,7 @@ planetaryRadius = 12.0
 #Planetary Vector: damage at the centre (falls off to 40% at the edge).
 planetaryDamage = 3000.0
 #Planetary Vector: carve a crater (still respects mobGriefing and claims).
-planetaryCrater = true
+planetaryCrater = false
 #Planetary Vector: most blocks carved.
 planetaryMaxBlocks = 600
 #Planetary Vector: ticks the day clock is turned back.

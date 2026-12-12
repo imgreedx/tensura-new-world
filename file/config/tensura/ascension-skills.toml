@@ -1896,7 +1896,7 @@
 		# Range: 0 ~ 3600
 		cooldownSeconds = 60
 		#The blast digs a crater (also needs the mobGriefing gamerule).
-		crater = true
+		crater = false
 		#Crater radius (blocks).
 		# Default: 4.0
 		# Range: 0.0 ~ 16.0

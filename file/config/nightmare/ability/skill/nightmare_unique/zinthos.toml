@@ -31,7 +31,7 @@ burstMinSeconds = 3
 #Longest gap between bursts in seconds.
 burstMaxSeconds = 6
 #If true, bursts break nearby glass and light sources. Respects the mobGriefing gamerule and land claims.
-burstBreaksBlocks = true
+burstBreaksBlocks = false
 #Most blocks one burst can break.
 burstMaxBlocks = 3
 #Seconds Rage lasts once Composure hits 0.

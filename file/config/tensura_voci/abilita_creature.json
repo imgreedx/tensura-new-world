@@ -16868,6 +16868,105 @@
    ],
    "abilita": [],
    "ruolo": ""
+  },
+  "illusioner:illusioner": {
+   "tema": "luce",
+   "magica": true,
+   "rango": 5,
+   "resistenze": [
+    "tensura:light_attack_nullification",
+    "tensura:magic_resistance"
+   ],
+   "abilita": [
+    "tensura:mirage",
+    "tensura:confusion",
+    "tensura:solar_beam",
+    "tensura:teleport",
+    "tensura:magic_barrier",
+    "tensura:invisible"
+   ],
+   "ruolo": "mago"
+  },
+  "illusioner:illusioner_clone": {
+   "tema": "luce",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:teleport",
+    "tensura:solar_beam"
+   ],
+   "ruolo": "mago"
+  },
+  "illusioner:ghosted_vindicator": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:heavy_slash",
+    "tensura:battlewill"
+   ],
+   "ruolo": "guerriero"
+  },
+  "illusioner:ghosted_pillager": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:magic_bullet",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "illusioner:ghosted_phantom": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:darkness",
+    "tensura:shadow_motion"
+   ],
+   "ruolo": "bestia"
+  },
+  "illusioner:ghosted_ravager": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura_voci:feral_bite",
+    "tensura_voci:charge",
+    "tensura:body_armor"
+   ],
+   "ruolo": "bestia"
+  },
+  "illusioner:hallucination": {
+   "tema": "",
+   "magica": false,
+   "rango": 1,
+   "resistenze": [
+    "tensura:pain_resistance"
+   ],
+   "abilita": [],
+   "ruolo": "guerriero"
   }
  }
 }

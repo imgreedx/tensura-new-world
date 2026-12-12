@@ -87,7 +87,13 @@
       "creeperoverhaul:savannah_creeper",
       "creeperoverhaul:snowy_creeper",
       "creeperoverhaul:spruce_creeper",
-      "creeperoverhaul:swamp_creeper"
+      "creeperoverhaul:swamp_creeper",
+      "illusioner:illusioner_clone",
+      "illusioner:ghosted_vindicator",
+      "illusioner:ghosted_pillager",
+      "illusioner:ghosted_phantom",
+      "illusioner:ghosted_ravager",
+      "illusioner:hallucination"
     ],
     "guardiani_strutture": [
       "tensura:elemental_colossus",
@@ -1521,7 +1527,14 @@
       "species:wicked": "D",
       "species:wraptor": "D",
       "supplementaries:plunderer": "D",
-      "supplementaries:red_merchant": "E"
+      "supplementaries:red_merchant": "E",
+      "illusioner:illusioner": "A",
+      "illusioner:illusioner_clone": "D",
+      "illusioner:ghosted_vindicator": "D",
+      "illusioner:ghosted_pillager": "D",
+      "illusioner:ghosted_phantom": "D",
+      "illusioner:ghosted_ravager": "C",
+      "illusioner:hallucination": "E"
     },
     "neutrali": {
       "rango_minimo": "B",
@@ -1591,7 +1604,8 @@
       "mutantmonsters:mutant_zombie": 4,
       "species:cliff_hanger": 3,
       "species:cruncher": 4,
-      "species:treeper": 3
+      "species:treeper": 3,
+      "illusioner": 2
     }
   },
   "notte": {

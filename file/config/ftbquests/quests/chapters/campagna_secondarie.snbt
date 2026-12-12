@@ -972,6 +972,26 @@
 			y: 20.00d
 		}
 		{
+			dependencies: ["5A70050100000001"]
+			icon: { id: "minecraft:dark_oak_log" }
+			id: "5A7105010000000C"
+			rewards: [{ id: "5A71050300000C00", type: "xp", xp: 15 }, { id: "5A71050300000C01", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:dark_oak_log" }, id: "5A71050200000C00", structure: "nova_structures:illager_manor", type: "structure" }]
+			x: 0.00d
+			y: 21.50d
+		}
+		{
+			dependencies: ["5A7105010000000C"]
+			icon: { id: "minecraft:note_block" }
+			id: "5A7105010000000D"
+			rewards: [{ id: "5A71050300000D00", type: "xp", xp: 15 }, { id: "5A71050300000D01", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71050200000D00", item: { count: 1, id: "minecraft:note_block" }, type: "item" }]
+			x: 1.50d
+			y: 21.50d
+		}
+		{
 			dependencies: ["5A70060100000001"]
 			icon: { id: "minecraft:dragon_head" }
 			id: "5A71060100000001"
@@ -982,7 +1002,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:dragon_lord", id: "5A71060200000100", type: "kill", value: 1L }]
 			x: 0.00d
-			y: 22.75d
+			y: 24.25d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -995,7 +1015,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:death_knight", entityTypeTag: "tensura_voci:cacce/cavalieri_morte", id: "5A71060200000200", type: "kill", value: 1L }]
 			x: 1.50d
-			y: 22.75d
+			y: 24.25d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1008,7 +1028,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "threateningly_mobs:abyss_fang", entityTypeTag: "tensura_voci:cacce/abisso", id: "5A71060200000300", type: "kill", value: 1L }]
 			x: 3.00d
-			y: 22.75d
+			y: 24.25d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1018,7 +1038,7 @@
 			optional: true
 			tasks: [{ id: "5A71060200000400", item: { count: 1, id: "irons_alchemy:profaned_soulcaller" }, type: "item" }]
 			x: 4.50d
-			y: 22.75d
+			y: 24.25d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1028,7 +1048,7 @@
 			optional: true
 			tasks: [{ icon: { id: "graveyard:altar" }, id: "5A71060200000500", structure: "graveyard:lich_prison", type: "structure" }]
 			x: 6.00d
-			y: 22.75d
+			y: 24.25d
 		}
 		{
 			dependencies: ["5A70070100000001"]
@@ -1041,7 +1061,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:dragon_clone_veldora", entityTypeTag: "tensura_voci:cacce/cloni_draghi", id: "5A71070200000100", type: "kill", value: 1L }]
 			x: 0.00d
-			y: 25.50d
+			y: 27.00d
 		}
 		{
 			dependencies: ["5A70070100000001"]
@@ -1054,7 +1074,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:void_serpent", entityTypeTag: "tensura_voci:cacce/serpenti_vuoto", id: "5A71070200000200", type: "kill", value: 1L }]
 			x: 1.50d
-			y: 25.50d
+			y: 27.00d
 		}
 	]
 }

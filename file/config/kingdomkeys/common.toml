@@ -1,0 +1,18 @@
+# Kingdom Keys dentro Tensura (12/12/2026). Solo le chiavi cambiate: NeoForge aggiunge le altre con i valori di serie.
+# Vince Tensura: niente sfere di cura/MP/Drive/Focus dai mostri (MP=Magicule, Drive=Aura), Heartless colpibili con
+# qualunque arma e abilità, livelli dei mob di KK spenti (vita e attacco li dà il rango, CreatureEsterne).
+
+[general]
+	needKeybladeForHeartless = false
+
+[drops]
+	hpDropProbability = 0
+	mpDropProbability = 0
+	driveDropProbability = 0
+	focusDropProbability = 0
+	munnyDropProbability = 25
+
+[spawning]
+	heartlessSpawningMode = "AFTER_KEYCHAIN"
+	playerSpawnHeartless = false
+	mobLevelingUp = false

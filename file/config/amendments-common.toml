@@ -61,16 +61,16 @@
 
 	#Map of potion ids to their inverse ids. Used for potion mixing
 	[cauldron.inverse_potions]
+		"minecraft:instant_health" = "minecraft:instant_damage"
+		"minecraft:unluck" = "minecraft:luck"
 		"minecraft:strength" = "minecraft:weakness"
 		"minecraft:weakness" = "minecraft:strength"
-		"minecraft:slowness" = "minecraft:speed"
-		"minecraft:mining_fatigue" = "minecraft:haste"
-		"minecraft:instant_health" = "minecraft:instant_damage"
-		"minecraft:haste" = "minecraft:mining_fatigue"
 		"minecraft:luck" = "minecraft:unluck"
-		"minecraft:unluck" = "minecraft:luck"
+		"minecraft:haste" = "minecraft:mining_fatigue"
+		"minecraft:mining_fatigue" = "minecraft:haste"
 		"minecraft:instant_damage" = "minecraft:instant_health"
 		"minecraft:speed" = "minecraft:slowness"
+		"minecraft:slowness" = "minecraft:speed"
 
 [tripwire_hook]
 	#Allows placing tools on tripwire hooks

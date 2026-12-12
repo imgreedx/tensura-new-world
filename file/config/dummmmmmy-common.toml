@@ -26,7 +26,7 @@
 [mobs_damage_numbers]
 	#Show damage taken by regular mobs too, not just by dummies
 	#Allowed Values: ALL_ENTITIES, ALL_PLAYERS, LOCAL_PLAYER, NONE
-	damage_mode = "NONE"
+	damage_mode = "LOCAL_PLAYER"
 	#Show healing received by regular mobs
 	#Allowed Values: ALL_ENTITIES, ALL_PLAYERS, LOCAL_PLAYER, NONE
 	healing_mode = "NONE"

@@ -1,0 +1,9 @@
+# Chronoclones dentro Tensura (12/12/2026). Solo le chiavi cambiate: NeoForge aggiunge le altre con i valori di serie.
+# Raggio d'azione dei cloni più corto (24 -> 16) e niente attacchi ai giocatori.
+# La carica dell'ancora arriva dalle Magicule del proprietario (tensura_voci, ChronoMagicule), non dal combustibile.
+
+[limits]
+	maxRadius = 16
+
+[gameplay]
+	allowPvp = false

@@ -1,0 +1,14 @@
+# Kingdom Keys dentro Tensura (12/12/2026). Solo le chiavi cambiate: NeoForge aggiunge le altre con i valori di serie.
+# Vince Tensura: i mostri delle altre mod e il drago non prendono livelli KK; niente Boost alle statistiche;
+# niente stato KO di KK alla morte; difesa KK 0 (in più il mixin MixinKingdomKeysDati la tiene a 0);
+# niente controllo su GitHub dal server.
+
+[general]
+	staffCrownsUpdate = false
+	allowBoosts = false
+	allowPartyKO = false
+	hostileMobsLevel = false
+	dragonLevel = false
+
+[leveling]
+	statsMultiplier = [100, 100, 0]

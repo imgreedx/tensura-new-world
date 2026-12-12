@@ -1,6 +1,6 @@
 {
- "_nota": "Debolezze elementali (08/12/2026, W4). Moltiplicatore sul danno di quell'elemento. Una resistenza o nullificazione di Tensura dello stesso elemento annulla la debolezza. Le regole per nome sono espressioni regolari sul percorso dell'id (underscore = spazio); 'speciali' e 'specialiRazze' sostituiscono le regole. Elementi: fire water wind earth cold electricity holy light darkness spiritual spatial poison corrosion gravity. Versione 2 (08/12/2026, patch Beyond A3): aggiunte le voci 'speciali' delle creature di luminous_beasts, goetyhostility, graveyard, species, mutantmonsters, crittersandcompanions, ribbits, supplementaries (lavori/patch_beyond/genera_a3.py). Versione 3 (09/12/2026): species:bewereager debole a sacro e luce.",
- "versione": 3,
+ "_nota": "Debolezze elementali (08/12/2026, W4). Moltiplicatore sul danno di quell'elemento. Una resistenza o nullificazione di Tensura dello stesso elemento annulla la debolezza. Le regole per nome sono espressioni regolari sul percorso dell'id (underscore = spazio); 'speciali' e 'specialiRazze' sostituiscono le regole. Elementi: fire water wind earth cold electricity holy light darkness spiritual spatial poison corrosion gravity. Versione 2 (08/12/2026, patch Beyond A3): aggiunte le voci 'speciali' delle creature di luminous_beasts, goetyhostility, graveyard, species, mutantmonsters, crittersandcompanions, ribbits, supplementaries (lavori/patch_beyond/genera_a3.py). Versione 3 (09/12/2026): species:bewereager debole a sacro e luce. Versione 4 (12/12/2026): voci 'speciali' delle creature di The Illusioner (lavori/patch_beyond/genera_illusioner.py).",
+ "versione": 4,
  "attivo": true,
  "avvisoColpo": true,
  "massimo": 2.5,
@@ -695,6 +695,68 @@
   "minecraft:player"
  ],
  "speciali": {
+  "illusioner:illusioner": {
+   "debole": {
+    "darkness": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "light"
+   ]
+  },
+  "illusioner:illusioner_clone": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "illusioner:ghosted_vindicator": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "illusioner:ghosted_pillager": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "illusioner:ghosted_phantom": {
+   "debole": {
+    "holy": 1.5,
+    "electricity": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "illusioner:ghosted_ravager": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "illusioner:hallucination": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
   "minecraft:blaze": {
    "debole": {
     "water": 1.75,

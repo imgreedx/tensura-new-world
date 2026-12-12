@@ -2,11 +2,11 @@
   "enabled": true,
   "melee_weapons": {
     "enabled": true,
-    "blacklist": "#spell_engine:non_combat_tools",
+    "blacklist": "!#tensura_voci:armi_magia_rara",
     "enable_specifiers": true,
     "specifiers": [
       {
-        "item": "#rpg_series:weapon_type/claymore",
+        "item": "#tensura_voci:armi_magia/spada_alta",
         "container": {
           "access": "MAGIC",
           "access_param": "",
@@ -14,251 +14,14 @@
           "slot": "",
           "max_spell_count": 0,
           "spell_ids": [
-            "rpg_series:flurry"
+            "rpg_series:swift_strikes",
+            "mrpg_lib:lightning_strike_melee"
           ],
           "extra_tier_binding": 0
         }
       },
       {
-        "item": "~claymore|great_sword|greatsword",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:flurry"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/hammer",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:ground_slam"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~great_hammer|greathammer|war_hammer|warhammer|maul",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:ground_slam"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/double_axe",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:whirlwind"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~double_axe|doubleaxe|war_axe|waraxe|great_axe|greataxe",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:whirlwind"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/glaive",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:thrust"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~glaive",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:thrust"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/spear",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:impale"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~spear",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:impale"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/sickle",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:swipe"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~sickle",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:swipe"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/dagger",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:fan_of_knives"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~dagger|knife",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:fan_of_knives"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/mace",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:smash"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~mace|hammer|flail",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:smash"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#minecraft:axes",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:cleave"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "~_axe",
-        "container": {
-          "access": "MAGIC",
-          "access_param": "",
-          "pool": "",
-          "slot": "",
-          "max_spell_count": 0,
-          "spell_ids": [
-            "rpg_series:cleave"
-          ],
-          "extra_tier_binding": 0
-        }
-      },
-      {
-        "item": "#rpg_series:weapon_type/sword",
+        "item": "#tensura_voci:armi_magia/spada",
         "container": {
           "access": "MAGIC",
           "access_param": "",
@@ -272,7 +35,7 @@
         }
       },
       {
-        "item": "~sword|blade",
+        "item": "#tensura_voci:armi_magia/spadone_alta",
         "container": {
           "access": "MAGIC",
           "access_param": "",
@@ -280,7 +43,254 @@
           "slot": "",
           "max_spell_count": 0,
           "spell_ids": [
-            "rpg_series:swift_strikes"
+            "rpg_series:flurry",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/spadone",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:flurry"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/ascia_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:cleave",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/ascia",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:cleave"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/ascia_doppia_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:whirlwind",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/ascia_doppia",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:whirlwind"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/martello_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:ground_slam",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/martello",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:ground_slam"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/mazza_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:smash",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/mazza",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:smash"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/lancia_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:impale",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/lancia",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:impale"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/alabarda_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:thrust",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/alabarda",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:thrust"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/falce_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:swipe",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/falce",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:swipe"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/pugnale_alta",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:fan_of_knives",
+            "mrpg_lib:lightning_strike_melee"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/pugnale",
+        "container": {
+          "access": "MAGIC",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "rpg_series:fan_of_knives"
           ],
           "extra_tier_binding": 0
         }
@@ -298,9 +308,39 @@
   },
   "ranged_weapons": {
     "enabled": true,
-    "blacklist": "",
+    "blacklist": "!#tensura_voci:armi_magia_rara",
     "enable_specifiers": true,
-    "specifiers": [],
+    "specifiers": [
+      {
+        "item": "#tensura_voci:armi_magia/arco_alta",
+        "container": {
+          "access": "ARCHERY",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "archers:power_shot",
+            "mrpg_lib:lightning_strike_ranged"
+          ],
+          "extra_tier_binding": 0
+        }
+      },
+      {
+        "item": "#tensura_voci:armi_magia/arco",
+        "container": {
+          "access": "ARCHERY",
+          "access_param": "",
+          "pool": "",
+          "slot": "",
+          "max_spell_count": 0,
+          "spell_ids": [
+            "archers:power_shot"
+          ],
+          "extra_tier_binding": 0
+        }
+      }
+    ],
     "defaults": {
       "access": "ARCHERY",
       "access_param": "",

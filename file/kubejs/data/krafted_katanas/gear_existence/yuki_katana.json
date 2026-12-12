@@ -1,13 +1,6 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "krafted_katanas"
-    }
-  ],
   "type": "krafted_katanas:yuki_katana",
-  "minEP": 7000,
-  "maxEP": 13500,
-  "epGain": 0.01,
-  "evolution": "krafted_katanas:kage_katana"
+  "minEP": 0,
+  "maxEP": 18000,
+  "epGain": 0.01
 }

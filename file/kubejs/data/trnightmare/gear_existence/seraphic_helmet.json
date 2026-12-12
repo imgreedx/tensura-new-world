@@ -1,15 +1,6 @@
 {
   "type": "trnightmare:seraphic_helmet",
-  "minEP": 750000,
-  "maxEP": 2000000,
-  "epGain": 0.003,
-  "engravings": {
-    "trnightmare:seraphic_coat": 2
-  },
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "trnightmare"
-    }
-  ]
+  "minEP": 0,
+  "maxEP": 1300000,
+  "epGain": 0.01
 }

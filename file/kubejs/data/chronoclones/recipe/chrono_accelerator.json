@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "tensura:low_quality_magic_crystal"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    }
+  },
+  "pattern": [
+    " R ",
+    "RBR",
+    " A "
+  ],
+  "result": {
+    "id": "chronoclones:chrono_accelerator"
+  }
+}

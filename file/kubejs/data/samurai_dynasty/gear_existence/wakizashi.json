@@ -1,13 +1,6 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "samurai_dynasty"
-    }
-  ],
   "type": "samurai_dynasty:wakizashi",
-  "minEP": 7000,
-  "maxEP": 13500,
-  "epGain": 0.01,
-  "evolution": "samurai_dynasty:wakizashi_netherite"
+  "minEP": 0,
+  "maxEP": 18000,
+  "epGain": 0.01
 }

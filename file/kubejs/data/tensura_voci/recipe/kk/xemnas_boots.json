@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:diamond"
+    },
+    "M": {
+      "item": "kingdomkeys:tranquility_stone"
+    },
+    "T": {
+      "item": "tensura:magic_ore_shard"
+    }
+  },
+  "pattern": [
+    "IMI",
+    "ITI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:xemnas_boots"
+  }
+}

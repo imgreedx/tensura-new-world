@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "tensura:low_magisteel_ingot"
+    },
+    "M": {
+      "item": "kingdomkeys:sinister_gem"
+    },
+    "T": {
+      "item": "tensura:low_magisteel_ingot"
+    }
+  },
+  "pattern": [
+    "IMI",
+    "ITI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:xehanort_boots"
+  }
+}

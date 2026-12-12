@@ -705,7 +705,31 @@
     "kingdomkeys:k111c",
     "kingdomkeys:struggle_sword",
     "kingdomkeys:struggle_wand",
-    "kingdomkeys:struggle_hammer"
+    "kingdomkeys:struggle_hammer",
+    "minecraft:creeper_head",
+    "minecraft:piglin_head",
+    "minecraft:player_head",
+    "minecraft:dragon_head",
+    "minecraft:skeleton_skull",
+    "minecraft:wither_skeleton_skull",
+    "minecraft:zombie_head",
+    "minecraft:carved_pumpkin",
+    "block_factorys_bosses:dragon_skull",
+    "twilightforest:player_skull_candle",
+    "twilightforest:piglin_skull_candle",
+    "twilightforest:wither_skeleton_skull_candle",
+    "twilightforest:zombie_skull_candle",
+    "twilightforest:skeleton_skull_candle",
+    "twilightforest:creeper_skull_candle",
+    "farmersdelight:skillet",
+    "mysticalagriculture:passive_soulium_dagger",
+    "mysticalagriculture:hostile_soulium_dagger",
+    "mysticalagriculture:creative_soulium_dagger",
+    "supplementaries:slingshot",
+    "fangs_n_claws:blowgun",
+    "mowziesmobs:blowgun",
+    "trnightmare:noble_phantasm_holy_grail",
+    "trnightmare:noble_phantasm_war_gods_sash"
   ],
   "boss_indossato": {
     "_nota": "Boss che lasciano solo materiali: alla morte per mano di un giocatore, con questa probabilita', lasciano UN pezzo che indossano davvero (arma o armatura del sistema), al grado scritto qui (dal rango: F-E 1, D 2, C 3, B 4, A 5, S 7, S+ 8) e con la cornice Unica.",
@@ -853,7 +877,24 @@
       "trnightmare:vesperine": 7,
       "trnightmare:void_serpent": 8,
       "trnightmare:wild_dragon": 5,
-      "trnightmare:zeldris": 8
+      "trnightmare:zeldris": 8,
+      "ars_nouveau:wilden_boss": 5,
+      "cataclysm:ancient_remnant": 7,
+      "cataclysm:ignis": 5,
+      "cataclysm:maledictus": 5,
+      "cataclysm:scylla": 5,
+      "cataclysm:the_harbinger": 5,
+      "fangs_n_claws:purple_worm": 5,
+      "goety:apostle": 4,
+      "goety:ender_keeper": 5,
+      "goety:hostile_redstone_monstrosity": 7,
+      "goety:vizier": 4,
+      "irons_alchemy:cryarch": 5,
+      "minecraft:ender_dragon": 5,
+      "minecraft:warden": 5,
+      "twilightforest:hydra": 7,
+      "twilightforest:ur_ghast": 5,
+      "illusioner:illusioner": 5
     }
   },
   "oggetti": {
@@ -2895,11 +2936,6 @@
       "grado": 2,
       "scala": "armature",
       "successore": "elemental_wizards_rpg:netherite_wind_legs"
-    },
-    "fangs_n_claws:blowgun": {
-      "grado": 2,
-      "scala": "archi",
-      "successore": ""
     },
     "fangs_n_claws:catching_claw": {
       "grado": 2,
@@ -8422,37 +8458,37 @@
       "successore": "minecraft:diamond_sword"
     },
     "mekanismtools:lapis_lazuli_axe": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armi",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_boots": {
-      "grado": 3,
+      "grado": 0,
       "scala": "armature",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_chestplate": {
-      "grado": 3,
+      "grado": 0,
       "scala": "armature",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_helmet": {
-      "grado": 3,
+      "grado": 0,
       "scala": "armature",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_leggings": {
-      "grado": 3,
+      "grado": 0,
       "scala": "armature",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_shield": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armature",
       "successore": ""
     },
     "mekanismtools:lapis_lazuli_sword": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armi",
       "successore": ""
     },
@@ -9021,11 +9057,6 @@
       "scala": "archi",
       "successore": ""
     },
-    "mowziesmobs:blowgun": {
-      "grado": 4,
-      "scala": "archi",
-      "successore": ""
-    },
     "mowziesmobs:bluff_rod": {
       "grado": 3,
       "scala": "magia",
@@ -9192,52 +9223,52 @@
       "successore": ""
     },
     "naturesaura:depth_chest": {
-      "grado": 4,
+      "grado": 3,
       "scala": "armature",
       "successore": ""
     },
     "naturesaura:depth_helmet": {
-      "grado": 4,
+      "grado": 3,
       "scala": "armature",
       "successore": ""
     },
     "naturesaura:depth_pants": {
-      "grado": 4,
+      "grado": 3,
       "scala": "armature",
       "successore": ""
     },
     "naturesaura:depth_shoes": {
-      "grado": 4,
+      "grado": 3,
       "scala": "armature",
       "successore": ""
     },
     "naturesaura:depth_sword": {
-      "grado": 5,
+      "grado": 3,
       "scala": "armi",
       "successore": ""
     },
     "naturesaura:infused_iron_chest": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armature",
       "successore": "naturesaura:sky_chest"
     },
     "naturesaura:infused_iron_helmet": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armature",
       "successore": "naturesaura:sky_helmet"
     },
     "naturesaura:infused_iron_pants": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armature",
       "successore": "naturesaura:sky_pants"
     },
     "naturesaura:infused_iron_shoes": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armature",
       "successore": "naturesaura:sky_shoes"
     },
     "naturesaura:infused_iron_sword": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armi",
       "successore": "naturesaura:sky_sword"
     },
@@ -9247,27 +9278,27 @@
       "successore": ""
     },
     "naturesaura:sky_chest": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "naturesaura:depth_chest"
     },
     "naturesaura:sky_helmet": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "naturesaura:depth_helmet"
     },
     "naturesaura:sky_pants": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "naturesaura:depth_pants"
     },
     "naturesaura:sky_shoes": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "naturesaura:depth_shoes"
     },
     "naturesaura:sky_sword": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armi",
       "successore": "naturesaura:depth_sword"
     },
@@ -14125,14 +14156,6 @@
       "molt": 1.0,
       "unica": true
     },
-    "trnightmare:noble_phantasm_holy_grail": {
-      "grado": 7,
-      "scala": "armi",
-      "successore": "",
-      "grado_max": 11,
-      "molt": 1.0,
-      "unica": true
-    },
     "trnightmare:noble_phantasm_jeweled_sword_zelretch": {
       "grado": 7,
       "scala": "armi",
@@ -14230,14 +14253,6 @@
       "unica": true
     },
     "trnightmare:noble_phantasm_true_nine_lives": {
-      "grado": 7,
-      "scala": "armi",
-      "successore": "",
-      "grado_max": 11,
-      "molt": 1.0,
-      "unica": true
-    },
-    "trnightmare:noble_phantasm_war_gods_sash": {
       "grado": 7,
       "scala": "armi",
       "successore": "",
@@ -17803,17 +17818,17 @@
       "unica": true
     },
     "naturesaura:infused_iron_axe": {
-      "grado": 3,
+      "grado": 1,
       "scala": "armi",
       "successore": "naturesaura:sky_axe"
     },
     "naturesaura:sky_axe": {
-      "grado": 4,
+      "grado": 2,
       "scala": "armi",
       "successore": "naturesaura:depth_axe"
     },
     "naturesaura:depth_axe": {
-      "grado": 5,
+      "grado": 3,
       "scala": "armi",
       "successore": ""
     },
@@ -18997,11 +19012,6 @@
       "scala": "armature",
       "successore": ""
     },
-    "supplementaries:slingshot": {
-      "grado": 0,
-      "scala": "archi",
-      "successore": ""
-    },
     "graveyard:white_bone_staff": {
       "grado": 7,
       "scala": "magia",
@@ -19050,349 +19060,349 @@
     "kingdomkeys:abaddon_plasma": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aceds_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:abyssal_tide": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:all_for_one",
       "molt": 8.0
     },
     "kingdomkeys:aceds_keyblade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:chaos_ripper",
       "molt": 21.0
     },
     "kingdomkeys:advent_red": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crabclaw",
       "molt": 7.0
     },
     "kingdomkeys:all_for_one": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:abaddon_plasma",
       "molt": 9.0
     },
     "kingdomkeys:astral_blast": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:chaos_ripper",
       "molt": 21.0
     },
     "kingdomkeys:aubade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fenrir",
       "molt": 21.0
     },
     "kingdomkeys:avas_keyblade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lunar_eclipse",
       "molt": 21.0
     },
     "kingdomkeys:bond_of_flame": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:abaddon_plasma",
       "molt": 9.0
     },
     "kingdomkeys:bond_of_the_blaze": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:counterpoint",
       "molt": 9.0
     },
     "kingdomkeys:braveheart": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:bond_of_flame",
       "molt": 8.0
     },
     "kingdomkeys:brightcrest": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:bond_of_the_blaze",
       "molt": 8.0
     },
     "kingdomkeys:chaos_ripper": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:circle_of_life": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:darker_than_dark",
       "molt": 9.0
     },
     "kingdomkeys:classic_tone": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:divewing",
       "molt": 9.0
     },
     "kingdomkeys:counterpoint": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aceds_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:crabclaw": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:circle_of_life",
       "molt": 8.0
     },
     "kingdomkeys:crown_of_guilt": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:glimpse_of_darkness",
       "molt": 9.0
     },
     "kingdomkeys:crystal_snow": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:braveheart",
       "molt": 7.0
     },
     "kingdomkeys:darker_than_dark": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:astral_blast",
       "molt": 13.0
     },
     "kingdomkeys:darkgnaw": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:guardian_soul",
       "molt": 9.0
     },
     "kingdomkeys:dawn_till_dusk": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fatal_crest",
       "molt": 7.0
     },
     "kingdomkeys:dead_of_night": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fatal_crest",
       "molt": 7.0
     },
     "kingdomkeys:decisive_pumpkin": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nightmares_end_and_mirage_split",
       "molt": 21.0
     },
     "kingdomkeys:destinys_embrace": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:favorite_deputy",
       "molt": 7.0
     },
     "kingdomkeys:diamond_dust": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ferris_gear",
       "molt": 7.0
     },
     "kingdomkeys:divewing": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aubade",
       "molt": 13.0
     },
     "kingdomkeys:divine_rose": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:no_name",
       "molt": 21.0
     },
     "kingdomkeys:dual_disc": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:guardian_soul",
       "molt": 9.0
     },
     "kingdomkeys:earthshaker": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ferris_gear",
       "molt": 7.0
     },
     "kingdomkeys:elemental_encoder": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:frolic_flame",
       "molt": 7.0
     },
     "kingdomkeys:end_of_pain": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:royal_radiance",
       "molt": 21.0
     },
     "kingdomkeys:ends_of_the_earth": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:knockout_punch",
       "molt": 9.0
     },
     "kingdomkeys:ever_after": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:frolic_flame",
       "molt": 7.0
     },
     "kingdomkeys:fairy_harp": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lionheart",
       "molt": 9.0
     },
     "kingdomkeys:fairy_stars": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:heros_origin",
       "molt": 7.0
     },
     "kingdomkeys:fatal_crest": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:classic_tone",
       "molt": 8.0
     },
     "kingdomkeys:favorite_deputy": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crown_of_guilt",
       "molt": 8.0
     },
     "kingdomkeys:fenrir": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:ferris_gear": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:darkgnaw",
       "molt": 8.0
     },
     "kingdomkeys:follow_the_wind": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hyperdrive",
       "molt": 7.0
     },
     "kingdomkeys:frolic_flame": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dual_disc",
       "molt": 8.0
     },
     "kingdomkeys:glimpse_of_darkness": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:avas_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:grand_chef": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hyperdrive",
       "molt": 7.0
     },
     "kingdomkeys:guardian_bell": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:incomplete_kiblade",
       "molt": 7.0
     },
     "kingdomkeys:guardian_soul": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:decisive_pumpkin",
       "molt": 13.0
     },
     "kingdomkeys:gulas_keyblade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:twilight_blaze",
       "molt": 21.0
     },
     "kingdomkeys:gull_wing": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:incomplete_kiblade",
       "molt": 7.0
     },
     "kingdomkeys:happy_gear": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lost_memory",
       "molt": 9.0
     },
     "kingdomkeys:heros_crest": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:metal_chocobo",
       "molt": 9.0
     },
     "kingdomkeys:heros_origin": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ends_of_the_earth",
       "molt": 8.0
     },
     "kingdomkeys:hidden_dragon": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:jungle_king",
       "molt": 7.0
     },
     "kingdomkeys:hunny_spout": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:leviathan",
       "molt": 7.0
     },
     "kingdomkeys:hyperdrive": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fairy_harp",
       "molt": 8.0
     },
     "kingdomkeys:incomplete_kiblade": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:happy_gear",
       "molt": 8.0
     },
     "kingdomkeys:invis_keyblade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ultima_weapon_bbs",
       "molt": 21.0
     },
     "kingdomkeys:iras_keyblade": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ultima_weapon_ddd",
       "molt": 21.0
     },
     "kingdomkeys:jungle_king": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:heros_crest",
       "molt": 8.0
     },
     "kingdomkeys:k111": {
@@ -19404,7 +19414,7 @@
     "kingdomkeys:keyblade_of_peoples_hearts": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:midnight_roar",
       "molt": 9.0
     },
     "kingdomkeys:kiblade": {
@@ -19416,517 +19426,517 @@
     "kingdomkeys:kingdom_key": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:leviathan",
       "molt": 7.0
     },
     "kingdomkeys:kingdom_key_d": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:braveheart",
       "molt": 7.0
     },
     "kingdomkeys:kingdom_key_n": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mysterious_abyss",
       "molt": 7.0
     },
     "kingdomkeys:knockout_punch": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:divine_rose",
       "molt": 13.0
     },
     "kingdomkeys:lady_luck": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:midnight_roar",
       "molt": 9.0
     },
     "kingdomkeys:leviathan": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:keyblade_of_peoples_hearts",
       "molt": 8.0
     },
     "kingdomkeys:lionheart": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:divine_rose",
       "molt": 13.0
     },
     "kingdomkeys:long_night": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mysterious_abyss",
       "molt": 7.0
     },
     "kingdomkeys:lost_memory": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:end_of_pain",
       "molt": 13.0
     },
     "kingdomkeys:lunar_eclipse": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:mark_of_a_hero": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mirage_split",
       "molt": 9.0
     },
     "kingdomkeys:masters_defender": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ultima_weapon_kh1",
       "molt": 21.0
     },
     "kingdomkeys:maverick_flare": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ultima_weapon_kh2",
       "molt": 21.0
     },
     "kingdomkeys:metal_chocobo": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:gulas_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:midnight_blue": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nano_gear",
       "molt": 7.0
     },
     "kingdomkeys:midnight_roar": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:invis_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:mirage_split": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:iras_keyblade",
       "molt": 13.0
     },
     "kingdomkeys:missing_ache": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:oceans_rage",
       "molt": 7.0
     },
     "kingdomkeys:monochrome": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:oceans_rage",
       "molt": 7.0
     },
     "kingdomkeys:moogle_o_glory": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ultima_weapon_kh3",
       "molt": 21.0
     },
     "kingdomkeys:mysterious_abyss": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lady_luck",
       "molt": 8.0
     },
     "kingdomkeys:nano_gear": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mark_of_a_hero",
       "molt": 8.0
     },
     "kingdomkeys:nightmares_end": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:masters_defender",
       "molt": 13.0
     },
     "kingdomkeys:nightmares_end_and_mirage_split": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:no_name": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:no_name_bbs": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:maverick_flare",
       "molt": 13.0
     },
     "kingdomkeys:oathkeeper": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:maverick_flare",
       "molt": 13.0
     },
     "kingdomkeys:oblivion": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:unbound",
       "molt": 21.0
     },
     "kingdomkeys:oceans_rage": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:one_winged_angel",
       "molt": 8.0
     },
     "kingdomkeys:olympia": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:moogle_o_glory",
       "molt": 13.0
     },
     "kingdomkeys:omega_weapon": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:void_gear",
       "molt": 21.0
     },
     "kingdomkeys:ominous_blight": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:photon_debugger",
       "molt": 7.0
     },
     "kingdomkeys:one_winged_angel": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nightmares_end",
       "molt": 9.0
     },
     "kingdomkeys:pain_of_solitude": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:photon_debugger",
       "molt": 7.0
     },
     "kingdomkeys:phantom_green": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:rejection_of_fate",
       "molt": 7.0
     },
     "kingdomkeys:photon_debugger": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:pumpkinhead",
       "molt": 8.0
     },
     "kingdomkeys:pixie_petal": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:retribution",
       "molt": 7.0
     },
     "kingdomkeys:pumpkinhead": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:no_name_bbs",
       "molt": 9.0
     },
     "kingdomkeys:rainfell": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:abyssal_tide",
       "molt": 7.0
     },
     "kingdomkeys:rejection_of_fate": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sign_of_innocence",
       "molt": 8.0
     },
     "kingdomkeys:retribution": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:silent_dirge",
       "molt": 8.0
     },
     "kingdomkeys:royal_radiance": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:rumbling_rose": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:oblivion",
       "molt": 13.0
     },
     "kingdomkeys:shooting_star": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:retribution",
       "molt": 7.0
     },
     "kingdomkeys:sign_of_innocence": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:oathkeeper",
       "molt": 9.0
     },
     "kingdomkeys:silent_dirge": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:olympia",
       "molt": 9.0
     },
     "kingdomkeys:skull_noise": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:star_cluster",
       "molt": 7.0
     },
     "kingdomkeys:sleeping_lion": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:omega_weapon",
       "molt": 13.0
     },
     "kingdomkeys:soul_eater": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:star_cluster",
       "molt": 7.0
     },
     "kingdomkeys:spellbinder": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:three_wishes",
       "molt": 7.0
     },
     "kingdomkeys:star_cluster": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:stormfall",
       "molt": 8.0
     },
     "kingdomkeys:star_seeker": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:true_lights_flight",
       "molt": 7.0
     },
     "kingdomkeys:starlight": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:abyssal_tide",
       "molt": 7.0
     },
     "kingdomkeys:stormfall": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:olympia",
       "molt": 9.0
     },
     "kingdomkeys:stroke_of_midnight": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:true_lights_flight",
       "molt": 7.0
     },
     "kingdomkeys:sweet_dreams": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:void_gear_remnant",
       "molt": 21.0
     },
     "kingdomkeys:sweet_memories": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:victory_line",
       "molt": 7.0
     },
     "kingdomkeys:sweetstack": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sweet_dreams",
       "molt": 13.0
     },
     "kingdomkeys:three_wishes": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:total_eclipse",
       "molt": 8.0
     },
     "kingdomkeys:total_eclipse": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:rumbling_rose",
       "molt": 9.0
     },
     "kingdomkeys:treasure_trove": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:victory_line",
       "molt": 7.0
     },
     "kingdomkeys:true_lights_flight": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:wheel_of_fate",
       "molt": 8.0
     },
     "kingdomkeys:twilight_blaze": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:two_become_one": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:winners_proof",
       "molt": 13.0
     },
     "kingdomkeys:ultima_weapon_bbs": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:k111",
       "molt": 27.0
     },
     "kingdomkeys:ultima_weapon_ddd": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:ultima_weapon_kh1": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:ultima_weapon_kh2": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:ultima_weapon_kh3": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:umbrella": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:wishing_star",
       "molt": 7.0
     },
     "kingdomkeys:unbound": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:victory_line": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:wishing_lamp",
       "molt": 8.0
     },
     "kingdomkeys:void_gear": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:void_gear_remnant": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:way_to_the_dawn": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:brightcrest",
       "molt": 7.0
     },
     "kingdomkeys:wayward_wind": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crabclaw",
       "molt": 7.0
     },
     "kingdomkeys:wheel_of_fate": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sleeping_lion",
       "molt": 9.0
     },
     "kingdomkeys:winners_proof": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:young_xehanorts_keyblade",
       "molt": 21.0
     },
     "kingdomkeys:wishing_lamp": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sweetstack",
       "molt": 9.0
     },
     "kingdomkeys:wishing_star": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:zero_one",
       "molt": 8.0
     },
     "kingdomkeys:young_xehanorts_keyblade": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:kiblade",
       "molt": 27.0
     },
     "kingdomkeys:zero_one": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:two_become_one",
       "molt": 9.0
     },
     "kingdomkeys:abandoned_dogma": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:revolting_scrapbook",
       "molt": 10.4
     },
     "kingdomkeys:arcane_compendium": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:cursed_manual",
       "molt": 6.4
     },
     "kingdomkeys:atlas_of_omens": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:revolting_scrapbook",
       "molt": 10.4
     },
     "kingdomkeys:black_primer": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:arcane_compendium",
       "molt": 5.6
     },
     "kingdomkeys:book_of_retribution": {
@@ -19938,43 +19948,43 @@
     "kingdomkeys:buried_secrets": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mystic_album",
       "molt": 6.4
     },
     "kingdomkeys:cursed_manual": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:freakish_bestiary",
       "molt": 7.2
     },
     "kingdomkeys:dear_diary": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:arcane_compendium",
       "molt": 5.6
     },
     "kingdomkeys:dissenters_notes": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:taboo_text",
       "molt": 6.4
     },
     "kingdomkeys:eldritch_esoterica": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:atlas_of_omens",
       "molt": 7.2
     },
     "kingdomkeys:freakish_bestiary": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lost_heterodoxy",
       "molt": 10.4
     },
     "kingdomkeys:illicit_research": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dissenters_notes",
       "molt": 5.6
     },
     "kingdomkeys:indescribable_lore": {
@@ -19986,37 +19996,37 @@
     "kingdomkeys:lost_heterodoxy": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:indescribable_lore",
       "molt": 16.8
     },
     "kingdomkeys:madmans_vita": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lost_heterodoxy",
       "molt": 10.4
     },
     "kingdomkeys:midnight_snack": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:buried_secrets",
       "molt": 5.6
     },
     "kingdomkeys:mystic_album": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:madmans_vita",
       "molt": 7.2
     },
     "kingdomkeys:nefarious_codex": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:eldritch_esoterica",
       "molt": 6.4
     },
     "kingdomkeys:otherworldly_tales": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:book_of_retribution",
       "molt": 16.8
     },
     "kingdomkeys:radical_treatise": {
@@ -20028,91 +20038,91 @@
     "kingdomkeys:revolting_scrapbook": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:radical_treatise",
       "molt": 16.8
     },
     "kingdomkeys:taboo_text": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:abandoned_dogma",
       "molt": 7.2
     },
     "kingdomkeys:untitled_writings": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:otherworldly_tales",
       "molt": 10.4
     },
     "kingdomkeys:white_tome": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nefarious_codex",
       "molt": 5.6
     },
     "kingdomkeys:absolute": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:overlord",
       "molt": 7.0
     },
     "kingdomkeys:aggression": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ruination",
       "molt": 13.0
     },
     "kingdomkeys:annihilation": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:infinity",
       "molt": 21.0
     },
     "kingdomkeys:aristocracy": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:superiority",
       "molt": 9.0
     },
     "kingdomkeys:autocracy": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aristocracy",
       "molt": 8.0
     },
     "kingdomkeys:conquest": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:discipline",
       "molt": 8.0
     },
     "kingdomkeys:despair": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:tyrant",
       "molt": 21.0
     },
     "kingdomkeys:discipline": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aggression",
       "molt": 9.0
     },
     "kingdomkeys:domination": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:magnificence",
       "molt": 21.0
     },
     "kingdomkeys:fury": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:annihilation",
       "molt": 13.0
     },
     "kingdomkeys:infinity": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:interdiction",
       "molt": 27.0
     },
     "kingdomkeys:interdiction": {
@@ -20124,79 +20134,79 @@
     "kingdomkeys:judgement": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fury",
       "molt": 9.0
     },
     "kingdomkeys:magnificence": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:interdiction",
       "molt": 27.0
     },
     "kingdomkeys:malice": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sanction",
       "molt": 7.0
     },
     "kingdomkeys:overlord": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:terminus",
       "molt": 8.0
     },
     "kingdomkeys:round_fan": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:conquest",
       "molt": 7.0
     },
     "kingdomkeys:ruination": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:tyrant",
       "molt": 21.0
     },
     "kingdomkeys:sanction": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:terminus",
       "molt": 8.0
     },
     "kingdomkeys:superiority": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:despair",
       "molt": 13.0
     },
     "kingdomkeys:terminus": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:superiority",
       "molt": 9.0
     },
     "kingdomkeys:triumph": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:infinity",
       "molt": 21.0
     },
     "kingdomkeys:tyrant": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:interdiction",
       "molt": 27.0
     },
     "kingdomkeys:veneration": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:judgement",
       "molt": 8.0
     },
     "kingdomkeys:absolute_zero": {
       "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:iceberg"
     },
     "kingdomkeys:aegis": {
       "grado": 6,
@@ -20206,22 +20216,22 @@
     "kingdomkeys:cold_blood": {
       "grado": 5,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:frozen_pride"
     },
     "kingdomkeys:contrivance": {
       "grado": 4,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:wurm"
     },
     "kingdomkeys:cryolite_shield": {
       "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:gunz"
     },
     "kingdomkeys:deep_freeze": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:glacier"
     },
     "kingdomkeys:diamond_shield": {
       "grado": 6,
@@ -20231,17 +20241,17 @@
     "kingdomkeys:edification": {
       "grado": 4,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:wurm"
     },
     "kingdomkeys:empiricism": {
       "grado": 4,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:cold_blood"
     },
     "kingdomkeys:false_theory": {
       "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:mindel"
     },
     "kingdomkeys:frozen_pride": {
       "grado": 6,
@@ -20251,102 +20261,102 @@
     "kingdomkeys:glacier": {
       "grado": 2,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:snowslide"
     },
     "kingdomkeys:gunz": {
       "grado": 3,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:inquisition"
     },
     "kingdomkeys:iceberg": {
       "grado": 3,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:edification"
     },
     "kingdomkeys:inquisition": {
       "grado": 4,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:subzero"
     },
     "kingdomkeys:mindel": {
       "grado": 3,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:scrutiny"
     },
     "kingdomkeys:pot_lid": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:cryolite_shield"
     },
     "kingdomkeys:product_one": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:absolute_zero"
     },
     "kingdomkeys:scrutiny": {
       "grado": 4,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:subzero"
     },
     "kingdomkeys:snowman": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:cryolite_shield"
     },
     "kingdomkeys:snowslide": {
       "grado": 3,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:contrivance"
     },
     "kingdomkeys:subzero": {
       "grado": 5,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:aegis"
     },
     "kingdomkeys:tester_zero": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:false_theory"
     },
     "kingdomkeys:wurm": {
       "grado": 5,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:diamond_shield"
     },
     "kingdomkeys:aer": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nescience",
       "molt": 9.0
     },
     "kingdomkeys:aether": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:yaksha",
       "molt": 27.0
     },
     "kingdomkeys:asura": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fellking",
       "molt": 13.0
     },
     "kingdomkeys:broom": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:asura",
       "molt": 9.0
     },
     "kingdomkeys:brume": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:nightcloud",
       "molt": 13.0
     },
     "kingdomkeys:crux": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:shimmer",
       "molt": 13.0
     },
     "kingdomkeys:cynosura": {
@@ -20364,7 +20374,7 @@
     "kingdomkeys:fellking": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:scission",
       "molt": 21.0
     },
     "kingdomkeys:foxfire": {
@@ -20376,7 +20386,7 @@
     "kingdomkeys:heavenfall": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:cynosura",
       "molt": 27.0
     },
     "kingdomkeys:hegemon": {
@@ -20394,55 +20404,55 @@
     "kingdomkeys:mazzaroth": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dragonreign",
       "molt": 27.0
     },
     "kingdomkeys:moonglade": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crux",
       "molt": 9.0
     },
     "kingdomkeys:nescience": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:paladin",
       "molt": 13.0
     },
     "kingdomkeys:nightcloud": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:vortex",
       "molt": 21.0
     },
     "kingdomkeys:paladin": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:aether",
       "molt": 21.0
     },
     "kingdomkeys:scission": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:foxfire",
       "molt": 27.0
     },
     "kingdomkeys:shimmer": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:heavenfall",
       "molt": 21.0
     },
     "kingdomkeys:vortex": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hegemon",
       "molt": 27.0
     },
     "kingdomkeys:wyvern": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:asura",
       "molt": 9.0
     },
     "kingdomkeys:yaksha": {
@@ -20454,13 +20464,13 @@
     "kingdomkeys:zephyr": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:brume",
       "molt": 9.0
     },
     "kingdomkeys:after_school": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:old_hand",
       "molt": 5.6
     },
     "kingdomkeys:arpeggio": {
@@ -20472,103 +20482,103 @@
     "kingdomkeys:basic_model": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:old_hand",
       "molt": 5.6
     },
     "kingdomkeys:concerto": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:million_bucks",
       "molt": 10.4
     },
     "kingdomkeys:da_capo": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:serenade",
       "molt": 6.4
     },
     "kingdomkeys:eight_finger": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:million_bucks",
       "molt": 10.4
     },
     "kingdomkeys:fermata": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:rise_to_fame",
       "molt": 7.2
     },
     "kingdomkeys:fortissimo": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:arpeggio",
       "molt": 16.8
     },
     "kingdomkeys:harmonics": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sanctuary",
       "molt": 16.8
     },
     "kingdomkeys:interlude": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:songbird",
       "molt": 7.2
     },
     "kingdomkeys:million_bucks": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:up_to_eleven",
       "molt": 16.8
     },
     "kingdomkeys:old_hand": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fermata",
       "molt": 6.4
     },
     "kingdomkeys:overture": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:interlude",
       "molt": 6.4
     },
     "kingdomkeys:power_chord": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:concerto",
       "molt": 7.2
     },
     "kingdomkeys:prince_of_awesome": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:overture",
       "molt": 5.6
     },
     "kingdomkeys:quartet": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:quintet",
       "molt": 5.6
     },
     "kingdomkeys:quintet": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:power_chord",
       "molt": 6.4
     },
     "kingdomkeys:rise_to_fame": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:harmonics",
       "molt": 10.4
     },
     "kingdomkeys:rock_star": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fortissimo",
       "molt": 10.4
     },
     "kingdomkeys:sanctuary": {
@@ -20580,19 +20590,19 @@
     "kingdomkeys:serenade": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:eight_finger",
       "molt": 7.2
     },
     "kingdomkeys:songbird": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:harmonics",
       "molt": 10.4
     },
     "kingdomkeys:tune_up": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:da_capo",
       "molt": 5.6
     },
     "kingdomkeys:up_to_eleven": {
@@ -20604,13 +20614,13 @@
     "kingdomkeys:ampoule": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:orage",
       "molt": 6.4
     },
     "kingdomkeys:carmin": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dissonance",
       "molt": 7.2
     },
     "kingdomkeys:clair_de_lune": {
@@ -20622,43 +20632,43 @@
     "kingdomkeys:croix_du_sud": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:vol_de_nuit",
       "molt": 21.6
     },
     "kingdomkeys:deluge": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lumineuse",
       "molt": 21.6
     },
     "kingdomkeys:demoiselle": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:tourbillon",
       "molt": 6.4
     },
     "kingdomkeys:dissonance": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:soleil_couchant",
       "molt": 10.4
     },
     "kingdomkeys:eruption": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:indigo",
       "molt": 10.4
     },
     "kingdomkeys:etoile": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:soleil_couchant",
       "molt": 10.4
     },
     "kingdomkeys:extirpeur": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:foudre",
       "molt": 21.6
     },
     "kingdomkeys:foudre": {
@@ -20670,13 +20680,13 @@
     "kingdomkeys:indigo": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:rafale",
       "molt": 16.8
     },
     "kingdomkeys:irregulier": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:vague",
       "molt": 10.4
     },
     "kingdomkeys:lumineuse": {
@@ -20688,55 +20698,55 @@
     "kingdomkeys:meteore": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:eruption",
       "molt": 7.2
     },
     "kingdomkeys:orage": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:etoile",
       "molt": 7.2
     },
     "kingdomkeys:rafale": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lumineuse",
       "molt": 21.6
     },
     "kingdomkeys:soleil_couchant": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:deluge",
       "molt": 16.8
     },
     "kingdomkeys:tempete": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:irregulier",
       "molt": 7.2
     },
     "kingdomkeys:tourbillon": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:etoile",
       "molt": 7.2
     },
     "kingdomkeys:trancheuse": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:meteore",
       "molt": 6.4
     },
     "kingdomkeys:typhon": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:clair_de_lune",
       "molt": 21.6
     },
     "kingdomkeys:vague": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:croix_du_sud",
       "molt": 16.8
     },
     "kingdomkeys:vol_de_nuit": {
@@ -20748,103 +20758,103 @@
     "kingdomkeys:armstrong": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:double_tap",
       "molt": 7.2
     },
     "kingdomkeys:bahamut": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sunrise",
       "molt": 6.4
     },
     "kingdomkeys:blue_frame": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sunrise",
       "molt": 6.4
     },
     "kingdomkeys:counterweight": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:gullwing",
       "molt": 5.6
     },
     "kingdomkeys:crime_and_punishment": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sharpshooter",
       "molt": 16.8
     },
     "kingdomkeys:cupids_arrow": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sharpshooter",
       "molt": 16.8
     },
     "kingdomkeys:diablo_eye": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crime_and_punishment",
       "molt": 10.4
     },
     "kingdomkeys:double_tap": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crime_and_punishment",
       "molt": 10.4
     },
     "kingdomkeys:dryer": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:bahamut",
       "molt": 5.6
     },
     "kingdomkeys:dual_head": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:star_shell",
       "molt": 5.6
     },
     "kingdomkeys:energy_muzzle": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:cupids_arrow",
       "molt": 10.4
     },
     "kingdomkeys:final_weapon": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sharpshooter",
       "molt": 16.8
     },
     "kingdomkeys:gullwing": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:armstrong",
       "molt": 6.4
     },
     "kingdomkeys:hard_boiled_heat": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:cupids_arrow",
       "molt": 10.4
     },
     "kingdomkeys:ignition": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:energy_muzzle",
       "molt": 7.2
     },
     "kingdomkeys:killerbee": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:blue_frame",
       "molt": 5.6
     },
     "kingdomkeys:precision": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:star_shell",
       "molt": 5.6
     },
     "kingdomkeys:sharpshooter": {
@@ -20856,79 +20866,79 @@
     "kingdomkeys:standalone": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:bahamut",
       "molt": 5.6
     },
     "kingdomkeys:star_shell": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ignition",
       "molt": 6.4
     },
     "kingdomkeys:stardust": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:final_weapon",
       "molt": 10.4
     },
     "kingdomkeys:stingray": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:gullwing",
       "molt": 5.6
     },
     "kingdomkeys:sunrise": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:diablo_eye",
       "molt": 7.2
     },
     "kingdomkeys:trumpet": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:blue_frame",
       "molt": 5.6
     },
     "kingdomkeys:artemis": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:selene",
       "molt": 10.0
     },
     "kingdomkeys:astrologia": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:gibbous",
       "molt": 11.25
     },
     "kingdomkeys:balsamic_moon": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:light_year",
       "molt": 26.25
     },
     "kingdomkeys:berserker": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:king_of_the_night",
       "molt": 26.25
     },
     "kingdomkeys:bunnymoon": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:luminary",
       "molt": 10.0
     },
     "kingdomkeys:crater": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:berserker",
       "molt": 16.25
     },
     "kingdomkeys:crescent": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:twilight",
       "molt": 16.25
     },
     "kingdomkeys:dichotomy": {
@@ -20940,7 +20950,7 @@
     "kingdomkeys:gibbous": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:orbit",
       "molt": 16.25
     },
     "kingdomkeys:horoscope": {
@@ -20952,31 +20962,31 @@
     "kingdomkeys:just_desserts": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:luminary",
       "molt": 10.0
     },
     "kingdomkeys:king_of_the_night": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dichotomy",
       "molt": 33.75
     },
     "kingdomkeys:light_year": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:horoscope",
       "molt": 33.75
     },
     "kingdomkeys:luminary": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crater",
       "molt": 11.25
     },
     "kingdomkeys:lunar_phase": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:balsamic_moon",
       "molt": 16.25
     },
     "kingdomkeys:lunatic": {
@@ -20988,109 +20998,109 @@
     "kingdomkeys:moonrise": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:crescent",
       "molt": 11.25
     },
     "kingdomkeys:moonset": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lunatic",
       "molt": 33.75
     },
     "kingdomkeys:new_moon": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:moonrise",
       "molt": 10.0
     },
     "kingdomkeys:orbit": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:light_year",
       "molt": 26.25
     },
     "kingdomkeys:queen_of_the_night": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:moonset",
       "molt": 26.25
     },
     "kingdomkeys:selene": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lunar_phase",
       "molt": 11.25
     },
     "kingdomkeys:twilight": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:king_of_the_night",
       "molt": 26.25
     },
     "kingdomkeys:werewolf": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:astrologia",
       "molt": 10.0
     },
     "kingdomkeys:ashes": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:combustion",
       "molt": 5.6
     },
     "kingdomkeys:blaze_of_glory": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:volcanics",
       "molt": 6.4
     },
     "kingdomkeys:burnout": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:outbreak",
       "molt": 10.4
     },
     "kingdomkeys:combustion": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:ifrit",
       "molt": 6.4
     },
     "kingdomkeys:conformers": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:combustion",
       "molt": 5.6
     },
     "kingdomkeys:corona": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:outbreak",
       "molt": 10.4
     },
     "kingdomkeys:delayed_action": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:moulin_rouge",
       "molt": 5.6
     },
     "kingdomkeys:dive_bombers": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:magma_ocean",
       "molt": 6.4
     },
     "kingdomkeys:doldrums": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:blaze_of_glory",
       "molt": 5.6
     },
     "kingdomkeys:double_edge": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:eternal_flames",
       "molt": 16.8
     },
     "kingdomkeys:eternal_flames": {
@@ -21102,55 +21112,55 @@
     "kingdomkeys:ferris_wheel": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:double_edge",
       "molt": 10.4
     },
     "kingdomkeys:ifrit": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:inferno",
       "molt": 7.2
     },
     "kingdomkeys:inferno": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:omega_trinity",
       "molt": 10.4
     },
     "kingdomkeys:magma_ocean": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:sizzling_edge",
       "molt": 7.2
     },
     "kingdomkeys:moulin_rouge": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:prometheus",
       "molt": 6.4
     },
     "kingdomkeys:omega_trinity": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:prominence",
       "molt": 16.8
     },
     "kingdomkeys:outbreak": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:wildfire",
       "molt": 16.8
     },
     "kingdomkeys:pizza_cut": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:dive_bombers",
       "molt": 5.6
     },
     "kingdomkeys:prometheus": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:burnout",
       "molt": 7.2
     },
     "kingdomkeys:prominence": {
@@ -21162,13 +21172,13 @@
     "kingdomkeys:sizzling_edge": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:omega_trinity",
       "molt": 10.4
     },
     "kingdomkeys:volcanics": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:corona",
       "molt": 7.2
     },
     "kingdomkeys:wildfire": {
@@ -21180,7 +21190,7 @@
     "kingdomkeys:bleep_bloop_bop": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:copper_red",
       "molt": 11.25
     },
     "kingdomkeys:cardinal_virtue": {
@@ -21198,19 +21208,19 @@
     "kingdomkeys:colossus": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fuligin",
       "molt": 16.25
     },
     "kingdomkeys:copper_red": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:megacosm",
       "molt": 16.25
     },
     "kingdomkeys:daybreak": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hard_winter",
       "molt": 16.25
     },
     "kingdomkeys:earthshine": {
@@ -21222,31 +21232,31 @@
     "kingdomkeys:firefly": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:earthshine",
       "molt": 33.75
     },
     "kingdomkeys:fuligin": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:firefly",
       "molt": 26.25
     },
     "kingdomkeys:goliath": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:megacosm",
       "molt": 16.25
     },
     "kingdomkeys:harbinger": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hyperion",
       "molt": 33.75
     },
     "kingdomkeys:hard_winter": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:harbinger",
       "molt": 26.25
     },
     "kingdomkeys:hyperion": {
@@ -21264,13 +21274,13 @@
     "kingdomkeys:megacosm": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:firefly",
       "molt": 26.25
     },
     "kingdomkeys:monolith": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:goliath",
       "molt": 11.25
     },
     "kingdomkeys:octiron": {
@@ -21288,13 +21298,13 @@
     "kingdomkeys:redwood": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:cardinal_virtue",
       "molt": 33.75
     },
     "kingdomkeys:reticence": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:daybreak",
       "molt": 11.25
     },
     "kingdomkeys:sequoia": {
@@ -21312,25 +21322,25 @@
     "kingdomkeys:terrene": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:redwood",
       "molt": 26.25
     },
     "kingdomkeys:ursa_major": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:terrene",
       "molt": 16.25
     },
     "kingdomkeys:dainty_bellflowers": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:jilted_anemone",
       "molt": 8.0
     },
     "kingdomkeys:docile_vallota": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:gallant_achillea",
       "molt": 21.0
     },
     "kingdomkeys:fair_helianthus": {
@@ -21342,25 +21352,25 @@
     "kingdomkeys:faithless_digitalis": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:docile_vallota",
       "molt": 13.0
     },
     "kingdomkeys:fearsome_anise": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:solemn_magnolia",
       "molt": 27.0
     },
     "kingdomkeys:fickle_erica": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:proud_amaryllis",
       "molt": 8.0
     },
     "kingdomkeys:gallant_achillea": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fair_helianthus",
       "molt": 27.0
     },
     "kingdomkeys:graceful_dahlia": {
@@ -21372,7 +21382,7 @@
     "kingdomkeys:grim_muscari": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:parting_ipheion",
       "molt": 13.0
     },
     "kingdomkeys:hallowed_lotus": {
@@ -21384,61 +21394,61 @@
     "kingdomkeys:jilted_anemone": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mournful_cineria",
       "molt": 9.0
     },
     "kingdomkeys:lofty_gerbera": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fair_helianthus",
       "molt": 27.0
     },
     "kingdomkeys:mad_safflower": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:faithless_digitalis",
       "molt": 9.0
     },
     "kingdomkeys:mournful_cineria": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:docile_vallota",
       "molt": 13.0
     },
     "kingdomkeys:noble_peony": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:hallowed_lotus",
       "molt": 27.0
     },
     "kingdomkeys:parting_ipheion": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:lofty_gerbera",
       "molt": 21.0
     },
     "kingdomkeys:poor_melissa": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:grim_muscari",
       "molt": 9.0
     },
     "kingdomkeys:proud_amaryllis": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:mournful_cineria",
       "molt": 9.0
     },
     "kingdomkeys:pseudo_silene": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:quiet_belladonna",
       "molt": 13.0
     },
     "kingdomkeys:quiet_belladonna": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fearsome_anise",
       "molt": 21.0
     },
     "kingdomkeys:solemn_magnolia": {
@@ -21450,25 +21460,25 @@
     "kingdomkeys:stirring_ladle": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:poor_melissa",
       "molt": 8.0
     },
     "kingdomkeys:tragic_allium": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:pseudo_silene",
       "molt": 9.0
     },
     "kingdomkeys:vindictive_thistle": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:graceful_dahlia",
       "molt": 27.0
     },
     "kingdomkeys:death": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_chariot",
       "molt": 10.4
     },
     "kingdomkeys:fair_game": {
@@ -21480,133 +21490,133 @@
     "kingdomkeys:finest_fantasy_13": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_magician",
       "molt": 5.6
     },
     "kingdomkeys:high_rollers_secret": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_star",
       "molt": 5.6
     },
     "kingdomkeys:justice": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:temperance",
       "molt": 6.4
     },
     "kingdomkeys:strength": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_empress",
       "molt": 16.8
     },
     "kingdomkeys:temperance": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_hanged_man",
       "molt": 7.2
     },
     "kingdomkeys:the_chariot": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_empress",
       "molt": 16.8
     },
     "kingdomkeys:the_devil": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_emperor",
       "molt": 16.8
     },
     "kingdomkeys:the_emperor": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fair_game",
       "molt": 21.6
     },
     "kingdomkeys:the_empress": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fair_game",
       "molt": 21.6
     },
     "kingdomkeys:the_fool": {
       "grado": 1,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_hierophant",
       "molt": 5.6
     },
     "kingdomkeys:the_hanged_man": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:strength",
       "molt": 10.4
     },
     "kingdomkeys:the_hermit": {
       "grado": 4,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_devil",
       "molt": 10.4
     },
     "kingdomkeys:the_hierophant": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_high_priestess",
       "molt": 6.4
     },
     "kingdomkeys:the_high_priestess": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:death",
       "molt": 7.2
     },
     "kingdomkeys:the_joker": {
       "grado": 6,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:fair_game",
       "molt": 21.6
     },
     "kingdomkeys:the_lovers": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_emperor",
       "molt": 16.8
     },
     "kingdomkeys:the_magician": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_world",
       "molt": 6.4
     },
     "kingdomkeys:the_moon": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_tower",
       "molt": 6.4
     },
     "kingdomkeys:the_star": {
       "grado": 2,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_world",
       "molt": 6.4
     },
     "kingdomkeys:the_sun": {
       "grado": 5,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_joker",
       "molt": 16.8
     },
     "kingdomkeys:the_tower": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_hermit",
       "molt": 7.2
     },
     "kingdomkeys:the_world": {
       "grado": 3,
       "scala": "armi",
-      "successore": "",
+      "successore": "kingdomkeys:the_hanged_man",
       "molt": 7.2
     },
     "kingdomkeys:wooden_keyblade": {
@@ -21837,172 +21847,172 @@
     "kingdomkeys:vanitas_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_helmet"
     },
     "kingdomkeys:vanitas_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_chestplate"
     },
     "kingdomkeys:vanitas_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_leggings"
     },
     "kingdomkeys:vanitas_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_boots"
     },
     "kingdomkeys:vanitas_remnant_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_helmet"
     },
     "kingdomkeys:vanitas_remnant_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_chestplate"
     },
     "kingdomkeys:vanitas_remnant_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_leggings"
     },
     "kingdomkeys:vanitas_remnant_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_boots"
     },
     "kingdomkeys:dark_riku_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_chestplate"
     },
     "kingdomkeys:dark_riku_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_leggings"
     },
     "kingdomkeys:dark_riku_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_boots"
     },
     "kingdomkeys:aced_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_helmet"
     },
     "kingdomkeys:aced_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_chestplate"
     },
     "kingdomkeys:aced_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_leggings"
     },
     "kingdomkeys:aced_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_boots"
     },
     "kingdomkeys:ava_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_helmet"
     },
     "kingdomkeys:ava_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_chestplate"
     },
     "kingdomkeys:ava_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_leggings"
     },
     "kingdomkeys:ava_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_boots"
     },
     "kingdomkeys:gula_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_helmet"
     },
     "kingdomkeys:gula_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_chestplate"
     },
     "kingdomkeys:gula_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_leggings"
     },
     "kingdomkeys:gula_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_boots"
     },
     "kingdomkeys:invi_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_helmet"
     },
     "kingdomkeys:invi_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_chestplate"
     },
     "kingdomkeys:invi_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_leggings"
     },
     "kingdomkeys:invi_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:xemnas_boots"
     },
     "kingdomkeys:ira_helmet": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_helmet"
     },
     "kingdomkeys:ira_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_chestplate"
     },
     "kingdomkeys:ira_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_leggings"
     },
     "kingdomkeys:ira_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:anticoat_boots"
     },
     "kingdomkeys:apprentice_chestplate": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_chestplate"
     },
     "kingdomkeys:apprentice_leggings": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_leggings"
     },
     "kingdomkeys:apprentice_boots": {
       "grado": 1,
       "scala": "armature",
-      "successore": ""
+      "successore": "kingdomkeys:organization_boots"
     },
     "archaion:echo_mace": {
       "grado": 4,
@@ -22019,6 +22029,656 @@
       "grado_max": 11,
       "molt": 1.0,
       "unica": true
+    },
+    "hazennstuff:calamitas_boots": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:calamitas_chestplate": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:calamitas_helmet": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:calamitas_leggings": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_cryogenic_ruler_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_cryogenic_ruler_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_cryogenic_ruler_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_cryogenic_ruler_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_fireblossom_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_fireblossom_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_fireblossom_crown": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_fireblossom_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_fireblossom_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_soul_flame_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_soul_flame_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_soul_flame_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:geckolib_soul_flame_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:neru_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:neru_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:neru_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:neru_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:project_sekai_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:project_sekai_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:project_sekai_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:project_sekai_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:rotten_girl_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:rotten_girl_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:rotten_girl_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:rotten_girl_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_flame_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_flame_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_flame_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_flame_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_legionnaire_commander_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_legionnaire_commander_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_legionnaire_commander_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:soul_legionnaire_commander_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:synthesizer_v_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:synthesizer_v_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:synthesizer_v_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:synthesizer_v_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:utau_boots": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:utau_chestplate": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:utau_helmet": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "hazennstuff:utau_leggings": {
+      "grado": 5,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:crimson_helmet": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:crimson_chestplate": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:crimson_leggings": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:crimson_boots": {
+      "grado": 2,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:cliche_helmet": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:cliche_chestplate": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:cliche_leggings": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:cliche_boots": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:beater_helmet": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:beater_chestplate": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:beater_leggings": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:beater_boots": {
+      "grado": 1,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:zegion_helmet": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:zegion_chestplate": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:zegion_leggings": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:zegion_boots": {
+      "grado": 4,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:gilgamesh_helmet": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:gilgamesh_chestplate": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:gilgamesh_leggings": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:gilgamesh_boots": {
+      "grado": 6,
+      "scala": "armature",
+      "successore": ""
+    },
+    "trnightmare:gilgamesh_marduk_axe": {
+      "grado": 7,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.0,
+      "unica": true
+    },
+    "cataclysm:laser_gatling": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.0,
+      "unica": true
+    },
+    "relics:shadow_glaive": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.0,
+      "unica": true
+    },
+    "withersweapons:sacred_sword": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.0,
+      "unica": true
+    },
+    "irons_spellbooks:firebrand": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": "",
+      "grado_max": 11,
+      "molt": 1.0,
+      "unica": true
+    },
+    "odyssey:greek_sword_minotaur": {
+      "grado": 2,
+      "scala": "armi",
+      "successore": ""
+    },
+    "withersweapons:diablow": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": ""
+    },
+    "withersweapons:gumdropper": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": ""
+    },
+    "withersweapons:pwner": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": ""
+    },
+    "withersweapons:toymaker": {
+      "grado": 3,
+      "scala": "armi",
+      "successore": ""
+    },
+    "projecte:rm_morning_star": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "projecte:rm_katar": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "archers:crystal_longbow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:crystal_shortbow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:aether_longbow": {
+      "grado": 5,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:ruby_rapid_crossbow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:aether_rapid_crossbow": {
+      "grado": 5,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:ruby_heavy_crossbow": {
+      "grado": 4,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:aether_heavy_crossbow": {
+      "grado": 5,
+      "scala": "archi",
+      "successore": ""
+    },
+    "archers:aether_spear": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "archers:ruby_spear": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "archers:aeternium_spear": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "berserker_rpg:aether_berserker_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "berserker_rpg:aeternium_berserker_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "berserker_rpg:ruby_berserker_axe": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:staff_aeternium_wind": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:staff_aether": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:staff_crystal_aqua": {
+      "grado": 4,
+      "scala": "magia",
+      "successore": ""
+    },
+    "elemental_wizards_rpg:staff_ruby_terra": {
+      "grado": 4,
+      "scala": "magia",
+      "successore": ""
+    },
+    "forcemaster_rpg:ruby_knuckle": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "forcemaster_rpg:aether_knuckle": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "forcemaster_rpg:aeternium_knuckle": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:ruby_great_hammer": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aether_great_hammer": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aeternium_claymore": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:ruby_mace": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:ruby_claymore": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aeternium_mace": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aether_claymore": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aether_mace": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aeternium_great_hammer": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "paladins:aether_holy_staff": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
+    },
+    "paladins:ruby_holy_staff": {
+      "grado": 4,
+      "scala": "magia",
+      "successore": ""
+    },
+    "rogues:aeternium_sickle": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:ruby_dagger": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:ruby_sickle": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aether_sickle": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aeternium_glaive": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:ruby_glaive": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:ruby_double_axe": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aether_dagger": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aeternium_dagger": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aeternium_double_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aether_glaive": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "rogues:aether_double_axe": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "witcher_rpg:aeternium_witcher_sword": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "witcher_rpg:ruby_witcher_sword": {
+      "grado": 4,
+      "scala": "armi",
+      "successore": ""
+    },
+    "witcher_rpg:aether_witcher_sword": {
+      "grado": 5,
+      "scala": "armi",
+      "successore": ""
+    },
+    "wizards:aether_wizard_staff": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
+    },
+    "wizards:staff_crystal_arcane": {
+      "grado": 4,
+      "scala": "magia",
+      "successore": ""
+    },
+    "wizards:staff_ruby_fire": {
+      "grado": 4,
+      "scala": "magia",
+      "successore": ""
+    },
+    "wizards:staff_smaragdant_frost": {
+      "grado": 5,
+      "scala": "magia",
+      "successore": ""
     }
   }
 }

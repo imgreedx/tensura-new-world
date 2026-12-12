@@ -1,16 +1,6 @@
 {
   "type": "trnightmare:hellforged_boots",
-  "minEP": 225000,
+  "minEP": 0,
   "maxEP": 750000,
-  "epGain": 0.004,
-  "engravings": {
-    "trnightmare:hellfire_coat": 2
-  },
-  "evolution": "tensura:hihiirokane_boots",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "trnightmare"
-    }
-  ]
+  "epGain": 0.01
 }

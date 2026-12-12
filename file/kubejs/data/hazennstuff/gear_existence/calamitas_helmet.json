@@ -1,13 +1,6 @@
 {
   "type": "hazennstuff:calamitas_helmet",
-  "minEP": 225000,
+  "minEP": 0,
   "maxEP": 750000,
-  "epGain": 0.004,
-  "evolution": "trnightmare:seraphic_helmet",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "hazennstuff"
-    }
-  ]
+  "epGain": 0.01
 }

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "kingdomkeys:tranquility_shard"
+    },
+    "T": {
+      "item": "tensura:magic_ore_shard"
+    }
+  },
+  "pattern": [
+    "ITI",
+    "IMI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:invi_helmet"
+  }
+}

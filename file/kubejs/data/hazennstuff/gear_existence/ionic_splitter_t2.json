@@ -1,13 +1,6 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "hazennstuff"
-    }
-  ],
   "type": "hazennstuff:ionic_splitter_t2",
-  "minEP": 18000,
+  "minEP": 0,
   "maxEP": 52000,
-  "epGain": 0.015,
-  "evolution": "hazennstuff:ionic_splitter_t3"
+  "epGain": 0.01
 }

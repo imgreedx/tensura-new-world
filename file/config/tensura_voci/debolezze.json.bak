@@ -1,0 +1,3648 @@
+{
+ "_nota": "Debolezze elementali (08/12/2026, W4). Moltiplicatore sul danno di quell'elemento. Una resistenza o nullificazione di Tensura dello stesso elemento annulla la debolezza. Le regole per nome sono espressioni regolari sul percorso dell'id (underscore = spazio); 'speciali' e 'specialiRazze' sostituiscono le regole. Elementi: fire water wind earth cold electricity holy light darkness spiritual spatial poison corrosion gravity. Versione 2 (08/12/2026, patch Beyond A3): aggiunte le voci 'speciali' delle creature di luminous_beasts, goetyhostility, graveyard, species, mutantmonsters, crittersandcompanions, ribbits, supplementaries (lavori/patch_beyond/genera_a3.py). Versione 3 (09/12/2026): species:bewereager debole a sacro e luce.",
+ "versione": 3,
+ "attivo": true,
+ "avvisoColpo": true,
+ "massimo": 2.5,
+ "scalaGiocatori": 0.6,
+ "scalaBoss": 0.75,
+ "abilitaSuiMob": "ostili",
+ "abilitaMassime": 3,
+ "abilitaMassimeGiocatore": 5,
+ "danni": [
+  {
+   "elemento": "fire",
+   "parole": "fire|flame|burn|blaze|scorch|lava|magma|molten|ember|inferno|ignit|brimstone|pyro|hot floor|campfire|stove|flare|hellfire|fireball|firework|incinerat|combust|dragon nova|samael"
+  },
+  {
+   "elemento": "water",
+   "parole": "water|aqua|hydro|ocean|tide|\\bwave|drown|splash|geyser|cavitation|\\brain\\b|\\bsea\\b|tsunami|flood|torrent"
+  },
+  {
+   "elemento": "wind",
+   "parole": "wind|gust|tornado|\\bair\\b|gale|cyclone|zephyr|hurricane|sonic"
+  },
+  {
+   "elemento": "earth",
+   "parole": "earth|stone|rock|boulder|seismic|quake|meteor|crystal|geode|\\bmud\\b|\\bsand\\b|petrif|stalagmite|stalactite|landslide|\\bterra\\b"
+  },
+  {
+   "elemento": "cold",
+   "parole": "cold|\\bice\\b|icicle|\\bicy\\b|frost|freez|snow|glaci|chill|frozen|crystalliz|blizzard|\\brime|hail|permafrost|cryo"
+  },
+  {
+   "elemento": "electricity",
+   "parole": "lightning|thunder|electr|shock|spark|\\bbolt|volt|taser|short circuit|storm|plasma|static|\\bzap|jolt"
+  },
+  {
+   "elemento": "holy",
+   "parole": "holy|divine|sacred|radian|angel|smite|blessed|purif|sanct|heaven|judg|spiritron|exorc|god strike"
+  },
+  {
+   "elemento": "light",
+   "parole": "light(?!ning)|\\bsun\\b|sunlight|solar|radian|laser|\\bbeam|photon|\\bdawn|prism|lumin|flash|\\bstar\\b|stars"
+  },
+  {
+   "elemento": "darkness",
+   "parole": "dark|shadow|abyss|\\bvoid\\b|umbra|\\bhell(?!o)|\\bdeath|necro|\\bsoul\\b|curse|unholy|underworld|nightmare|eldritch|blood|corrupt|\\bwither\\b"
+  },
+  {
+   "elemento": "spiritual",
+   "parole": "spirit|psychic|mental|\\bmind|fear|insan|dream|drowsy|illusion|despair|astral|hypno|\\bsoul"
+  },
+  {
+   "elemento": "spatial",
+   "parole": "ender|dimension|spatial|\\bspace\\b|\\brift|warp|portal|cosmic|\\btime\\b|dragon breath|teleport|sever|singularity|distortion|reality"
+  },
+  {
+   "elemento": "poison",
+   "parole": "poison|venom|toxi|spore|plague|miasma|noxious|fatal"
+  },
+  {
+   "elemento": "corrosion",
+   "parole": "corros|acid|\\bwither\\b|\\brust|decay|erosion|dissolv|disintegrat|sizzl"
+  },
+  {
+   "elemento": "gravity",
+   "parole": "gravit|black hole|blackhole|oppress"
+  }
+ ],
+ "tagDanni": {
+  "minecraft:is_fire": [
+   "fire"
+  ],
+  "minecraft:is_lightning": [
+   "electricity"
+  ],
+  "minecraft:is_freezing": [
+   "cold"
+  ],
+  "minecraft:is_drowning": [
+   "water"
+  ],
+  "neoforge:is_poison": [
+   "poison"
+  ],
+  "tensura:is_spiritual": [
+   "spiritual"
+  ],
+  "tensura:is_mental": [
+   "spiritual"
+  ],
+  "tensura:is_magic_fire": [
+   "fire"
+  ]
+ },
+ "danniEsatti": {
+  "minecraft:wither": [
+   "corrosion"
+  ],
+  "minecraft:dragon_breath": [
+   "spatial"
+  ],
+  "minecraft:lightning_bolt": [
+   "electricity"
+  ],
+  "minecraft:lava": [
+   "fire"
+  ],
+  "minecraft:freeze": [
+   "cold"
+  ],
+  "minecraft:magic": [],
+  "minecraft:indirect_magic": [],
+  "tensura:black_flame": [
+   "fire",
+   "darkness"
+  ],
+  "tensura:black_lightning": [
+   "electricity",
+   "darkness"
+  ],
+  "tensura:flame_breath": [
+   "fire"
+  ],
+  "tensura:fire_elemental": [
+   "fire"
+  ],
+  "tensura:earth_elemental": [
+   "earth"
+  ],
+  "tensura:darkness_elemental": [
+   "darkness"
+  ],
+  "tensura:gravity_elemental": [
+   "gravity"
+  ],
+  "tensura:gravity_press": [
+   "gravity"
+  ],
+  "tensura:gravity_explode": [
+   "gravity"
+  ],
+  "tensura:holy_damage": [
+   "holy"
+  ],
+  "tensura:corrosion": [
+   "corrosion"
+  ],
+  "tensura:dimension_ray": [
+   "spatial"
+  ],
+  "tensura:disintegration": [
+   "corrosion"
+  ],
+  "tensura:magicule_poison": [
+   "poison"
+  ],
+  "tensura:fatal_poison": [
+   "poison"
+  ],
+  "tensura:burn": [
+   "fire"
+  ],
+  "tensura:blood_drain": [
+   "darkness"
+  ],
+  "tensura:blood_ray": [
+   "darkness"
+  ],
+  "tensura:curse": [
+   "darkness",
+   "spiritual"
+  ],
+  "tensura:death_bless": [
+   "darkness"
+  ],
+  "irons_spellbooks:fire_magic": [
+   "fire"
+  ],
+  "irons_spellbooks:ice_magic": [
+   "cold"
+  ],
+  "irons_spellbooks:lightning_magic": [
+   "electricity"
+  ],
+  "irons_spellbooks:holy_magic": [
+   "holy"
+  ],
+  "irons_spellbooks:ender_magic": [
+   "spatial"
+  ],
+  "irons_spellbooks:blood_magic": [
+   "darkness"
+  ],
+  "irons_spellbooks:nature_magic": [
+   "poison"
+  ],
+  "irons_spellbooks:eldritch_magic": [
+   "darkness",
+   "spiritual"
+  ],
+  "irons_spellbooks:evocation_magic": [
+   "wind"
+  ],
+  "irons_spellbooks:poison_cloud": [
+   "poison"
+  ],
+  "irons_spellbooks:cauldron": [
+   "fire"
+  ],
+  "irons_spellbooks:heartstop": [
+   "spiritual"
+  ],
+  "irons_spellbooks:dragon_breath": [
+   "fire"
+  ],
+  "spell_power:fire": [
+   "fire"
+  ],
+  "spell_power:frost": [
+   "cold"
+  ],
+  "spell_power:lightning": [
+   "electricity"
+  ],
+  "spell_power:air": [
+   "wind"
+  ],
+  "spell_power:earth": [
+   "earth"
+  ],
+  "spell_power:water": [
+   "water"
+  ],
+  "spell_power:soul": [
+   "spiritual",
+   "darkness"
+  ],
+  "spell_power:nature": [
+   "poison"
+  ],
+  "spell_power:arcane": [],
+  "spell_power:healing": [],
+  "ars_nouveau:flare": [
+   "fire"
+  ],
+  "ars_nouveau:frost": [
+   "cold"
+  ],
+  "ars_nouveau:windshear": [
+   "wind"
+  ],
+  "ars_elemental:hellfire": [
+   "fire",
+   "darkness"
+  ],
+  "ars_elemental:spark": [
+   "electricity"
+  ],
+  "ars_elemental:water_jet": [
+   "water"
+  ],
+  "ars_elemental:cavitation": [
+   "water"
+  ],
+  "ars_elemental:poison": [
+   "poison"
+  ],
+  "mekanism:radiation": [
+   "poison"
+  ],
+  "mekanism:laser": [
+   "light"
+  ],
+  "mekanism:flamethrower": [
+   "fire"
+  ],
+  "mysticism:void": [
+   "spatial",
+   "darkness"
+  ],
+  "mysticism:time_damage": [
+   "spatial"
+  ],
+  "hazentouvelib:shadow_magic": [
+   "darkness"
+  ],
+  "hazentouvelib:radiance_magic": [
+   "light",
+   "holy"
+  ],
+  "hazentouvelib:cosmic_magic": [
+   "spatial"
+  ],
+  "hazentouvelib:ender_fire": [
+   "fire",
+   "spatial"
+  ],
+  "hazentouvelib:corrupt_magic": [
+   "corrosion",
+   "darkness"
+  ],
+  "apothic_attributes:fire_damage": [
+   "fire"
+  ],
+  "apothic_attributes:cold_damage": [
+   "cold"
+  ],
+  "aquamirae:crystallization": [
+   "cold"
+  ],
+  "hazennstuff:electrocuted": [
+   "electricity"
+  ],
+  "hazennstuff:ice_cloud": [
+   "cold"
+  ],
+  "hazennstuff:spores": [
+   "poison"
+  ],
+  "securitycraft:electricity": [
+   "electricity"
+  ],
+  "create:fan_fire": [
+   "fire"
+  ],
+  "create:fan_lava": [
+   "fire"
+  ],
+  "mrpg_lib:molten": [
+   "fire"
+  ],
+  "mrpg_lib:fatal_poison": [
+   "poison"
+  ],
+  "ascension:purple_lightning": [
+   "electricity",
+   "darkness"
+  ],
+  "foxboss_leon_cromwell:spiritron_body": [
+   "holy"
+  ],
+  "foxboss_leon_cromwell:spiritron_sword": [
+   "holy"
+  ]
+ },
+ "regole": [
+  {
+   "nome": "fuoco",
+   "parole": "\\b(?:fire|fiery|flam|blaz|magma|lava|infern|ember|salamander|ifrit|afrit|hellhound|hell hound|phoenix|burn|scorch|pyr[eo]|cinder|molten|ignis|ignit|brimstone|volcan|sunfire|lindwurm|furnace|firenando|flashjack|strider|incendi|kiln|coalheart|wildfire|flamestorm|flamelarva)",
+   "no": "firefly|fireflies",
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  {
+   "nome": "ghiaccio",
+   "parole": "\\b(?:ice|icy|icicle|frost|snow|yeti|polar|glaci|cryo|winter|chill|frozen|freez|stray|wendigo|rime|blizzard|tundra|permafrost|hoar|arctic|snowy)",
+   "debole": {
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  {
+   "nome": "fulmine",
+   "parole": "\\b(?:thunder|lightning|storm|electr|spark|volt|raijin|plasma|static|jolt|zap|shock|copperlash|ironplume|charged)",
+   "debole": {
+    "earth": 1.5
+   },
+   "resiste": [
+    "electricity"
+   ]
+  },
+  {
+   "nome": "acqua",
+   "parole": "\\b(?:water|aqua|sea|seal|ocean|drown|fish|shark|squid|kraken|crab|eel|turtle|terrapin|guardian|whale|orca|dolphin|axolotl|frog|leviathan|naga|siren|mermaid|merfolk|merman|piranha|cod|salmon|jelly|lobster|octopus|abyssal|marine|kelp|tide|reef|hippocamp|undine|triton|poseidon|trout|tuna|bass|carp|perch|herring|halibut|pollock|minnow|bluegill|gar|arapaima|bayad|blackfish|boulti|capitaine|grouper|muskellunge|synodontis|tambaqui|tadpole|anglerfish|scuttler|shellback|spinefish|abaia|bunyip|kujira|platypus|mudskipper|triops|catfish|lionfish|urchin|brineglass|rainveil|hollowtide|prismwake|crownwake|bellveil|cathedral nautilus|anchorjaw|wavewhisperer|sunken|riptooth|horsehoe|seacucumber|tide specter|nibbler|triplefish|arowana|hippo fish|sea bear|stradpole|flying fish|comb jelly|blobfish|mantis shrimp)",
+   "tag": "minecraft:aquatic",
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  {
+   "nome": "vento",
+   "parole": "\\b(?:wind|breeze|sylph|gale|zephyr|fujin|cyclone|hurricane|galehook|threadwing|squall)",
+   "debole": {
+    "earth": 1.5
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  {
+   "nome": "volanti",
+   "parole": "\\b(?:harpy|eagle|hawk|falcon|owl|crow|raven|parrot|vulture|bat|wasp|moth|butterfly|bee|phantom|shrike|pigeon|jay|bird|fly|mosquito|dragonfly|hummingbird|toucan|seagull|roadrunner|shoebill|potoo|sunbird|glider|tengu|griffin|gryphon|pegasus|peaker|aphid|ray)\\b",
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  {
+   "nome": "terra",
+   "parole": "\\b(?:earth|stone|rock|golem|sand|mud|mole|worm|ent|crystal|boulder|clay|gnome|geode|quartz|amethyst|colossus|gargoyle|statue|obsidian|basalt|monolith|grottol|sablechime|reefvault|gravemantle|moss|loong)\\b",
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  {
+   "nome": "non_morti",
+   "parole": "\\b(?:undead|zombie|skelet|wraith|lich|revenant|ghoul|wight|mummy|banshee|shade|bone|reaper|death knight|corpse|husk|drowned|bogged|crypt|dullahan|draugr|damned|rattled|frayed|necromancer|carrion|grave|skull|haunt|muck|gehenna)",
+   "tag": "minecraft:undead",
+   "tagRazza": "tensura:undead",
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  {
+   "nome": "scheletri_e_mummie",
+   "parole": "\\b(?:mummy|ghoul|wight|bone|skelet|husk|draugr|crypt)",
+   "debole": {
+    "fire": 1.25
+   }
+  },
+  {
+   "nome": "vampiri",
+   "parole": "\\b(?:vampir|bloodfiend|blood noble|blood monarch|crimson progenitor|nosferatu|dracul|vampiri|blood countess|blood valkyrie|blood elemental|blood wisp)",
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  {
+   "nome": "demoni",
+   "parole": "\\b(?:demon|devil|daemon|daemonic|imp|fiend|infernal|succubus|incubus|archdevil|arcidiavolo|diavolo|diable|abomination|gehenna|balrog|foliot|malghast|reprobate|heretic|tormentor|zeldris|diablo|arch daemon|hell ?rizer|hellspawn)",
+   "tag": "tensura:daemons",
+   "tagRazza": "tensura:daemon",
+   "no": "\\bangel",
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  {
+   "nome": "caduti",
+   "parole": "\\b(?:fallen|dark angel|nephil|apostate)",
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  {
+   "nome": "angeli",
+   "parole": "\\b(?:angel|seraph|cherub|archangel|valkyrie|celestial|holy|unicorn|pegacorn|halo|radiant|lumin|flugel|jibril|raphael|saint summon|dawnglass|healing fairy|moon priest)",
+   "no": "fallen|dark|demon|devil|corrupt|vampire|blood",
+   "debole": {
+    "darkness": 1.5
+   },
+   "resiste": [
+    "holy",
+    "light"
+   ]
+  },
+  {
+   "nome": "sacri_umani",
+   "parole": "\\b(?:saint|enlightened|hero|paladin|templar|divine (?:human|dwarf|elf|giant|oni|fighter|fox|kobold))",
+   "no": "fallen|dark|death|wither|undead|grave|wight|skelet",
+   "debole": {
+    "darkness": 1.25
+   }
+  },
+  {
+   "nome": "oscuri",
+   "parole": "\\b(?:dark|darkness|shadow|nightmare|night|void|abyss|umbra|penumbra|eclipse|nightbloom|dusk|gloom|obscur|grayroad|grey|death|grim)",
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  {
+   "nome": "luce",
+   "parole": "\\b(?:light|lumin|radiance|dawn|sun|solar|prism|mosslight|bright)\\b",
+   "no": "lighthouse|lightning|dark|shadow",
+   "debole": {
+    "darkness": 1.25
+   },
+   "resiste": [
+    "light"
+   ]
+  },
+  {
+   "nome": "piante",
+   "parole": "\\b(?:plant|treant|ent|vine|mushroom|shroom|shrooma|fung|moss|bush|leaf|leaves|flower|bloom|thorn|carnivorous|sapling|root|foliaath|dryad|weald|whirlisprig|flourishing|elokosa|bramble|briarloom|anemone|kelp|spore|nature fairy|wildwood|mycel)",
+   "no": "creeper",
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  {
+   "nome": "slime",
+   "parole": "\\b(?:slime|ooze|gelatin|blob|mimicube|gel)\\b",
+   "tag": "tensura:slimes",
+   "tagRazza": "tensura:slime",
+   "no": "magma",
+   "debole": {
+    "fire": 1.25,
+    "cold": 1.25
+   }
+  },
+  {
+   "nome": "costrutti",
+   "parole": "\\b(?:golem|construct|automaton|machine|mech|robot|doll|sentinel|armor|armour|statue|gargoyle|puppet|steel|iron|metal|magisteel|mithril|rune|einzeig|pruefer|befehler|kampf|zeichen|ocain|dummy|clockwork|copper|redstone)",
+   "no": "armor stand|armor desert|snow golem|amethyst|clay|stone|earth|ice|flame|fire|obsidian|magma|slime|bone|crystal",
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.25
+   }
+  },
+  {
+   "nome": "insetti",
+   "parole": "\\b(?:spider|taratect|ant|wasp|bee|beetle|scorpion|centipede|mantis|silverfish|endermite|cockroach|mosquito|moth|butterfly|insect|aranea|arachne|cicada|locust|larva|tarantula|isopod|aphid|termite|swarm|triops|maggot)\\b",
+   "tag": "minecraft:arthropod",
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  {
+   "nome": "sangue_freddo",
+   "parole": "\\b(?:snake|serpent|viper|cobra|lizard|gecko|croc|crocodile|alligator|caiman|iguana|reptile|basilisk|python|anaconda|lizardman|dragonewt|raptor|dinosaur|komodo|rattlesnake|salamander|armorsaurus|castylosaurus|diplocaulus|mudskipper|cold blooded)",
+   "debole": {
+    "cold": 1.5
+   }
+  },
+  {
+   "nome": "draghi",
+   "parole": "\\b(?:dragon|wyvern|drake|wyrm|lindworm|dracoscorpius|veldora|veldanava|velgrynd|velzard|dragonia|drago)\\b",
+   "debole": {
+    "cold": 1.25
+   }
+  },
+  {
+   "nome": "ender",
+   "parole": "\\b(?:ender|enderman|endermen|shulker|endermite|void wanderer|reaver|astral|cosmic|dimension|warp|rift)",
+   "no": "dragon|golem|guardian",
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  {
+   "nome": "spiriti",
+   "parole": "\\b(?:ghost|wraith|spectre|specter|spirit|wisp|phantom|banshee|soul|shade|haunt|vex|spectral|eidolon|fantasuma|poltergeist|lantern|onibi|bake|enenra|akaname|kitsune|yokai|fairy|fairies|pixie|sprite|memoires)",
+   "no": "spirit (?:oni|stag|owl|bird)|wolf|fox|bear|beast|boar|angel|dragon",
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   }
+  },
+  {
+   "nome": "giganti_e_troll",
+   "parole": "\\b(?:troll|cyclops|minotaur|giant|titan|ogre|oni|kijin|colossus|gorehorn)\\b",
+   "no": "golem",
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  {
+   "nome": "troll",
+   "parole": "\\b(?:troll)\\b",
+   "debole": {
+    "light": 1.5,
+    "fire": 1.25
+   }
+  },
+  {
+   "nome": "goblin_e_orchi",
+   "parole": "\\b(?:goblin|hobgoblin|orc|kobold|gnoll|redcap)",
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  {
+   "nome": "elfi",
+   "parole": "\\b(?:elf|elven|elfo)",
+   "no": "dark|oscuro|shadow|night",
+   "debole": {
+    "fire": 1.25
+   }
+  },
+  {
+   "nome": "elfi_oscuri",
+   "parole": "\\b(?:dark elf|elfo oscuro|high dark elf|shadow elf)",
+   "debole": {
+    "light": 1.5
+   }
+  },
+  {
+   "nome": "umanoidi",
+   "parole": "\\b(?:villager|pillager|vindicator|illager|evoker|illusioner|witch|human|bandit|pirate|knight|mage|wizard|dwarf|dwarves|trader|merchant|guard|hunter|archer|soldier|warrior|assassin|rogue|brawler|bard|piglin|beastfolk|raider|cultist|priest|sorcerer|warlock|crone|preacher|minister|vizier|apothecarist|archevoker|conclave|samurai|hoplite|strategos|centaur|satyr)",
+   "tag": "minecraft:illager",
+   "no": "undead|zombie|skelet|vampire|demon|angel|dragon",
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  {
+   "nome": "sculk",
+   "parole": "\\b(?:warden|sculk|shrieker|devourer|remnant)",
+   "debole": {
+    "light": 1.25,
+    "fire": 1.25
+   }
+  },
+  {
+   "nome": "veleno",
+   "parole": "\\b(?:venom|poison|toxic|plague|rot|mire|mirelung|miasma)",
+   "debole": {
+    "holy": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "poison"
+   ]
+  },
+  {
+   "nome": "spazio_razze",
+   "parole": "\\b(?:space|spatial|gravity)\\b",
+   "su": "razza",
+   "debole": {
+    "gravity": 1.5
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  {
+   "nome": "scimmie_razze",
+   "parole": "\\b(?:monkey|ape|macaque|gorilla|gelada|capuchin)\\b",
+   "su": "razza",
+   "debole": {
+    "spiritual": 1.25
+   }
+  }
+ ],
+ "predefinito": {
+  "ignifugo": {
+   "water": 1.25,
+   "cold": 1.25
+  },
+  "acquatico": {
+   "electricity": 1.5
+  },
+  "mostro": {
+   "holy": 1.25
+  },
+  "creatura": {
+   "poison": 1.25
+  },
+  "razza": {
+   "spiritual": 1.25
+  }
+ },
+ "esclusi": [
+  "tensura:training_dummy",
+  "minecraft:armor_stand",
+  "minecraft:player"
+ ],
+ "speciali": {
+  "minecraft:blaze": {
+   "debole": {
+    "water": 1.75,
+    "cold": 1.75
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "minecraft:magma_cube": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "minecraft:ghast": {
+   "debole": {
+    "water": 1.25,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "minecraft:strider": {
+   "debole": {
+    "water": 1.75,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "minecraft:enderman": {
+   "debole": {
+    "water": 1.75,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "minecraft:endermite": {
+   "debole": {
+    "water": 1.5,
+    "fire": 1.25
+   }
+  },
+  "minecraft:shulker": {
+   "debole": {
+    "water": 1.25,
+    "gravity": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "minecraft:ender_dragon": {
+   "debole": {
+    "holy": 1.25,
+    "cold": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "spatial",
+    "darkness"
+   ]
+  },
+  "minecraft:wither": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "water": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "corrosion"
+   ]
+  },
+  "minecraft:wither_skeleton": {
+   "debole": {
+    "holy": 1.5,
+    "water": 1.25,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "corrosion",
+    "fire"
+   ]
+  },
+  "minecraft:warden": {
+   "debole": {
+    "light": 1.5,
+    "fire": 1.25,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "spiritual"
+   ]
+  },
+  "minecraft:guardian": {
+   "debole": {
+    "electricity": 1.75,
+    "fire": 1.25
+   }
+  },
+  "minecraft:elder_guardian": {
+   "debole": {
+    "electricity": 1.75,
+    "fire": 1.25,
+    "earth": 1.25
+   }
+  },
+  "minecraft:snow_golem": {
+   "debole": {
+    "water": 1.5,
+    "fire": 2.0
+   }
+  },
+  "minecraft:iron_golem": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.25
+   }
+  },
+  "minecraft:creeper": {
+   "debole": {
+    "water": 1.25,
+    "cold": 1.25
+   }
+  },
+  "minecraft:slime": {
+   "debole": {
+    "fire": 1.25,
+    "cold": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "minecraft:phantom": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "fire": 1.25
+   }
+  },
+  "minecraft:vex": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "minecraft:breeze": {
+   "debole": {
+    "earth": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "minecraft:bogged": {
+   "debole": {
+    "holy": 1.75,
+    "fire": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "poison"
+   ]
+  },
+  "minecraft:witch": {
+   "debole": {
+    "fire": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "poison"
+   ]
+  },
+  "minecraft:villager": {
+   "debole": {
+    "spiritual": 1.25,
+    "poison": 1.25
+   }
+  },
+  "minecraft:wandering_trader": {
+   "debole": {
+    "spiritual": 1.25,
+    "poison": 1.25
+   }
+  },
+  "minecraft:polar_bear": {
+   "debole": {
+    "fire": 1.5,
+    "electricity": 1.25
+   }
+  },
+  "minecraft:ravager": {
+   "debole": {
+    "spiritual": 1.5,
+    "holy": 1.25
+   }
+  },
+  "minecraft:zoglin": {
+   "debole": {
+    "water": 1.25,
+    "holy": 1.25
+   }
+  },
+  "minecraft:hoglin": {
+   "debole": {
+    "water": 1.25,
+    "holy": 1.25
+   }
+  },
+  "minecraft:zombified_piglin": {
+   "debole": {
+    "holy": 1.75,
+    "water": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "minecraft:piglin_brute": {
+   "debole": {
+    "spiritual": 1.25,
+    "water": 1.25
+   }
+  },
+  "minecraft:piglin": {
+   "debole": {
+    "spiritual": 1.25,
+    "water": 1.25
+   }
+  },
+  "minecraft:armadillo": {
+   "debole": {
+    "fire": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "minecraft:turtle": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   }
+  },
+  "minecraft:sniffer": {
+   "debole": {
+    "poison": 1.25,
+    "fire": 1.25
+   }
+  },
+  "minecraft:allay": {
+   "debole": {
+    "darkness": 1.5,
+    "spiritual": 1.25
+   }
+  },
+  "minecraft:bee": {
+   "debole": {
+    "fire": 1.5,
+    "poison": 1.25,
+    "cold": 1.25
+   }
+  },
+  "minecraft:parrot": {
+   "debole": {
+    "electricity": 1.5,
+    "poison": 1.5
+   }
+  },
+  "tensura:ifrit": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "tensura:undine": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "tensura:sylphide": {
+   "debole": {
+    "earth": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "tensura:war_gnome": {
+   "debole": {
+    "wind": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "tensura:beast_gnome": {
+   "debole": {
+    "wind": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "tensura:elemental_colossus": {
+   "debole": {
+    "spatial": 1.25,
+    "corrosion": 1.25,
+    "wind": 1.25
+   }
+  },
+  "tensura:akash": {
+   "debole": {
+    "holy": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "spiritual"
+   ]
+  },
+  "tensura:charybdis": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "tensura:orc_disaster": {
+   "debole": {
+    "spiritual": 1.5,
+    "light": 1.25,
+    "holy": 1.25
+   }
+  },
+  "tensura:orc_lord": {
+   "debole": {
+    "spiritual": 1.5,
+    "light": 1.25
+   }
+  },
+  "tensura:gazel_dwargo": {
+   "debole": {
+    "gravity": 1.25
+   }
+  },
+  "tensura:hinata_sakaguchi": {
+   "debole": {
+    "gravity": 1.25
+   }
+  },
+  "tensura:arch_daemon": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:greater_daemon": {
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:lesser_daemon": {
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:slime": {
+   "debole": {
+    "fire": 1.25,
+    "cold": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:metal_slime": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5
+   }
+  },
+  "tensura:supermassive_slime": {
+   "debole": {
+    "fire": 1.5,
+    "cold": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:bone_golem": {
+   "debole": {
+    "holy": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:salamander": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "tensura:ifrit_clone": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "tensura:feathered_serpent": {
+   "debole": {
+    "earth": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "tensura:megalodon": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "tensura:basilisk": {
+   "debole": {
+    "cold": 1.5,
+    "light": 1.25
+   }
+  },
+  "tensura_neb:veldora": {
+   "debole": {
+    "cold": 1.25,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "tensura_neb:rimuru_clone": {
+   "debole": {
+    "spiritual": 1.25,
+    "fire": 1.25
+   }
+  },
+  "tensura_neb:rimuru_ogre_fight": {
+   "debole": {
+    "spiritual": 1.25,
+    "light": 1.25
+   }
+  },
+  "tensura_neb:carrion": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura_neb:luminous_valentine": {
+   "debole": {
+    "darkness": 1.5,
+    "spiritual": 1.25
+   }
+  },
+  "tno_tensura_extras:diablo": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura_blade:reinhard_boss": {
+   "debole": {
+    "darkness": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura_blade:reinhard_challenge_boss": {
+   "debole": {
+    "darkness": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "foxboss:milim": {
+   "debole": {
+    "corrosion": 1.25,
+    "spatial": 1.25
+   }
+  },
+  "foxboss_leon_cromwell:leon_cromwell": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "cataclysm:ignis": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:ender_guardian": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "cataclysm:netherite_monstrosity": {
+   "debole": {
+    "water": 1.5,
+    "corrosion": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:netherite_ministrosity": {
+   "debole": {
+    "water": 1.5,
+    "corrosion": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:the_harbinger": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5
+   }
+  },
+  "cataclysm:the_leviathan": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "cataclysm:the_baby_leviathan": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "cataclysm:scylla": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "cataclysm:maledictus": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "cataclysm:ancient_remnant": {
+   "debole": {
+    "wind": 1.5,
+    "water": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "cataclysm:modern_remnant": {
+   "debole": {
+    "wind": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "cataclysm:wadjet": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "poison"
+   ]
+  },
+  "cataclysm:the_prowler": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.25
+   }
+  },
+  "cataclysm:coral_golem": {
+   "debole": {
+    "electricity": 1.5,
+    "corrosion": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "cataclysm:coralssus": {
+   "debole": {
+    "electricity": 1.5,
+    "corrosion": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "cataclysm:amethyst_crab": {
+   "debole": {
+    "wind": 1.25,
+    "electricity": 1.5
+   }
+  },
+  "cataclysm:ender_golem": {
+   "debole": {
+    "water": 1.5,
+    "wind": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "cataclysm:aptrgangr": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "cataclysm:ignited_berserker": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:ignited_revenant": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:cindaria": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "cataclysm:kobolediator": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "mowziesmobs:ferrous_wroughtnaut": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5,
+    "water": 1.25
+   }
+  },
+  "mowziesmobs:frostmaw": {
+   "debole": {
+    "fire": 1.75,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "mowziesmobs:umvuthi": {
+   "debole": {
+    "water": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "mowziesmobs:naga": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   }
+  },
+  "mowziesmobs:foliaath": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "mowziesmobs:baby_foliaath": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "twilightforest:naga": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25,
+    "cold": 1.25
+   }
+  },
+  "twilightforest:lich": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "twilightforest:hydra": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.25,
+    "holy": 1.25
+   }
+  },
+  "twilightforest:ur_ghast": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "twilightforest:snow_queen": {
+   "debole": {
+    "fire": 1.75,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "twilightforest:minoshroom": {
+   "debole": {
+    "fire": 1.5,
+    "spiritual": 1.25,
+    "poison": 1.25
+   }
+  },
+  "twilightforest:alpha_yeti": {
+   "debole": {
+    "fire": 1.75
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "twilightforest:knight_phantom": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25,
+    "corrosion": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "twilightforest:quest_ram": {
+   "debole": {
+    "electricity": 1.25,
+    "fire": 1.25
+   }
+  },
+  "twilightforest:troll": {
+   "debole": {
+    "light": 1.75,
+    "fire": 1.25
+   }
+  },
+  "goety:apostle": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "fire",
+    "darkness"
+   ]
+  },
+  "goety:vizier": {
+   "debole": {
+    "earth": 1.5,
+    "holy": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "goety:ender_keeper": {
+   "debole": {
+    "water": 1.75,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "goety:hostile_redstone_monstrosity": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5,
+    "water": 1.25
+   }
+  },
+  "goety:redstone_monstrosity": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5,
+    "water": 1.25
+   }
+  },
+  "goety:redstone_ministrosity": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5
+   }
+  },
+  "goety:stone_ministrosity": {
+   "debole": {
+    "wind": 1.5,
+    "corrosion": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "goety:inferno": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "goety:cerberus": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "goety:hellhound": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "irons_spellbooks:dead_king": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "irons_spellbooks:fire_boss": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "irons_alchemy:cryarch": {
+   "debole": {
+    "fire": 1.75,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "irons_alchemy:tyros_first_flamebearer": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "irons_spellbooks:cryomancer": {
+   "debole": {
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "irons_spellbooks:pyromancer": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "irons_spellbooks:necromancer": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "irons_spellbooks:priest": {
+   "debole": {
+    "darkness": 1.5
+   },
+   "resiste": [
+    "holy"
+   ]
+  },
+  "ascension:halo_vessel": {
+   "debole": {
+    "darkness": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "holy"
+   ]
+  },
+  "aquamirae:captain_cornelia": {
+   "debole": {
+    "fire": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "aquamirae:maze_mother": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "block_factorys_bosses:kraken": {
+   "debole": {
+    "electricity": 1.75,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "block_factorys_bosses:cinematic_kraken": {
+   "debole": {
+    "electricity": 1.75,
+    "fire": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "block_factorys_bosses:infernal_dragon": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "block_factorys_bosses:yeti": {
+   "debole": {
+    "fire": 1.75
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "block_factorys_bosses:pirate_captain": {
+   "debole": {
+    "spiritual": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "fangs_n_claws:purple_worm": {
+   "debole": {
+    "wind": 1.5,
+    "water": 1.25,
+    "light": 1.25
+   }
+  },
+  "odyssey:hydra": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.25
+   }
+  },
+  "odyssey:cerberus": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "odyssey:poseidon": {
+   "debole": {
+    "electricity": 1.5,
+    "corrosion": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "myths_of_the_sea:kraken": {
+   "debole": {
+    "electricity": 1.75
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "myths_of_the_sea:leviathan": {
+   "debole": {
+    "electricity": 1.75
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "wyrmroost:royal_red": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "wyrmroost:butterfly_leviathan": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:sentient_boss_veldora": {
+   "debole": {
+    "cold": 1.25,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "trnightmare:sentient_boss_rimuru_demon_lord": {
+   "debole": {
+    "holy": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:sentient_boss_milim_wrath": {
+   "debole": {
+    "spiritual": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "trnightmare:sentient_boss_michael_manas": {
+   "debole": {
+    "darkness": 1.5
+   },
+   "resiste": [
+    "holy",
+    "light"
+   ]
+  },
+  "trnightmare:sentient_boss_velgrynd": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "trnightmare:sentient_boss_velzard": {
+   "debole": {
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "trnightmare:sentient_boss_veldanava": {
+   "debole": {
+    "cold": 1.25,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "trnightmare:sentient_boss_primordial_daemon": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "trnightmare:sentient_boss_ancient_daemon": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "trnightmare:sentient_boss_noir": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "trnightmare:sentient_boss_blanc": {
+   "debole": {
+    "darkness": 1.5
+   },
+   "resiste": [
+    "holy",
+    "light"
+   ]
+  },
+  "trnightmare:sentient_boss_bleu": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "trnightmare:sentient_boss_vert": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:sentient_boss_violet": {
+   "debole": {
+    "water": 1.5
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "trnightmare:sentient_boss_jaune": {
+   "debole": {
+    "earth": 1.5
+   },
+   "resiste": [
+    "electricity"
+   ]
+  },
+  "trnightmare:lich_of_gehenna": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "trnightmare:death_reaper": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "trnightmare:true_void_serpent": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "trnightmare:void_serpent": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "trnightmare:sleigh_fire_spirit": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "hazennstuff:the_inferno": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "threateningly_mobs:the_inferno": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "hazennstuff:necromancer": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "hazennstuff:electromancer": {
+   "debole": {
+    "earth": 1.5
+   },
+   "resiste": [
+    "electricity"
+   ]
+  },
+  "hazennstuff:pyromus": {
+   "debole": {
+    "water": 1.5,
+    "cold": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "samurai_dynasty:raijin": {
+   "debole": {
+    "earth": 1.5,
+    "water": 1.25
+   },
+   "resiste": [
+    "electricity"
+   ]
+  },
+  "samurai_dynasty:fujin": {
+   "debole": {
+    "earth": 1.5
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "mythika:cyclops": {
+   "debole": {
+    "spiritual": 1.5,
+    "light": 1.25
+   }
+  },
+  "withersweapons:boulder": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "alexsmobs:bunfungus": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "alexsmobs:mungus": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "alexsmobs:murmur": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "alexsmobs:skelewag": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "alexsmobs:underminer": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "aquamirae:eel": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "creeperoverhaul:mushroom_creeper": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "creeperoverhaul:swamp_creeper": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "fangs_n_claws:desert_scorpion": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "fangs_n_claws:nether_scorpion": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "goety:leapleaf": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "hazennstuff:the_recluse": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "mobclasses:fallen_paladin": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "mobclasses:wither_crusader": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "occultism:shub_niggurath_spawn": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "samurai_dynasty:jorogumo": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "simplyswords:simplybeeentity": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "tensura:shinji_tanimura": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "tensura_kumodesu:ede_saine": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "tensura_kumodesu:orthocadinaht": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "tensura_kumodesu:queen_taratect": {
+   "debole": {
+    "gravity": 1.25
+   }
+  },
+  "tensura_kumodesu:zana_horowa": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "tensura_kumodesu:zoa_ele": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "threateningly_mobs:armor_desert": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "threateningly_mobs:holy_coffin": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "threateningly_mobs:hypocritical_saint": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "threateningly_mobs:moon_priest": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "threateningly_mobs:solscarab_maximus": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "threateningly_mobs:undead_paladin": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:arch_fallen": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "trnightmare:cath_palug": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:dragon_clone_velzard": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "trnightmare:greater_fallen": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:lesser_fallen": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:morvaine": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:ninehead": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:seraph": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "trnightmare:spirit_oni": {
+   "debole": {
+    "corrosion": 1.25
+   }
+  },
+  "trnightmare:vesperine": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "veildragons:bellveil_ray": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "veildragons:bellveil_ray_alpha": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "veildragons:rainveil": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "veildragons:rainveil_alpha": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "withersweapons:serphent": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "crittersandcompanions:dragonfly": {
+   "debole": {
+    "fire": 1.5,
+    "electricity": 1.25
+   }
+  },
+  "crittersandcompanions:dumbo_octopus": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "crittersandcompanions:jumping_spider": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "crittersandcompanions:koi_fish": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "crittersandcompanions:ladybug": {
+   "debole": {
+    "fire": 1.5,
+    "electricity": 1.25
+   }
+  },
+  "crittersandcompanions:leaf_insect": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "crittersandcompanions:otter": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "crittersandcompanions:roly_poly": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "crittersandcompanions:sea_bunny": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "crittersandcompanions:shima_enaga": {
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  "crittersandcompanions:snail": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "crittersandcompanions:stag_beetle": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "crittersandcompanions:stick_bug": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "crittersandcompanions:weevil": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "goetyhostility:blackguard": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "goetyhostility:frozen_zombie": {
+   "debole": {
+    "holy": 1.75,
+    "fire": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "cold"
+   ]
+  },
+  "goetyhostility:geomancer": {
+   "debole": {
+    "wind": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "goetyhostility:hostile_leapleaf": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "goetyhostility:hostile_squall_golem": {
+   "debole": {
+    "corrosion": 1.5,
+    "earth": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "goetyhostility:hostile_wavewhisperer": {
+   "debole": {
+    "electricity": 1.5,
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "water"
+   ]
+  },
+  "goetyhostility:hostile_whisperer": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "goetyhostility:iceologer": {
+   "debole": {
+    "fire": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "goetyhostility:inferno": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "goetyhostility:jungle_zombie": {
+   "debole": {
+    "fire": 1.75,
+    "holy": 1.75,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "goetyhostility:mossy_skeleton": {
+   "debole": {
+    "fire": 1.75,
+    "holy": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "goetyhostility:mountaineer": {
+   "debole": {
+    "fire": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "goetyhostility:sunken_skeleton": {
+   "debole": {
+    "electricity": 1.5,
+    "holy": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison",
+    "water"
+   ]
+  },
+  "goetyhostility:tropical_slime": {
+   "debole": {
+    "cold": 1.25,
+    "fire": 1.25
+   }
+  },
+  "goetyhostility:vanguard": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "goetyhostility:vindicator_chef": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "goetyhostility:wildfire": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "goetyhostility:wind_caller": {
+   "debole": {
+    "earth": 1.5,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "goetyhostility:zombified_piglin_brute": {
+   "debole": {
+    "holy": 1.75,
+    "cold": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "fire"
+   ]
+  },
+  "graveyard:acolyte": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:corrupted_evoker": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:corrupted_pillager": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:corrupted_vindicator": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:crow": {
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  "graveyard:ghoul": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:ghouling": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:lich": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:magpie": {
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  "graveyard:nameless_hanged": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:nightmare": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:raven": {
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  "graveyard:reaper": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:revenant": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:skeleton_creeper": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "graveyard:tormented_villager": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "graveyard:wraith": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:albino_moth": {
+   "debole": {
+    "fire": 1.5,
+    "darkness": 1.25,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "light"
+   ]
+  },
+  "luminous_beasts:arid_yeti": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "luminous_beasts:baby_phoenix": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:baby_wind_phoenix": {
+   "debole": {
+    "earth": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "luminous_beasts:basalt_executioner": {
+   "debole": {
+    "wind": 1.5,
+    "cold": 1.25,
+    "water": 1.25
+   },
+   "resiste": [
+    "fire",
+    "earth"
+   ]
+  },
+  "luminous_beasts:bogged_bone_stalker": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "luminous_beasts:bogged_shadow": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "luminous_beasts:bone_stalker": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "luminous_beasts:cherry_tree_ent": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "luminous_beasts:coral_sea_viper": {
+   "debole": {
+    "cold": 1.5,
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "luminous_beasts:crimson_mushlin_king": {
+   "debole": {
+    "cold": 1.25,
+    "water": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:ember": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:frigid_gator": {
+   "debole": {
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "luminous_beasts:gilded_ent": {
+   "debole": {
+    "fire": 1.75,
+    "wind": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "luminous_beasts:golden_hermit_king": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "luminous_beasts:hermit_king": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "luminous_beasts:horseless_headsman": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:luminous_moth": {
+   "debole": {
+    "fire": 1.5,
+    "darkness": 1.25,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "light"
+   ]
+  },
+  "luminous_beasts:mummy": {
+   "debole": {
+    "fire": 1.75,
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "luminous_beasts:phoenix": {
+   "debole": {
+    "cold": 1.5,
+    "water": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:piglin_executioner": {
+   "debole": {
+    "cold": 1.25,
+    "spiritual": 1.25,
+    "water": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:pumpkin_minion": {
+   "debole": {
+    "fire": 1.75,
+    "light": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:red_mummy": {
+   "debole": {
+    "fire": 1.75,
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "luminous_beasts:sand_crab": {
+   "debole": {
+    "wind": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "luminous_beasts:scarecrow_minion": {
+   "debole": {
+    "fire": 1.75,
+    "light": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:sea_viper": {
+   "debole": {
+    "cold": 1.5,
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "luminous_beasts:shadow": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:soul_ember": {
+   "debole": {
+    "cold": 1.5,
+    "light": 1.5,
+    "water": 1.5
+   },
+   "resiste": [
+    "fire",
+    "darkness"
+   ]
+  },
+  "luminous_beasts:soul_furnace": {
+   "debole": {
+    "cold": 1.5,
+    "corrosion": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "fire",
+    "darkness"
+   ]
+  },
+  "luminous_beasts:tamed_shadow": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:the_furnace": {
+   "debole": {
+    "cold": 1.5,
+    "corrosion": 1.5,
+    "water": 1.5
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:the_scarecrow": {
+   "debole": {
+    "fire": 1.75,
+    "light": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:tree_ent": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "luminous_beasts:vile_gator": {
+   "debole": {
+    "cold": 1.5
+   },
+   "resiste": [
+    "poison"
+   ]
+  },
+  "luminous_beasts:warped_mushlin_king": {
+   "debole": {
+    "cold": 1.25,
+    "water": 1.25
+   },
+   "resiste": [
+    "fire"
+   ]
+  },
+  "luminous_beasts:wind_phoenix": {
+   "debole": {
+    "earth": 1.5,
+    "electricity": 1.25
+   },
+   "resiste": [
+    "wind"
+   ]
+  },
+  "luminous_beasts:witch_doctor": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25,
+    "spiritual": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "luminous_beasts:woodland_witch_doctor": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "luminous_beasts:yeti": {
+   "debole": {
+    "fire": 1.5
+   },
+   "resiste": [
+    "cold"
+   ]
+  },
+  "mutantmonsters:endersoul_clone": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "mutantmonsters:mutant_creeper": {
+   "debole": {
+    "cold": 1.25,
+    "water": 1.25
+   }
+  },
+  "mutantmonsters:mutant_enderman": {
+   "debole": {
+    "water": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "spatial"
+   ]
+  },
+  "mutantmonsters:mutant_skeleton": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.25,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness",
+    "poison"
+   ]
+  },
+  "mutantmonsters:mutant_zombie": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "mutantmonsters:spider_pig": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "ribbits:ribbit": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "species:bewereager": {
+    "debole": {
+      "holy": 1.5,
+      "light": 1.25
+    }
+  },
+  "species:birt": {
+   "debole": {
+    "electricity": 1.25
+   }
+  },
+  "species:cliff_hanger": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "species:cruncher": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "species:deepfish": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "species:droul": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "species:flaminco": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "species:fracture": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "species:ghoul": {
+   "debole": {
+    "holy": 1.75,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "species:goober": {
+   "debole": {
+    "cold": 1.25,
+    "fire": 1.25
+   }
+  },
+  "species:leaf_hanger": {
+   "debole": {
+    "fire": 1.75,
+    "electricity": 1.5,
+    "cold": 1.25
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "species:limpet": {
+   "debole": {
+    "electricity": 1.5
+   },
+   "resiste": [
+    "water"
+   ]
+  },
+  "species:quake": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "species:spectre": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "species:springling": {
+   "debole": {
+    "wind": 1.5
+   },
+   "resiste": [
+    "earth"
+   ]
+  },
+  "species:stackatick": {
+   "debole": {
+    "fire": 1.5
+   }
+  },
+  "species:treeper": {
+   "debole": {
+    "fire": 1.75,
+    "cold": 1.25
+   }
+  },
+  "species:wicked": {
+   "debole": {
+    "light": 1.5,
+    "holy": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "species:wraptor": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "supplementaries:plunderer": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  },
+  "supplementaries:red_merchant": {
+   "debole": {
+    "spiritual": 1.25
+   }
+  }
+ },
+ "specialiRazze": {
+  "tensura:human": {
+   "debole": {
+    "spiritual": 1.25,
+    "poison": 1.25
+   }
+  },
+  "tensura:enlightened_human": {
+   "debole": {
+    "spiritual": 1.25,
+    "corrosion": 1.25,
+    "darkness": 1.25
+   }
+  },
+  "tensura:human_saint": {
+   "debole": {
+    "darkness": 1.5,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:divine_human": {
+   "debole": {
+    "darkness": 1.5,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:elf": {
+   "debole": {
+    "fire": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:enlightened_elf": {
+   "debole": {
+    "fire": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:elf_saint": {
+   "debole": {
+    "darkness": 1.5,
+    "fire": 1.25
+   }
+  },
+  "tensura:divine_elf": {
+   "debole": {
+    "darkness": 1.5,
+    "fire": 1.25
+   }
+  },
+  "tensura:dwarf": {
+   "debole": {
+    "wind": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:enlightened_dwarf": {
+   "debole": {
+    "wind": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:dwarf_saint": {
+   "debole": {
+    "darkness": 1.5,
+    "wind": 1.25
+   }
+  },
+  "tensura:divine_dwarf": {
+   "debole": {
+    "darkness": 1.5,
+    "wind": 1.25
+   }
+  },
+  "tensura:goblin": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.5,
+    "fire": 1.25
+   }
+  },
+  "tensura:hobgoblin": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:enlightened_hobgoblin": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:hobgoblin_saint": {
+   "debole": {
+    "darkness": 1.5,
+    "light": 1.25
+   }
+  },
+  "tensura:orc": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.25,
+    "fire": 1.25
+   }
+  },
+  "tensura:high_orc": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:orc_lord": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.5
+   }
+  },
+  "tensura:orc_disaster": {
+   "debole": {
+    "light": 1.25,
+    "spiritual": 1.5,
+    "holy": 1.25
+   }
+  },
+  "tensura:ogre": {
+   "debole": {
+    "spiritual": 1.25,
+    "light": 1.25
+   }
+  },
+  "tensura:enlightened_ogre": {
+   "debole": {
+    "spiritual": 1.25,
+    "holy": 1.25
+   }
+  },
+  "tensura:kijin": {
+   "debole": {
+    "spiritual": 1.25,
+    "holy": 1.25
+   }
+  },
+  "tensura:mystic_oni": {
+   "debole": {
+    "spiritual": 1.25,
+    "holy": 1.25
+   }
+  },
+  "tensura:death_oni": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:divine_oni": {
+   "debole": {
+    "darkness": 1.5,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:lizardman": {
+   "debole": {
+    "cold": 1.5
+   }
+  },
+  "tensura:dragonewt": {
+   "debole": {
+    "cold": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:beastfolk": {
+   "debole": {
+    "poison": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:beast_lord": {
+   "debole": {
+    "poison": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:harpy": {
+   "debole": {
+    "electricity": 1.5,
+    "earth": 1.25
+   }
+  },
+  "tensura:harpy_queen": {
+   "debole": {
+    "electricity": 1.5,
+    "earth": 1.25
+   }
+  },
+  "tensura:merfolk": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   }
+  },
+  "tensura:enlightened_merfolk": {
+   "debole": {
+    "electricity": 1.5,
+    "fire": 1.25
+   }
+  },
+  "tensura:merfolk_saint": {
+   "debole": {
+    "electricity": 1.25,
+    "darkness": 1.5
+   }
+  },
+  "tensura:giant": {
+   "debole": {
+    "spiritual": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:ancient_giant": {
+   "debole": {
+    "spiritual": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:slime": {
+   "debole": {
+    "fire": 1.25,
+    "cold": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:demon_slime": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:metal_slime": {
+   "debole": {
+    "corrosion": 1.5,
+    "electricity": 1.5
+   }
+  },
+  "tensura:god_slime": {
+   "debole": {
+    "darkness": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:ghoul": {
+   "debole": {
+    "holy": 1.5,
+    "fire": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:divine_skeleton": {
+   "debole": {
+    "darkness": 1.25,
+    "corrosion": 1.25
+   }
+  },
+  "tensura:divine_vampire": {
+   "debole": {
+    "darkness": 1.25,
+    "fire": 1.25
+   },
+   "resiste": [
+    "holy"
+   ]
+  },
+  "tensura:divine_beast": {
+   "debole": {
+    "darkness": 1.25,
+    "poison": 1.25
+   }
+  },
+  "tensura:divine_bird": {
+   "debole": {
+    "darkness": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:divine_boar": {
+   "debole": {
+    "darkness": 1.25,
+    "fire": 1.25
+   }
+  },
+  "tensura:divine_dragon": {
+   "debole": {
+    "darkness": 1.25,
+    "spatial": 1.25
+   }
+  },
+  "tensura:divine_fighter": {
+   "debole": {
+    "darkness": 1.25,
+    "spiritual": 1.25
+   }
+  },
+  "tensura:divine_fish": {
+   "debole": {
+    "darkness": 1.25,
+    "electricity": 1.5
+   }
+  },
+  "tensura:divine_giant": {
+   "debole": {
+    "darkness": 1.25,
+    "electricity": 1.25
+   }
+  },
+  "tensura:lesser_daemon": {
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:greater_daemon": {
+   "debole": {
+    "holy": 1.5
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:arch_daemon": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:daemon_lord": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  },
+  "tensura:devil_lord": {
+   "debole": {
+    "holy": 1.5,
+    "light": 1.25
+   },
+   "resiste": [
+    "darkness"
+   ]
+  }
+ }
+}

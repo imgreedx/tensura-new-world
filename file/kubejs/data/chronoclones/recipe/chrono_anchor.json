@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate_tiles"
+    },
+    "S": {
+      "item": "minecraft:sculk"
+    },
+    "E": {
+      "item": "tensura:medium_quality_magic_crystal"
+    }
+  },
+  "pattern": [
+    "DSD",
+    "SES",
+    "DSD"
+  ],
+  "result": {
+    "id": "chronoclones:chrono_anchor"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "W": {
+      "item": "kingdomkeys:writhing_crystal"
+    },
+    "C": {
+      "item": "tensura:medium_quality_magic_crystal"
+    },
+    "M": {
+      "item": "tensura:mithril_ingot"
+    }
+  },
+  "pattern": [
+    "OWO",
+    "CMC",
+    "OWO"
+  ],
+  "result": {
+    "id": "tensura_voci:corridor_of_darkness",
+    "count": 1
+  }
+}

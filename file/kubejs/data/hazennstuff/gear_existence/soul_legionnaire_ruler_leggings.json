@@ -1,13 +1,6 @@
 {
   "type": "hazennstuff:soul_legionnaire_ruler_leggings",
-  "minEP": 52000,
+  "minEP": 0,
   "maxEP": 225000,
-  "epGain": 0.006,
-  "evolution": "hazennstuff:garments_of_the_first_flamebearer_soul_leggings",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "hazennstuff"
-    }
-  ]
+  "epGain": 0.01
 }

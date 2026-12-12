@@ -1,13 +1,6 @@
 {
   "type": "witcher_rpg:mastercrafted_ursine_legs",
-  "minEP": 18000,
-  "maxEP": 30000,
-  "epGain": 0.01,
-  "evolution": "witcher_rpg:grandmaster_ursine_legs",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "witcher_rpg"
-    }
-  ]
+  "minEP": 0,
+  "maxEP": 52000,
+  "epGain": 0.01
 }

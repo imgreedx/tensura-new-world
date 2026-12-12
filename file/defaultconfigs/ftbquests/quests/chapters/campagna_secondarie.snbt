@@ -345,6 +345,72 @@
 			y: 5.75d
 		}
 		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A71020100000018"
+			rewards: [{ id: "5A71020300001800", type: "xp", xp: 5 }, { id: "5A71020300001801", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "kingdomkeys:shadow", entityTypeTag: "tensura_voci:cacce/heartless_comuni", id: "5A71020200001800", type: "kill", value: 6L }]
+			x: 1.50d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A71020100000019"
+			rewards: [{ id: "5A71020300001900", type: "xp", xp: 5 }, { id: "5A71020300001901", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "kingdomkeys:dusk", entityTypeTag: "tensura_voci:cacce/nobody_d", id: "5A71020200001900", type: "kill", value: 3L }]
+			x: 3.00d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5A70020100000001"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A7102010000001A"
+			rewards: [{ id: "5A71020300001A00", type: "xp", xp: 5 }, { id: "5A71020300001A01", item: { id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "kingdomkeys:shadow", id: "5A71020200001A00", type: "kill", value: 3L }]
+			x: 4.50d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5A7102010000001A"]
+			icon: { id: "kingdomkeys:pulsing_stone" }
+			id: "5A7102010000001B"
+			rewards: [{ id: "5A71020300001B00", type: "xp", xp: 5 }, { id: "5A71020300001B01", item: { id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71020200001B00", item: { count: 1, id: "kingdomkeys:pulsing_stone" }, type: "item" }, { id: "5A71020200001B01", item: { count: 1, id: "kingdomkeys:pulsing_shard" }, type: "item" }]
+			x: 6.00d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5A7102010000001B"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A7102010000001C"
+			rewards: [{ id: "5A71020300001C00", type: "xp", xp: 7 }, { id: "5A71020300001C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71020200001C00", item: { count: 1, id: "kingdomkeys:kingdom_key" }, type: "item" }]
+			x: 7.50d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5A7102010000001C"]
+			icon: { id: "kingdomkeys:aced_helmet" }
+			id: "5A7102010000001D"
+			rewards: [{ id: "5A71020300001D00", type: "xp", xp: 6 }]
+			optional: true
+			tasks: [{ id: "5A71020200001D00", item: { count: 1, id: "kingdomkeys:aced_helmet" }, type: "item" }]
+			x: 9.00d
+			y: 5.75d
+		}
+		{
 			dependencies: ["5A70030100000001"]
 			icon: { id: "fangs_n_claws:ogre_spawn_egg" }
 			id: "5A71030100000001"
@@ -584,6 +650,112 @@
 			optional: true
 			tasks: [{ entity: "mutantmonsters:mutant_skeleton", id: "5A71030200001700", type: "kill", value: 1L }]
 			x: 0.00d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A71030100000018"
+			rewards: [{ id: "5A71030300001800", type: "xp", xp: 8 }, { id: "5A71030300001801", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "kingdomkeys:large_body", entityTypeTag: "tensura_voci:cacce/heartless_grandi", id: "5A71030200001800", type: "kill", value: 3L }]
+			x: 1.50d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "kingdomkeys:kingdom_key" }
+			id: "5A71030100000019"
+			rewards: [{ id: "5A71030300001900", type: "xp", xp: 8 }, { id: "5A71030300001901", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			shape: "diamond"
+			optional: true
+			can_repeat: true
+			repeat_cooldown: 1200
+			tasks: [{ entity: "kingdomkeys:detonator", entityTypeTag: "tensura_voci:cacce/bombe_kk", id: "5A71030200001900", type: "kill", value: 4L }]
+			x: 3.00d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "kingdomkeys:leviathan" }
+			id: "5A7103010000001A"
+			rewards: [{ id: "5A71030300001A00", type: "xp", xp: 9 }, { id: "5A71030300001A01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200001A00", item: { count: 1, id: "kingdomkeys:leviathan" }, type: "item" }]
+			x: 4.50d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A7103010000001A"]
+			icon: { id: "kingdomkeys:organization_chestplate" }
+			id: "5A7103010000001B"
+			rewards: [{ id: "5A71030300001B00", type: "xp", xp: 9 }, { id: "5A71030300001B01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200001B00", item: { count: 1, id: "kingdomkeys:organization_chestplate" }, type: "item" }]
+			x: 6.00d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "kingdomkeys:gummi_meteor_fragment" }
+			id: "5A7103010000001C"
+			rewards: [{ id: "5A71030300001C00", type: "xp", xp: 8 }, { id: "5A71030300001C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ count: 3L, id: "5A71030200001C00", item: { count: 1, id: "kingdomkeys:gummi_meteor_fragment" }, type: "item" }]
+			x: 7.50d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A7103010000001C"]
+			icon: { id: "kingdomkeys:gummi_hangar" }
+			id: "5A7103010000001D"
+			rewards: [{ id: "5A71030300001D00", type: "xp", xp: 9 }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_kingdomkeys_gummi_hangar", criterion: "", icon: { id: "kingdomkeys:gummi_hangar" }, id: "5A71030200001D00", type: "advancement" }]
+			x: 9.00d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A7103010000001D"]
+			icon: { id: "kingdomkeys:gummi_ship_blueprint" }
+			id: "5A7103010000001E"
+			rewards: [{ id: "5A71030300001E00", type: "xp", xp: 9 }, { id: "5A71030300001E01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200001E00", item: { count: 1, id: "kingdomkeys:gummi_ship_blueprint" }, type: "item" }]
+			x: 10.50d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A7103010000001E"]
+			icon: { id: "kingdomkeys:gummi_core" }
+			id: "5A7103010000001F"
+			rewards: [{ id: "5A71030300001F00", type: "xp", xp: 10 }, { id: "5A71030300001F01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200001F00", item: { count: 1, id: "kingdomkeys:gummi_core" }, type: "item" }]
+			x: 12.00d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A7103010000001F"]
+			icon: { id: "kingdomkeys:gummi_hangar" }
+			id: "5A71030100000020"
+			rewards: [{ id: "5A71030300002000", type: "xp", xp: 15 }, { id: "5A71030300002001", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200002000", type: "checkmark" }]
+			x: 13.50d
+			y: 11.50d
+		}
+		{
+			dependencies: ["5A70030100000001"]
+			icon: { id: "minecraft:clock" }
+			id: "5A71030100000021"
+			rewards: [{ id: "5A71030300002100", type: "xp", xp: 8 }, { id: "5A71030300002101", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71030200002100", type: "checkmark" }]
+			x: 15.00d
 			y: 11.50d
 		}
 		{
@@ -841,6 +1013,136 @@
 			y: 17.25d
 		}
 		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "minecraft:echo_shard" }
+			id: "5A71040100000018"
+			rewards: [{ id: "5A71040300001800", type: "xp", xp: 10 }, { id: "5A71040300001801", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "minecraft:echo_shard" }, id: "5A71040200001800", structure: "minecraft:ancient_city", type: "structure" }]
+			x: 1.50d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A71040100000018"]
+			icon: { id: "archaion:reinforced_deepslate_bricks" }
+			id: "5A71040100000019"
+			rewards: [{ id: "5A71040300001900", type: "xp", xp: 10 }, { id: "5A71040300001901", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ icon: { id: "archaion:reinforced_deepslate_bricks" }, id: "5A71040200001900", structure: "archaion:ancient_keep", type: "structure" }]
+			x: 3.00d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A71040100000019"]
+			icon: { id: "archaion:echo_key" }
+			id: "5A7104010000001A"
+			rewards: [{ id: "5A71040300001A00", type: "xp", xp: 10 }, { id: "5A71040300001A01", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001A00", item: { count: 1, id: "archaion:echo_key" }, type: "item" }]
+			x: 4.50d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A7104010000001A"]
+			icon: { id: "archaion:echo_charge" }
+			id: "5A7104010000001B"
+			rewards: [{ id: "5A71040300001B00", type: "xp", xp: 10 }, { id: "5A71040300001B01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001B00", item: { count: 1, id: "archaion:echo_charge" }, type: "item" }]
+			x: 6.00d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A7104010000001B"]
+			icon: { id: "archaion:brave_rod" }
+			id: "5A7104010000001C"
+			rewards: [{ id: "5A71040300001C00", type: "xp", xp: 10 }, { id: "5A71040300001C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001C00", item: { count: 1, id: "archaion:brave_rod" }, type: "item" }]
+			x: 7.50d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A7104010000001C"]
+			icon: { id: "archaion:impact_pearl" }
+			id: "5A7104010000001D"
+			rewards: [{ id: "5A71040300001D00", type: "xp", xp: 10 }, { id: "5A71040300001D01", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001D00", item: { count: 1, id: "archaion:impact_pearl" }, type: "item" }]
+			x: 9.00d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A7104010000001D"]
+			icon: { id: "archaion:deepslate_sentinel_spawn_egg" }
+			id: "5A7104010000001E"
+			rewards: [{ id: "5A71040300001E00", type: "xp", xp: 15 }, { id: "5A71040300001E01", item: { count: 2, id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ entity: "archaion:deepslate_sentinel", id: "5A71040200001E00", type: "kill", value: 1L }]
+			x: 10.50d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A7104010000001E"]
+			icon: { id: "archaion:echos_grace" }
+			id: "5A7104010000001F"
+			rewards: [{ id: "5A71040300001F00", type: "xp", xp: 15 }, { id: "5A71040300001F01", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200001F00", item: { count: 1, id: "archaion:echos_grace" }, type: "item" }]
+			x: 12.00d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "chronoclones:chrono_recorder" }
+			id: "5A71040100000020"
+			rewards: [{ id: "5A71040300002000", type: "xp", xp: 10 }, { id: "5A71040300002001", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200002000", item: { count: 1, id: "chronoclones:chrono_recorder" }, type: "item" }]
+			x: 13.50d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A71040100000020"]
+			icon: { id: "chronoclones:chrono_anchor" }
+			id: "5A71040100000021"
+			rewards: [{ id: "5A71040300002100", type: "xp", xp: 10 }, { id: "5A71040300002101", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ advancement: "tensura_guida:missioni/place_chronoclones_chrono_anchor", criterion: "", icon: { id: "chronoclones:chrono_anchor" }, id: "5A71040200002100", type: "advancement" }]
+			x: 15.00d
+			y: 17.25d
+		}
+		{
+			dependencies: ["5A71040100000021"]
+			icon: { id: "chronoclones:chrono_recorder" }
+			id: "5A71040100000022"
+			rewards: [{ id: "5A71040300002200", type: "xp", xp: 10 }, { id: "5A71040300002201", item: { count: 3, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200002200", type: "checkmark" }]
+			x: 0.00d
+			y: 18.75d
+		}
+		{
+			dependencies: ["5A71040100000022"]
+			icon: { id: "chronoclones:chrono_splitter" }
+			id: "5A71040100000023"
+			rewards: [{ id: "5A71040300002300", type: "xp", xp: 10 }, { id: "5A71040300002301", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200002300", item: { count: 1, id: "chronoclones:chrono_splitter" }, type: "item" }]
+			x: 1.50d
+			y: 18.75d
+		}
+		{
+			dependencies: ["5A70040100000001"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "5A71040100000024"
+			rewards: [{ id: "5A71040300002400", type: "xp", xp: 10 }, { id: "5A71040300002401", item: { id: "tensura:medium_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71040200002400", type: "checkmark" }]
+			x: 3.00d
+			y: 18.75d
+		}
+		{
 			dependencies: ["5A70050100000001"]
 			icon: { id: "veildragons:gravemantle_alpha_spawn_egg" }
 			id: "5A71050100000001"
@@ -851,7 +1153,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "veildragons:anchorjaw_isopod_alpha", entityTypeTag: "tensura_voci:cacce/draghi_velo_alfa", id: "5A71050200000100", type: "kill", value: 1L }]
 			x: 0.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -864,7 +1166,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:wild_dragon", id: "5A71050200000200", type: "kill", value: 1L }]
 			x: 1.50d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -877,7 +1179,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "block_factorys_bosses:infernal_dragon", entityTypeTag: "tensura_voci:cacce/draghi_fuoco_terra", id: "5A71050200000300", type: "kill", value: 1L }]
 			x: 3.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -887,7 +1189,7 @@
 			optional: true
 			tasks: [{ id: "5A71050200000400", item: { count: 1, id: "irons_alchemy:ice_key" }, type: "item" }]
 			x: 4.50d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -900,7 +1202,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "luminous_beasts:the_furnace", entityTypeTag: "tensura_voci:cacce/forni", id: "5A71050200000500", type: "kill", value: 1L }]
 			x: 6.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -913,7 +1215,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "luminous_beasts:horseless_headsman", entityTypeTag: "tensura_voci:cacce/boia", id: "5A71050200000600", type: "kill", value: 1L }]
 			x: 7.50d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -926,7 +1228,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "luminous_beasts:phoenix", entityTypeTag: "tensura_voci:cacce/fenici", id: "5A71050200000700", type: "kill", value: 1L }]
 			x: 9.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -939,7 +1241,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "luminous_beasts:yeti", entityTypeTag: "tensura_voci:cacce/yeti_mummie", id: "5A71050200000800", type: "kill", value: 1L }]
 			x: 10.50d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -949,7 +1251,7 @@
 			optional: true
 			tasks: [{ advancement: "tensura_voci:campagna/parla_diablo", criterion: "", icon: { id: "minecraft:wither_skeleton_skull" }, id: "5A71050200000900", type: "advancement" }]
 			x: 12.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A71050100000009"]
@@ -959,7 +1261,7 @@
 			optional: true
 			tasks: [{ entity: "luminous_beasts:phoenix", id: "5A71050200000A00", type: "kill", value: 1L }]
 			x: 13.50d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -969,7 +1271,7 @@
 			optional: true
 			tasks: [{ icon: { id: "minecraft:end_stone" }, id: "5A71050200000B00", structure: "#tensura_voci:torri_end", type: "structure" }]
 			x: 15.00d
-			y: 20.00d
+			y: 21.50d
 		}
 		{
 			dependencies: ["5A70050100000001"]
@@ -979,7 +1281,7 @@
 			optional: true
 			tasks: [{ icon: { id: "minecraft:dark_oak_log" }, id: "5A71050200000C00", structure: "nova_structures:illager_manor", type: "structure" }]
 			x: 0.00d
-			y: 21.50d
+			y: 23.00d
 		}
 		{
 			dependencies: ["5A7105010000000C"]
@@ -989,7 +1291,7 @@
 			optional: true
 			tasks: [{ id: "5A71050200000D00", item: { count: 1, id: "minecraft:note_block" }, type: "item" }]
 			x: 1.50d
-			y: 21.50d
+			y: 23.00d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1002,7 +1304,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:dragon_lord", id: "5A71060200000100", type: "kill", value: 1L }]
 			x: 0.00d
-			y: 24.25d
+			y: 25.75d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1015,7 +1317,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:death_knight", entityTypeTag: "tensura_voci:cacce/cavalieri_morte", id: "5A71060200000200", type: "kill", value: 1L }]
 			x: 1.50d
-			y: 24.25d
+			y: 25.75d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1028,7 +1330,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "threateningly_mobs:abyss_fang", entityTypeTag: "tensura_voci:cacce/abisso", id: "5A71060200000300", type: "kill", value: 1L }]
 			x: 3.00d
-			y: 24.25d
+			y: 25.75d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1038,7 +1340,7 @@
 			optional: true
 			tasks: [{ id: "5A71060200000400", item: { count: 1, id: "irons_alchemy:profaned_soulcaller" }, type: "item" }]
 			x: 4.50d
-			y: 24.25d
+			y: 25.75d
 		}
 		{
 			dependencies: ["5A70060100000001"]
@@ -1048,7 +1350,17 @@
 			optional: true
 			tasks: [{ icon: { id: "graveyard:altar" }, id: "5A71060200000500", structure: "graveyard:lich_prison", type: "structure" }]
 			x: 6.00d
-			y: 24.25d
+			y: 25.75d
+		}
+		{
+			dependencies: ["5A70060100000001"]
+			icon: { id: "archaion:echo_mace" }
+			id: "5A71060100000006"
+			rewards: [{ id: "5A71060300000600", type: "xp", xp: 10 }, { id: "5A71060300000601", item: { id: "tensura:high_quality_magic_crystal" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "5A71060200000600", item: { count: 1, id: "archaion:echo_mace" }, type: "item" }]
+			x: 7.50d
+			y: 25.75d
 		}
 		{
 			dependencies: ["5A70070100000001"]
@@ -1061,7 +1373,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:dragon_clone_veldora", entityTypeTag: "tensura_voci:cacce/cloni_draghi", id: "5A71070200000100", type: "kill", value: 1L }]
 			x: 0.00d
-			y: 27.00d
+			y: 28.50d
 		}
 		{
 			dependencies: ["5A70070100000001"]
@@ -1074,7 +1386,7 @@
 			repeat_cooldown: 1200
 			tasks: [{ entity: "trnightmare:void_serpent", entityTypeTag: "tensura_voci:cacce/serpenti_vuoto", id: "5A71070200000200", type: "kill", value: 1L }]
 			x: 1.50d
-			y: 27.00d
+			y: 28.50d
 		}
 	]
 }

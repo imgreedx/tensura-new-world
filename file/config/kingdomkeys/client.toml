@@ -1,0 +1,151 @@
+#Summon both Keyblade and Armor with Summon Keyblade key
+summonTogether = false
+#Automatically change to 3rd person when riding a gummi ship
+auto3rdPersonShip = true
+#Enable fun cosmetic seasonal events (disable if you hate fun, no judgement)
+seasonalEvents = true
+#Hide the outer layer of a player's skin (hat, jacket, sleeves, pants) where armor or clothes are worn, so it does not poke through them
+hideSkinLayerUnderArmor = true
+#Volume of the mod sounds except music, also in Music & Sounds
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+soundVolume = 1.0
+
+[hud_data]
+	#Command Menu HUD Data
+	cmHUDData = [5.0, 5.0, 70.0, 75.0, 1.0, 1.0, 0.0, 6.0, 1.0]
+	#Reaction Commands HUD Data
+	rcHUDData = [5.0, 80.0, 100.0, 16.0, 1.0, 1.0, 0.0, 6.0, 1.0]
+	#Health Bar HUD Data
+	hpHUDData = [13.8, 3.8, 916.0, 254.0, 0.2, 0.2, 0.0, 8.0, 1.0]
+	#Magic Bar HUD Data
+	mpHUDData = [53.0, 8.6, 142.0, 12.0, 0.7, 0.5, 0.0, 8.0, 1.0]
+	#Drive Bar HUD Data
+	driveHUDData = [53.7, 14.6, 95.0, 18.0, 0.8, 0.8, 0.0, 8.0, 1.0]
+	#Portrait HUD Data
+	portraitHUDData = [28.0, 18.0, 32.0, 32.0, 0.7, 0.7, 0.0, 8.0, 1.0]
+	#Lock On HUD Data
+	lockOnHUDData = [2.0, 2.0, 166.0, 40.0, 0.7, 0.7, 0.0, 2.0, 1.0]
+	#Party HUD Data
+	partyHUDData = [3.0, 0.0, 25.0, 120.0, 1.0, 1.0, 0.0, 5.0, 1.0]
+	#Focus Bar HUD Data
+	focusHUDData = [3.0, 27.0, 66.0, 40.0, 1.0, 1.0, 0.0, 8.0, 1.0]
+	#Munny get and Exp. for next level HUD Data
+	munnyExpHUDData = [0.0, 0.0, 80.0, 60.0, 1.0, 1.0, 0.0, 0.0, 1.0]
+	#Level up notification HUD Data
+	levelUpHUDData = [1.0, 10.0, 155.0, 50.0, 1.0, 1.0, 0.0, 2.0, 1.0]
+	#Drive form level up HUD Data
+	driveLevelHUDData = [0.0, -4.0, 155.0, 90.0, 1.0, 1.0, 0.0, 3.0, 1.0]
+	#Castle Oblivion Minimap HUD Data
+	minimapHUDData = [2.0, 26.0, 100.0, 100.0, 1.0, 1.0, 0.0, 2.0, 1.0]
+	#Castle Oblivion Room Name HUD Data
+	roomnameHUDData = [2.0, 138.0, 100.0, 10.0, 1.0, 1.0, 0.0, 8.0, 1.0]
+	#Small item obtained notification HUD Data
+	itemGetHUDData = [4.0, -13.0, 151.0, 26.0, 1.0, 1.0, 0.0, 3.0, 1.0]
+	#Gummi ship name and coordinates HUD Data
+	gummiInfoHUDData = [0.0, 2.0, 120.0, 40.0, 1.0, 1.0, 0.0, 1.0, 1.0]
+	#Gummi ship fuel, engine and boost bars HUD Data
+	gummiReadoutHUDData = [4.0, 4.0, 104.0, 93.0, 1.0, 1.0, 0.0, 2.0, 1.0]
+	#Gummi ship flight controls HUD Data
+	gummiControlsHUDData = [4.0, 4.0, 150.0, 50.0, 1.0, 1.0, 0.0, 0.0, 1.0]
+	#Materials still needed for the synthesis recipe being followed HUD Data
+	synthesisTrackerHUDData = [32.0, 0.0, 90.0, 120.0, 1.0, 1.0, 0.0, 5.0, 1.0]
+
+[performance]
+	#Draw large item models on pedestals and in item frames from a buffer kept on the GPU, instead of rebuilding every vertex every frame. Turn off if a displayed keyblade looks wrong
+	bakeDisplayedModels = true
+	#The same for large item models held in hand or lying on the ground
+	bakeHeldModels = true
+
+[gui]
+	#Toggle HUD visibility, weapon option will show only while holding a Keyblade or Organization weapon
+	#Allowed Values: SHOW, HIDE, WEAPON
+	showGuiToggle = "SHOW"
+	#Enable the custom font
+	customFont = true
+	#Render the player portrait as the actual 3D model instead of a 2D skin cutout
+	portrait3D = false
+
+	[gui.command_menu]
+		#Allow the Command Menu to change colors based on nearby enemies
+		cmChangeColor = true
+		#Magic to hide from the Command Menu
+		hiddenMagic = []
+		#Command Menu Text X Offset
+		# Default: 0
+		# Range: -1000 ~ 1000
+		cmTextXOffset = 0
+		#Command Menu Header Text Visibility
+		cmHeaderTextVisibility = true
+		#Command Menu classic color scheme
+		cmClassicColors = false
+		#Push the chat log above the Command Menu so the two do not overlap
+		snapChatToCommandMenu = true
+		#Command Menu Selected X Offset
+		# Default: 5
+		# Range: -1000 ~ 1000
+		cmSelectedXOffset = 5
+		#Command Menu Submenu X Offset %
+		# Default: 100
+		# Range: -1000 ~ 1000
+		cmSubXOffset = 100
+		#Command Menu Element Left End Segment Width
+		# Default: 10
+		# Range: 0 ~ 256
+		cmEndLWidth = 10
+		#Command Menu Element Right End Segment Width
+		# Default: 10
+		# Range: 0 ~ 256
+		cmEndRWidth = 10
+		#Command Menu Header Left End Segment Width
+		# Default: 10
+		# Range: 0 ~ 256
+		cmHeaderEndLWidth = 10
+		#Command Menu Header Right End Segment Width
+		# Default: 15
+		# Range: 0 ~ 256
+		cmHeaderEndRWidth = 15
+		#Reaction command left end segment width
+		# Default: 10
+		# Range: 0 ~ 256
+		cmReactionEndLWidth = 10
+		#Reaction command right end segment width
+		# Default: 10
+		# Range: 0 ~ 256
+		cmReactionEndRWidth = 10
+
+	[gui.hp_bar]
+		#Show Hearts
+		hpShowHearts = true
+		#Low HP Alarm Volume
+		# Default: 10
+		# Range: 0 ~ 10
+		hpAlarmVolume = 10
+
+	[gui.lock_on]
+		#Lock On Icon Scale
+		# Default: 75
+		# Range: -1000 ~ 1000
+		lockOnIconScale = 75
+		#Lock On Icon Rotation Speed
+		# Default: 16
+		# Range: -1000 ~ 1000
+		lockOnIconRotation = 16
+		#Lock On HP per bar
+		# Default: 40
+		# Range: 10 ~ 100
+		lockOnHpPerBar = 40
+		#Show the target's HP bars stacked in colours, Kingdom Hearts 1 style
+		lockOnKH1Bar = false
+		#Hide the target's name and the HP label of its bar
+		lockOnHideLabels = false
+		#Hide the name and level shown above mobs
+		hideMobNameplates = false
+		#Shoulder Surfing mod: Decoupled camera while not locked on
+		shoulderSurfingDecoupled = true
+
+	[gui.party]
+		#Party HUD Y Offset
+		# Default: 70
+		# Range: -1000 ~ 1000
+		partyYOffset = 70

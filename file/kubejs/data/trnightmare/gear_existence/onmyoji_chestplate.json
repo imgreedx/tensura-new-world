@@ -1,16 +1,6 @@
 {
   "type": "trnightmare:onmyoji_chestplate",
-  "minEP": 52000,
+  "minEP": 0,
   "maxEP": 225000,
-  "epGain": 0.006,
-  "engravings": {
-    "trnightmare:onmyo_ward": 2
-  },
-  "evolution": "trnightmare:onna_musha_chestplate",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "trnightmare"
-    }
-  ]
+  "epGain": 0.01
 }

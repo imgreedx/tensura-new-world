@@ -1,16 +1,6 @@
 {
   "type": "trnightmare:priest_boots",
-  "minEP": 6000,
+  "minEP": 0,
   "maxEP": 18000,
-  "epGain": 0.01,
-  "engravings": {
-    "trnightmare:sacred_vestment": 3
-  },
-  "evolution": "ars_elemental:air_boots",
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "trnightmare"
-    }
-  ]
+  "epGain": 0.01
 }

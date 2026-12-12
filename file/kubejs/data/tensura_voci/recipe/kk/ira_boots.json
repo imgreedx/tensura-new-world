@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "kingdomkeys:remembrance_shard"
+    },
+    "T": {
+      "item": "tensura:magic_ore_shard"
+    }
+  },
+  "pattern": [
+    "IMI",
+    "ITI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:ira_boots"
+  }
+}

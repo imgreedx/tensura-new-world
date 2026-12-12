@@ -1,13 +1,6 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "fangs_n_claws"
-    }
-  ],
   "type": "fangs_n_claws:fire_pitchfork",
-  "minEP": 7000,
-  "maxEP": 13500,
-  "epGain": 0.01,
-  "evolution": "fangs_n_claws:hellfire_pitchfork"
+  "minEP": 0,
+  "maxEP": 18000,
+  "epGain": 0.01
 }

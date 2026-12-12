@@ -16967,6 +16967,612 @@
    ],
    "abilita": [],
    "ruolo": "guerriero"
+  },
+  "kingdomkeys:shadow": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 1,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:mega_shadow": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:giga_shadow": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion",
+    "tensura_voci:charge",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:neoshadow": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion",
+    "tensura_voci:leaping_assault",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:novashadow": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion",
+    "tensura_voci:leaping_assault",
+    "tensura_voci:charge"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:darkball": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura_voci:charge",
+    "tensura:darkness",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:shadow_glob": {
+   "tema": "gravita",
+   "magica": true,
+   "rango": 1,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:burden"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:minute_bomb": {
+   "tema": "fuoco",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+   ],
+   "abilita": [
+    "tensura:fire",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:skater_bomb": {
+   "tema": "fuoco",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+   ],
+   "abilita": [
+    "tensura:fire",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:storm_bomb": {
+   "tema": "fuoco",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+   ],
+   "abilita": [
+    "tensura:fire",
+    "tensura:flame_breath",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:detonator": {
+   "tema": "fuoco",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+   ],
+   "abilita": [
+    "tensura:fire",
+    "tensura_voci:charge",
+    "tensura:flame_breath"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:red_nocturne": {
+   "tema": "fuoco",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+   ],
+   "abilita": [
+    "tensura:fire",
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:blue_rhapsody": {
+   "tema": "ghiaccio",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:cold_resistance"
+   ],
+   "abilita": [
+    "tensura:freeze",
+    "tensura:ranged_barrier"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:yellow_opera": {
+   "tema": "fulmine",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:electricity_resistance"
+   ],
+   "abilita": [
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:green_requiem": {
+   "tema": "luce",
+   "magica": true,
+   "rango": 1,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:light"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:emerald_blues": {
+   "tema": "vento",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:wind_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:wind_gust",
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:soldier": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:battlewill",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:deserter": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:instant_move",
+    "tensura:battlewill"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:commander": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:aura_shield",
+    "tensura:heavy_slash",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:air_soldier": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:air_flight",
+    "tensura_voci:wing_gust"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:defender": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:aura_shield",
+    "tensura:body_armor",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:white_mushroom": {
+   "tema": "luce",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:solar_beam",
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:black_fungus": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:poison",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:blox_bug": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura_voci:leaping_assault",
+    "tensura_voci:charge"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:large_body": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura_voci:ground_slam",
+    "tensura_voci:charge",
+    "tensura_voci:feral_bite"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:dire_plant": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [
+    "tensura_voci:acid_spit",
+    "tensura:poison"
+   ],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:spawning_orb": {
+   "tema": "oscurita",
+   "magica": false,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [],
+   "ruolo": "mago"
+  },
+  "kingdomkeys:nobody_creeper": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:instant_move",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:dusk": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:instant_move",
+    "tensura:battlewill"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:assassin": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:shadow_motion",
+    "tensura:instant_move",
+    "tensura:aura_slash"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:dragoon": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:spatial_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:aura_slash",
+    "tensura:violent_break",
+    "tensura:instant_move"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:marluxia": {
+   "tema": "terra",
+   "magica": true,
+   "rango": 5,
+   "resistenze": [
+    "tensura:spatial_attack_nullification",
+    "tensura:magic_resistance"
+   ],
+   "abilita": [
+    "tensura:aura_slash",
+    "tensura:wind_blade",
+    "tensura:shadow_motion",
+    "tensura:earth_spikes",
+    "tensura:instant_move",
+    "tensura:violent_break"
+   ],
+   "ruolo": "guerriero"
+  },
+  "kingdomkeys:light_training_orb": {
+   "tema": "",
+   "magica": false,
+   "rango": 0,
+   "resistenze": [
+    "tensura:light_attack_resistance"
+   ],
+   "abilita": [],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:dark_training_orb": {
+   "tema": "",
+   "magica": false,
+   "rango": 1,
+   "resistenze": [
+    "tensura:darkness_attack_resistance"
+   ],
+   "abilita": [],
+   "ruolo": "bestia"
+  },
+  "kingdomkeys:moogle": {
+   "tema": "",
+   "magica": false,
+   "rango": 0,
+   "resistenze": [
+    "tensura:cold_resistance"
+   ],
+   "abilita": [],
+   "ruolo": ""
+  },
+  "kingdomkeys:apprentice": {
+   "tema": "",
+   "magica": false,
+   "rango": 1,
+   "resistenze": [
+    "tensura:pain_resistance"
+   ],
+   "abilita": [],
+   "ruolo": ""
+  },
+  "kingdomkeys:foreteller": {
+   "tema": "",
+   "magica": false,
+   "rango": 1,
+   "resistenze": [
+    "tensura:pain_resistance"
+   ],
+   "abilita": [],
+   "ruolo": ""
+  },
+  "archaion:slated": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:strength",
+    "tensura:heavy_slash",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "archaion:wight": {
+   "tema": "",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:poison_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:magic_bullet",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "archaion:brave": {
+   "tema": "",
+   "magica": true,
+   "rango": 3,
+   "resistenze": [
+    "tensura:earth_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+   ],
+   "abilita": [
+    "tensura:battlewill",
+    "tensura:aura_shield",
+    "tensura:ogre_sword_cannon"
+   ],
+   "ruolo": "guerriero"
+  },
+  "archaion:haunter": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:darkness",
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "archaion:grimoray": {
+   "tema": "oscurita",
+   "magica": true,
+   "rango": 2,
+   "resistenze": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+   ],
+   "abilita": [
+    "tensura:darkness",
+    "tensura:magic_wall"
+   ],
+   "ruolo": "mago"
+  },
+  "archaion:deepslate_sentinel": {
+   "tema": "terra",
+   "magica": true,
+   "rango": 4,
+   "resistenze": [
+    "tensura:earth_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:magic_resistance"
+   ],
+   "abilita": [
+    "tensura:heavy_slash",
+    "tensura:battlewill",
+    "tensura_voci:charge",
+    "tensura:aura_shield"
+   ],
+   "ruolo": "guerriero"
+  },
+  "archaion:last_of_deepslate": {
+   "tema": "terra",
+   "magica": true,
+   "rango": 6,
+   "resistenze": [
+    "tensura:earth_attack_nullification",
+    "tensura:poison_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:magic_resistance"
+   ],
+   "abilita": [
+    "tensura:earth_spikes",
+    "tensura:heavy_slash",
+    "tensura:aura_shield",
+    "tensura:battlewill",
+    "tensura:strength",
+    "tensura_voci:ground_slam",
+    "tensura:eight_petals_flash"
+   ],
+   "ruolo": "guerriero"
   }
  }
 }

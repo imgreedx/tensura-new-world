@@ -1,0 +1,108 @@
+{
+  "_readme": "Fixed base EP = Aura + Magicule; health/attack use stable total multipliers. Restart to load edits; increment a profile revision to migrate existing mobs without refilling health/resources. Native phases are retained. Pack revision 2 (12/12/2026): EP inside the Tensura New World rank bands, multipliers 1.0 (stats stay native, rank is computed from them), skills = the resistances of the pack profile (lavori/patch_beyond/genera_kk_archaion_creature.py).",
+  "mobs": {
+    "archaion:slated": {
+      "revision": 2,
+      "ep": 3600,
+      "auraFraction": 0.39,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:darkness_attack_resistance",
+        "tensura:earth_attack_resistance",
+        "tensura:pain_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Basic deepslate undead."
+    },
+    "archaion:wight": {
+      "revision": 2,
+      "ep": 1500,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:darkness_attack_resistance",
+        "tensura:poison_resistance",
+        "tensura:earth_attack_resistance",
+        "tensura:pain_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Deepslate skeleton archer."
+    },
+    "archaion:brave": {
+      "revision": 2,
+      "ep": 9500,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:earth_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Armoured ancient warrior."
+    },
+    "archaion:haunter": {
+      "revision": 2,
+      "ep": 3370,
+      "auraFraction": 0.08,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:darkness_attack_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Spectral bomber; holy and light stay effective."
+    },
+    "archaion:grimoray": {
+      "revision": 2,
+      "ep": 2280,
+      "auraFraction": 0.08,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:darkness_attack_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Flying spectral caster."
+    },
+    "archaion:deepslate_sentinel": {
+      "revision": 2,
+      "ep": 29000,
+      "auraFraction": 0.41,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:earth_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Heavy guardian (mini boss)."
+    },
+    "archaion:last_of_deepslate": {
+      "revision": 2,
+      "ep": 500000,
+      "auraFraction": 0.2,
+      "healthMultiplier": 1.0,
+      "attackMultiplier": 1.0,
+      "noRewards": false,
+      "skills": [
+        "tensura:earth_attack_nullification",
+        "tensura:poison_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Multi-phase ancient construct; native phases and anti-burst gates retained.",
+      "regenerationPercentPerSecond": 0.1
+    }
+  }
+}

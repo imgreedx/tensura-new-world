@@ -451,11 +451,11 @@
   },
   chronicle: {
     // Show the chronicle button in the inventory. Client setting.
-    inventoryButton: false,
+    inventoryButton: true,
     // Show a toast for each found chronicle page. Client setting.
-    toasts: false,
+    toasts: true,
     // Add chronicle pages to chest loot.
-    pagesInLoot: false
+    pagesInLoot: true
   },
   behaviour: {
     // Let magpies pick up items.

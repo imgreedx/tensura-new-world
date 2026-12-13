@@ -9117,19 +9117,19 @@
 	quest.5A7102010000001B.title: "Pietre dei senza cuore"
 	quest.5A7102010000001B.quest_subtitle: "Materiali."
 	quest.5A7102010000001B.quest_desc: [
-		"Analisi: ogni Heartless e ogni Nobody lascia pietre e schegge di un elemento. Il &ePulsing&r cade dal minerale Pulsing Ore, dal &eNobody Creeper&r e dall'&eEmerald Blues&r."
-		"Raccogli 1 &ePulsing Stone&r e 1 &ePulsing Shard&r. Servono per la prima keyblade."
+		"Analisi: ogni Heartless e ogni Nobody lascia i materiali del suo elemento. Il &eNobody Creeper&r e l'&eEmerald Blues&r lasciano &eLingotto di ottone&r e &ePolvere di redstone&r."
+		"Raccogli 1 &eLingotto di ottone&r e 1 &ePolvere di redstone&r. Servono per la prima keyblade."
 	]
 	quest.5A7102010000001C.title: "La prima keyblade"
 	quest.5A7102010000001C.quest_subtitle: "Kingdom Key."
 	quest.5A7102010000001C.quest_desc: [
-		"Risposta: le keyblade ora si fabbricano al banco da lavoro, senza forma. La &eKingdom Key&r vuole 3 lingotti di ferro, 1 Magic Ore Shard, 1 Pulsing Stone e 1 Pulsing Shard."
+		"Risposta: le keyblade ora si fabbricano al banco da lavoro, senza forma. La &eKingdom Key&r vuole 3 lingotti di ferro, 1 Low Quality Magic Crystal, 1 Lingotto di ottone e 1 Polvere di redstone."
 		"Il suo danno viene dal grado, come per ogni arma del pack. Fabbricala."
 	]
 	quest.5A7102010000001D.title: "Una divisa di Kingdom Keys"
 	quest.5A7102010000001D.quest_subtitle: "Armature."
 	quest.5A7102010000001D.quest_desc: [
-		"Risposta: l'&eAced Helmet&r è un'armatura di grado 1. Si fa al banco da lavoro con 1 Writhing Shard, 1 lingotto di ferro e 1 Magic Ore Shard."
+		"Risposta: l'&eAced Helmet&r è un'armatura di grado 1. Si fa al banco da lavoro con 5 lingotti di ferro, 1 Osso e 1 Low Quality Magic Crystal."
 		"Ogni pezzo ha la sua ricetta, e il lingotto cambia con il grado. Fabbrica l'elmo."
 	]
 	quest.5A70030100000001.title: "Fuoco nella foresta"
@@ -9516,11 +9516,11 @@
 		"Analisi: le armature dell'Organizzazione sono di grado 2 e si fanno a forma, con 7 diamanti, 1 Magic Ore Shard e 1 Frost Stone."
 		"Fabbrica il corpetto, la &eOrganization Chestplate&r."
 	]
-	quest.5A7103010000001C.title: "Frammenti di meteorite"
+	quest.5A7103010000001C.title: "Cubi di Gummi"
 	quest.5A7103010000001C.quest_subtitle: "Gummi Ship."
 	quest.5A7103010000001C.quest_desc: [
-		"Analisi: nel mondo si trovano meteoriti di Gummi, rare, che lasciano i &eGummi Fragment&r. Ne servono per quasi tutti i blocchi della Gummi Ship."
-		"Senza meteoriti, 1 Magic Ore Shard e 1 Amethyst Shard, messi insieme senza forma, fanno 3 frammenti. Procurane 3."
+		"Analisi: i blocchi della Gummi Ship partono da materiali comuni. Una &ePalla di slime&r fa un cubo Gummi, quattro &eFavo&r un cubo corazzato, la &eMembrana di phantom&r un cubo dissolvibile."
+		"Procurati 3 &ePalla di slime&r per i primi cubi."
 	]
 	quest.5A7103010000001D.title: "L'hangar"
 	quest.5A7103010000001D.quest_subtitle: "Gummi Hangar."
@@ -9531,13 +9531,13 @@
 	quest.5A7103010000001E.title: "Il progetto"
 	quest.5A7103010000001E.quest_subtitle: "Gummi Blueprint."
 	quest.5A7103010000001E.quest_desc: [
-		"Risposta: il &eGummi Blueprint&r è il foglio su cui si disegna la nave. Si fabbrica con frammenti di Gummi, vetro e un Magic Ore Shard."
+		"Risposta: il &eGummi Blueprint&r è il foglio su cui si disegna la nave. Si fabbrica con carta, vetro e un Magic Ore Shard."
 		"Mettilo nell'hangar e disegna la nave blocco per blocco. Fabbricane uno."
 	]
 	quest.5A7103010000001F.title: "Il nucleo"
 	quest.5A7103010000001F.quest_subtitle: "Core/G."
 	quest.5A7103010000001F.quest_desc: [
-		"Risposta: ogni nave ha un solo &eCore/G&r. Si fabbrica con un cristallo magico medio, un Ender Eye, polvere di blaze e un frammento di Gummi."
+		"Risposta: ogni nave ha un solo &eCore/G&r. Si fabbrica con un cristallo magico medio, un Ender Eye, polvere di blaze e lega infusa di Mekanism."
 		"Poi servono motori, posti a sedere e armi: i blocchi Fire, Fira, Blizzard, Water, Gravity e simili si fanno con le schegge elementali di Tensura. Fabbrica il nucleo."
 	]
 	quest.5A71030100000020.title: "In volo"
@@ -10250,7 +10250,7 @@
 	quest.5A70050100000023.quest_desc: [
 		"Analisi: &eMarluxia&r è un Nobody di rango A, con 800 di vita e una difesa altissima. Combatte con una falce e con colonne che evoca."
 		"Teme il fuoco e lo spirito, resiste alla magia e allo spazio."
-		"Avviso: non nasce nel mondo. All'atto 5 si apre un portale oscuro e il Grande Saggio ti dà le coordinate in chat: entrandoci arrivi nella Station of Sorrow, dove ognuno trova il suo Marluxia, uno per giocatore, una volta per giorno di gioco. Con un Corridor of Darkness (crying obsidian, writhing crystal, cristalli magici medi e un lingotto di mithril) apri un varco e chi ci entra trova sempre il suo, finché il precedente non è morto. Per tornare usa il portale oscuro accanto all'arrivo."
+		"Avviso: non nasce nel mondo. All'atto 5 si apre un portale oscuro e il Grande Saggio ti dà le coordinate in chat: entrandoci arrivi nella Station of Sorrow, dove ognuno trova il suo Marluxia, uno per giocatore, una volta per giorno di gioco. Con un Corridor of Darkness (ossidiana piangente, frammenti di eco, cristalli magici medi e un lingotto di mithril) apri un varco e chi ci entra trova sempre il suo, finché il precedente non è morto. Per tornare usa il portale oscuro accanto all'arrivo."
 		"Notifica: la tappa è facoltativa e non blocca la storia."
 		""
 		"Atto 5, rango A. Tappa facoltativa. Per chiudere l'atto ne basta una qualsiasi (missione \"La prova del rango\")."

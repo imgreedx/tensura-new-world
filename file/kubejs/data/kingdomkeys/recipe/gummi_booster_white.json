@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "G": {
+      "item": "create:brass_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "FPF",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:gummi_booster_white"
+  }
+}

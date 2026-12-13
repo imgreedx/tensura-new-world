@@ -16,27 +16,12 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 0.0,
-                "max": 2.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ],
-          "name": "kingdomkeys:mythril_shard"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 0.0,
                 "max": 3.0,
                 "type": "minecraft:uniform"
               }
             }
           ],
-          "name": "kingdomkeys:orichalcumplus"
+          "name": "mekanism:ingot_steel"
         },
         {
           "type": "minecraft:item",
@@ -51,7 +36,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:orichalcum"
+          "name": "mekanism:ingot_steel"
         },
         {
           "type": "minecraft:item",
@@ -66,7 +51,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:fluorite"
+          "name": "mekanism:ingot_refined_glowstone"
         },
         {
           "type": "minecraft:item",
@@ -81,7 +66,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:damascus"
+          "name": "mekanism:ingot_steel"
         },
         {
           "type": "minecraft:item",
@@ -96,7 +81,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:adamantite"
+          "name": "mekanism:ingot_steel"
         },
         {
           "type": "minecraft:item",
@@ -111,7 +96,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:electrum"
+          "name": "cataclysm:essence_of_the_storm"
         },
         {
           "type": "minecraft:item",
@@ -126,7 +111,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:evanescent_crystal"
+          "name": "ars_nouveau:experience_gem"
         },
         {
           "type": "minecraft:item",
@@ -141,7 +126,7 @@
               }
             }
           ],
-          "name": "kingdomkeys:illusory_crystal"
+          "name": "ars_nouveau:experience_gem"
         }
       ]
     }

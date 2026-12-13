@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "G": {
+      "item": "create:brass_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "GPG",
+    "GBG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kingdomkeys:gummi_flare_white"
+  }
+}

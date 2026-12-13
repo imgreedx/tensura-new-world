@@ -382,11 +382,11 @@
 		}
 		{
 			dependencies: ["5A7102010000001A"]
-			icon: { id: "kingdomkeys:pulsing_stone" }
+			icon: { id: "create:brass_ingot" }
 			id: "5A7102010000001B"
 			rewards: [{ id: "5A71020300001B00", type: "xp", xp: 5 }, { id: "5A71020300001B01", item: { id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			optional: true
-			tasks: [{ id: "5A71020200001B00", item: { count: 1, id: "kingdomkeys:pulsing_stone" }, type: "item" }, { id: "5A71020200001B01", item: { count: 1, id: "kingdomkeys:pulsing_shard" }, type: "item" }]
+			tasks: [{ id: "5A71020200001B00", item: { count: 1, id: "create:brass_ingot" }, type: "item" }, { id: "5A71020200001B01", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
 			x: 6.00d
 			y: 5.75d
 		}
@@ -700,11 +700,11 @@
 		}
 		{
 			dependencies: ["5A70030100000001"]
-			icon: { id: "kingdomkeys:gummi_meteor_fragment" }
+			icon: { id: "minecraft:slime_ball" }
 			id: "5A7103010000001C"
 			rewards: [{ id: "5A71030300001C00", type: "xp", xp: 8 }, { id: "5A71030300001C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			optional: true
-			tasks: [{ count: 3L, id: "5A71030200001C00", item: { count: 1, id: "kingdomkeys:gummi_meteor_fragment" }, type: "item" }]
+			tasks: [{ count: 3L, id: "5A71030200001C00", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }]
 			x: 7.50d
 			y: 11.50d
 		}

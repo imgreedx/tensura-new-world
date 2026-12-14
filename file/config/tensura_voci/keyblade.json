@@ -1,0 +1,895 @@
+{
+  "_nota": "Keyblade con personalita' (14/12): rarita', portatore, gioco e passiva; forzieri delle altre mod.",
+  "forzieri": {
+    "probabilita": {
+      "rara": 0.025,
+      "unica": 0.006,
+      "leggendaria": 0.003
+    },
+    "atto_minimo": {
+      "rara": 2,
+      "unica": 4,
+      "leggendaria": 5
+    },
+    "parole_bonus": [
+      "boss",
+      "end",
+      "ancient",
+      "bastion",
+      "stronghold",
+      "treasure",
+      "vault",
+      "castle",
+      "temple",
+      "tower",
+      "dungeon",
+      "crypt",
+      "fortress"
+    ],
+    "moltiplicatore_parole": 2.0,
+    "esclusi_namespace": [
+      "kingdomkeys",
+      "minecraft"
+    ]
+  },
+  "keyblade": {
+    "kingdomkeys:abaddon_plasma": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:abyssal_tide": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:aceds_keyblade": {
+      "rarita": "unica",
+      "portatore": "Aced",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "terra"
+    },
+    "kingdomkeys:advent_red": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:all_for_one": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:astral_blast": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:aubade": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:avas_keyblade": {
+      "rarita": "unica",
+      "portatore": "Ava",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:bond_of_flame": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:bond_of_the_blaze": {
+      "rarita": "unica",
+      "portatore": "Lea",
+      "gioco": "Dream Drop Distance",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:braveheart": {
+      "rarita": "unica",
+      "portatore": "Riku",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:brightcrest": {
+      "rarita": "leggendaria",
+      "portatore": "Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "acqua"
+    },
+    "kingdomkeys:chaos_ripper": {
+      "rarita": "leggendaria",
+      "portatore": "Terra",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:circle_of_life": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:classic_tone": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:counterpoint": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:crabclaw": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:crown_of_guilt": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:crystal_snow": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "gelo"
+    },
+    "kingdomkeys:darker_than_dark": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:darkgnaw": {
+      "rarita": "rara",
+      "portatore": "Terra",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:dawn_till_dusk": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:dead_of_night": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "critico"
+    },
+    "kingdomkeys:decisive_pumpkin": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:destinys_embrace": {
+      "rarita": "unica",
+      "portatore": "Kairi, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:diamond_dust": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "gelo"
+    },
+    "kingdomkeys:divewing": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "vento"
+    },
+    "kingdomkeys:divine_rose": {
+      "rarita": "rara",
+      "portatore": "Sora, Lauriam",
+      "gioco": "Kingdom Hearts",
+      "passiva": "cura"
+    },
+    "kingdomkeys:dual_disc": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:earthshaker": {
+      "rarita": "unica",
+      "portatore": "Terra",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:elemental_encoder": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "critico"
+    },
+    "kingdomkeys:end_of_pain": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:ends_of_the_earth": {
+      "rarita": "unica",
+      "portatore": "Terra",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:ever_after": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "vento"
+    },
+    "kingdomkeys:fairy_harp": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:fairy_stars": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "cura"
+    },
+    "kingdomkeys:fatal_crest": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:favorite_deputy": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "critico"
+    },
+    "kingdomkeys:fenrir": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:ferris_gear": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:follow_the_wind": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:frolic_flame": {
+      "rarita": "rara",
+      "portatore": "Ventus",
+      "gioco": "Birth by Sleep",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:glimpse_of_darkness": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:grand_chef": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:guardian_bell": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:guardian_soul": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:gulas_keyblade": {
+      "rarita": "unica",
+      "portatore": "Gula",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "tuono"
+    },
+    "kingdomkeys:gull_wing": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "esperienza"
+    },
+    "kingdomkeys:happy_gear": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:heros_crest": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:heros_origin": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:hidden_dragon": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:hunny_spout": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:hyperdrive": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:incomplete_kiblade": {
+      "rarita": "unica",
+      "portatore": "Ventus-Vanitas",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:invis_keyblade": {
+      "rarita": "unica",
+      "portatore": "Invi",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "cura"
+    },
+    "kingdomkeys:iras_keyblade": {
+      "rarita": "unica",
+      "portatore": "Ira",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:jungle_king": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "cura"
+    },
+    "kingdomkeys:k111": {
+      "rarita": "rara",
+      "portatore": "?",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:keyblade_of_peoples_hearts": {
+      "rarita": "unica",
+      "portatore": "Riku (possessed by Ansem)",
+      "gioco": "Kingdom Hearts",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:kiblade": {
+      "rarita": "unica",
+      "portatore": "Master Xehanort, Sora",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:kingdom_key": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:kingdom_key_d": {
+      "rarita": "unica",
+      "portatore": "Mickey",
+      "gioco": "Kingdom Hearts",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:kingdom_key_n": {
+      "rarita": "leggendaria",
+      "portatore": "?",
+      "gioco": "Kingdom Hearts",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:knockout_punch": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "terra"
+    },
+    "kingdomkeys:lady_luck": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:leviathan": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:lionheart": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "terra"
+    },
+    "kingdomkeys:long_night": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "cura"
+    },
+    "kingdomkeys:lost_memory": {
+      "rarita": "unica",
+      "portatore": "Ventus",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:lunar_eclipse": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:mark_of_a_hero": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "luce"
+    },
+    "kingdomkeys:masters_defender": {
+      "rarita": "unica",
+      "portatore": "Aqua, Eraqus",
+      "gioco": "Birth by Sleep",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:maverick_flare": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:metal_chocobo": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:midnight_blue": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "gelo"
+    },
+    "kingdomkeys:midnight_roar": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:mirage_split": {
+      "rarita": "unica",
+      "portatore": "Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:missing_ache": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion, Ventus",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:monochrome": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:moogle_o_glory": {
+      "rarita": "leggendaria",
+      "portatore": "Player (χ)",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:mysterious_abyss": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "gelo"
+    },
+    "kingdomkeys:nano_gear": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:nightmares_end": {
+      "rarita": "unica",
+      "portatore": "Sora",
+      "gioco": "Dream Drop Distance",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:nightmares_end_and_mirage_split": {
+      "rarita": "unica",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:no_name": {
+      "rarita": "unica",
+      "portatore": "Xehanort, Luxu, Xigbar",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:no_name_bbs": {
+      "rarita": "leggendaria",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:oathkeeper": {
+      "rarita": "unica",
+      "portatore": "Sora, Roxas",
+      "gioco": "Kingdom Hearts",
+      "passiva": "aura"
+    },
+    "kingdomkeys:oblivion": {
+      "rarita": "unica",
+      "portatore": "Sora, Roxas, Riku",
+      "gioco": "Kingdom Hearts",
+      "passiva": "aura"
+    },
+    "kingdomkeys:oceans_rage": {
+      "rarita": "rara",
+      "portatore": "Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:olympia": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "luce"
+    },
+    "kingdomkeys:omega_weapon": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "cura"
+    },
+    "kingdomkeys:ominous_blight": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "combo"
+    },
+    "kingdomkeys:one_winged_angel": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:pain_of_solitude": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "fuoco"
+    },
+    "kingdomkeys:phantom_green": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "tuono"
+    },
+    "kingdomkeys:photon_debugger": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "tuono"
+    },
+    "kingdomkeys:pixie_petal": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "cura"
+    },
+    "kingdomkeys:pumpkinhead": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:rainfell": {
+      "rarita": "unica",
+      "portatore": "Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "acqua"
+    },
+    "kingdomkeys:rejection_of_fate": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:retribution": {
+      "rarita": "rara",
+      "portatore": "?",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:royal_radiance": {
+      "rarita": "leggendaria",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:rumbling_rose": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:shooting_star": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:sign_of_innocence": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "tuono"
+    },
+    "kingdomkeys:silent_dirge": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:skull_noise": {
+      "rarita": "rara",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:sleeping_lion": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:soul_eater": {
+      "rarita": "unica",
+      "portatore": "Riku",
+      "gioco": "Kingdom Hearts",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:spellbinder": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:star_cluster": {
+      "rarita": "unica",
+      "portatore": "Mickey",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "luce"
+    },
+    "kingdomkeys:star_seeker": {
+      "rarita": "rara",
+      "portatore": "Mickey, Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "combo"
+    },
+    "kingdomkeys:starlight": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Ephemer",
+      "gioco": "Kingdom Hearts χ",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:stormfall": {
+      "rarita": "rara",
+      "portatore": "Aqua, Terra, Ventus",
+      "gioco": "Birth by Sleep",
+      "passiva": "tuono"
+    },
+    "kingdomkeys:stroke_of_midnight": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:sweet_dreams": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:sweet_memories": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "tesoro"
+    },
+    "kingdomkeys:sweetstack": {
+      "rarita": "leggendaria",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "gelo"
+    },
+    "kingdomkeys:three_wishes": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:total_eclipse": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:treasure_trove": {
+      "rarita": "rara",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:true_lights_flight": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:twilight_blaze": {
+      "rarita": "leggendaria",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:two_become_one": {
+      "rarita": "unica",
+      "portatore": "Sora, Roxas, Xion",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "luce"
+    },
+    "kingdomkeys:ultima_weapon_bbs": {
+      "rarita": "leggendaria",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:ultima_weapon_ddd": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:ultima_weapon_kh1": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "combo"
+    },
+    "kingdomkeys:ultima_weapon_kh2": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:ultima_weapon_kh3": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "combo"
+    },
+    "kingdomkeys:umbrella": {
+      "rarita": "rara",
+      "portatore": "Roxas, Xion",
+      "gioco": "358/2 Days",
+      "passiva": "difesa"
+    },
+    "kingdomkeys:unbound": {
+      "rarita": "leggendaria",
+      "portatore": "Sora, Riku",
+      "gioco": "Dream Drop Distance",
+      "passiva": "combo"
+    },
+    "kingdomkeys:victory_line": {
+      "rarita": "leggendaria",
+      "portatore": "Terra, Ventus, Aqua",
+      "gioco": "Birth by Sleep",
+      "passiva": "terra"
+    },
+    "kingdomkeys:void_gear": {
+      "rarita": "unica",
+      "portatore": "Vanitas",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:void_gear_remnant": {
+      "rarita": "unica",
+      "portatore": "Vanitas Remnant",
+      "gioco": "Birth by Sleep",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:way_to_the_dawn": {
+      "rarita": "unica",
+      "portatore": "Riku",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "oscurita"
+    },
+    "kingdomkeys:wayward_wind": {
+      "rarita": "unica",
+      "portatore": "Ventus",
+      "gioco": "Birth by Sleep",
+      "passiva": "vento"
+    },
+    "kingdomkeys:wheel_of_fate": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts III",
+      "passiva": "acqua"
+    },
+    "kingdomkeys:winners_proof": {
+      "rarita": "leggendaria",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "esperienza"
+    },
+    "kingdomkeys:wishing_lamp": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts II",
+      "passiva": "critico"
+    },
+    "kingdomkeys:wishing_star": {
+      "rarita": "rara",
+      "portatore": "Sora",
+      "gioco": "Kingdom Hearts",
+      "passiva": "luce"
+    },
+    "kingdomkeys:young_xehanorts_keyblade": {
+      "rarita": "unica",
+      "portatore": "Young Xehanort",
+      "gioco": "Dream Drop Distance",
+      "passiva": "magicule"
+    },
+    "kingdomkeys:zero_one": {
+      "rarita": "unica",
+      "portatore": "Data-Sora",
+      "gioco": "Re:coded",
+      "passiva": "combo"
+    }
+  }
+}

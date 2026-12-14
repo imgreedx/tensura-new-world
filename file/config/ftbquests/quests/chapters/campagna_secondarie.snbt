@@ -396,7 +396,7 @@
 			id: "5A7102010000001C"
 			rewards: [{ id: "5A71020300001C00", type: "xp", xp: 7 }, { id: "5A71020300001C01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			optional: true
-			tasks: [{ id: "5A71020200001C00", item: { count: 1, id: "kingdomkeys:kingdom_key" }, type: "item" }]
+			tasks: [{ id: "5A71020200001C00", stat: "tensura_voci:keyblade_trovati", type: "stat", value: 1 }]
 			x: 7.50d
 			y: 5.75d
 		}
@@ -684,7 +684,7 @@
 			id: "5A7103010000001A"
 			rewards: [{ id: "5A71030300001A00", type: "xp", xp: 9 }, { id: "5A71030300001A01", item: { count: 2, id: "tensura:low_quality_magic_crystal" }, type: "item" }]
 			optional: true
-			tasks: [{ id: "5A71030200001A00", item: { count: 1, id: "kingdomkeys:leviathan" }, type: "item" }]
+			tasks: [{ id: "5A71030200001A00", stat: "tensura_voci:keyblade_trovati", type: "stat", value: 3 }]
 			x: 4.50d
 			y: 11.50d
 		}

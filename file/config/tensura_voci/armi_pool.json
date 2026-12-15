@@ -1,0 +1,182 @@
+{
+  "_nota": "Magie e passive casuali delle armi (15/12, ArmiPool.java). Si pescano la prima volta che l'arma e' nell'inventario di un giocatore, dal pool della fascia del suo grado; se la rarita' sale si pescano quelle che mancano. conteggi = quante per rarita'. forza delle passive = forza_base + forza_per_grado x grado. costo_colpo = Magicule per ogni passiva d'attacco a colpo.",
+  "conteggi": {
+    "rara": {
+      "magie": 1,
+      "passive": 1
+    },
+    "epica": {
+      "magie": 1,
+      "passive": 1
+    },
+    "leggendaria": {
+      "magie": 2,
+      "passive": 2
+    },
+    "unica": {
+      "magie": 2,
+      "passive": 2
+    }
+  },
+  "fasce": [
+    {
+      "nome": "bassa",
+      "fino_a_grado": 3
+    },
+    {
+      "nome": "media",
+      "fino_a_grado": 6
+    },
+    {
+      "nome": "alta",
+      "fino_a_grado": 99
+    }
+  ],
+  "passive": {
+    "bassa": [
+      "combo",
+      "gelo",
+      "acqua",
+      "terra",
+      "vento",
+      "tesoro",
+      "esperienza",
+      "difesa"
+    ],
+    "media": [
+      "combo",
+      "gelo",
+      "acqua",
+      "terra",
+      "vento",
+      "tesoro",
+      "esperienza",
+      "difesa",
+      "fuoco",
+      "tuono",
+      "critico",
+      "cura",
+      "luce",
+      "aura"
+    ],
+    "alta": [
+      "combo",
+      "gelo",
+      "acqua",
+      "terra",
+      "vento",
+      "tesoro",
+      "esperienza",
+      "difesa",
+      "fuoco",
+      "tuono",
+      "critico",
+      "cura",
+      "luce",
+      "aura",
+      "magicule",
+      "oscurita"
+    ]
+  },
+  "magie_vicino": {
+    "bassa": [
+      "rpg_series:swift_strikes",
+      "rpg_series:flurry",
+      "rpg_series:cleave",
+      "rpg_series:whirlwind",
+      "rpg_series:ground_slam",
+      "rpg_series:smash",
+      "rpg_series:impale",
+      "rpg_series:thrust",
+      "rpg_series:swipe",
+      "rpg_series:fan_of_knives",
+      "mrpg_lib:burstcrack",
+      "mrpg_lib:puncture",
+      "mrpg_lib:decapitate"
+    ],
+    "media": [
+      "rpg_series:swift_strikes",
+      "rpg_series:flurry",
+      "rpg_series:cleave",
+      "rpg_series:whirlwind",
+      "rpg_series:ground_slam",
+      "rpg_series:smash",
+      "rpg_series:impale",
+      "rpg_series:thrust",
+      "rpg_series:swipe",
+      "rpg_series:fan_of_knives",
+      "mrpg_lib:burstcrack",
+      "mrpg_lib:puncture",
+      "mrpg_lib:decapitate",
+      "mrpg_lib:carve",
+      "mrpg_lib:duelists_focus",
+      "mrpg_lib:lightning_strike_melee"
+    ],
+    "alta": [
+      "rpg_series:swift_strikes",
+      "rpg_series:flurry",
+      "rpg_series:cleave",
+      "rpg_series:whirlwind",
+      "rpg_series:ground_slam",
+      "rpg_series:smash",
+      "rpg_series:impale",
+      "rpg_series:thrust",
+      "rpg_series:swipe",
+      "rpg_series:fan_of_knives",
+      "mrpg_lib:burstcrack",
+      "mrpg_lib:puncture",
+      "mrpg_lib:decapitate",
+      "mrpg_lib:carve",
+      "mrpg_lib:duelists_focus",
+      "mrpg_lib:lightning_strike_melee",
+      "mrpg_lib:elder_guardian_shield",
+      "mrpg_lib:ender_dragon_shield",
+      "mrpg_lib:glacial_shield",
+      "mrpg_lib:wither_shield"
+    ]
+  },
+  "magie_distanza": {
+    "bassa": [
+      "archers:power_shot",
+      "mrpg_lib:lightning_strike_ranged"
+    ],
+    "media": [
+      "archers:power_shot",
+      "mrpg_lib:lightning_strike_ranged",
+      "archers:barrage",
+      "archers:spirit_wolf",
+      "archers:entangling_roots"
+    ],
+    "alta": [
+      "archers:power_shot",
+      "mrpg_lib:lightning_strike_ranged",
+      "archers:barrage",
+      "archers:spirit_wolf",
+      "archers:entangling_roots",
+      "archers:magic_arrow",
+      "archers:rain_of_arrows"
+    ]
+  },
+  "esclusi_magie_namespace": [
+    "wizards",
+    "paladins",
+    "rogues",
+    "archers",
+    "archers_expansion",
+    "berserker_rpg",
+    "forcemaster_rpg",
+    "elemental_wizards_rpg",
+    "witcher_rpg",
+    "mrpg_lib",
+    "gauntlets",
+    "spell_engine",
+    "rpg_series",
+    "irons_spellbooks",
+    "ars_nouveau",
+    "ars_elemental",
+    "goety"
+  ],
+  "forza_base": 0.8,
+  "forza_per_grado": 0.1,
+  "costo_colpo": 10
+}

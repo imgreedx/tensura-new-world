@@ -92,6 +92,41 @@ function Metti-Da-Parte([string]$percorso, [string]$relativo, [string]$cartellaB
     [IO.File]::Move($percorso, $copia)
 }
 
+function Sostituisci-File([string]$nuovo, [string]$destinazione, [string]$relativo, [string]$cartellaBackup) {
+    # Il file vecchio si copia nel backup e si sovrascrive sul posto, senza mai toglierlo: se CurseForge è aperto e
+    # vede sparire un .jar lo segna come disinstallato, e cancella anche quello nuovo con lo stesso nome.
+    if ([IO.File]::Exists($destinazione)) {
+        $copia = [IO.Path]::Combine($cartellaBackup, $relativo.Replace('/', '\'))
+        [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($copia))
+        [IO.File]::Copy($destinazione, $copia, $true)
+        [IO.File]::SetAttributes($destinazione, [IO.FileAttributes]::Normal)
+    }
+    [IO.File]::Copy($nuovo, $destinazione, $true)
+    [IO.File]::Delete($nuovo)
+}
+
+function Scarica-File($f, [string]$istanza, [string]$cartellaBackup) {
+    # scarica un file del modpack, lo controlla e lo mette al suo posto; restituisce la voce da salvare nello stato
+    $relativo = [string]$f.p
+    $destinazione = [IO.Path]::Combine($istanza, $relativo.Replace('/', '\'))
+    $temporaneo = $destinazione + '.scaricamento'
+    try {
+        [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($destinazione))
+        $client.Headers.Set('User-Agent', 'TensuraUpdater')
+        $client.DownloadFile([string]$f.u, $temporaneo)
+        if ((Sha1 $temporaneo) -ne $f.s) { throw 'il file scaricato non corrisponde' }
+        Sostituisci-File $temporaneo $destinazione $relativo $cartellaBackup
+        $info = New-Object IO.FileInfo($destinazione)
+        return @{ s = $f.s; l = $info.Length; t = $info.LastWriteTimeUtc.Ticks }
+    } finally {
+        if ([IO.File]::Exists($temporaneo)) { [IO.File]::Delete($temporaneo) }
+    }
+}
+
+function Mod-Mancanti($voci, [string]$istanza) {
+    return @($voci | Where-Object { -not [IO.File]::Exists([IO.Path]::Combine($istanza, ([string]$_.p).Replace('/', '\'))) })
+}
+
 try {
     Scrivi '=== Aggiorna Tensura New World ===' Cyan
     $istanza = Trova-Istanza
@@ -144,7 +179,7 @@ try {
     $ordinati = @($elenco.file | Where-Object { ([string]$_.u).StartsWith($Base) }) + @($elenco.file | Where-Object { -not ([string]$_.u).StartsWith($Base) })
 
     $cartellaBackup = [IO.Path]::Combine($istanza, 'aggiornamenti-backup', (Get-Date -Format 'yyyy-MM-dd_HH-mm'))
-    $scaricati = 0; $tenuti = 0; $tolti = 0; $errori = @()
+    $scaricati = 0; $tenuti = 0; $tolti = 0; $errori = @{}; $modCambiate = $false
     $totale = $elenco.file.Count; $contati = 0
 
     foreach ($f in $ordinati) {
@@ -168,20 +203,12 @@ try {
         }
 
         if (-not $avvisato) { Scrivi 'È disponibile un aggiornamento. Lo scarico...' Yellow; $avvisato = $true }
-        $temporaneo = $destinazione + '.scaricamento'
         try {
-            [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($destinazione))
-            $client.Headers.Set('User-Agent', 'TensuraUpdater')
-            $client.DownloadFile([string]$f.u, $temporaneo)
-            if ((Sha1 $temporaneo) -ne $f.s) { throw 'il file scaricato non corrisponde' }
-            if ([IO.File]::Exists($destinazione)) { Metti-Da-Parte $destinazione $relativo $cartellaBackup }
-            [IO.File]::Move($temporaneo, $destinazione)
-            $info = New-Object IO.FileInfo($destinazione)
-            $stato[$relativo] = @{ s = $f.s; l = $info.Length; t = $info.LastWriteTimeUtc.Ticks }
+            $stato[$relativo] = Scarica-File $f $istanza $cartellaBackup
             $scaricati++
+            if ($relativo.StartsWith('mods/')) { $modCambiate = $true }
         } catch {
-            if ([IO.File]::Exists($temporaneo)) { [IO.File]::Delete($temporaneo) }
-            $errori += "$relativo ($($_.Exception.Message))"
+            $errori[$relativo] = $_.Exception.Message
         }
     }
     Write-Progress -Activity 'Controllo i file' -Completed
@@ -222,12 +249,36 @@ try {
         Scrivi "L'elenco delle mod scaricato sembra incompleto: la cartella mods non è stata pulita." Yellow
     }
 
+    # Controllo finale: le mod devono esserci tutte. Quelle sparite nel frattempo si riscaricano, al massimo 3 volte.
+    $vociMod = @($elenco.file | Where-Object { ([string]$_.p).StartsWith('mods/') })
+    if ($modCambiate -or $tolti -gt 0) {
+        Scrivi 'Controllo che le mod ci siano tutte...' Cyan
+        for ($giro = 1; $giro -le 3; $giro++) {
+            Start-Sleep -Seconds 5
+            $mancanti = @(Mod-Mancanti $vociMod $istanza)
+            if ($mancanti.Count -eq 0) { break }
+            Scrivi ("Mancano " + $mancanti.Count + " mod: le riscarico.") Yellow
+            foreach ($f in $mancanti) {
+                try {
+                    $stato[[string]$f.p] = Scarica-File $f $istanza $cartellaBackup
+                    $errori.Remove([string]$f.p)
+                } catch { $errori[[string]$f.p] = $_.Exception.Message }
+            }
+        }
+        Start-Sleep -Seconds 2
+        foreach ($f in @(Mod-Mancanti $vociMod $istanza)) {
+            $stato.Remove([string]$f.p)
+            if (-not $errori.ContainsKey([string]$f.p)) { $errori[[string]$f.p] = 'cancellata da un altro programma: chiudi CurseForge e riprova' }
+        }
+    }
+
     Salva-Json @{ istanza = $istanza; file = $stato } $FileStato
 
     Scrivi ''
     if ($errori.Count -gt 0) {
-        Scrivi "Non sono riuscito a scaricare tutto l'aggiornamento. Controlla la connessione e riprova tra qualche minuto." Red
-        $errori | Out-File -FilePath ([IO.Path]::Combine($Dati, 'ultimo-errore.txt')) -Encoding UTF8
+        Scrivi "Non sono riuscito a scaricare tutto l'aggiornamento. Controlla la connessione, chiudi CurseForge e riprova tra qualche minuto." Red
+        $errori.Keys | Select-Object -First 10 | ForEach-Object { Scrivi ("  - " + $_ + " (" + $errori[$_] + ")") DarkGray }
+        $errori.Keys | ForEach-Object { $_ + ' (' + $errori[$_] + ')' } | Out-File -FilePath ([IO.Path]::Combine($Dati, 'ultimo-errore.txt')) -Encoding UTF8
     } else {
         if ($scaricati -eq 0 -and $tolti -eq 0) { Scrivi 'Il modpack è aggiornato.' Green }
         else { Scrivi 'Aggiornamento completato: il modpack è aggiornato.' Green }
